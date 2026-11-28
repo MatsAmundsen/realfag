@@ -80,7 +80,7 @@
     <strong>Å fullføre kvadratet</strong>
     <div class="brok-math">$x^2+bx+\left(\tfrac{b}{2}\right)^2=\left(x+\tfrac{b}{2}\right)^2$</div>
     <strong>Nullpunktfaktorisering</strong>
-    <div class="brok-math">$ax^2+bx+c=a(x-x_1)(x-x_2)$ for $a\neq 0$</div>
+    <div class="brok-math">$ax^2+bx+c=a(x-x_1)(x-x_2)$ når $a\neq 0$ og $x_1$ og $x_2$ er nullpunktene</div>
   </div>
   <p>Her er $a\neq 0$, og $x_1$ og $x_2$ er nullpunktene til $ax^2+bx+c$, altså løsningene av $ax^2+bx+c=0$. Nullpunktfaktorisering er hovedmetoden når tallet foran $x^2$ ikke er $1$. Når $a=1$, er sum og produkt ofte raskere. Hvis $b^2-4ac>0$, er det to ulike nullpunkter. Hvis $b^2-4ac=0$, er $x_1=x_2$, og uttrykket blir $a(x-x_1)^2$. Et eksempel er $4x^2-12x+9=4\left(x-\tfrac{3}{2}\right)^2=(2x-3)^2$. Hvis $b^2-4ac<0$, finnes ingen nullpunkter, og uttrykket kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall. Diskriminanten lærer du i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</p>
   <p>Et uttrykk $x^2+bx+c$ er et <strong>fullstendig kvadrat</strong> nøyaktig når $c=\left(\tfrac{b}{2}\right)^2$, altså når konstantleddet er kvadratet av halve tallet foran $x$.</p>
@@ -209,7 +209,7 @@
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å tro at alt med kvadrater først og sist er et fullstendig kvadrat.</strong></p>
     <div class="brok-math">$x^2+14x+36 \neq (x+6)^2$</div>
-    <p>Midtleddet må være $2\cdot 6=12$, men det er $14$. Prøv med $x=1$. Venstre side er $51$, og den gale høyresiden gir $49$.</p>
+    <p>Midtleddet må være $2\cdot 6\cdot x=12x$, men det er $14x$. Prøv med $x=1$. Venstre side er $51$, og den gale høyresiden gir $49$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å tro at $x^2+25$ kan faktoriseres.</strong></p>
@@ -298,7 +298,7 @@ for p in range(-20, 21):
         <tr><td>Fullstendig kvadrat</td><td>$a^2\pm 2ab+b^2=(a\pm b)^2$</td><td>Midtleddet er $2ab$</td></tr>
         <tr><td>Differanse mellom kvadrater</td><td>$a^2-b^2=(a+b)(a-b)$</td><td>Minus mellom</td></tr>
         <tr><td>Sum og produkt</td><td>$x^2+(p+q)x+pq=(x+p)(x+q)$</td><td>Sjekk fortegn</td></tr>
-        <tr><td>Nullpunktfaktorisering (hovedmetode)</td><td>$ax^2+bx+c=a(x-x_1)(x-x_2)$</td><td>Husk $a\neq 0$. Ved $D=0$ blir det $a(x-x_1)^2$. Ikke mulig med reelle tall når $b^2-4ac<0$</td></tr>
+        <tr><td>Nullpunktfaktorisering (hovedmetode)</td><td>$ax^2+bx+c=a(x-x_1)(x-x_2)$</td><td>Husk $a\neq 0$. Når $b^2-4ac=0$, blir det $a(x-x_1)^2$. Ikke mulig med reelle tall når $b^2-4ac<0$</td></tr>
         <tr><td>Fullføre kvadratet</td><td>$x^2+bx=\left(x+\tfrac{b}{2}\right)^2-\left(\tfrac{b}{2}\right)^2$</td><td>Legg til og trekk fra</td></tr>
       </tbody>
     </table>

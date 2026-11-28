@@ -93,11 +93,11 @@
     <h4>Hvorfor stemmer det?</h4>
   </div>
   <h5>Hvorfor er $a^0=1$?</h5>
-  <p>Delingsregelen gir $\dfrac{a^3}{a^3}=a^{3-3}=a^0$. Men et tall delt på seg selv er $1$. Hvis regelen skal gjelde også her, må $a^0=1$. Derfor må $a\neq 0$.</p>
+  <p>Delingsregelen gir $\dfrac{a^3}{a^3}=a^{3-3}=a^0$. Men et tall delt på seg selv er $1$. Hvis regelen skal gjelde også her, må $a^0=1$. Det forutsetter $a\neq 0$, for vi kan ikke dele på $0$.</p>
   <h5>Hvorfor er $a^{-n}=\dfrac{1}{a^n}$?</h5>
   <p>$\dfrac{a^2}{a^5}$ gir $a^{2-5}=a^{-3}$ med regelen. Hvis du stryker to faktorer oppe og nede, står det $\dfrac{1}{a^3}$. Begge må være riktige, så $a^{-3}=\dfrac{1}{a^3}$.</p>
   <h5>Hvorfor er $a^{\frac{1}{2}}=\sqrt{a}$?</h5>
-  <p>Med regelen for potens av potens er $\left(a^{\frac{1}{2}}\right)^2=a^{\frac{1}{2}\cdot 2}=a$. Tallet $a^{\frac{1}{2}}$ er altså et positivt tall som ganget med seg selv gir $a$. Det er definisjonen av $\sqrt{a}$.</p>
+  <p>Med regelen for potens av potens er $\left(a^{\frac{1}{2}}\right)^2=a^{\frac{1}{2}\cdot 2}=a$. Tallet $a^{\frac{1}{2}}$ ganget med seg selv gir $a$. Vi velger det positive tallet, og det er definisjonen av $\sqrt{a}$.</p>
 </section>
 
 <section class="brok-section" id="ptn-eksempler">
@@ -191,7 +191,7 @@
 print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
 # 1024 1000
 # 125.0 24 24</code></pre>
-  <p>Den andre linja sjekker eksempel 5 og eksempel 6 med $n=1$. Python skriver $125{,}0$ fordi $\frac{3}{2}$ blir et desimaltall.</p>
+  <p>Den andre linja sjekker eksempel 5 og eksempel 6 med $n=1$. Python skriver <code>125.0</code>, med punktum, fordi $\frac{3}{2}$ blir et desimaltall.</p>
 </section>
 
 <section class="brok-section" id="ptn-ov">

@@ -96,7 +96,7 @@
   <h5>Hvorfor er stigningstallet det samme overalt?</h5>
   <p>Ta to vilkårlige punkter på grafen til $f(x)=ax+b$, med $x$-verdiene $x_1$ og $x_2$. Endringen i $y$ er</p>
   <div class="brok-math">$f(x_2)-f(x_1)=ax_2+b-(ax_1+b)=a(x_2-x_1)$</div>
-  <p>Hvis du deler på $x_2-x_1$, står bare $a$ igjen. Det spiller altså ingen rolle hvilke to punkter du velger. Derfor gir topunktsformelen samme svar uansett punkter. Derfor er grafen en rett linje.</p>
+  <p>Hvis du deler på $x_2-x_1$, står bare $a$ igjen. Det spiller altså ingen rolle hvilke to punkter du velger. Derfor gir topunktsformelen samme svar uansett hvilke to punkter du velger. Det er også grunnen til at grafen er en rett linje: $f(x)$ endrer seg like mye hver gang $x$ øker med like mye.</p>
   <h5>Hvorfor betyr samme stigningstall parallelle linjer?</h5>
   <p>Hvis $f(x)=ax+b_1$ og $g(x)=ax+b_2$ med $b_1\neq b_2$, gir $f(x)=g(x)$ at $b_1=b_2$, som er usant. Likningen har ingen løsning. Derfor møtes linjene aldri. Hvis $b_1=b_2$, er $f$ og $g$ samme funksjon, og linjene er sammenfallende.</p>
 </section>
@@ -166,7 +166,7 @@
     <p>Hele telleren skal deles på $4$: $\dfrac{24-3x}{4}=6-\dfrac{3}{4}x$. Prøv med $x=4$. Venstre side er $3$, men $6-3x$ gir $-6$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å bruke motsatt tall i stedet for negativ invers.</strong></p>
+    <p><strong>Feil 4: å bruke det motsatte tallet i stedet for det omvendte tallet med motsatt fortegn.</strong></p>
     <p>En linje som står vinkelrett på $y=2x+1$, har ikke stigningstallet $-2$, for $2\cdot(-2)=-4$, ikke $-1$. Riktig er $-\dfrac{1}{2}$, fordi $2\cdot\left(-\dfrac{1}{2}\right)=-1$.</p>
   </div>
   <div class="brok-box brok-box-tip">
@@ -186,7 +186,7 @@
   <p><strong>GeoGebra.</strong> Tegn og kontroller linjene fra eksemplene.</p>
   <ul class="brok-list">
     <li><code>Linje((2,1),(6,9))</code> skal gi linja $y=2x-3$ fra eksempel 1.</li>
-    <li><code>Stigning(f)</code> gir stigningstallet til en lineær funksjon $f$.</li>
+    <li><code>Stigning(a)</code> gir stigningstallet til en linje $a$, for eksempel en linje laget med <code>Linje</code>.</li>
     <li>Skriv <code>f(x)=3x-4</code> og <code>g(x)=-x+8</code>. Da skal <code>Skjæring(f,g)</code> gi punktet $(3,5)$.</li>
     <li>I CAS skal <code>Løs(3x+4y=24,y)</code> gi $y=-\dfrac{3}{4}x+6$, eventuelt skrevet på en annen, lik form.</li>
   </ul>
