@@ -1,0 +1,288 @@
+<p class="brok-lead">Abc-formelen virker bare for andregradsuttrykk. Med polynomdivisjon kan du faktorisere uttrykk av tredje grad og høyere, hvis du kjenner ett nullpunkt. Da får du en faktor av lavere grad igjen. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#pd-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#pd-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#pd-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#pd-regler" class="brok-nav-card"><span>4</span>Algoritmen og nullpunktsetningen</a>
+  <a href="#pd-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#pd-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#pd-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#pd-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pd-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#pd-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="pd-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å dele et polynom på et annet med polynomdivisjon, steg for steg</li>
+    <li>å håndtere manglende ledd med plassholdere som $0x^2$</li>
+    <li>å bruke nullpunktsetningen: $P(a)=0$ betyr at $x-a$ er en faktor</li>
+    <li>å bruke at resten når du deler på $x-a$, alltid er $P(a)$</li>
+    <li>å finne et første nullpunkt ved å prøve og å faktorisere et tredjegradsuttrykk så langt det går</li>
+    <li>å bestemme en ukjent koeffisient slik at divisjonen går opp</li>
+    <li>å vite hvilke begrensninger metoden har</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pd-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Å løse andregradslikninger med abc-formelen. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Nullpunkter og nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>Å faktorisere med sum og produkt. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Å gange ut parenteser for å kontrollere en divisjon. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Å sette tall inn i et uttrykk og regne med fortegn. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pd-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>Et <strong>polynom</strong> er et uttrykk som $P(x)=2x^3-3x^2+x-5$. Det er en sum av ledd av typen tall $\cdot x^n$, der $n$ er et helt tall som er $0$ eller større. Den høyeste potensen som forekommer, kalles <strong>graden</strong>, her $3$. Polynomdivisjon er langdivisjon for polynomer. Du deler et polynom på en divisor, for eksempel $x-2$.</p>
+  <h5>Algoritmen</h5>
+  <ul class="brok-list">
+    <li><strong>Steg 1.</strong> Skriv polynomet med synkende potenser, og sett inn $0x^2$, $0x$ og lignende for manglende ledd.</li>
+    <li><strong>Steg 2.</strong> Del det første leddet i det du har, på det første leddet i divisoren. Det er neste ledd i svaret.</li>
+    <li><strong>Steg 3.</strong> Gang leddet tilbake med hele divisoren.</li>
+    <li><strong>Steg 4.</strong> Trekk fra, og trekk ned neste ledd. Pass på fortegnene.</li>
+    <li><strong>Steg 5.</strong> Gjenta til resten har lavere grad enn divisoren.</li>
+  </ul>
+  <p>Når divisoren er $x-a$ (der $a$ er et tall), gir divisjonen en <strong>kvotient</strong> $Q(x)$ og en <strong>rest</strong> $r$, slik at $P(x)=(x-a)\cdot Q(x)+r$.</p>
+  <h5>Resten er $P(a)$</h5>
+  <p>Resten når du deler $P(x)$ på $x-a$, er alltid $P(a)$.</p>
+  <h5>Nullpunktsetningen</h5>
+  <p>Nullpunktsetningen sier at $P(a)=0$ hvis og bare hvis $x-a$ er en faktor i $P(x)$. Da går divisjonen opp, og $P(x)=(x-a)\cdot Q(x)$.</p>
+  <h5>Faktorisere et tredjegradspolynom</h5>
+  <p>Finn først et nullpunkt ved å prøve små heltall som deler konstantleddet. Del på $x-a$. Kvotienten faktoriserer du med nullpunktfaktorisering: finn nullpunktene, og skriv $a(x-x_1)(x-x_2)$. Når tallet foran $x^2$ er $1$, kan du finne to tall med riktig sum og produkt. Ellers bruker du abc-formelen.</p>
+</section>
+
+<section class="brok-section" id="pd-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Algoritmen og nullpunktsetningen</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Nullpunktsetningen</strong>
+    <p>$P(a)=0$ hvis og bare hvis $x-a$ er en faktor i $P(x)$. Da er $P(x)=(x-a)\cdot Q(x)$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Resten</strong>
+    <p>Resten i $P(x):(x-a)$ er alltid $P(a)$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Divisor med tall foran $x$</strong>
+    <p>Hvis divisoren er $2x-1$, deler du første ledd på $2x$. Nullpunktet til divisoren er $x=\dfrac{1}{2}$, så resten er $P\left(\dfrac{1}{2}\right)$. Det stemmer fordi $P(x)=(2x-1)\cdot Q(x)+r$. Setter du inn $x=\dfrac{1}{2}$, blir $2x-1=0$, og da er $r=P\left(\dfrac{1}{2}\right)$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Divisor</th><th>Tallet $a$ du setter inn</th><th>Rest 0 betyr</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$x-3$</td><td>$a=3$</td><td>$P(3)=0$</td></tr>
+        <tr><td>$x+2$</td><td>$a=-2$</td><td>$P(-2)=0$</td></tr>
+        <tr><td>$2x-1$</td><td>$a=\dfrac{1}{2}$</td><td>$P\left(\dfrac{1}{2}\right)=0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Tre nullpunkter</strong>
+    <p>Hvis et tredjegradspolynom har tre ulike nullpunkter $x_1$, $x_2$ og $x_3$, er $P(x)=a(x-x_1)(x-x_2)(x-x_3)$ med $a\neq 0$. Her er $a$ tallet foran $x^3$, ikke samme $a$ som i $x-a$. Tallet $a$ finner du fra et punkt på grafen som ikke er et nullpunkt. Tilsvarende gjelder for et fjerdegradspolynom med fire ulike nullpunkter: $P(x)=a(x-x_1)(x-x_2)(x-x_3)(x-x_4)$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Begrensninger</strong>
+    <p>Divisjonen gir ikke selv nullpunktene. Du må kjenne eller gjette ett. Kvotienten kan mangle reelle nullpunkter. Da stopper faktoriseringen der.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pd-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor er resten $P(a)$?</h5>
+  <p>Divisjon med $x-a$ gir $P(x)=(x-a)\cdot Q(x)+r$. Resten $r$ har lavere grad enn $x-a$. Altså er $r$ et tall. Hvis vi setter inn $x=a$, blir $(x-a)$ lik $0$:</p>
+  <div class="brok-math">$P(a)=(a-a)\cdot Q(a)+r=0\cdot Q(a)+r=r$</div>
+  <h5>Hvorfor stemmer nullpunktsetningen?</h5>
+  <p>Hvis $P(a)=0$, er $r=0$. Da er $P(x)=(x-a)\cdot Q(x)$. Omvendt: hvis $P(x)=(x-a)\cdot S(x)$, er $P(a)=0\cdot S(a)=0$. Dermed gjelder $P(a)=0$ hvis og bare hvis $x-a$ er en faktor. Dette er nullpunktsetningen.</p>
+  <h5>Hvorfor virker algoritmen?</h5>
+  <p>Hvert steg fjerner det leddet i polynomet som har høyest potens. Vi velger leddet i svaret slik at det, ganget med divisoren, har samme første ledd som det vi har igjen. Da forsvinner dette leddet når vi trekker fra. Graden synker for hver runde.</p>
+  <h5>Hvorfor plassholdere?</h5>
+  <p>I $x^3-8$ mangler leddene med $x^2$ og $x$. Hvis vi skriver $x^3+0x^2+0x-8$, står alle potenser på sin plass. Da forskyves ingenting når vi trekker ned.</p>
+  <h5>Hvorfor prøve delere av konstantleddet?</h5>
+  <p>Anta at $P(x)=x^3+bx^2+cx+d$ der $b$, $c$ og $d$ er hele tall, og at det hele tallet $a$ er et nullpunkt. Da er $a^3+ba^2+ca+d=0$, altså $d=-a(a^2+ba+c)$. Dermed går $a$ opp i $d$. Et heltallig nullpunkt må derfor være en divisor i konstantleddet. Du har dermed en kort liste å prøve. Metoden er en huskeregel, ikke en garanti: nullpunktene kan være brøker eller irrasjonale tall, og da finner du dem ikke slik. Hvis tallet foran $x^3$ ikke er $1$, kan nullpunktet være en brøk. I eksempel 5 er $\dfrac{1}{2}$ et nullpunkt, og $\dfrac{1}{2}$ er ikke en divisor i $3$.</p>
+</section>
+
+<section class="brok-section" id="pd-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Utfør $(x^2-x-12):(x-4)$.</p>
+    <p><em>Tenk slik:</em> Først $x^2:x$, så gang tilbake, trekk fra og trekk ned.</p>
+    <div class="brok-math">$x^2:x=x\qquad x(x-4)=x^2-4x\qquad (x^2-x)-(x^2-4x)=3x$</div>
+    <div class="brok-math">$3x:x=3\qquad 3(x-4)=3x-12\qquad \text{rest } 0$</div>
+    <div class="brok-math">$(x^2-x-12):(x-4)=x+3$</div>
+    <p>Prøve: $(x-4)(x+3)=x^2-x-12$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Faktoriser $P(x)=x^3+2x^2-5x-6$ når $x=-1$ er et nullpunkt.</p>
+    <p><em>Tenk slik:</em> Sjekk først $P(-1)=0$. Del så på $x+1$.</p>
+    <div class="brok-math">$P(-1)=-1+2+5-6=0$</div>
+    <div class="brok-math">$x^3:x=x^2\qquad x^2(x+1)=x^3+x^2\qquad (x^3+2x^2)-(x^3+x^2)=x^2$</div>
+    <div class="brok-math">$x^2:x=x\qquad x(x+1)=x^2+x\qquad (x^2-5x)-(x^2+x)=-6x$</div>
+    <div class="brok-math">$-6x:x=-6\qquad -6(x+1)=-6x-6\qquad \text{rest } 0$</div>
+    <p>Kvotienten er $x^2+x-6$. To tall med produkt $-6$ og sum $1$ er $3$ og $-2$, så $x^2+x-6=(x+3)(x-2)$. Dermed er $P(x)=(x+1)(x+3)(x-2)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Utfør $(x^3-27):(x-3)$.</p>
+    <p><em>Tenk slik:</em> Sett inn plassholdere: $x^3+0x^2+0x-27$.</p>
+    <div class="brok-math">$x^3:x=x^2\qquad x^2(x-3)=x^3-3x^2\qquad \text{rest } 3x^2+0x$</div>
+    <div class="brok-math">$3x^2:x=3x\qquad 3x(x-3)=3x^2-9x\qquad \text{rest } 9x-27$</div>
+    <div class="brok-math">$9x:x=9\qquad 9(x-3)=9x-27\qquad \text{rest } 0$</div>
+    <p>Kvotienten er $x^2+3x+9$. Diskriminanten er $9-36=-27<0$. Derfor kan den ikke skrives som et produkt av to førstegradsuttrykk med reelle tall. Altså er $x^3-27=(x-3)(x^2+3x+9)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Hva er resten når $P(x)=x^3+2x^2-x+4$ deles på $x-1$?</p>
+    <p><em>Tenk slik:</em> Når du deler på $x-1$, er resten $P(1)$.</p>
+    <div class="brok-math">$P(1)=1+2-1+4=6$</div>
+    <p>Divisjonen gir $x^2+3x+2$ med rest $6$. Prøve: $(x-1)(x^2+3x+2)+6=x^3+2x^2-x+4$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Utfør $(2x^3+3x^2-8x+3):(2x-1)$.</p>
+    <p><em>Tenk slik:</em> Divisoren har tallet $2$ foran $x$. Del første ledd på $2x$.</p>
+    <div class="brok-math">$2x^3:2x=x^2\qquad x^2(2x-1)=2x^3-x^2\qquad \text{rest } 4x^2-8x$</div>
+    <div class="brok-math">$4x^2:2x=2x\qquad 2x(2x-1)=4x^2-2x\qquad \text{rest } -6x+3$</div>
+    <div class="brok-math">$-6x:2x=-3\qquad -3(2x-1)=-6x+3\qquad \text{rest } 0$</div>
+    <p>Kvotienten er $x^2+2x-3=(x-1)(x+3)$, så $2x^3+3x^2-8x+3=(2x-1)(x-1)(x+3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Finn $c$ slik at $(x^3+cx^2-x-2):(x+2)$ går opp.</p>
+    <p><em>Tenk slik:</em> Divisor $x+2$ gir $a=-2$. Hvis vi setter resten lik $0$, får vi $P(-2)=0$.</p>
+    <div class="brok-math">$P(-2)=-8+4c+2-2=4c-8=0\ \Rightarrow\ c=2$</div>
+    <p>Sjekk: $x^3+2x^2-x-2=(x+2)(x^2-1)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Løs likningen $x^3-6x^2+11x-6=0$.</p>
+    <p><em>Tenk slik:</em> Konstantleddet er $-6$. Prøv delerne $\pm 1,\pm 2,\pm 3,\pm 6$ i $P(x)=x^3-6x^2+11x-6$.</p>
+    <div class="brok-math">$P(1)=1-6+11-6=0$</div>
+    <p>Altså er $x-1$ en faktor. Polynomdivisjon gir $x^2-5x+6=(x-2)(x-3)$. Dermed er $P(x)=(x-1)(x-2)(x-3)$. Løsningene er $x=1$, $x=2$ og $x=3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> Et tredjegradspolynom har nullpunktene $-1$, $2$ og $3$, og $P(0)=12$. Finn $P(x)$.</p>
+    <p><em>Tenk slik:</em> Nullpunktene gir faktorene. Tallet foran $x^3$ kaller vi $a$. Det er $a\neq 0$, og det er ikke samme $a$ som i $x-a$. Tallet $a$ finner du fra $P(0)$.</p>
+    <div class="brok-math">$P(x)=a(x+1)(x-2)(x-3)\ \Rightarrow\ P(0)=a\cdot 1\cdot(-2)\cdot(-3)=6a=12\ \Rightarrow\ a=2$</div>
+    <p>Altså er $P(x)=2(x+1)(x-2)(x-3)$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pd-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme plassholdere.</strong></p>
+    <p>I $(x^3-8):(x-2)$ må du skrive $x^3+0x^2+0x-8$. Uten plassholdere havner leddene på feil plass. Riktig svar er $x^2+2x+4$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: fortegnsfeil ved subtraksjon.</strong></p>
+    <p>Hvis du trekker $x^2+5x$ fra $x^2+3x$, får du $-2x$, ikke $8x$. Sett begge uttrykk i parentes: $(x^2+3x)-(x^2+5x)=-2x$. Prøv med $x=1$. Da er $4-6=-2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å sette inn feil tall.</strong></p>
+    <p>Når du skal dele $x^2+x-2$ på $x+2$, er $a=-2$, ikke $2$. Det er $P(-2)=0$ som viser at divisjonen går opp. Men $P(2)=4$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å skrive at divisjonen går opp når det er en rest.</strong></p>
+    <p>$(x^2+x+1):(x-1)$ gir $x+2$ med rest $3$. Prøv å gange tilbake. Da blir $(x-1)(x+2)=x^2+x-2$, ikke $x^2+x+1$. Resten $3$ må være med.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å dele første ledd på $x$ når divisoren er $2x-1$.</strong></p>
+    <p>I eksempel 5 er første steg $2x^3:2x=x^2$. Hvis du hadde delt på $x$, ville du fått $2x^2$. Produktet $2x^2(2x-1)=4x^3-2x^2$ passer ikke med $2x^3$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Gang kvotienten med divisoren og legg til resten. Du skal få tilbake polynomet du startet med.
+  </div>
+</section>
+
+<section class="brok-section" id="pd-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere faktoriseringen og nullpunktene.</p>
+  <ul class="brok-list">
+    <li><code>Faktoriser(x^3+2x^2-5x-6)</code> skal gi et uttrykk lik $(x+1)(x+3)(x-2)$.</li>
+    <li><code>Løs(x^3+2x^2-5x-6=0)</code> skal gi $x=-3$, $x=-1$ og $x=2$.</li>
+  </ul>
+  <p><strong>Regneark.</strong> Skriv en verdi for $x$ i A1 og polynomet i B1: <code>=A1^3+2*A1^2-5*A1-6</code>. Prøv $-1$, $2$ og $-3$. Alle gir $0$. Prøv $1$. Tallet du får, er $P(1)=-8$. Det er resten når du deler på $x-1$.</p>
+  <p><strong>Python.</strong> Programmet regner ut $P(x)$ for de tre nullpunktene.</p>
+  <pre><code>def P(x):
+    return x**3 + 2*x**2 - 5*x - 6
+print(P(-1), P(2), P(-3))   # 0 0 0</code></pre>
+</section>
+
+<section class="brok-section" id="pd-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.18">Oppgave 3.18</a></td><td>Når brukes polynomdivisjon, og hvilke begrensninger har den</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.19">Oppgave 3.19</a></td><td>Divisjon og faktorisering, også med rest</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.20">Oppgave 3.20</a></td><td>Divisjon med manglende ledd</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.21">Oppgave 3.21</a></td><td>Divisjon med fortegn og divisor $2x-1$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.22">Oppgave 3.22</a></td><td>Finn $c$ slik at divisjonen går opp</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.36">Ekstraøving 1 (3.36)</a></td><td>Divisjon og prøve</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.37">Ekstraøving 2 (3.37)</a></td><td>Del og faktoriser et tredjegradspolynom</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.55">Ekstraøving 3 (3.55)</a></td><td>Fem divisjoner med prøve</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.56">Ekstraøving 4 (3.56)</a></td><td>Nullpunktsetningen og polynom fra nullpunkter</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 3G har 10 spørsmål. Delkapitlet har én video: Polynomdivisjon. Dette er det siste faglige delkapitlet i kapittel 3.</p>
+</section>
+
+<section class="brok-section" id="pd-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Algoritmen</td><td>$P(x)=(x-a)\cdot Q(x)+r$</td><td>Stopp når graden er lavere</td></tr>
+        <tr><td>Resten</td><td>$r=P(a)$</td><td>Alltid, også når $r\neq 0$</td></tr>
+        <tr><td>Går opp</td><td>$P(a)=0$</td><td>Nullpunktsetningen: $x-a$ er faktor</td></tr>
+        <tr><td>Manglende ledd</td><td>$x^3+0x^2+0x-8$</td><td>Plassholdere</td></tr>
+        <tr><td>Fra nullpunkter</td><td>$P(x)=a(x-x_1)(x-x_2)(x-x_3)$</td><td>Finn $a$ fra et punkt</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Finn et nullpunkt ved å prøve delere av konstantleddet, og del på $x-a$.</li>
+    <li>Faktoriser kvotienten med nullpunktfaktorisering: finn nullpunktene, og skriv $a(x-x_1)(x-x_2)$. Når tallet foran $x^2$ er $1$, kan du bruke sum og produkt. Ellers bruker du abc-formelen.</li>
+    <li>Sjekk ved å gange tilbake.</li>
+  </ul>
+</section>

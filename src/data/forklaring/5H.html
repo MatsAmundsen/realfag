@@ -1,0 +1,237 @@
+<p class="brok-lead">En rasjonal ulikhet har $x$ i nevneren, som $\dfrac{x-2}{x+1}\geq 0$. Du kan ikke gange med nevneren, fordi du ikke vet om den er positiv eller negativ. I stedet lager du én brøk, faktoriserer og bruker fortegnslinja fra 5G. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#rau-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#rau-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#rau-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#rau-regler" class="brok-nav-card"><span>4</span>Metoden</a>
+  <a href="#rau-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#rau-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#rau-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#rau-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#rau-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#rau-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="rau-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hvorfor du ikke kan gange en ulikhet med en nevner som inneholder $x$</li>
+    <li>å flytte alt til én side og skrive uttrykket som én brøk</li>
+    <li>å finne nullpunktene i telleren og nullpunktene i nevneren</li>
+    <li>å lage fortegnslinje for en brøk og lese av løsningen</li>
+    <li>å vite at $x$-verdier der nevneren er $0$ aldri er med i løsningen</li>
+    <li>å bruke rasjonale ulikheter i praktiske situasjoner</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="rau-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Fortegnslinje og andregradsulikheter. Se <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</li>
+    <li>Rasjonale likninger og felles nevner. Se <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a> og <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Rasjonale funksjoner og loddrette asymptoter. Se <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="rau-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: null på høyre side</h5>
+  <p>Trekk fra slik at høyresiden blir $0$. Hvis det står $\dfrac{4}{x-2}\leq 2$, skriver du $\dfrac{4}{x-2}-2\leq 0$.</p>
+  <h5>Steg 2: én brøk</h5>
+  <p>Skriv venstresiden som én brøk med felles nevner, som i 2E. Sett parentes rundt telleren når du trekker fra.</p>
+  <h5>Steg 3: nullpunkter i teller og nevner</h5>
+  <p>Faktoriser teller og nevner. Nullpunktene i telleren gjør brøken lik $0$ der nevneren ikke også er $0$. Nullpunktene i nevneren gjør brøken udefinert. Hvis telleren ikke også er $0$ der, har grafen en <strong>loddrett asymptote</strong>, som i 4D. Et slikt punkt kalles også en <strong>pol</strong>. Hvis telleren også er $0$ der, forkort først. Er nevneren fortsatt $0$ etter forkortingen, har grafen en loddrett asymptote (pol). Ellers får grafen et hull.</p>
+  <h5>Steg 4: fortegnslinje</h5>
+  <p>Lag én linje for hver faktor i telleren og hver faktor i nevneren. Fortegnet til en brøk følger samme regel som for et produkt. Et partall antall negative faktorer gir pluss, og et oddetall antall gir minus. Merk polene tydelig, for eksempel med et kryss.</p>
+  <h5>Steg 5: les av</h5>
+  <p>Ta med intervallene med riktig fortegn. Med $\geq$ eller $\leq$ er nullpunktene i telleren med, hvis de ikke også er nullpunkt i nevneren. Polene er aldri med, uansett tegn, fordi brøken ikke finnes der. Tall som gjør nevneren $0$, er aldri med, også om telleren er $0$ der (se Feil 4).</p>
+</section>
+
+<section class="brok-section" id="rau-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Metoden for rasjonale ulikheter</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Metode</strong>
+    <p>Null på høyre side, én brøk, faktoriser teller og nevner, fortegnslinje, les av. Gang aldri med en nevner som inneholder $x$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Punkt</th><th>Brøken der</th><th>Med i løsningen?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nullpunkt i telleren, som ikke også er nullpunkt i nevneren</td><td>$0$</td><td>Ja ved $\geq$ og $\leq$, nei ved $>$ og $\lt$</td></tr>
+        <tr><td>Loddrett asymptote (pol): nevneren er $0$ etter forkorting</td><td>Udefinert</td><td>Aldri</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="rau-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor kan vi ikke gange med nevneren?</h5>
+  <p>I 5F lærte du at tegnet snur når du ganger med et negativt tall. Nevneren $x+1$ er negativ for $x\lt -1$ og positiv for $x>-1$. Hvis du ganger med den, vet du ikke om tegnet skal snus. Derfor bruker vi fortegnslinja, som tar hensyn til begge tilfellene samtidig.</p>
+  <h5>Hvorfor kan fortegnet skifte i en loddrett asymptote (pol)?</h5>
+  <p>Når en faktor $(x-a)$ står én gang i nevneren, skifter nevneren fortegn i $x=a$, fordi den går gjennom $0$. Da kan hele brøken skifte fortegn der, selv om den ikke blir $0$. Står faktoren to ganger, som i $(x-a)^2$, skifter ikke fortegnet. Derfor må polene med på fortegnslinja.</p>
+</section>
+
+<section class="brok-section" id="rau-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Løs $\dfrac{x-2}{x+1}\geq 0$.</p>
+    <p><em>Tenk slik:</em> Høyresiden er $0$. Nullpunkt i telleren er $2$, pol er $-1$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -1$</th><th>$-1$</th><th>$-1\lt x\lt 2$</th><th>$2$</th><th>$x>2$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x-2$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+          <tr><td>$x+1$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>Brøken</td><td>$+$</td><td>pol</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Svaret er $x\in\langle -\infty,-1\rangle\cup[2,\infty\rangle$. Polen $-1$ er ikke med, nullpunktet $2$ er med.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs $\dfrac{4}{x-2}\leq 2$.</p>
+    <p><em>Tenk slik:</em> Flytt $2$ over og lag én brøk.</p>
+    <div class="brok-math">$\dfrac{4}{x-2}-2=\dfrac{4-2(x-2)}{x-2}=\dfrac{8-2x}{x-2}$</div>
+    <p>Telleren er $0$ i $x=4$, og polen er $x=2$. Test ett tall i hvert intervall: $x=0$ gir $\dfrac{8}{-2}\lt 0$, $x=3$ gir $\dfrac{2}{1}>0$, og $x=5$ gir $\dfrac{-2}{3}\lt 0$. Vi vil ha $\leq 0$: $x\in\langle -\infty,2\rangle\cup[4,\infty\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Løs $\dfrac{x^2-1}{x-3}\lt 0$.</p>
+    <p><em>Tenk slik:</em> Faktoriser telleren med konjugatsetningen: $x^2-1=(x-1)(x+1)$.</p>
+    <p>Nullpunktene er $-1$ og $1$, og polen er $3$. Fortegnene på intervallene fra venstre er $-$, $+$, $-$ og $+$. Svaret er $x\in\langle -\infty,-1\rangle\cup\langle 1,3\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $\dfrac{x+2}{x^2+4}>0$.</p>
+    <p><em>Tenk slik:</em> $x^2+4\geq 4$, så nevneren er alltid positiv.</p>
+    <p>Brøken har samme fortegn som telleren. Svaret er $x>-2$, altså $x\in\langle -2,\infty\rangle$. Her finnes ingen pol.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Å lage $x$ kopper koster $500$ kr i oppstart pluss $20$ kr per kopp. Gjennomsnittskostnaden er $G(x)=\dfrac{500+20x}{x}$. Hvor mange kopper må du lage for at den skal bli under $30$ kr?</p>
+    <p><em>Tenk slik:</em> Flytt $30$ over. Her er $x>0$, så nevneren er positiv.</p>
+    <div class="brok-math">$\dfrac{500+20x}{x}-30=\dfrac{500-10x}{x}$</div>
+    <p>Med $x>0$ er brøken negativ når $500-10x\lt 0$, altså $x>50$. Du må lage mer enn $50$ kopper. Ved $50$ kopper er $G(50)=30$ kr.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rau-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å gange med nevneren.</strong></p>
+    <p>Fra $\dfrac{3}{x}>1$ gir ganging med $x$ svaret $x\lt 3$. Men $x=-1$ gir $-3>1$, som er usant. Riktig svar er $\langle 0,3\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta med polen.</strong></p>
+    <p>I eksempel 1 er $\langle -\infty,-1]\cup[2,\infty\rangle$ feil. I $x=-1$ finnes ikke brøken. Polen er aldri med, heller ikke ved $\geq$. Riktig svar er $\langle -\infty,-1\rangle\cup[2,\infty\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: fortegnsfeil når du lager én brøk.</strong></p>
+    <div class="brok-math">$\dfrac{4}{x-2}-2 \neq \dfrac{4-2x-2}{x-2}$</div>
+    <p>Minuset gjelder hele $2(x-2)=2x-4$. Riktig teller er $4-2x+4=8-2x$. Prøv med $x=0$. Venstre side er $-4$, og høyre side er $-1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å forkorte bort en faktor.</strong></p>
+    <p>$\dfrac{(x-1)^2}{x-1}\geq 0$ er ikke det samme som $x-1\geq 0$. I $x=1$ er brøken udefinert. Svaret er $\langle 1,\infty\rangle$, ikke $[1,\infty\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å lese fortegnet direkte uten å flytte over.</strong></p>
+    <p>At $\dfrac{4}{x-2}$ er positiv, betyr ikke at den er større enn $2$. Flytt alltid over til $0$ først.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Test ett tall i hvert intervall i den opprinnelige ulikheten, og sjekk at ingen pol er med i svaret.
+  </div>
+</section>
+
+<section class="brok-section" id="rau-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> CAS og graf kontrollerer svaret.</p>
+  <ul class="brok-list">
+    <li><code>Løs((x-2)/(x+1)&gt;=0)</code> gir $x\lt -1$ eller $x\geq 2$.</li>
+    <li>Tegn <code>f(x)=4/(x-2)</code> og <code>y=2</code>. Se hvor grafen ligger under eller på linja. Den loddrette asymptoten $x=2$ er polen.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet tester hele tall fra $-4$ til $7$ i eksempel 2 og hopper over polen $x=2$.</p>
+  <pre><code>print([x for x in list(range(-4, 2)) + list(range(3, 8)) if 4/(x - 2) &lt;= 2])
+# [-4, -3, -2, -1, 0, 1, 4, 5, 6, 7]</code></pre>
+  <p>Tallet $3$ mangler, og $4$ er med. Det stemmer med $\langle -\infty,2\rangle\cup[4,\infty\rangle$.</p>
+</section>
+
+<section class="brok-section" id="rau-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5H">5H Rasjonale ulikheter</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.53">Oppgave 5.53</a></td><td>Nullpunkt og pol, og løsning av en brøkulikhet</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.54">Oppgave 5.54</a></td><td>Flytt over og lag én brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.55">Oppgave 5.55</a></td><td>Bestem $a$ fra pol, nullpunkt og ett punkt</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.56">Oppgave 5.56</a></td><td>Bestem $k$ fra løsningsmengden</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.57">Oppgave 5.57</a></td><td>Faktoriser et tredjegradspolynom og løs en ulikhet</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.58">Oppgave 5.58</a></td><td>Én nullpunkt og to poler</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.59">Oppgave 5.59</a></td><td>Nevner som alltid er positiv</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.60">Oppgave 5.60</a></td><td>To nullpunkter og to poler</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5H.9">Oppgave 5H.9</a></td><td>Finn feilen: ganget med $x$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5H har 6 spørsmål. Delkapitlet har én video: Rasjonale ulikheter. Neste kapittel starter med <a href="/oppgaver/kap6/6A">6A Matematiske modeller</a>.</p>
+</section>
+
+<section class="brok-section" id="rau-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Eksempel 2</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Null på høyre side</td><td>$\dfrac{4}{x-2}-2\leq 0$</td></tr>
+        <tr><td>Én brøk</td><td>$\dfrac{8-2x}{x-2}\leq 0$</td></tr>
+        <tr><td>Nullpunkt og pol</td><td>Nullpunkt $4$, pol $2$</td></tr>
+        <tr><td>Les av</td><td>$\langle -\infty,2\rangle\cup[4,\infty\rangle$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Gang aldri med en nevner som inneholder $x$.</li>
+    <li>Polene er med på fortegnslinja, men aldri i løsningen.</li>
+    <li>Nullpunkter i telleren som ikke også er nullpunkt i nevneren, er med ved $\geq$ og $\leq$.</li>
+  </ul>
+</section>

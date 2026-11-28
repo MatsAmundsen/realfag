@@ -1,0 +1,260 @@
+<p class="brok-lead">Polynomfunksjoner er summer av ledd som $3x^2$ og $-x^3$. Andregradsfunksjonen, med parabelen som graf, er den viktigste. Her lærer du å finne nullpunkter, topp- og bunnpunkt og å bestemme et polynom ut fra opplysninger om grafen. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#pol-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#pol-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#pol-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#pol-regler" class="brok-nav-card"><span>4</span>Egenskaper</a>
+  <a href="#pol-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#pol-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#pol-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#pol-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pol-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#pol-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="pol-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen en polynomfunksjon og finne graden og tallet foran høyeste potens</li>
+    <li>å finne nullpunkter, skjæring med $y$-aksen, symmetrilinje og ekstremalpunkt for en parabel</li>
+    <li>å avgjøre om en parabel har toppunkt eller bunnpunkt</li>
+    <li>å bestemme en andregradsfunksjon fra ekstremalpunktet og ett punkt til</li>
+    <li>å skrive en tredjegradsfunksjon ut fra nullpunktene og ett punkt</li>
+    <li>å bruke nullpunktfaktorisering og polynomdivisjon på polynomfunksjoner</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pol-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Funksjonsbegrepet, nullpunkter og verdimengde. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>ABC-formelen og nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>Å fullføre kvadratet. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Polynomdivisjon og nullpunktsetningen. Se <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pol-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: hva er en polynomfunksjon?</h5>
+  <p>En <strong>polynomfunksjon</strong> er en sum av ledd der hvert ledd er et tall ganget med $x^n$, og $n$ er $0$, $1$, $2$, $3$ og så videre. Den høyeste eksponenten med et tall ulik $0$ foran kalles <strong>graden</strong>. Vi ordner gjerne leddene med høyeste potens først. Grad $1$ gir en rett linje (4B), grad $2$ en andregradsfunksjon og grad $3$ en tredjegradsfunksjon. Definisjonsmengden er alle reelle tall, med mindre situasjonen sier noe annet.</p>
+  <h5>Steg 2: andregradsfunksjonen og parabelen</h5>
+  <p>En andregradsfunksjon kan skrives $f(x)=ax^2+bx+c$ med $a\neq 0$. Grafen kalles en <strong>parabel</strong>. Hvis $a>0$, vender den opp og har et <strong>bunnpunkt</strong>. Hvis $a<0$, vender den ned og har et <strong>toppunkt</strong>. Topp- og bunnpunkt kalles med ett ord <strong>ekstremalpunkt</strong>.</p>
+  <h5>Steg 3: fire ting du kan regne ut</h5>
+  <ul class="brok-list">
+    <li><strong>Skjæring med $y$-aksen</strong> (andreaksen): $f(0)=c$.</li>
+    <li><strong>Nullpunkter:</strong> løs $ax^2+bx+c=0$, for eksempel med abc-formelen.</li>
+    <li><strong>Symmetrilinja:</strong> $x=-\dfrac{b}{2a}$. Parabelen er speilsymmetrisk om denne linja, og to nullpunkter ligger like langt fra den.</li>
+    <li><strong>Ekstremalpunktet:</strong> sett $x=-\dfrac{b}{2a}$ inn i $f$.</li>
+  </ul>
+  <h5>Steg 4: polynom av høyere grad</h5>
+  <p>Et polynom av grad $n$ har høyst $n$ nullpunkter. Hvis $x_1$ er et nullpunkt, er $x-x_1$ en faktor (nullpunktsetningen fra 3G). Har en tredjegradsfunksjon tre ulike nullpunkter $x_1$, $x_2$ og $x_3$, kan den derfor skrives $a(x-x_1)(x-x_2)(x-x_3)$. Tallet $a$ finner du med ett punkt til. Topp- og bunnpunktene til en tredjegradsfunksjon er lokale, og grafen er ikke symmetrisk om en loddrett linje.</p>
+</section>
+
+<section class="brok-section" id="pol-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Polynomfunksjoner og parabler</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Skrivemåte</th><th>Du leser av</th><th>Brukes når</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$f(x)=ax^2+bx+c$</td><td>$f(0)=c$, og om grafen vender opp eller ned</td><td>Uttrykket er gitt slik</td></tr>
+        <tr><td>$f(x)=a(x-x_1)(x-x_2)$</td><td>Nullpunktene $x_1$ og $x_2$</td><td>Nullpunktene er kjent</td></tr>
+        <tr><td>$f(x)=a(x-p)^2+q$</td><td>Ekstremalpunktet $(p,q)$</td><td>Topp- eller bunnpunktet er kjent</td></tr>
+        <tr><td>$P(x)=a(x-x_1)(x-x_2)(x-x_3)$</td><td>Tre nullpunkter</td><td>Tredjegrad med kjente nullpunkter</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Symmetrilinje og ekstremalpunkt</strong>
+    <p>For $f(x)=ax^2+bx+c$ med $a\neq 0$ ligger ekstremalpunktet på symmetrilinja $x=-\dfrac{b}{2a}$. Hvis $a>0$, er det et bunnpunkt, og $V_f=\left[f\left(-\dfrac{b}{2a}\right),\rightarrow\right\rangle$. Hvis $a<0$, er det et toppunkt.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Tallet foran høyeste potens</strong>
+    <p>For store positive og negative $x$ bestemmer leddet med høyest grad hvordan grafen oppfører seg. Partall grad og positivt tall foran: grafen går mot $+\infty$ begge veier. Oddetall grad: grafen går mot $+\infty$ den ene veien og $-\infty$ den andre.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pol-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor ligger ekstremalpunktet på $x=-\dfrac{b}{2a}$?</h5>
+  <p>Fullfør kvadratet, som i 2D. Sett $a$ utenfor og legg til og trekk fra samme tall:</p>
+  <div class="brok-math">$ax^2+bx+c=a\left(x+\dfrac{b}{2a}\right)^2+c-\dfrac{b^2}{4a}$</div>
+  <p>Et kvadrat er aldri negativt. Det er $0$ bare når $x=-\dfrac{b}{2a}$. Hvis $a>0$, er $f(x)$ derfor minst nettopp der. Det er bunnpunktet. Hvis $a<0$, er $f(x)$ størst der. Det er toppunktet. Samme regning viser hvorfor skrivemåten $a(x-p)^2+q$ gir ekstremalpunktet $(p,q)$.</p>
+  <h5>Hvorfor ligger nullpunktene symmetrisk?</h5>
+  <p>Med abc-formelen er nullpunktene $-\dfrac{b}{2a}\pm\dfrac{\sqrt{D}}{2a}$. De ligger like langt på hver side av $-\dfrac{b}{2a}$. Derfor kan du også finne symmetrilinja som gjennomsnittet av nullpunktene.</p>
+</section>
+
+<section class="brok-section" id="pol-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Finn graden og tallet foran høyeste potens i $p(x)=4x-x^3+2x^2-1$.</p>
+    <p><em>Tenk slik:</em> Ordne leddene etter synkende potens.</p>
+    <div class="brok-math">$p(x)=-x^3+2x^2+4x-1$</div>
+    <p>Graden er $3$, og tallet foran $x^3$ er $-1$. Graden er ikke $1$ selv om $4x$ står først.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Gitt $f(x)=x^2+2x-8$. Finn skjæringen med $y$-aksen, nullpunktene, symmetrilinja og ekstremalpunktet.</p>
+    <p><em>Tenk slik:</em> $a=1>0$, så grafen vender opp og har et bunnpunkt.</p>
+    <div class="brok-math">$f(0)=-8\qquad x^2+2x-8=(x+4)(x-2)$</div>
+    <p>Nullpunktene er $x=-4$ og $x=2$. Symmetrilinja er $x=-\dfrac{2}{2\cdot 1}=-1$, midt mellom nullpunktene.</p>
+    <div class="brok-math">$f(-1)=1-2-8=-9$</div>
+    <p>Bunnpunktet er $(-1,-9)$, og $V_f=[-9,\rightarrow\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Gitt $g(x)=-2x^2+8x-6$. Finn ekstremalpunktet og nullpunktene.</p>
+    <p><em>Tenk slik:</em> $a=-2<0$, så grafen vender ned og har et toppunkt.</p>
+    <div class="brok-math">$x=-\dfrac{8}{2\cdot(-2)}=2\qquad g(2)=-8+16-6=2$</div>
+    <p>Toppunktet er $(2,2)$. Nullpunktene finner du med abc-formelen: $D=64-48=16$, så $x=\dfrac{-8\pm 4}{-4}$, altså $x=1$ og $x=3$. Med nullpunktfaktorisering er $g(x)=-2(x-1)(x-3)$.</p>
+    <p><strong>Alternativ måte (ac-metoden).</strong> Produktet av $-2$ og $-6$ er $12$. To tall med produkt $12$ og sum $8$ er $2$ og $6$. Del midtleddet og grupper: $-2x^2+2x+6x-6=-2x(x-1)+6(x-1)=(x-1)(6-2x)$, som er det samme som $-2(x-1)(x-3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> En parabel har toppunkt i $(-1,3)$ og går gjennom $(1,-5)$. Finn funksjonsuttrykket.</p>
+    <p><em>Tenk slik:</em> Bruk skrivemåten med ekstremalpunktet, og finn $a$ med det andre punktet.</p>
+    <div class="brok-math">$f(x)=a(x+1)^2+3\qquad f(1)=4a+3=-5\ \Rightarrow\ a=-2$</div>
+    <div class="brok-math">$f(x)=-2(x+1)^2+3=-2x^2-4x+1$</div>
+    <p>$a$ er negativ, slik den må være når parabelen har et toppunkt.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> En tredjegradsfunksjon har nullpunktene $-1$, $2$ og $4$, og $p(0)=16$. Finn $p(x)$.</p>
+    <p><em>Tenk slik:</em> Hvert nullpunkt gir en faktor. Tallet $a$ finner du med $p(0)$.</p>
+    <div class="brok-math">$p(x)=a(x+1)(x-2)(x-4)\qquad p(0)=a\cdot 1\cdot(-2)\cdot(-4)=8a$</div>
+    <p>$8a=16$ gir $a=2$. Ganget ut er $p(x)=2(x+1)(x-2)(x-4)=2x^3-10x^2+4x+16$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Finn alle nullpunktene til $P(x)=x^3-3x^2-4x+12$.</p>
+    <p><em>Tenk slik:</em> Prøv små heltall som deler $12$. Hvis et tall gir $0$, er $x$ minus tallet en faktor (nullpunktsetningen). Divider, og faktoriser kvotienten.</p>
+    <div class="brok-math">$P(2)=8-12-8+12=0$</div>
+    <div class="brok-math">$P(x)=(x-2)(x^2-x-6)=(x-2)(x-3)(x+2)$</div>
+    <p>Nullpunktene er $x=-2$, $x=2$ og $x=3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> En brobue har høyden $h(x)=-0{,}02x^2+2x$ meter, der $x$ er avstanden i meter fra den ene foten. Hvor bred er buen ved bakken, og hvor høy er den på det høyeste?</p>
+    <p><em>Tenk slik:</em> Bredden er avstanden mellom nullpunktene. Det høyeste punktet er toppunktet.</p>
+    <div class="brok-math">$-0{,}02x^2+2x=0\ \Rightarrow\ x(-0{,}02x+2)=0\ \Rightarrow\ x=0\ \text{eller}\ x=100$</div>
+    <div class="brok-math">$x=-\dfrac{2}{2\cdot(-0{,}02)}=50\qquad h(50)=-50+100=50$</div>
+    <p>Buen er $100$ meter bred og $50$ meter høy. Her er $D_h=[0,100]$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pol-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: feil fortegn i symmetrilinja.</strong></p>
+    <p>For $f(x)=x^2+2x-8$ er symmetrilinja $x=-\dfrac{2}{2}=-1$, ikke $x=1$. Prøv med tall. Da er $f(1)=-5$, men $f(-1)=-9$ er lavere. Punktet med $x=1$ kan derfor ikke være bunnpunktet.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme $a$ i nullpunktfaktoriseringen.</strong></p>
+    <div class="brok-math">$-2x^2+8x-6 \neq (x-1)(x-3)$</div>
+    <p>Nullpunktene er riktige, men faktoren $-2$ mangler. Prøv med $x=0$. Venstre side er $-6$, og høyre side er $3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: feil fortegn i ekstremalpunktet.</strong></p>
+    <p>$f(x)=a(x+1)^2+3$ har ekstremalpunktet $(-1,3)$, ikke $(1,3)$. Parentesen er $0$ når $x=-1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å lese graden av første ledd.</strong></p>
+    <p>$4x-x^3+2x^2-1$ har grad $3$. Graden er den høyeste eksponenten, uansett hvor leddet står.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å tro at toppunktet til en tredjegradsfunksjon er det høyeste punktet.</strong></p>
+    <p>For $P(x)=x^3-3x^2-4x+12$ har grafen et lokalt toppunkt mellom $x=-2$ og $x=2$, men $P(5)=42$ er større enn alle verdier der. En tredjegradsfunksjon har verken største eller minste verdi på hele $\mathbb{R}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett nullpunktene inn og se at du får $0$. Sjekk at $a$ har riktig fortegn: positiv for bunnpunkt, negativ for toppunkt.
+  </div>
+</section>
+
+<section class="brok-section" id="pol-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Skriv <code>f(x)=x^2+2x-8</code> i algebrafeltet.</p>
+  <ul class="brok-list">
+    <li><code>Nullpunkt(f)</code> skal gi $(-4,0)$ og $(2,0)$.</li>
+    <li><code>Ekstremalpunkt(f)</code> skal gi $(-1,-9)$.</li>
+    <li>I CAS skal <code>Faktoriser(x^3-3x^2-4x+12)</code> gi et uttrykk lik $(x-2)(x-3)(x+2)$.</li>
+    <li>For en tredjegradsfunksjon gir <code>Ekstremalpunkt</code> de lokale topp- og bunnpunktene.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet finner bunnpunktet i eksempel 2.</p>
+  <pre><code>a, b, c = 1, 2, -8
+xs = -b / (2*a)
+print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
+</section>
+
+<section class="brok-section" id="pol-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.17">Oppgave 4.17</a></td><td>Generell form, og egne eksempler på grad 2, 3 og 4</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.18">Oppgave 4.18</a></td><td>Temperaturmodell: når var det varmest?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.19">Oppgave 4.19</a></td><td>Skjæring med andreaksen, nullpunkter og bunnpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.20">Oppgave 4.20</a></td><td>Tredjegrad fra tre nullpunkter og $h(0)$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.21">Oppgave 4.21</a></td><td>Faktoriser fullstendig når ett nullpunkt er kjent</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.22">Oppgave 4.22</a></td><td>Parabel fra toppunkt og ett nullpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4C.7">Ekstraøving 1 (4C.7)</a></td><td>Bestem graden ut fra uttrykket</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4C.8">Ekstraøving 2 (4C.8)</a></td><td>Hvor mange opplysninger trenger du for å finne et polynom?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4C har 8 spørsmål. Delkapitlet har én video: Polynomfunksjoner. Neste tema er <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="pol-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Grad</td><td>$4x-x^3+2x^2-1$ har grad $3$</td><td>Høyeste eksponent</td></tr>
+        <tr><td>Topp eller bunn?</td><td>$a>0$ bunnpunkt, $a<0$ toppunkt</td><td>Gjelder parabler</td></tr>
+        <tr><td>Ekstremalpunkt</td><td>$x=-\dfrac{b}{2a}$, så $f$ av den</td><td>Midt mellom nullpunktene</td></tr>
+        <tr><td>Fra ekstremalpunkt</td><td>$a(x-p)^2+q$</td><td>Finn $a$ med ett punkt</td></tr>
+        <tr><td>Fra nullpunkter</td><td>$a(x-x_1)(x-x_2)(x-x_3)$</td><td>Glem ikke $a$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Et polynom av grad $n$ har høyst $n$ nullpunkter.</li>
+    <li>Nullpunktfaktorisering er hovedmetoden. ac-metoden fra 2D er et alternativ for andregradsuttrykk.</li>
+    <li>For tredjegrad er topp- og bunnpunkt lokale.</li>
+  </ul>
+</section>

@@ -5330,3 +5330,37 @@ header.navbar[data-fag="1P"] .nav-btn.fag-switch,
 @media (prefers-reduced-motion: reduce) {
     .mobile-subnav-chevron { transition: none; }
 }
+
+/* ============================================================
+   FORKLARINGSSIDER (/oppgaver/<kap>/<sub>/forklaring)
+   ============================================================ */
+.forklaring-invite {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    margin: 0 0 1.15rem;
+    padding: 0.85rem 1rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+.forklaring-invite p { margin: 0; color: var(--text-muted); }
+.forklaring-invite-btn { text-decoration: none; }
+.forklaring-tilbake {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--primary-light);
+    font-weight: 600;
+    text-decoration: none;
+}
+.forklaring-tilbake:hover { text-decoration: underline; }
+.content-area .forklaring-article {
+    max-width: 100%;
+    overflow: visible;
+    transform: none;
+}
+.forklaring-article h1.task-title { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+.sub-nav a.btn-primary, .sub-nav a.hint-btn { text-decoration: none; }

@@ -1,0 +1,258 @@
+<p class="brok-lead">En potensfunksjon har variabelen i grunntallet og et fast tall i eksponenten, som $f(x)=5x^{1{,}5}$. Slike funksjoner beskriver mye i fysikk, biologi og geometri. Her lærer du å regne med dem og å skille dem fra eksponentialfunksjoner. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#pot-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#pot-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#pot-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#pot-regler" class="brok-nav-card"><span>4</span>Egenskaper</a>
+  <a href="#pot-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#pot-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#pot-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#pot-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pot-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#pot-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="pot-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen en potensfunksjon $f(x)=a\cdot x^b$ og forklare hva $a$ og $b$ betyr</li>
+    <li>å regne ut funksjonsverdier og løse likninger som $a\cdot x^b=k$</li>
+    <li>å beskrive grafen ut fra fortegnet og størrelsen på $b$</li>
+    <li>å regne ut hvor mange prosent $f(x)$ endres når $x$ endres med en fast prosent</li>
+    <li>å finne $a$ og $b$ fra to punkter</li>
+    <li>å skille potensfunksjoner fra eksponentialfunksjoner</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pot-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Potensregler, også med brøk og desimaltall i eksponenten. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Funksjonsbegrepet og definisjonsmengde. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>Prosent og vekstfaktor. Den kommer igjen i <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pot-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: formen</h5>
+  <p>En <strong>potensfunksjon</strong> kan skrives $f(x)=a\cdot x^b$, der $a$ og $b$ er faste tall. Variabelen $x$ står i grunntallet. I 1T regner vi med $x>0$, fordi $x^b$ ikke alltid er definert for negative $x$ når $b$ er et desimaltall. Hvis $b=2$, er funksjonen også en andregradsfunksjon. Hvis $b=-1$, er den også en rasjonal funksjon, fordi $x^{-1}=\dfrac{1}{x}$.</p>
+  <p>Når $b$ er et helt tall, kan du også sette inn negative $x$. For eksempel er $2\cdot(-1)^3=-2$. Med desimaltall i eksponenten holder vi oss til $x>0$. I oppgaver med sammenhenger fra virkeligheten er $x$ dessuten ofte en lengde, en masse eller en tid, og da er $x>0$ uansett.</p>
+  <h5>Steg 2: hva betyr $a$?</h5>
+  <p>Hvis du setter inn $x=1$, får du $f(1)=a\cdot 1^b=a$. Alle grafer av typen $a\cdot x^b$ går derfor gjennom punktet $(1,a)$.</p>
+  <h5>Steg 3: hva betyr $b$?</h5>
+  <p>Eksponenten $b$ bestemmer formen på grafen når $a>0$.</p>
+  <ul class="brok-list">
+    <li>$b>1$: grafen stiger og blir brattere og brattere.</li>
+    <li>$b=1$: grafen er en rett linje gjennom origo.</li>
+    <li>$0\lt b\lt 1$: grafen stiger, men flater ut. Et eksempel er $\sqrt{x}=x^{0{,}5}$.</li>
+    <li>$b<0$: grafen synker og nærmer seg $0$.</li>
+  </ul>
+  <h5>Steg 4: å løse $a\cdot x^b=k$</h5>
+  <p>Del først på $a$, slik at du får $x^b=\dfrac{k}{a}$. Opphøy så begge sider i $\dfrac{1}{b}$, eller løs likningen digitalt. For $b=2$ eller $b=3$ kan du bruke kvadratrot eller tredjerot.</p>
+</section>
+
+<section class="brok-section" id="pot-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Potensfunksjoner og egenskapene deres</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Potensfunksjon</strong>
+    <p>$f(x)=a\cdot x^b$ med $x>0$. Grafen går gjennom $(1,a)$. Med $a>0$ stiger grafen når $b>0$ og synker når $b<0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fast prosent inn gir fast prosent ut</strong>
+    <p>Hvis $x$ ganges med $k$, ganges $f(x)$ med $k^b$: $f(kx)=k^b\cdot f(x)$. Hvis $x$ øker med $10\,\%$, er $k=1{,}1$. Da ganges $f(x)$ med $1{,}1^b$ uansett hvilken $x$ du starter med.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Type</th><th>Form</th><th>Variabelen står</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Potensfunksjon</td><td>$a\cdot x^b$</td><td>I grunntallet</td></tr>
+        <tr><td>Eksponentialfunksjon</td><td>$a\cdot b^x$</td><td>I eksponenten</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="pot-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor gir fast prosent inn fast prosent ut?</h5>
+  <p>Bruk potensregelen $(k\cdot x)^b=k^b\cdot x^b$ fra 1D:</p>
+  <div class="brok-math">$f(kx)=a\cdot(kx)^b=a\cdot k^b\cdot x^b=k^b\cdot f(x)$</div>
+  <p>Faktoren $k^b$ avhenger ikke av $x$. Derfor blir arealet av et kvadrat alltid ganget med $2^2=4$ når siden dobles, uansett hvor stort kvadratet er.</p>
+  <h5>Hvorfor går grafen gjennom $(1,a)$?</h5>
+  <p>Fordi $1$ opphøyd i hva som helst er $1$. Derfor er $f(1)=a$ for alle verdier av $b$.</p>
+  <h5>Hvorfor kan vi opphøye i $\dfrac{1}{b}$?</h5>
+  <p>Potensregelen $(x^b)^c=x^{b\cdot c}$ gir $(x^b)^{\frac{1}{b}}=x^1=x$. Hvis du har $x^{0{,}4}=4$, opphøyer du begge sider i $\dfrac{1}{0{,}4}=2{,}5$. Det er samme idé som å ta kvadratroten når eksponenten er $2$.</p>
+</section>
+
+<section class="brok-section" id="pot-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Gitt $f(x)=5x^{1{,}5}$. Regn ut $f(1)$ og $f(4)$.</p>
+    <p><em>Tenk slik:</em> $x^{1{,}5}=x\cdot\sqrt{x}$, så $4^{1{,}5}=4\cdot 2=8$.</p>
+    <div class="brok-math">$f(1)=5\cdot 1=5\qquad f(4)=5\cdot 4^{1{,}5}=5\cdot 8=40$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs likningene $2x^3=250$ og $4x^{0{,}5}=10$.</p>
+    <p><em>Tenk slik:</em> Del på tallet foran, og fjern så eksponenten.</p>
+    <div class="brok-math">$2x^3=250\ \Rightarrow\ x^3=125\ \Rightarrow\ x=5$</div>
+    <div class="brok-math">$4x^{0{,}5}=10\ \Rightarrow\ \sqrt{x}=2{,}5\ \Rightarrow\ x=6{,}25$</div>
+    <p>Sjekk: $2\cdot 5^3=250$ og $4\cdot\sqrt{6{,}25}=4\cdot 2{,}5=10$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Et volum er $V(x)=0{,}5x^3$. Hvor mange prosent øker volumet når $x$ øker med $10\,\%$?</p>
+    <p><em>Tenk slik:</em> Ny $x$ er $1{,}1x$. Volumet ganges da med $1{,}1^3$.</p>
+    <div class="brok-math">$1{,}1^3=1{,}331$</div>
+    <p>Volumet øker med $33{,}1\,\%$. Svaret er det samme for alle $x$. Tallet $0{,}5$ spiller ingen rolle.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> En potensfunksjon $f(x)=a\cdot x^b$ går gjennom $(1,4)$ og $(4,32)$. Finn $a$ og $b$.</p>
+    <p><em>Tenk slik:</em> Punktet med $x=1$ gir $a$ direkte.</p>
+    <div class="brok-math">$a=4\qquad 4\cdot 4^b=32\ \Rightarrow\ 4^b=8$</div>
+    <p>Siden $4^b=2^{2b}$ og $8=2^3$, må $2b=3$, altså $b=1{,}5$. Funksjonen er $f(x)=4x^{1{,}5}$. Sjekk: $4\cdot 4^{1{,}5}=4\cdot 8=32$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Et pattedyr på $m$ kg trenger omtrent $E(m)=70\cdot m^{0{,}75}$ kilokalorier i døgnet i hvile. Hvor mye trenger en hund på $16$ kg? Hvor mange prosent mer trenger et dyr som veier dobbelt så mye?</p>
+    <p><em>Tenk slik:</em> $16^{0{,}75}$ er fjerderoten av $16$, opphøyd i tredje: $2^3=8$.</p>
+    <div class="brok-math">$E(16)=70\cdot 16^{0{,}75}=70\cdot 8=560$</div>
+    <p>Hunden trenger omtrent $560$ kilokalorier. Dobbel masse gir faktoren $2^{0{,}75}\approx 1{,}682$, altså omtrent $68\,\%$ mer, ikke $100\,\%$ mer.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Sammenlign $p(x)=x^3$ og $q(x)=3^x$ for $x=2$ og $x=4$.</p>
+    <p><em>Tenk slik:</em> Den ene har $x$ i grunntallet, den andre i eksponenten.</p>
+    <div class="brok-math">$p(2)=8\qquad q(2)=9\qquad p(4)=64\qquad q(4)=81$</div>
+    <p>$p$ er en potensfunksjon, og $q$ er en eksponentialfunksjon. For store $x$ vokser eksponentialfunksjonen fortest.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Løs $3x^{0{,}4}=12$.</p>
+    <p><em>Tenk slik:</em> Del på $3$ og opphøy i $\dfrac{1}{0{,}4}=2{,}5$.</p>
+    <div class="brok-math">$x^{0{,}4}=4\ \Rightarrow\ x=4^{2{,}5}=\left(\sqrt{4}\right)^5=2^5=32$</div>
+    <p>Sjekk: $32^{0{,}4}=\left(\sqrt[5]{32}\right)^2=2^2=4$, og $3\cdot 4=12$. Hvis du får et tall som ikke går opp, bruker du kalkulator eller CAS.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pot-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å bytte om grunntall og eksponent.</strong></p>
+    <div class="brok-math">$2^x \neq x^2$</div>
+    <p>Prøv med $x=3$. Da er $2^3=8$, men $3^2=9$. (For $x=2$ og $x=4$ er de tilfeldigvis like.) Den ene er en eksponentialfunksjon, den andre en potensfunksjon.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å gange prosenten med eksponenten.</strong></p>
+    <div class="brok-math">$1{,}1^3 \neq 1{,}3$</div>
+    <p>Hvis $x$ øker med $10\,\%$ og $b=3$, øker ikke $f(x)$ med $30\,\%$. Riktig faktor er $1{,}1^3=1{,}331$, altså $33{,}1\,\%$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å dele på eksponenten.</strong></p>
+    <p>$x^{0{,}5}=3$ gir ikke $x=\dfrac{3}{0{,}5}=6$. Du må opphøye i $2$ på begge sider: $x=3^2=9$. Sjekk: $\sqrt{9}=3$, men $\sqrt{6}\approx 2{,}45$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å glemme parentesen ved innsetting.</strong></p>
+    <div class="brok-math">$(2x)^3 \neq 2x^3$</div>
+    <p>Prøv med $x=1$. Da er $(2\cdot 1)^3=8$, men $2\cdot 1^3=2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å tro at negativ eksponent gir negative verdier.</strong></p>
+    <p>$x^{-1}=\dfrac{1}{x}$ er positiv for $x>0$. Negativ eksponent betyr at grafen synker, ikke at verdiene er negative.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett svaret inn i den opprinnelige likningen. Sjekk at grafen går gjennom $(1,a)$.
+  </div>
+</section>
+
+<section class="brok-section" id="pot-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Potensfunksjoner med desimaltall i eksponenten løser du best digitalt.</p>
+  <ul class="brok-list">
+    <li><code>f(x)=Funksjon(5x^1.5,0,10)</code> tegner funksjonen fra eksempel 1 for $0\leq x\leq 10$.</li>
+    <li>I CAS skal <code>Løs(4x^0.5=10)</code> gi $x=6{,}25$, eventuelt som brøken $\dfrac{25}{4}$.</li>
+    <li>For likninger som $2{,}5x^{0{,}6}=10$ kan du tegne linja $y=10$ og bruke <code>Skjæring</code>.</li>
+    <li>Potensmodeller fra målinger lager du med regresjon. Det kommer i 6B.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet regner ut $f(4)$ fra eksempel 1 og løsningen av $4x^{0{,}5}=10$.</p>
+  <pre><code>print(5 * 4**1.5, (10/4)**2)   # 40.0 6.25</code></pre>
+</section>
+
+<section class="brok-section" id="pot-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.31">Oppgave 4.31</a></td><td>Formen $a\cdot x^b$, og når potensfunksjoner passer</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.32">Oppgave 4.32</a></td><td>Krystallvolum: løs en likning og finn prosentvis vekst</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.33">Oppgave 4.33</a></td><td>Steketid: les av og regn ut</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.34">Oppgave 4.34</a></td><td>Etterspørsel med negativ eksponent</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.35">Oppgave 4.35</a></td><td>Oljeutslipp: areal, radius og prosentvis økning</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.36">Oppgave 4.36</a></td><td>Batterikapasitet: når gjelder modellen?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4E.7">Ekstraøving 1 (4E.7)</a></td><td>Regn ut og løs med $2x^3$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4E.8">Ekstraøving 2 (4E.8)</a></td><td>Hvor mye større blir arealet når lengden dobles?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4E.9">Ekstraøving 3 (4E.9)</a></td><td>Finn $a$ og $b$ fra to punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4E.10">Ekstraøving 4 (4E.10)</a></td><td>Pendel: svingetid og lengde</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4E har 8 spørsmål. Delkapitlet har én video: Potensfunksjoner. Neste tema er <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="pot-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Hva er $a$?</td><td>$f(1)=a$</td><td>Grafen går gjennom $(1,a)$</td></tr>
+        <tr><td>Stiger eller synker?</td><td>$b>0$ stiger, $b<0$ synker</td><td>Når $a>0$ og $x>0$</td></tr>
+        <tr><td>Løs $a\cdot x^b=k$</td><td>$4x^{0{,}5}=10$ gir $x=6{,}25$</td><td>Del på $a$ først</td></tr>
+        <tr><td>Prosentvis endring</td><td>$1{,}1^3=1{,}331$</td><td>Faktoren er $k^b$</td></tr>
+        <tr><td>Type</td><td>$x^3$ mot $3^x$</td><td>Hvor står variabelen?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Potensfunksjon: variabelen i grunntallet. Eksponentialfunksjon: variabelen i eksponenten.</li>
+    <li>Fast prosentvis endring i $x$ gir fast prosentvis endring i $f(x)$.</li>
+    <li>Sjekk alltid svaret ved å sette det inn.</li>
+  </ul>
+</section>

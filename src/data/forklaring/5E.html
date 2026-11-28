@@ -1,0 +1,237 @@
+<p class="brok-lead">Når en av likningene inneholder $x^2$, $y^2$ eller $xy$, er settet ikkelineært. Da kan antallet løsninger være et annet enn for et lineært sett. Når innsettingen gir en andregradslikning, er det to, én eller ingen. Her lærer du å løse slike sett med innsetting, å finne alle tallparene og å bruke diskriminanten til å avgjøre hvor mange løsninger det finnes. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#ils-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#ils-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#ils-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#ils-regler" class="brok-nav-card"><span>4</span>Innsetting og antall løsninger</a>
+  <a href="#ils-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#ils-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#ils-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#ils-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ils-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#ils-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="ils-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å løse et sett med en lineær og en ikkelineær likning ved innsetting</li>
+    <li>å finne alle tallparene og regne ut riktig $y$ til hver $x$</li>
+    <li>å tolke løsningene som skjæringspunkter mellom en linje og en parabel</li>
+    <li>å bruke diskriminanten til å avgjøre om det er to, én eller ingen løsninger når innsettingen gir en andregradslikning</li>
+    <li>å sette opp og løse ikkelineære sett fra geometri og praktiske situasjoner</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ils-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Innsettingsmetoden. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+    <li>Andregradslikninger og nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>abc-formelen og diskriminanten. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Kvadratsetningene. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ils-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: løs den lineære likningen for én ukjent</h5>
+  <p>Ofte er den ene likningen lineær, som $x+y=7$ eller $y=x+1$. Løs den for $y$ (eller $x$).</p>
+  <h5>Steg 2: sett inn i den andre</h5>
+  <p>Hvis du setter uttrykket inn i den ikkelineære likningen, får du én likning med én ukjent. Den blir som regel en andregradslikning. Ordne den på formen $ax^2+bx+c=0$.</p>
+  <h5>Steg 3: løs andregradslikningen</h5>
+  <p>Bruk nullpunktfaktorisering eller abc-formelen. Du kan få to, én eller ingen løsninger for $x$.</p>
+  <h5>Steg 4: finn $y$ til hver $x$</h5>
+  <p>Hver $x$ gir sin egen $y$. Regn ut $y$ i den lineære likningen, og skriv svaret som par. To $x$-verdier gir to par.</p>
+  <h5>Steg 5: antall løsninger og diskriminanten</h5>
+  <p>Grafisk er løsningene skjæringspunktene mellom grafene. En linje og en parabel kan skjære hverandre i to punkter, berøre hverandre i ett punkt, eller ikke møtes. Diskriminanten $D=b^2-4ac$ i andregradslikningen fra steg 2 avgjør det: $D>0$ gir to løsninger, $D=0$ gir én og $D\lt 0$ gir ingen.</p>
+</section>
+
+<section class="brok-section" id="ils-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Innsetting og antall løsninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fremgangsmåte</strong>
+    <p>Løs den lineære for én ukjent, sett inn i den andre, løs andregradslikningen, og regn ut den andre ukjente for hver løsning.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Diskriminanten</th><th>Grafene</th><th>Antall løsninger</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$D>0$</td><td>Linja skjærer parabelen to ganger</td><td>To par</td></tr>
+        <tr><td>$D=0$</td><td>Linja berører parabelen (tangent)</td><td>Ett par</td></tr>
+        <tr><td>$D\lt 0$</td><td>Linja og parabelen møtes ikke</td><td>Ingen</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="ils-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor kan det bli to løsninger?</h5>
+  <p>To rette linjer møtes høyst én gang, så et lineært sett har høyst én løsning (eller uendelig mange). En parabel bøyer seg. En linje kan derfor gå inn i parabelen og ut igjen, og da møtes de to ganger. I regningen ser du det ved at innsettingen gir en andregradslikning. Den kan ha to løsninger.</p>
+  <h5>Hvorfor kan vi bruke diskriminanten?</h5>
+  <p>Hver løsning av andregradslikningen er en $x$-verdi der grafene møtes. Antallet løsninger av andregradslikningen er derfor det samme som antallet skjæringspunkter. Det antallet styres av $D$, som du kjenner fra 3D.</p>
+</section>
+
+<section class="brok-section" id="ils-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Løs settet $y=x^2-1$ og $y=x+1$.</p>
+    <p><em>Tenk slik:</em> Begge er løst for $y$. Sett høyresidene like.</p>
+    <div class="brok-math">$x^2-1=x+1\ \Rightarrow\ x^2-x-2=0$</div>
+    <p>Nullpunktfaktorisering: abc-formelen gir $x=\dfrac{1\pm\sqrt{1+8}}{2}$, altså $x=2$ og $x=-1$. Da er $x^2-x-2=(x-2)(x+1)$.</p>
+    <p><em>Alternativ (ac-metoden):</em> To tall med produkt $-2$ og sum $-1$ er $-2$ og $1$. Det gir samme faktorisering.</p>
+    <p>$x=2$ gir $y=3$, og $x=-1$ gir $y=0$. Løsningene er $(2,3)$ og $(-1,0)$. Sjekk: $2^2-1=3$ og $(-1)^2-1=0$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs $x+y=7$ og $xy=12$.</p>
+    <p><em>Tenk slik:</em> Løs den første for $y$ og sett inn i den andre.</p>
+    <div class="brok-math">$y=7-x\qquad x(7-x)=12\ \Rightarrow\ x^2-7x+12=0$</div>
+    <p>Nullpunktene er $3$ og $4$, så $(x-3)(x-4)=0$. Det gir parene $(3,4)$ og $(4,3)$. Sjekk: $3+4=7$ og $3\cdot 4=12$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> For hvilke $k$ har settet $y=x^2$ og $y=2x+k$ to, én eller ingen løsninger?</p>
+    <p><em>Tenk slik:</em> Sett inn, og se på diskriminanten.</p>
+    <div class="brok-math">$x^2=2x+k\ \Rightarrow\ x^2-2x-k=0\qquad D=(-2)^2-4\cdot 1\cdot(-k)=4+4k$</div>
+    <p>$D>0$ når $k>-1$, som gir to løsninger. $D=0$ når $k=-1$. Da berører linja parabelen i $(1,1)$. $D\lt 0$ når $k\lt -1$. Da finnes ingen løsning.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $y=x^2$ og $y=x+1$ eksakt.</p>
+    <p><em>Tenk slik:</em> Nullpunktene er ikke hele tall, så bruk abc-formelen.</p>
+    <div class="brok-math">$x^2-x-1=0\ \Rightarrow\ x=\dfrac{1\pm\sqrt{5}}{2}$</div>
+    <p>Da er $y=x+1=\dfrac{3\pm\sqrt{5}}{2}$. Parene er $\left(\dfrac{1+\sqrt{5}}{2},\dfrac{3+\sqrt{5}}{2}\right)$ og $\left(\dfrac{1-\sqrt{5}}{2},\dfrac{3-\sqrt{5}}{2}\right)$, omtrent $(1{,}62;\,2{,}62)$ og $(-0{,}62;\,0{,}38)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Et rektangel har omkrets $28$ cm og diagonal $10$ cm. Finn sidene.</p>
+    <p><em>Tenk slik:</em> Omkretsen gir $x+y=14$. Pytagoras gir $x^2+y^2=100$.</p>
+    <div class="brok-math">$x^2+(14-x)^2=100\ \Rightarrow\ 2x^2-28x+96=0\ \Rightarrow\ x^2-14x+48=0$</div>
+    <p>Nullpunktene er $6$ og $8$. Sidene er $6$ cm og $8$ cm. Paret $(8,6)$ er det samme rektangelet. Sjekk: $36+64=100$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Hvor skjærer parablene $y=x^2-4$ og $y=-x^2+2x$ hverandre?</p>
+    <p><em>Tenk slik:</em> Sett høyresidene like og samle alt på én side.</p>
+    <div class="brok-math">$x^2-4=-x^2+2x\ \Rightarrow\ 2x^2-2x-4=0\ \Rightarrow\ x^2-x-2=0$</div>
+    <p>Som i eksempel 1 er $x=2$ eller $x=-1$. Det gir $(2,0)$ og $(-1,-3)$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="ils-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å blande sammen parene.</strong></p>
+    <p>I eksempel 1 hører $y=3$ til $x=2$ og $y=0$ til $x=-1$. Paret $(2,0)$ passer ikke, fordi $2+1=3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å stoppe etter én løsning.</strong></p>
+    <p>En andregradslikning kan ha to løsninger. Skriv opp alle parene.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å kvadrere ledd for ledd.</strong></p>
+    <div class="brok-math">$(14-x)^2 \neq 196-x^2$</div>
+    <p>Kvadratsetningen gir $(14-x)^2=196-28x+x^2$. Prøv med $x=1$. Da er $13^2=169$, men $196-1=195$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å forkaste negative løsninger uten grunn.</strong></p>
+    <p>I eksempel 6 er $(-1,-3)$ en helt gyldig løsning. Negative løsninger forkastes bare når situasjonen krever det, som for lengder.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å dele på en ukjent.</strong></p>
+    <p>Fra $x^2=2x$ må du ikke dele på $x$. Da mister du løsningen $x=0$. Skriv $x(x-2)=0$ i stedet.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett hvert par inn i begge de opprinnelige likningene.
+  </div>
+</section>
+
+<section class="brok-section" id="ils-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Tegn grafene for å se hvor mange løsninger du skal ha.</p>
+  <ul class="brok-list">
+    <li>Skriv <code>y=x^2-1</code> og <code>y=x+1</code>, og bruk <code>Skjæring</code>. Du får $(-1,0)$ og $(2,3)$.</li>
+    <li>I CAS gir <code>Løs({x+y=7, x*y=12},{x,y})</code> begge parene.</li>
+    <li>Lag en glider for $k$ i eksempel 3, og se linja $y=2x+k$ gå fra to skjæringer via én til ingen.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet prøver hele tall for $x$ i eksempel 2 og lager en liste med parene som passer.</p>
+  <pre><code>par = [(x, 7 - x) for x in range(8) if x * (7 - x) == 12]
+print(par)   # [(3, 4), (4, 3)]</code></pre>
+</section>
+
+<section class="brok-section" id="ils-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5E">5E Ikkelineære likningssett</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.30">Oppgave 5.30</a></td><td>Rektangel med gitt omkrets og areal</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.31">Oppgave 5.31</a></td><td>Løs og oppgi alle par</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.32">Oppgave 5.32</a></td><td>Skjæringspunkter med irrasjonale koordinater</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.33">Oppgave 5.33</a></td><td>Rettvinklet trekant med Pytagoras</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.34">Oppgave 5.34</a></td><td>Antall løsninger avhengig av $a$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.35">Oppgave 5.35</a></td><td>Parabel og linje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.36">Oppgave 5.36</a></td><td>Rektangel med areal og diagonal</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5E.9">Oppgave 5E.9</a></td><td>Løs to ikkelineære sett</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5E.10">Oppgave 5E.10</a></td><td>Tredjegradsfunksjon og linje, grafisk og med fortegnslinje</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5E har 4 spørsmål. Delkapitlet har én video: Ikke-lineære likningssystemer. Neste tema er <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</p>
+</section>
+
+<section class="brok-section" id="ils-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Eksempel 2</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Løs den lineære</td><td>$y=7-x$</td></tr>
+        <tr><td>Sett inn</td><td>$x(7-x)=12$</td></tr>
+        <tr><td>Løs andregradslikningen</td><td>$x=3$ eller $x=4$</td></tr>
+        <tr><td>Finn $y$ til hver $x$</td><td>$(3,4)$ og $(4,3)$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Innsetting gir som regel en andregradslikning.</li>
+    <li>Når innsettingen gir en andregradslikning, avgjør diskriminanten om det er to, én eller ingen løsninger.</li>
+    <li>Hver $x$ har sin egen $y$. Skriv svaret som par.</li>
+  </ul>
+</section>

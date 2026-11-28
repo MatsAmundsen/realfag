@@ -1,0 +1,258 @@
+<p class="brok-lead">En andregradsulikhet som $x^2-2x-3\leq 0$ kan ikke løses ved å samle $x$ på én side. I stedet faktoriserer du og ser på fortegnet til hver faktor. Fortegnslinja holder orden på det. Her lærer du metoden, og hvordan grafen gir en snarvei. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#fsl-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#fsl-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#fsl-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#fsl-regler" class="brok-nav-card"><span>4</span>Fortegnslinja</a>
+  <a href="#fsl-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fsl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#fsl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#fsl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fsl-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#fsl-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="fsl-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å lage en fortegnslinje for et produkt av faktorer</li>
+    <li>å løse andregradsulikheter ved å flytte alt til én side og faktorisere</li>
+    <li>å bruke formen på parabelen til å lese av svaret</li>
+    <li>å håndtere irrasjonale nullpunkter og uttrykk uten nullpunkter</li>
+    <li>å løse ulikheter med tre faktorer eller en kvadratfaktor</li>
+    <li>å unngå å dele på en faktor som kan være $0$ eller negativ</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fsl-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Førstegradsulikheter og intervaller. Se <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</li>
+    <li>Faktorisering og nullpunktfaktorisering. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>abc-formelen og diskriminanten. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Parabelens form. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fsl-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: få $0$ på høyre side</h5>
+  <p>Flytt alle ledd over til venstre side, slik at ulikheten blir $\ldots>0$, $\ldots\lt 0$, $\ldots\geq 0$ eller $\ldots\leq 0$.</p>
+  <h5>Steg 2: faktoriser</h5>
+  <p>Finn nullpunktene, for eksempel med abc-formelen, og skriv uttrykket som $a(x-x_1)(x-x_2)$. Dette er nullpunktfaktorisering fra 3F.</p>
+  <h5>Steg 3: lag fortegnslinja</h5>
+  <p>Tegn én linje for hver faktor. Nullpunktene deler tallinja i intervaller. En faktor $x-x_1$ er negativ til venstre for $x_1$, null i $x_1$ og positiv til høyre. På siden tegnes positivt med heltrukken linje og negativt med stiplet linje. Nederst lager du linja for hele produktet. Et partall antall negative faktorer gir pluss, og et oddetall antall gir minus. En negativ konstant $a$ teller som en negativ faktor overalt.</p>
+  <h5>Steg 4: les av</h5>
+  <p>Ulikheten $\ldots>0$ er oppfylt der produktet er positivt. Med $\geq$ eller $\leq$ er nullpunktene med, og intervallene får hakeparentes der.</p>
+  <h5>Steg 5: snarvei med grafen</h5>
+  <p>En parabel med $a>0$ ligger under $x$-aksen mellom nullpunktene og over utenfor. Med $a\lt 0$ er det omvendt. Hvis uttrykket ikke har nullpunkter ($D\lt 0$), har det samme fortegn for alle $x$, nemlig fortegnet til $a$.</p>
+</section>
+
+<section class="brok-section" id="fsl-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Fortegnslinja steg for steg</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Metode for andregradsulikheter</strong>
+    <p>Null på høyre side, faktoriser, lag fortegnslinje, les av. Del aldri på en faktor som inneholder $x$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>$ax^2+bx+c$</th><th>Mellom nullpunktene</th><th>Utenfor nullpunktene</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$a>0$</td><td>Negativ</td><td>Positiv</td></tr>
+        <tr><td>$a\lt 0$</td><td>Positiv</td><td>Negativ</td></tr>
+        <tr><td>$D\lt 0$</td><td>Ingen nullpunkter</td><td>Samme fortegn som $a$ for alle $x$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="fsl-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor virker fortegnslinja?</h5>
+  <p>En faktor som $x-3$ kan bare skifte fortegn der den er null, altså i $x=3$. Mellom to nullpunkter skifter ingen av faktorene fortegn, og da skifter heller ikke produktet. Derfor holder det å finne fortegnet ett sted i hvert intervall. Fortegnet til et produkt følger regelen «minus ganger minus er pluss».</p>
+  <h5>Hvorfor kan vi ikke dele på $x$?</h5>
+  <p>I 5F lærte du at tegnet snur når du deler på et negativt tall. Fortegnet til $x$ avhenger av $x$. Hvis du deler på $x$, vet du ikke om tegnet skal snus. Du mister også løsningen $x=0$ hvis den er med.</p>
+</section>
+
+<section class="brok-section" id="fsl-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Løs $x^2-2x-3\leq 0$.</p>
+    <p><em>Tenk slik:</em> Høyresiden er allerede $0$. Faktoriser.</p>
+    <p>Nullpunktfaktorisering: abc-formelen gir $x=\dfrac{2\pm\sqrt{4+12}}{2}=\dfrac{2\pm 4}{2}$, altså $x=3$ og $x=-1$. Da er $x^2-2x-3=(x-3)(x+1)$.</p>
+    <p><em>Alternativ (ac-metoden):</em> To tall med produkt $-3$ og sum $-2$ er $-3$ og $1$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -1$</th><th>$-1$</th><th>$-1\lt x\lt 3$</th><th>$3$</th><th>$x>3$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x+1$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-3$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+          <tr><td>Produkt</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Produktet er negativt eller null for $x\in[-1,3]$. Test: $x=0$ gir $-3\leq 0$, sant.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs $2x^2>8x$.</p>
+    <p><em>Tenk slik:</em> Ikke del på $x$. Flytt over og sett felles faktor utenfor.</p>
+    <div class="brok-math">$2x^2-8x>0\ \Rightarrow\ 2x(x-4)>0$</div>
+    <p>Nullpunktene er $0$ og $4$, og $a=2>0$. Uttrykket er positivt utenfor nullpunktene: $x\in\langle -\infty,0\rangle\cup\langle 4,\infty\rangle$. Hvis du hadde delt på $x$, ville du fått bare $x>4$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Løs $-x^2+x+6>0$.</p>
+    <p><em>Tenk slik:</em> $a=-1$, så parabelen vender ned og er positiv mellom nullpunktene.</p>
+    <div class="brok-math">$-x^2+x+6=-(x-3)(x+2)$</div>
+    <p>Nullpunktene er $-2$ og $3$. Svaret er $x\in\langle -2,3\rangle$. Test: $x=0$ gir $6>0$, sant.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $x^2-2x-1\lt 0$ eksakt.</p>
+    <p><em>Tenk slik:</em> Nullpunktene er ikke hele tall. Bruk abc-formelen.</p>
+    <div class="brok-math">$x=\dfrac{2\pm\sqrt{4+4}}{2}=1\pm\sqrt{2}$</div>
+    <p>Med $a=1>0$ er uttrykket negativt mellom nullpunktene: $x\in\langle 1-\sqrt{2},\,1+\sqrt{2}\rangle$, omtrent fra $-0{,}41$ til $2{,}41$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Løs $x^2-4x+5>0$.</p>
+    <p><em>Tenk slik:</em> Finn diskriminanten først.</p>
+    <div class="brok-math">$D=(-4)^2-4\cdot 1\cdot 5=-4$</div>
+    <p>$D\lt 0$. Derfor har uttrykket ingen nullpunkter. Med $a=1>0$ er det positivt for alle $x$. Ulikheten gjelder for alle reelle tall. Ulikheten $x^2-4x+5\lt 0$ ville hatt ingen løsning.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Løs $(x+1)(x-2)^2>0$.</p>
+    <p><em>Tenk slik:</em> $(x-2)^2$ er aldri negativ. Den er $0$ bare i $x=2$.</p>
+    <p>Fortegnet styres av $x+1$, som er positiv for $x>-1$. Men i $x=2$ er produktet $0$, og $0>0$ er usant. Svaret er $x\in\langle -1,2\rangle\cup\langle 2,\infty\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> En stein kastes opp, og høyden er $h(t)=-5t^2+15t$ meter. Når er steinen høyere enn $10$ m?</p>
+    <p><em>Tenk slik:</em> Sett opp ulikheten og del på $-5$. Da snur tegnet.</p>
+    <div class="brok-math">$-5t^2+15t-10>0\ \Rightarrow\ t^2-3t+2\lt 0\ \Rightarrow\ (t-1)(t-2)\lt 0$</div>
+    <p>Svaret er $t\in\langle 1,2\rangle$. Steinen er over $10$ m i ett sekund.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fsl-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å dele på $x$.</strong></p>
+    <p>Fra $2x^2>8x$ gir deling på $x$ bare $x>4$. Men $x=-1$ er også en løsning: $2>-8$. Se eksempel 2.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme fortegnet til $a$.</strong></p>
+    <p>I eksempel 3 er $-(x-3)(x+2)$ positiv mellom nullpunktene. Uten minuset ville du lest av motsatt svar.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å ta rot på begge sider.</strong></p>
+    <p>$x^2>9$ gir ikke bare $x>3$. Også $x=-4$ passer, fordi $16>9$. Riktig: $(x-3)(x+3)>0$, altså $x\lt -3$ eller $x>3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: feil parentes ved nullpunktene.</strong></p>
+    <div class="brok-math">$[-1,3] \neq \langle -1,3\rangle$</div>
+    <p>Med $\leq$ er nullpunktene med. I eksempel 1 er svaret $[-1,3]$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å tro at $D\lt 0$ alltid betyr «ingen løsning».</strong></p>
+    <p>$D\lt 0$ betyr at uttrykket har samme fortegn overalt. Om ulikheten gjelder for alle $x$ eller ingen, avhenger av tegnet og av $a$, se eksempel 5.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett inn ett testtall fra hvert intervall i den opprinnelige ulikheten.
+  </div>
+</section>
+
+<section class="brok-section" id="fsl-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> CAS og graf er gode kontroller.</p>
+  <ul class="brok-list">
+    <li><code>Løs(x^2-2x-3&lt;=0)</code> gir $-1\leq x\leq 3$.</li>
+    <li><code>Faktoriser(x^2-2x-3)</code> gir $(x-3)(x+1)$.</li>
+    <li>Tegn <code>f(x)=x^2-2x-3</code> og se hvor grafen ligger under $x$-aksen.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet tester hele tall fra $-3$ til $5$ i eksempel 1. Det erstatter ikke fortegnslinja, men er en kontroll.</p>
+  <pre><code>def f(x):
+    return x**2 - 2*x - 3
+
+print([x for x in range(-3, 6) if f(x) &lt;= 0])   # [-1, 0, 1, 2, 3]</code></pre>
+</section>
+
+<section class="brok-section" id="fsl-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.45">Oppgave 5.45</a></td><td>Finn $a$ fra fortegnet og ett punkt</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.46">Oppgave 5.46</a></td><td>Løs andregradsulikheter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.47">Oppgave 5.47</a></td><td>Parabel og vannrett linje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.48">Oppgave 5.48</a></td><td>Løs uten å dele bort en faktor</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.49">Oppgave 5.49</a></td><td>Fortegnslinje når $a\lt 0$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.50">Oppgave 5.50</a></td><td>Fortegnslinje og graf</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.51">Oppgave 5.51</a></td><td>Tredjegradsuttrykk med tre nullpunkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5.52">Oppgave 5.52</a></td><td>Flytt alt til venstre, ikke del</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.9">Oppgave 5G.9</a></td><td>Uttrykk uten nullpunkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.10">Oppgave 5G.10</a></td><td>Eksakte, irrasjonale nullpunkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.11">Oppgave 5G.11</a></td><td>Når er ballen over $16$ m?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5G har 5 spørsmål. Delkapitlet har én video: Fortegnsskjema og andregradsulikheter. Neste tema er <a href="/oppgaver/kap5/5H">5H Rasjonale ulikheter</a>.</p>
+</section>
+
+<section class="brok-section" id="fsl-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Eksempel 1</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Null på høyre side</td><td>$x^2-2x-3\leq 0$</td></tr>
+        <tr><td>Faktoriser</td><td>$(x-3)(x+1)\leq 0$</td></tr>
+        <tr><td>Fortegnslinje</td><td>$+$, $0$, $-$, $0$, $+$</td></tr>
+        <tr><td>Les av</td><td>$[-1,3]$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Fortegnet skifter bare i nullpunktene.</li>
+    <li>Når parabelen har to nullpunkter: $a>0$ gir negativ mellom dem, og $a\lt 0$ gir positiv mellom.</li>
+    <li>Del aldri på en faktor med $x$. Flytt over og faktoriser.</li>
+  </ul>
+</section>

@@ -1,0 +1,265 @@
+<p class="brok-lead">En funksjon er en regel som gir nøyaktig én verdi for hver tillatt inn-verdi. Her lærer du å lese og skrive funksjoner, finne definisjonsmengde og verdimengde, og bruke koordinatsystemet. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#fbg-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#fbg-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#fbg-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#fbg-regler" class="brok-nav-card"><span>4</span>Definisjoner</a>
+  <a href="#fbg-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fbg-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#fbg-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#fbg-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fbg-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#fbg-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="fbg-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva en funksjon er og hvorfor hver $x$ gir nøyaktig én verdi</li>
+    <li>å regne ut $f(3)$, $f(-1)$ og $f(2k)$ når funksjonsuttrykket er gitt</li>
+    <li>å finne definisjonsmengden $D_f$ og verdimengden $V_f$</li>
+    <li>å finne nullpunkter og skjæringen med $y$-aksen</li>
+    <li>å løse likningen $f(x)=d$ og forstå at den kan ha flere løsninger</li>
+    <li>å skille mellom et uttrykk, en likning og en funksjon</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fbg-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Tallmengder og intervaller, som $[2,5]$ og $[0,\rightarrow\rangle$. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Å sette inn i og forenkle uttrykk. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a> og <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+    <li>Å løse første- og andregradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fbg-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: koordinatsystemet</h5>
+  <p>Et koordinatsystem har en vannrett <strong>$x$-akse</strong> (førsteaksen) og en loddrett <strong>$y$-akse</strong> (andreaksen). De krysser hverandre i <strong>origo</strong>, punktet $(0,0)$. Et punkt $(a,b)$ finner du ved å gå $a$ enheter langs $x$-aksen og $b$ enheter langs $y$-aksen. Aksene deler planet i fire <strong>kvadranter</strong>. De nummereres mot klokka, med 1. kvadrant oppe til høyre, der begge koordinatene er positive.</p>
+  <h5>Steg 2: en regel med inn og ut</h5>
+  <p>Tenk på en funksjon som en maskin. Du putter inn et tall $x$. Maskinen gir ut ett bestemt tall. Regelen kan for eksempel være «gang med $2$ og trekk fra $3$». Vi gir funksjonen et navn, for eksempel $f$, og skriver regelen som et <strong>funksjonsuttrykk</strong>: $f(x)=2x-3$. Vi leser $f(x)$ som «$f$ av $x$».</p>
+  <h5>Steg 3: å sette inn</h5>
+  <p>$f(4)$ betyr at du bytter ut hver $x$ med $4$. Du kan også sette inn et uttrykk, for eksempel $2k$ eller $k-1$. Sett alltid det du setter inn i parentes.</p>
+  <h5>Steg 4: hvilke $x$ er tillatt, og hvilke verdier kommer ut?</h5>
+  <p>Mengden av tillatte $x$-verdier kalles <strong>definisjonsmengden</strong> $D_f$. Mengden av verdier funksjonen faktisk gir, kalles <strong>verdimengden</strong> $V_f$. Definisjonsmengden kan være gitt av situasjonen (en tur kan ikke være kortere enn $0$ km), eller av regningen (du kan ikke ta kvadratroten av et negativt tall, og du kan ikke dele på $0$). Når oppgaven ikke oppgir noen definisjonsmengde, bruker vi den største mulige, altså alle tall regningen tillater. For $f(x)=x^2-2x-8$ er det $\mathbb{R}$.</p>
+  <h5>Steg 5: grafen</h5>
+  <p>Grafen til $f$ er alle punktene $(x,f(x))$ der $x$ ligger i $D_f$. Der grafen skjærer $x$-aksen, er $f(x)=0$. Disse $x$-verdiene kalles <strong>nullpunkter</strong>. Der grafen skjærer $y$-aksen, er $x=0$, og punktet er $(0,f(0))$.</p>
+</section>
+
+<section class="brok-section" id="fbg-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjoner og begreper</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Funksjon</strong>
+    <p>En funksjon $f$ består av en definisjonsmengde $D_f$ og en regel som til hver $x$ i $D_f$ gir <strong>nøyaktig én</strong> verdi $f(x)$. Flere $x$ kan gi samme verdi, men én $x$ kan aldri gi to ulike verdier.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Begrep</th><th>Betyr</th><th>Slik finner du det</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Definisjonsmengde $D_f$</td><td>Alle tillatte $x$</td><td>Gitt i oppgaven, eller: under rottegn $\geq 0$, nevner $\neq 0$</td></tr>
+        <tr><td>Verdimengde $V_f$</td><td>Alle verdier $f(x)$ som faktisk oppnås</td><td>Minste og største verdi, ofte fra grafen</td></tr>
+        <tr><td>Nullpunkt</td><td>$x$ der $f(x)=0$</td><td>Løs likningen $f(x)=0$</td></tr>
+        <tr><td>Skjæring med $y$-aksen</td><td>Punktet $(0,f(0))$</td><td>Regn ut $f(0)$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Uttrykk, likning og funksjon</strong>
+    <p>$x^2-9$ er et <strong>uttrykk</strong>: du kan forenkle det eller sette inn tall. $x^2-9=0$ er en <strong>likning</strong>: den er sann bare for noen $x$ (her $x=3$ og $x=-3$). $f(x)=x^2-9$ med $D_f=\mathbb{R}$ er en <strong>funksjon</strong>: en regel som gir én verdi for hver $x$. Likningen $f(x)=0$ bruker funksjonen til å stille et spørsmål.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Skrivemåte for intervaller</strong>
+    <p>$[2,5]$ betyr alle tall fra og med $2$ til og med $5$. $[0,\rightarrow\rangle$ betyr alle tall fra og med $0$ og oppover. $\langle\leftarrow,5]$ betyr alle tall til og med $5$. $\mathbb{R}$ er alle reelle tall.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fbg-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor «nøyaktig én»?</h5>
+  <p>Hvis en $x$ kunne gi to verdier, ville $f(x)$ ikke ha noen bestemt betydning. Derfor krever definisjonen at hver $x$ gir én verdi. På en graf ser du dette slik: en loddrett linje gjennom en $x$-verdi i $D_f$ treffer grafen nøyaktig én gang. Sammenhengen $x^2+y^2=25$ er ikke en funksjon: for $x=3$ er $y^2=16$, så $y=4$ eller $y=-4$.</p>
+  <h5>Hvorfor kan $f(x)=d$ ha flere løsninger?</h5>
+  <p>Kravet gjelder bare fra $x$ til verdi, ikke motsatt vei. For $f(x)=x^2$ er $f(3)=9$ og $f(-3)=9$. Likningen $f(x)=9$ har derfor to løsninger. Det bryter ikke definisjonen, for hver av de to $x$-verdiene gir bare én verdi.</p>
+  <p>For en lineær funksjon på et intervall $[a,b]$ ligger den minste og den største verdien i endepunktene, fordi linja stiger hele tiden eller synker hele tiden. For en parabel kan topp- eller bunnpunktet ligge inne i intervallet.</p>
+</section>
+
+<section class="brok-section" id="fbg-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Gitt $f(x)=2x-3$. Regn ut $f(4)$ og $f(-1)$, og finn skjæringen med $y$-aksen og nullpunktet.</p>
+    <p><em>Tenk slik:</em> Bytt ut $x$ med tallet. Nullpunktet finner du ved å løse $f(x)=0$.</p>
+    <div class="brok-math">$f(4)=2\cdot 4-3=5\qquad f(-1)=2\cdot(-1)-3=-5\qquad f(0)=-3$</div>
+    <div class="brok-math">$2x-3=0\ \Rightarrow\ 2x=3\ \Rightarrow\ x=\dfrac{3}{2}$</div>
+    <p>Grafen skjærer $y$-aksen i $(0,-3)$, og nullpunktet er $x=\dfrac{3}{2}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Gitt $h(x)=x^2-3x+1$. Finn $h(a)$, $h(2a)$ og $h(a+1)$.</p>
+    <p><em>Tenk slik:</em> Sett det nye uttrykket i parentes overalt der det står $x$. Bruk kvadratsetningen fra 2B.</p>
+    <div class="brok-math">$h(a)=a^2-3a+1$</div>
+    <div class="brok-math">$h(2a)=(2a)^2-3\cdot 2a+1=4a^2-6a+1$</div>
+    <div class="brok-math">$h(a+1)=(a+1)^2-3(a+1)+1=a^2+2a+1-3a-3+1=a^2-a-1$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Gitt $f(x)=4-x$ med $D_f=[-2,3]$. Finn verdimengden.</p>
+    <p><em>Tenk slik:</em> Grafen er en synkende rett linje. Da ligger den største verdien i venstre endepunkt og den minste i høyre.</p>
+    <div class="brok-math">$f(-2)=4-(-2)=6\qquad f(3)=4-3=1$</div>
+    <p>Verdimengden er $V_f=[1,6]$. Det minste tallet skrives først, selv om det kommer fra den største $x$-verdien.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Finn den største mulige definisjonsmengden og verdimengden til $g(x)=\sqrt{6-2x}$. Regn også ut $g(1)$.</p>
+    <p><em>Tenk slik:</em> Det som står under rottegnet, kan ikke være negativt.</p>
+    <div class="brok-math">$6-2x\geq 0\ \Rightarrow\ 6\geq 2x\ \Rightarrow\ x\leq 3$</div>
+    <p>Altså er $D_g=\langle\leftarrow,3]$. En kvadratrot er aldri negativ, og $g(3)=0$. Jo mindre $x$ er, desto større blir $g(x)$, uten grense. Derfor er $V_g=[0,\rightarrow\rangle$. Til slutt er $g(1)=\sqrt{4}=2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Gitt $f(x)=x^2-2x-8$. Finn nullpunktene, skjæringen med $y$-aksen, verdimengden, og løs $f(x)=-8$.</p>
+    <p><em>Tenk slik:</em> Løs $x^2-2x-8=0$. To tall med produkt $-8$ og sum $-2$ er $-4$ og $2$, så $(x-4)(x+2)=0$. Bunnpunktet ligger midt mellom nullpunktene, fordi parabelen er symmetrisk.</p>
+    <div class="brok-math">$x^2-2x-8=0\ \Rightarrow\ (x-4)(x+2)=0\ \Rightarrow\ x=4\ \text{eller}\ x=-2$</div>
+    <p>$f(0)=-8$, så grafen skjærer $y$-aksen i $(0,-8)$. Midt mellom $-2$ og $4$ ligger $x=1$. Det gir $f(1)=1-2-8=-9$. Siden $a=1>0$, vender parabelen opp. Med $D_f=\mathbb{R}$ er da $V_f=[-9,\rightarrow\rangle$.</p>
+    <div class="brok-math">$x^2-2x-8=-8\ \Rightarrow\ x^2-2x=0\ \Rightarrow\ x(x-2)=0\ \Rightarrow\ x=0\ \text{eller}\ x=2$</div>
+    <p>Likningen $f(x)=-8$ har to løsninger. Det er helt i orden for en funksjon.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Ligger punktene $(2,7)$ og $(-1,-3)$ på grafen til $f(x)=3x^2-5$?</p>
+    <p><em>Tenk slik:</em> Sett inn $x$-koordinaten og se om du får $y$-koordinaten.</p>
+    <div class="brok-math">$f(2)=3\cdot 4-5=7\qquad f(-1)=3\cdot 1-5=-2$</div>
+    <p>Punktet $(2,7)$ ligger på grafen. Punktet $(-1,-3)$ gjør det ikke, fordi $f(-1)=-2$ og ikke $-3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> En sykkel koster $K(t)=40+25t$ kroner å leie i $t$ timer. Du kan leie den i høyst $8$ timer. Hva koster tre timer, hvor lenge kan du sykle for $190$ kroner, og hva er $D_K$ og $V_K$?</p>
+    <p><em>Tenk slik:</em> Den første delen er innsetting. Den andre er en likning. Definisjonsmengden kommer fra situasjonen.</p>
+    <div class="brok-math">$K(3)=40+25\cdot 3=115$</div>
+    <div class="brok-math">$40+25t=190\ \Rightarrow\ 25t=150\ \Rightarrow\ t=6$</div>
+    <p>Tre timer koster $115$ kroner. For $190$ kroner kan du sykle i $6$ timer. $D_K=[0,8]$. Funksjonen stiger, og $K(8)=240$, så $V_K=[40,240]$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="fbg-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å sette inn uten parentes.</strong></p>
+    <div class="brok-math">$(2k)^2+1 \neq 2k^2+1$</div>
+    <p>For $f(x)=x^2+1$ er $f(2k)=(2k)^2+1=4k^2+1$. Prøv med $k=1$. Riktig svar er $5$, men $2k^2+1$ gir $3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å blande nullpunkt og skjæring med $y$-aksen.</strong></p>
+    <p>$f(0)$ gir skjæringen med $y$-aksen. Det er et nullpunkt bare hvis $f(0)=0$. For $f(x)=x^2-2x-8$ er $f(0)=-8$, så $(0,-8)$ er ikke et nullpunkt. Nullpunktene er $x=-2$ og $x=4$, der $f(x)=0$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å tro at $f(x)=d$ bare har én løsning.</strong></p>
+    <p>Én $x$ gir én verdi, men samme verdi kan komme fra flere $x$. For $f(x)=x^2$ med $D_f=\mathbb{R}$ har $f(x)=4$ løsningene $x=2$ og $x=-2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å glemme definisjonsmengden.</strong></p>
+    <p>For $g(x)=\sqrt{x-5}$ gir $x=1$ roten av $-4$, som ikke er et reelt tall. Derfor er $D_g=[5,\rightarrow\rangle$. Sjekk alltid rottegn og nevnere før du skriver $D_f=\mathbb{R}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å regne $f(a+1)$ som $f(a)+1$.</strong></p>
+    <div class="brok-math">$(a+1)^2 \neq a^2+1$</div>
+    <p>For $f(x)=x^2$ er $f(a+1)=(a+1)^2=a^2+2a+1$. Prøv med $a=2$. Da er $(2+1)^2=9$, men $2^2+1=5$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Når du har funnet et nullpunkt, sett det inn og se at du får $0$. Når du har funnet $V_f$, sjekk at endepunktene virkelig er funksjonsverdier.
+  </div>
+</section>
+
+<section class="brok-section" id="fbg-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Skriv <code>f(x)=x^2-2x-8</code> i algebrafeltet. Da tegnes grafen.</p>
+  <ul class="brok-list">
+    <li><code>Nullpunkt(f)</code> skal gi punktene $(-2,0)$ og $(4,0)$.</li>
+    <li><code>f(0)</code> skal gi $-8$.</li>
+    <li><code>Funksjon(4-x,-2,3)</code> tegner funksjonen fra eksempel 3 bare på $[-2,3]$, slik at du kan lese av verdimengden.</li>
+    <li>I CAS gir <code>h(x):=x^2-3x+1</code> og deretter <code>h(a+1)</code> uttrykket fra eksempel 2. Bruk <code>Ekspander</code> om svaret ikke er ganget ut.</li>
+  </ul>
+  <p><strong>Python.</strong> En funksjon i Python er også en regel med inn og ut.</p>
+  <pre><code>def f(x):
+    return 2*x - 3
+
+print(f(4), f(-1))   # 5 -5</code></pre>
+</section>
+
+<section class="brok-section" id="fbg-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.0">Oppgave 4.0</a></td><td>Koordinatsystemet, kvadrantene og en rett linje gjennom to punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.1">Oppgave 4.1</a></td><td>Lag egne eksempler på $D_f$, $V_f$ og nullpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.2">Oppgave 4.2</a></td><td>Eksakte verdier med $\pi$, og verdimengde på et intervall</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.3">Oppgave 4.3</a></td><td>Nullpunkter, verdimengde og $g(x)=3$ for en parabel</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.4">Oppgave 4.4</a></td><td>Kan $h(c)$ og $h(x)=d$ ha flere svar?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.5">Oppgave 4.5</a></td><td>Rotfunksjon: innsetting, likning, $D_p$ og $V_p$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.6">Oppgave 4.6</a></td><td>Sett inn $k$, $2k$ og $k-1$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.7">Oppgave 4.7</a></td><td>Skjæring mellom en parabel og en linje, og om et punkt ligger på grafen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.9">Ekstraøving 1 (4A.9)</a></td><td>Lineær funksjon på et intervall</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.10">Ekstraøving 2 (4A.10)</a></td><td>Er $y$ en funksjon av $x$?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.11">Ekstraøving 3 (4A.11)</a></td><td>Taxipris med definisjonsmengde fra situasjonen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.12">Ekstraøving 4 (4A.12)</a></td><td>Største mulige definisjonsmengde for en rotfunksjon</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4A har 8 spørsmål. Delkapitlet har én video: Hva er en funksjon? Neste tema er <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="fbg-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Hva er $f(4)$?</td><td>$f(x)=2x-3$ gir $f(4)=5$</td><td>Ett svar</td></tr>
+        <tr><td>Når er $f(x)=d$?</td><td>$x^2=4$ gir $x=\pm 2$</td><td>Kan ha flere svar</td></tr>
+        <tr><td>Definisjonsmengde</td><td>$\sqrt{6-2x}$: $x\leq 3$</td><td>Rot $\geq 0$, nevner $\neq 0$</td></tr>
+        <tr><td>Verdimengde</td><td>$4-x$ på $[-2,3]$ gir $[1,6]$</td><td>Handler om $y$</td></tr>
+        <tr><td>Nullpunkt og $y$-akse</td><td>$f(x)=0$ og $f(0)$</td><td>Ikke bland dem</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>En funksjon gir nøyaktig én verdi for hver tillatt $x$.</li>
+    <li>Sett alltid det du setter inn, i parentes.</li>
+    <li>En funksjon er regelen sammen med definisjonsmengden. Likningen $f(x)=0$ er et spørsmål om funksjonen.</li>
+  </ul>
+</section>

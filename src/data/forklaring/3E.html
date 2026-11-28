@@ -1,0 +1,278 @@
+<p class="brok-lead">Når den ukjente står i en nevner, må du passe på at du ikke deler på $0$. Her lærer du å løse slike likninger, å vite når en overgang i en utregning er trygg, og å regne med proporsjoner. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#rl-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#rl-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#rl-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#rl-regler" class="brok-nav-card"><span>4</span>Regler og begreper</a>
+  <a href="#rl-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#rl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#rl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#rl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#rl-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#rl-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="rl-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å si hva en rasjonal likning er og å finne definisjonsmengden</li>
+    <li>å løse rasjonale likninger ved å gange med fellesnevneren og å sette prøve</li>
+    <li>å kjenne igjen falske løsninger og skrive $L=\emptyset$ når ingen løsning passer</li>
+    <li>å bruke $\Leftrightarrow$ og $\Rightarrow$ riktig og å se når en overgang mister eller gir ekstra løsninger</li>
+    <li>å løse proporsjoner med kryssmultiplikasjon</li>
+    <li>å skille rett og omvendt proporsjonalitet og å bruke målestokk og formlike trekanter</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="rl-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Algebraiske brøker, fellesnevner og forbudte verdier. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Å løse førstegradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Andregradslikninger og abc-formelen, siden mange rasjonale likninger ender som andregradslikninger. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Å faktorisere nevnere. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Brøk og forhold. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="rl-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En <strong>rasjonal likning</strong> er en likning der den ukjente står i nevneren i minst én brøk. Et eksempel er $\dfrac{10\,000}{x}=2\,000$. Hvor mange personer må dele en hytte til $10\,000$ kr hvis hver skal betale $2\,000$ kr? Svaret er $x=5$, siden $\dfrac{10\,000}{5}=2\,000$ og $x\neq 0$.</p>
+  <h5>Definisjonsmengden</h5>
+  <p>En nevner kan aldri være $0$. De verdiene av $x$ som er tillatt, kalles <strong>definisjonsmengden</strong>. I $\dfrac{5}{x-3}=2$ må $x\neq 3$. Skriv dette først, før du regner.</p>
+  <h5>Fem steg for rasjonale likninger</h5>
+  <ul class="brok-list">
+    <li><strong>Steg 1.</strong> Faktoriser nevnerne, og skriv hvilke verdier av $x$ som er forbudt.</li>
+    <li><strong>Steg 2.</strong> Finn fellesnevneren.</li>
+    <li><strong>Steg 3.</strong> Gang hvert ledd på begge sider med fellesnevneren, og forkort.</li>
+    <li><strong>Steg 4.</strong> Løs likningen du står igjen med. Den er ofte en første- eller andregradslikning.</li>
+    <li><strong>Steg 5.</strong> Fjern løsninger som er forbudt. De er <strong>falske løsninger</strong>. Hvis ingen er igjen, er $L=\emptyset$. Hvis likningen ender som en sann påstand, som $x+2=x+2$, er alle tillatte $x$ løsninger. Alle $x$ unntatt de forbudte.</li>
+  </ul>
+  <h5>Ekvivalens og implikasjon</h5>
+  <p>Skriver vi $A\Leftrightarrow B$, har $A$ og $B$ nøyaktig de samme løsningene. Skriver vi $A\Rightarrow B$, er hver løsning av $A$ også en løsning av $B$, men $B$ kan ha flere. I en utregning vil vi helst ha $\Leftrightarrow$ i alle overganger. Hvis en overgang bare er $\Rightarrow$, må du sette prøve.</p>
+  <h5>Proporsjoner</h5>
+  <p>En <strong>proporsjon</strong> er en likning der to forhold er like: $\dfrac{a}{b}=\dfrac{c}{d}$. Du løser den med <strong>kryssmultiplikasjon</strong>: $a\cdot d=b\cdot c$, med $b\neq 0$ og $d\neq 0$.</p>
+</section>
+
+<section class="brok-section" id="rl-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjonsmengde, ekvivalens og proporsjoner</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Overgang</th><th>Ekvivalens?</th><th>Hvorfor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Legge til eller trekke fra det samme tallet, eller et uttrykk som er definert for alle tillatte $x$</td><td>Ja, $\Leftrightarrow$</td><td>Kan gjøres om igjen</td></tr>
+        <tr><td>Gange eller dele med et tall som ikke er $0$</td><td>Ja, $\Leftrightarrow$</td><td>Kan gjøres om igjen</td></tr>
+        <tr><td>Gange med et uttrykk som kan være $0$</td><td>Bare $\Rightarrow$</td><td>Falske løsninger kan komme til</td></tr>
+        <tr><td>Dele på et uttrykk som kan være $0$</td><td>Ikke trygt</td><td>Løsninger kan gå tapt</td></tr>
+        <tr><td>Kvadrere begge sider</td><td>Bare $\Rightarrow$</td><td>$x=3\Rightarrow x^2=9$, men $x^2=9$ gir også $x=-3$</td></tr>
+        <tr><td>Ta kvadratrot med $\pm$ i $x^2=k$ med $k\geq 0$</td><td>Ja, $\Leftrightarrow$</td><td>Begge fortegn er med</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Gang med fellesnevneren når du har definisjonsmengden</strong>
+    <p>Når du ganger med fellesnevneren, tar du ikke med at nevnerne må være forskjellige fra $0$. Likningen du står igjen med kan derfor ha løsninger som er forbudt i den opprinnelige. Skriv derfor $\Rightarrow$, og kast løsninger som gjør en nevner $0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Rett og omvendt proporsjonalitet</strong>
+    <p>Rett proporsjonale størrelser oppfyller $y=kx$ (for $x\neq 0$ er det det samme som $\dfrac{y}{x}=k$). Omvendt proporsjonale størrelser har konstant produkt: $x\cdot y=k$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Målestokk og formlike trekanter</strong>
+    <p>Målestokken $1:50\,000$ betyr at $1$ cm på kartet er $50\,000$ cm i virkeligheten. I formlike trekanter er forholdet mellom tilsvarende sider det samme.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rl-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor kan falske løsninger komme til?</h5>
+  <p>Se på $\dfrac{3}{x-4}=\dfrac{x-1}{x-4}$. Hvis vi ganger med $x-4$, får vi $3=x-1$, som har løsningen $x=4$. Men $x=4$ gir $x-4=0$. Å gange med $0$ gjør en hvilken som helst likning sann, siden $0\cdot A=0\cdot B$. Derfor er overgangen bare $\Rightarrow$. Løsninger som gjør faktoren $0$ må kastes.</p>
+  <h5>Hvorfor virker kryssmultiplikasjon?</h5>
+  <p>Fra $\dfrac{a}{b}=\dfrac{c}{d}$ ganger vi begge sider med $bd$. Venstre side blir $\dfrac{a}{b}\cdot bd=ad$ og høyre side $\dfrac{c}{d}\cdot bd=cb$. Altså $ad=bc$. Det er en snarvei for å gange med fellesnevneren.</p>
+  <h5>Hvorfor mister vi en løsning når vi deler på $x$?</h5>
+  <p>I $x^2=4x$ har vi $x=0$ som løsning, siden $0=0$. Hvis vi deler på $x$, får vi $x=4$ og mister $0$. Hvis vi flytter alt over, $x^2-4x=0$ og $x(x-4)=0$, får vi begge løsninger.</p>
+  <h5>Hvorfor er $xy=k$ omvendt proporsjonalt?</h5>
+  <p>Hvis du dobler $x$, må $y$ halveres for at produktet skal være det samme. Åtte malere bruker halvparten av tiden til fire malere, hvis alle arbeider like fort. Antall dager ganget med antall malere er konstant.</p>
+</section>
+
+<section class="brok-section" id="rl-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Finn definisjonsmengden og løs $\dfrac{10}{x+2}=2$.</p>
+    <p><em>Tenk slik:</em> Nevneren er $x+2$, så $x\neq -2$. Gang begge sider med $x+2$.</p>
+    <div class="brok-math">$10=2(x+2)\ \Rightarrow\ 10=2x+4\ \Rightarrow\ x=3$</div>
+    <p>Prøve: $\dfrac{10}{3+2}=2$. Løsningen $x=3$ er tillatt.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs $\dfrac{2}{x}+\dfrac{3}{x+1}=2$.</p>
+    <p><em>Tenk slik:</em> Forbudt: $x=0$ og $x=-1$. Fellesnevneren er $x(x+1)$. Gang alle ledd med den.</p>
+    <div class="brok-math">$2(x+1)+3x=2x(x+1)\ \Rightarrow\ 5x+2=2x^2+2x\ \Rightarrow\ 2x^2-3x-2=0$</div>
+    <p>Dette er likningen fra eksempel 1 i 3D, med løsningene $x=2$ og $x=-\dfrac{1}{2}$. Ingen av dem er forbudt. Prøve for $x=2$: $1+1=2$. Prøve for $x=-\dfrac{1}{2}$: $-4+6=2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Løs $\dfrac{x^2}{x-3}=\dfrac{9}{x-3}$.</p>
+    <p><em>Tenk slik:</em> Forbudt: $x=3$. Gang med $x-3$.</p>
+    <div class="brok-math">$x^2=9\ \Rightarrow\ x=3\ \text{eller}\ x=-3$</div>
+    <p>Verdien $x=3$ er forbudt. Derfor er den en falsk løsning. Prøve for $x=-3$: $\dfrac{9}{-6}=-\dfrac{3}{2}$ på begge sider. Svaret er $x=-3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $\dfrac{3}{x-4}=\dfrac{x-1}{x-4}$.</p>
+    <p><em>Tenk slik:</em> Forbudt: $x=4$. Gang med $x-4$.</p>
+    <div class="brok-math">$3=x-1\ \Rightarrow\ x=4$</div>
+    <p>Men $x=4$ er forbudt. Ingen verdi passer, så $L=\emptyset$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Er overgangen fra $x^2=4x$ til $x=4$ en ekvivalens?</p>
+    <p><em>Tenk slik:</em> Finn løsningene til begge likningene, og sammenlign.</p>
+    <div class="brok-math">$x^2=4x\ \Leftrightarrow\ x^2-4x=0\ \Leftrightarrow\ x(x-4)=0\ \Leftrightarrow\ x=0\ \text{eller}\ x=4$</div>
+    <p>Likningen $x=4$ har bare løsningen $4$. Overgangen er ikke en ekvivalens: løsningen $x=0$ går tapt. Vi har bare $x=4\Rightarrow x^2=4x$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> $5$ kg epler koster $90$ kr. Hva koster $8$ kg?</p>
+    <p><em>Tenk slik:</em> Prisen per kilo er den samme, så prisen er rett proporsjonal med mengden. Sett opp pris per kilo like.</p>
+    <div class="brok-math">$\dfrac{90}{5}=\dfrac{x}{8}\ \Rightarrow\ 5x=720\ \Rightarrow\ x=144$</div>
+    <p>Prisen er $144$ kr. Sjekk: $18$ kr per kilo, og $8\cdot 18=144$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> $6$ arbeidere bruker $10$ dager på en jobb. Hvor mange dager trenger $4$ arbeidere?</p>
+    <p><em>Tenk slik:</em> Alle arbeider like fort. Færre arbeidere gir da flere dager, og produktet er konstant.</p>
+    <div class="brok-math">$6\cdot 10=4\cdot t\ \Rightarrow\ t=15$</div>
+    <p>De trenger $15$ dager.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> Et kart har målestokk $1:25\,000$. En vei er $6$ cm på kartet. Hvor lang er den i virkeligheten?</p>
+    <p><em>Tenk slik:</em> Gang med $25\,000$, og gjør om til kilometer.</p>
+    <div class="brok-math">$6\cdot 25\,000=150\,000\ \text{cm}=1\,500\ \text{m}=1{,}5\ \text{km}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> En stang på $2$ m kaster $3$ m skygge. Samtidig kaster et tre $9$ m skygge. Hvor høyt er treet?</p>
+    <p><em>Tenk slik:</em> Stangen og treet står loddrett på flatt underlag, og solstrålene er parallelle. Derfor har trekantene to like vinkler, og de er formlike. Forholdet mellom høyde og skygge er det samme.</p>
+    <div class="brok-math">$\dfrac{h}{9}=\dfrac{2}{3}\ \Rightarrow\ h=\dfrac{2\cdot 9}{3}=6$</div>
+    <p>Treet er $6$ m høyt.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rl-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å gange bare noen ledd med fellesnevneren.</strong></p>
+    <p>Forbudt: $x=0$. I $\dfrac{1}{x}+2=5$ må alle ledd ganges med $x$: $1+2x=5x$, altså $x=\dfrac{1}{3}$. Hvis du bare ganger brøken, får du $1+2=5x$ og $x=\dfrac{3}{5}$. Prøv med $x=\dfrac{3}{5}$. Da er $\dfrac{5}{3}+2$ ikke $5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme å sjekke definisjonsmengden.</strong></p>
+    <p>I eksempel 3 gir regningen $x=3$ og $x=-3$. Bare $x=-3$ er en løsning. Skriv det forbudte først, og sammenlign til slutt.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å dele på $x$.</strong></p>
+    <p>Fra $x^2=4x$ gir deling på $x$ bare $x=4$. Men $x=0$ er også en løsning, siden $0^2=4\cdot 0$. Flytt alt over og sett $x$ utenfor.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å bruke rett proporsjonalitet når det er omvendt.</strong></p>
+    <p>Med $6$ arbeidere på $10$ dager gir $\dfrac{6}{4}=\dfrac{10}{t}$ at $t\approx 6{,}7$ dager. Men færre arbeidere må bruke lenger tid, ikke kortere. Riktig er $6\cdot 10=4t$, altså $t=15$. Vil du bruke en proporsjon, må den ene brøken snus: $\dfrac{6}{4}=\dfrac{t}{10}$. Det gir også $t=15$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme parentes ved kryssmultiplikasjon.</strong></p>
+    <p>Forbudt: $x=2$. I $\dfrac{x+1}{x-2}=3$ skal du få $x+1=3(x-2)$, altså $x=\dfrac{7}{2}$, som er tillatt. Hvis du skriver $x+1=3x-2$, får du $x=\dfrac{3}{2}$. Prøv med $x=\dfrac{3}{2}$. Venstre side er $\dfrac{5/2}{-1/2}=-5$, ikke $3$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett svaret inn i den opprinnelige likningen, ikke i en omskrevet. En nevner som blir $0$ betyr at svaret kastes.
+  </div>
+</section>
+
+<section class="brok-section" id="rl-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å løse og til å kontrollere.</p>
+  <ul class="brok-list">
+    <li><code>Løs(2/x+3/(x+1)=2)</code> skal gi $x=2$ og $x=-\dfrac{1}{2}$.</li>
+    <li><code>Løs(x^2/(x-3)=9/(x-3))</code> skal bare gi $x=-3$. Sjekk selv at $x=3$ ikke er med.</li>
+  </ul>
+  <p><strong>Regneark.</strong> Skriv en kandidat i A1 og venstre side minus høyre side i B1: <code>=A1^2/(A1-3)-9/(A1-3)</code>. For $A1=-3$ er svaret $0$. For $A1=3$ får du en feilmelding fordi du deler på $0$. Det viser at $3$ er forbudt.</p>
+  <p><strong>Python.</strong> Programmet setter de to løsningene fra eksempel 2 inn i venstre side. Begge skal gi $2$.</p>
+  <pre><code>for x in (2, -0.5):
+    print(2/x + 3/(x + 1))   # 2.0 og 2.0</code></pre>
+</section>
+
+<section class="brok-section" id="rl-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.14">Oppgave 3.14</a></td><td>Hva er en rasjonal likning, og hva betyr $L=\emptyset$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.15">Oppgave 3.15</a></td><td>Løs rasjonale likninger og sjekk for falske løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.16">Oppgave 3.16</a></td><td>Forklar proporsjoner</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.17">Oppgave 3.17</a></td><td>Løs proporsjoner</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.60">Oppgave 3.60 (Ekvivalens)</a></td><td>Avgjør om en overgang er en ekvivalens</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.32">Ekstraøving 1 (3.32)</a></td><td>Løs og sjekk for falske løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.33">Ekstraøving 2 (3.33)</a></td><td>To brøker med fellesnevner $(x-1)(x+1)$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.34">Ekstraøving 3 (3.34)</a></td><td>Rett proporsjonalitet: fløte og personer</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.35">Ekstraøving 4 (3.35)</a></td><td>Forbruk og distanse</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.50">Ekstraøving 5 (3.50)</a></td><td>Fem rasjonale likninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.51">Ekstraøving 6 (3.51)</a></td><td>Falske løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.52">Ekstraøving 7 (3.52)</a></td><td>Gang med fellesnevneren, også andregrad</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.53">Ekstraøving 8 (3.53)</a></td><td>Rett og omvendt proporsjonalitet, målestokk</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3E#oppgave-3.54">Ekstraøving 9 (3.54)</a></td><td>Formlike trekanter og proporsjoner</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 3E har 18 spørsmål. Delkapitlet har to videoer: Rasjonale likninger og Forhold og proporsjoner. Neste tema er <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</p>
+</section>
+
+<section class="brok-section" id="rl-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Rasjonal likning</td><td>$\dfrac{10}{x+2}=2$</td><td>Skriv $x\neq -2$ først</td></tr>
+        <tr><td>Falsk løsning</td><td>$\dfrac{x^2}{x-3}=\dfrac{9}{x-3}$</td><td>$x=3$ kastes</td></tr>
+        <tr><td>Ingen løsning</td><td>$\dfrac{3}{x-4}=\dfrac{x-1}{x-4}$</td><td>$L=\emptyset$</td></tr>
+        <tr><td>Kryssmultiplikasjon</td><td>Proporsjonen $\dfrac{a}{b}=\dfrac{c}{d}$ gir bare mening når $b\neq 0$ og $d\neq 0$, og da er den ekvivalent med $ad=bc$</td><td>Bruk parenteser</td></tr>
+        <tr><td>Omvendt proporsjonalitet</td><td>$x\cdot y=k$</td><td>Færre gir flere</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Skriv det forbudte først, og sett prøve til slutt.</li>
+    <li>Del aldri på et uttrykk som kan være $0$.</li>
+    <li>Bruk $\Leftrightarrow$ bare når begge retninger gjelder.</li>
+  </ul>
+</section>

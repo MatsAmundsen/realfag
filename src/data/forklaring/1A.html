@@ -1,0 +1,252 @@
+<p class="brok-lead">Alle tall hører hjemme i en eller flere tallmengder. I dette delkapitlet lærer du navnene på mengdene, hvordan du skriver intervaller, hva absoluttverdi betyr, og i hvilken rekkefølge du regner. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#tml-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#tml-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#tml-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#tml-regler" class="brok-nav-card"><span>4</span>Mengder og tegn</a>
+  <a href="#tml-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#tml-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#tml-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#tml-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tml-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#tml-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="tml-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne tallmengdene $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ og $\mathbb{R}$ og vite hva irrasjonale tall er</li>
+    <li>å bruke tegnene $\in$ og $\notin$</li>
+    <li>å skrive en ulikhet som et intervall og omvendt</li>
+    <li>å regne ut absoluttverdi og løse enkle likninger med absoluttverdi</li>
+    <li>å regne i riktig rekkefølge med parenteser, potenser og negative tall</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tml-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>De fire regneartene med hele tall, brøk og desimaltall fra ungdomsskolen.</li>
+    <li>Tallinja, og at tall til venstre er mindre enn tall til høyre.</li>
+    <li>Tegnene $\lt$, $>$, $\leq$ og $\geq$.</li>
+  </ul>
+  <p>Dette er første delkapittel, så du trenger ikke noe fra tidligere kapitler på siden.</p>
+</section>
+
+<section class="brok-section" id="tml-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: tallmengdene</h5>
+  <p>De <strong>naturlige tallene</strong> $\mathbb{N}$ er tellertallene $1, 2, 3, \ldots$ Hvis du tar med null og de negative hele tallene, får du <strong>heltallene</strong> $\mathbb{Z}$. De <strong>rasjonale tallene</strong> $\mathbb{Q}$ er alle tall som kan skrives som en brøk $\dfrac{a}{b}$, der $a$ og $b$ er heltall og $b\neq 0$. Tall som ikke kan skrives slik, som $\sqrt{2}$ og $\pi$, kalles <strong>irrasjonale</strong>. Alle tallene på tallinja, rasjonale og irrasjonale, er de <strong>reelle tallene</strong> $\mathbb{R}$.</p>
+  <p>Mengdene ligger inni hverandre: $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$. Tegnet $\subset$ betyr «er en del av».</p>
+  <h5>Steg 2: element i en mengde</h5>
+  <p>$3\in\mathbb{N}$ leses «$3$ er et element i $\mathbb{N}$». $-3\notin\mathbb{N}$ betyr at $-3$ ikke er med i mengden. Krøllparenteser lister opp elementene, for eksempel $\{2, 4, 6, 8\}$.</p>
+  <h5>Steg 3: intervaller</h5>
+  <p>Et intervall er alle reelle tall mellom to grenser. Hakeparentes $[$ eller $]$ betyr at grensen er med. Vinkelparentes $\langle$ eller $\rangle$ betyr at grensen ikke er med. Ulikheten $-2\leq x\lt 8$ blir $x\in[-2,8\rangle$. Hvis intervallet ikke har noen grense på den ene siden, bruker vi $\infty$ og alltid vinkelparentes der. På siden skrives det også med pil, som $\langle\leftarrow,5]$. Det betyr det samme som $\langle -\infty,5]$.</p>
+  <h5>Steg 4: absoluttverdi</h5>
+  <p>Absoluttverdien $|a|$ er avstanden fra $a$ til $0$ på tallinja. En avstand er aldri negativ, så $|-5|=5$ og $|5|=5$. Avstanden mellom to tall $a$ og $b$ er $|a-b|$. Regn alltid ut det som står inni tegnene først.</p>
+  <h5>Steg 5: regnerekkefølge</h5>
+  <p>Regn i denne rekkefølgen: parenteser, potenser, ganging og deling fra venstre mot høyre, og til slutt pluss og minus fra venstre mot høyre.</p>
+</section>
+
+<section class="brok-section" id="tml-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Tallmengder, intervaller og absoluttverdi</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Regler</strong>
+    <p>$\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$. Hake betyr med, vinkel betyr ikke med. $|a|$ er avstanden til $0$ og aldri negativ. Parenteser, potenser, ganging og deling, pluss og minus.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Mengde</th><th>Navn</th><th>Eksempler</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$\mathbb{N}$</td><td>Naturlige tall</td><td>$1$, $2$, $3$, $\sqrt{16}$</td></tr>
+        <tr><td>$\mathbb{Z}$</td><td>Heltall</td><td>$-5$, $0$, $7$</td></tr>
+        <tr><td>$\mathbb{Q}$</td><td>Rasjonale tall</td><td>$\dfrac{3}{4}$, $-0{,}5$, $0{,}333\ldots$</td></tr>
+        <tr><td>$\mathbb{R}$</td><td>Reelle tall</td><td>Alle over, og $\sqrt{2}$, $\pi$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Ulikhet</th><th>Intervall</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$a\leq x\leq b$</td><td>$[a,b]$</td></tr>
+        <tr><td>$a\lt x\lt b$</td><td>$\langle a,b\rangle$</td></tr>
+        <tr><td>$a\leq x\lt b$</td><td>$[a,b\rangle$</td></tr>
+        <tr><td>$x\leq b$</td><td>$\langle -\infty,b]$</td></tr>
+        <tr><td>$x>a$</td><td>$\langle a,\infty\rangle$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="tml-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor er $0{,}333\ldots$ et rasjonalt tall?</h5>
+  <p>Kall tallet $x$. Da er $10x=3{,}333\ldots$ Hvis vi trekker $x$ fra $10x$, forsvinner alle desimalene: $10x-x=3$, altså $9x=3$ og $x=\dfrac{1}{3}$. Det samme virker for periodiske desimaltall, altså desimaltall der den samme sifferrekken gjentas om og om igjen. Gjentas to siffer, som i $0{,}121212\ldots$, ganger du med $100$ i stedet for $10$: $100x-x=12$, så $x=\dfrac{12}{99}=\dfrac{4}{33}$. Slike tall er rasjonale.</p>
+  <h5>Hvorfor har $|x-2|=5$ to løsninger?</h5>
+  <p>$|x-2|$ er avstanden mellom $x$ og $2$. Det finnes to tall med avstand $5$ fra $2$: ett til høyre og ett til venstre. Derfor deler vi i to tilfeller, $x-2=5$ og $x-2=-5$.</p>
+  <h5>Hvorfor er $\sqrt{2}$ irrasjonal?</h5>
+  <p>Det må bevises, for du kan ikke se det på desimalene alene. Beviset står i <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
+</section>
+
+<section class="brok-section" id="tml-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Hvilken minste tallmengde hører hvert tall til: $-3$, $\sqrt{9}$, $0{,}25$, $\sqrt{5}$?</p>
+    <p><em>Tenk slik:</em> Forenkle først, og spør så om tallet kan skrives som en brøk av to heltall.</p>
+    <p>$-3\in\mathbb{Z}$, men $-3\notin\mathbb{N}$. $\sqrt{9}=3$, så $\sqrt{9}\in\mathbb{N}$. $0{,}25=\dfrac{1}{4}$, så $0{,}25\in\mathbb{Q}$. $\sqrt{5}$ er irrasjonal, så den minste mengden er $\mathbb{R}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Skriv $-1\lt x\leq 4$ som et intervall, og finn heltallene i det.</p>
+    <p><em>Tenk slik:</em> $-1$ er ikke med, $4$ er med.</p>
+    <p>Intervallet er $\langle -1,4]$. Heltallene i det er $0$, $1$, $2$, $3$ og $4$, altså fem heltall.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Regn ut $|-8|$, $|3-10|$ og avstanden mellom $-4$ og $6$.</p>
+    <p><em>Tenk slik:</em> Regn inni tegnene først.</p>
+    <div class="brok-math">$|3-10|=|-7|=7$</div>
+    <p>$|-8|=8$. Avstanden mellom $-4$ og $6$ er $|6-(-4)|=|10|=10$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $|x+1|=4$.</p>
+    <p><em>Tenk slik:</em> Det som står inni, er enten $4$ eller $-4$.</p>
+    <p>$x+1=4$ gir $x=3$. $x+1=-4$ gir $x=-5$. Sjekk: $|3+1|=4$ og $|-5+1|=|-4|=4$. Løsningene er $x=3$ og $x=-5$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Regn ut $20-4\cdot 3+\dfrac{(6-2)^2}{8}$.</p>
+    <p><em>Tenk slik:</em> Parentes, potens, ganging og deling, til slutt pluss og minus.</p>
+    <div class="brok-math">$20-4\cdot 3+\dfrac{(6-2)^2}{8}=20-12+\dfrac{16}{8}=20-12+2=10$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Temperaturen i en fryser skal ligge fra og med $-24$ til og med $-16$ grader. Skriv kravet som et intervall.</p>
+    <p><em>Tenk slik:</em> Begge grensene er med.</p>
+    <p>Kravet er $T\in[-24,-16]$. Lengden av intervallet er $|-16-(-24)|=8$ grader.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tml-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: minus foran en potens.</strong></p>
+    <div class="brok-math">$-3^2 \neq (-3)^2$</div>
+    <p>Potensen regnes før minus: $-3^2=-9$, mens $(-3)^2=9$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta absoluttverdien ledd for ledd.</strong></p>
+    <div class="brok-math">$|x-7| \neq |x|-7$</div>
+    <p>Prøv med $x=2$. Venstre side er $|-5|=5$, og høyre side er $2-7=-5$. Regn ut det som står inni først.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å tro at $0$ er et naturlig tall.</strong></p>
+    <p>På siden er $\mathbb{N}=\{1, 2, 3, \ldots\}$, så $0\notin\mathbb{N}$. Men $0\in\mathbb{Z}$. Noen bøker tar med $0$ i $\mathbb{N}$, så sjekk hvilken avtale som gjelder.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: feil parentes i intervallet.</strong></p>
+    <p>$x\lt 5$ er $\langle -\infty,5\rangle$, ikke $\langle -\infty,5]$. Grensen $5$ er ikke med, så den får vinkelparentes. Skal $5$ være med, som i $x\leq 5$, skriver du $\langle -\infty,5]$. Ved $\infty$ er det alltid vinkelparentes, fordi $\infty$ ikke er et tall.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: deling og ganging i feil rekkefølge.</strong></p>
+    <p>$12:3\cdot 2$ regnes fra venstre: $4\cdot 2=8$. Svaret er ikke $12:6=2$. Hvis du vil dele på $3\cdot 2$, må du skrive parentes.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Kan $|x|$ være $-3$? Nei, en avstand er aldri negativ, så $|x|=-3$ har ingen løsning.
+  </div>
+</section>
+
+<section class="brok-section" id="tml-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> I CAS skriver du absoluttverdi som <code>abs</code>.</p>
+  <ul class="brok-list">
+    <li><code>abs(3-10)</code> gir $7$.</li>
+    <li><code>Løs(abs(x+1)=4)</code> gir $x=-5$ og $x=3$.</li>
+    <li><code>20-4*3+(6-2)^2/8</code> gir $10$. GeoGebra følger samme regnerekkefølge som deg.</li>
+  </ul>
+  <p><strong>Python.</strong> <code>abs</code> gir absoluttverdi, og en liste kan finne heltallene i et intervall.</p>
+  <pre><code>print(abs(3 - 10), abs(-8))
+print([n for n in range(-5, 6) if -1 &lt; n &lt;= 4])
+# 7 8
+# [0, 1, 2, 3, 4]</code></pre>
+  <p>Den andre linja gir heltallene i $\langle -1,4]$ fra eksempel 2.</p>
+</section>
+
+<section class="brok-section" id="tml-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.10">Oppgave 1.10</a></td><td>Hva de ulike parentesene betyr</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.11">Oppgave 1.11</a></td><td>Rasjonale tall og stigende rekkefølge</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.12">Oppgave 1.12</a></td><td>$\in$ og $\notin$</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.13">Oppgave 1.13</a></td><td>Fra ulikhet til intervall og tallinje</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.14">Oppgave 1.14</a></td><td>Absoluttverdi og $\notin\mathbb{N}$</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.15">Oppgave 1.15</a></td><td>Fra intervall til ulikhet</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.16">Oppgave 1.16</a></td><td>Intervall i en praktisk situasjon</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.17">Oppgave 1.17</a></td><td>Regne ut absoluttverdi</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1A#oppgave-1.18">Oppgave 1.18</a></td><td>Likning med absoluttverdi</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 1A har 12 spørsmål. Delkapitlet har én video: Regnerekkefølge og parenteser. Neste delkapittel er <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</p>
+</section>
+
+<section class="brok-section" id="tml-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Tema</th><th>Kort</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Tallmengder</td><td>$\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$</td></tr>
+        <tr><td>Intervall</td><td>Hake er med, vinkel er ikke med</td></tr>
+        <tr><td>Absoluttverdi</td><td>$|a|$ er avstanden til $0$</td></tr>
+        <tr><td>Rekkefølge</td><td>Parentes, potens, ganging og deling, pluss og minus</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Forenkle et tall før du bestemmer tallmengden.</li>
+    <li>$|x-a|=b$ med $b>0$ gir to løsninger.</li>
+    <li>Ved $\infty$ er det alltid vinkelparentes.</li>
+  </ul>
+</section>

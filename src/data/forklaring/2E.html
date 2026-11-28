@@ -1,0 +1,286 @@
+<p class="brok-lead">Algebraiske brøker følger de samme reglene som vanlige brøker. Forskjellen er at teller og nevner inneholder bokstaver. Da må du faktorisere først og passe på hvilke verdier som er forbudt. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#ab-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#ab-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#ab-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#ab-regler" class="brok-nav-card"><span>4</span>Reglene</a>
+  <a href="#ab-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#ab-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#ab-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#ab-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ab-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#ab-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="ab-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forkorte algebraiske brøker ved å faktorisere teller og nevner</li>
+    <li>å finne hvilke verdier av bokstaven som er forbudt, fordi nevneren ikke kan være $0$</li>
+    <li>å utvide brøker og å finne fellesnevner med bokstaver</li>
+    <li>å legge sammen og trekke fra brøker, også når nevnerne må faktoriseres</li>
+    <li>å gange og dele brøker, også en brøk delt på en brøk</li>
+    <li>å unngå de vanligste feilene, som å stryke ledd i stedet for faktorer</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ab-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Brøkregning med tall: utvide, forkorte, fellesnevner, gange og dele. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>, eller fagbiblioteket om <a href="/ressurser?t=brokregning">brøkregning</a>, som også har en kort del om algebraiske brøker.</li>
+    <li>Å faktorisere: felles faktor, kvadratsetninger baklengs og $x^2+bx+c$. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a> og <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Konjugatsetningen $(a+b)(a-b)=a^2-b^2$ fra <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+    <li>Å gange ut parenteser og trekke sammen like ledd. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ab-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En <strong>algebraisk brøk</strong>, også kalt et <strong>rasjonalt uttrykk</strong>, er en brøk der teller og nevner er polynomer, altså summer av ledd som $3x^2$, $-5x$ og $7$. Eksempler er $\dfrac{x+2}{x-3}$ og $\dfrac{5}{2a}$.</p>
+  <h5>Nevneren kan aldri være 0</h5>
+  <p>Du kan ikke dele på $0$. Derfor er $\dfrac{5}{x-3}$ bare definert når $x\neq 3$. Verdier som gjør en nevner lik $0$, er <strong>forbudte verdier</strong>. Du finner dem ved å se på nevneren <em>før</em> du forkorter.</p>
+  <h5>Å forkorte</h5>
+  <p>Vanlige brøker forkorter du ved å stryke felles faktorer: $\dfrac{6}{9}=\dfrac{2\cdot 3}{3\cdot 3}=\dfrac{2}{3}$. Det samme gjør du med bokstaver. Men du kan bare stryke <strong>faktorer</strong>, altså ting som ganges, og ikke <strong>ledd</strong>, altså ting som legges sammen. Derfor må du faktorisere teller og nevner først.</p>
+  <h5>Å legge sammen og trekke fra</h5>
+  <p>Du må ha lik nevner. Finn en fellesnevner. Den enkleste er det minste uttrykket begge nevnerne går opp i. Utvid hver brøk så den får denne nevneren. Sett så tellerne sammen på én brøkstrek. Faktoriser nevnerne først, slik at du ser hva de har felles.</p>
+  <p>Når det står minus foran en brøk og telleren har flere ledd, setter du telleren i parentes. Minus gjelder hele telleren.</p>
+  <h5>Å gange og dele</h5>
+  <p>Å gange er enkelt: teller ganger teller, og nevner ganger nevner. Faktoriser først, slik at du kan forkorte før du ganger. Å dele på en brøk er det samme som å gange med den omvendte brøken. En brøk som har brøk i teller eller nevner, kalles en <strong>brudden brøk</strong>. Den regnes ut som en divisjon.</p>
+</section>
+
+<section class="brok-section" id="ab-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjoner og regler</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Forkorte og utvide</strong>
+    <div class="brok-math">$\dfrac{a\cdot c}{b\cdot c}=\dfrac{a}{b}$</div>
+    <strong>Legge sammen og trekke fra</strong>
+    <div class="brok-math">$\dfrac{a}{c}\pm\dfrac{b}{c}=\dfrac{a\pm b}{c}$</div>
+    <strong>Gange</strong>
+    <div class="brok-math">$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}$</div>
+    <strong>Dele</strong>
+    <div class="brok-math">$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$</div>
+    <p>Alle nevnere må være ulike fra $0$. I den første regelen må $b\neq 0$ og $c\neq 0$. Ved deling må $b$, $c$ og $d$ være ulike fra $0$.</p>
+  </div>
+  <p>Likheten $\dfrac{x^2-9}{x-3}=x+3$ gjelder for alle $x$ der venstre side er definert, altså alle $x$ unntatt $x=3$. For $x=3$ er venstre side ikke definert.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Regneart</th><th>Hva gjør du?</th><th>Må nevnerne være like?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Forkorte</td><td>Faktoriser, stryk felles faktorer</td><td>Nei</td></tr>
+        <tr><td>Pluss og minus</td><td>Fellesnevner, utvid, regn med tellerne</td><td>Ja</td></tr>
+        <tr><td>Gange</td><td>Teller ganger teller, nevner ganger nevner</td><td>Nei</td></tr>
+        <tr><td>Dele</td><td>Snu den siste brøken og gang</td><td>Nei</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="ab-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor kan vi stryke en faktor?</h5>
+  <p>En brøk med samme faktor i teller og nevner er den samme brøken ganget med $1$:</p>
+  <div class="brok-math">$\dfrac{a\cdot c}{b\cdot c}=\dfrac{a}{b}\cdot\dfrac{c}{c}=\dfrac{a}{b}\cdot 1=\dfrac{a}{b}$</div>
+  <p>Dette virker bare når $c\neq 0$. Ellers står det $\dfrac{0}{0}$.</p>
+  <h5>Hvorfor kan vi ikke stryke ledd?</h5>
+  <p>Faktoren må gange <em>hele</em> telleren og <em>hele</em> nevneren. I $\dfrac{x+6}{6}$ er $6$ bare et ledd i telleren. Prøv med $x=6$. Brøken er $\dfrac{6+6}{6}=2$, men du ville fått $6$ hvis du strøk $6$-tallene og stod igjen med $x$. Riktig omskriving er å dele hvert ledd: $\dfrac{x+6}{6}=\dfrac{x}{6}+1$.</p>
+  <h5>Hvorfor trenger vi fellesnevner?</h5>
+  <p>Du kan bare legge sammen deler av samme størrelse. Med tall: $\dfrac{1}{2}+\dfrac{1}{3}=\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$. Med bokstaver er ideen den samme:</p>
+  <div class="brok-math">$\dfrac{a}{b}+\dfrac{c}{d}=\dfrac{a\cdot d}{b\cdot d}+\dfrac{c\cdot b}{d\cdot b}=\dfrac{ad+cb}{bd}$</div>
+  <h5>Hvorfor ganger vi med den omvendte når vi deler?</h5>
+  <p>Hvor mange ganger går $\dfrac{1}{2}$ opp i $\dfrac{3}{4}$? Svaret er $\dfrac{3}{4}\cdot 2=\dfrac{3}{2}$, fordi det går to halve i hver hele. Generelt kan du utvide en brudden brøk ved å gange teller og nevner med $\dfrac{d}{c}$:</p>
+  <div class="brok-math">$\dfrac{\dfrac{a}{b}}{\dfrac{c}{d}}=\dfrac{\dfrac{a}{b}\cdot\dfrac{d}{c}}{\dfrac{c}{d}\cdot\dfrac{d}{c}}=\dfrac{\dfrac{a}{b}\cdot\dfrac{d}{c}}{1}=\dfrac{a}{b}\cdot\dfrac{d}{c}$</div>
+  <h5>Hvorfor må vi huske de forbudte verdiene?</h5>
+  <p>Uttrykkene $\dfrac{x^2-9}{x-3}$ og $x+3$ ser like ut etter forkorting, men de har ikke samme definisjonsmengde. Det første finnes ikke for $x=3$. Det andre gjør det. Forbudte verdier regnes ut fra den <em>opprinnelige</em> nevneren. De gjelder også etter at du har forkortet.</p>
+  <h5>Fortegn i nevneren</h5>
+  <p>Uttrykkene $1-x$ og $x-1$ er hverandres motsatte: $1-x=-(x-1)$. Derfor er $\dfrac{1-x}{x-1}=-1$ for $x\neq 1$. Husk dette når nevnerne ser nesten like ut, men med omvendt rekkefølge.</p>
+</section>
+
+<section class="brok-section" id="ab-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <h5>Forkorte</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Forkort a) $\dfrac{8a-20}{4}$ og b) $\dfrac{9-x^2}{x-3}$.</p>
+    <p><em>Tenk slik:</em> Faktoriser telleren. I b) er telleren en differanse mellom to kvadrater. Legg merke til at $3-x=-(x-3)$.</p>
+    <div class="brok-math">a) $\dfrac{8a-20}{4}=\dfrac{4(2a-5)}{4}=2a-5$</div>
+    <div class="brok-math">b) $\dfrac{9-x^2}{x-3}=\dfrac{(3-x)(3+x)}{x-3}=\dfrac{-(x-3)(3+x)}{x-3}=-(3+x)=-x-3$, for $x\neq 3$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Forkort a) $\dfrac{x^2+6x+9}{x+3}$ og b) $\dfrac{x^2-5x+6}{x^2-4}$. Oppgi forbudte verdier.</p>
+    <p><em>Tenk slik:</em> I a) er telleren et fullstendig kvadrat. I b) faktoriserer du både teller og nevner.</p>
+    <div class="brok-math">a) $\dfrac{x^2+6x+9}{x+3}=\dfrac{(x+3)^2}{x+3}=x+3$, for $x\neq -3$</div>
+    <div class="brok-math">b) $\dfrac{x^2-5x+6}{x^2-4}=\dfrac{(x-2)(x-3)}{(x-2)(x+2)}=\dfrac{x-3}{x+2}$, for $x\neq 2$ og $x\neq -2$</div>
+  </div>
+  <h5>Legge sammen og trekke fra</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Trekk sammen a) $\dfrac{3}{2x}+\dfrac{5}{3x}$ og b) $\dfrac{2}{x-1}+\dfrac{3}{x+1}$.</p>
+    <p><em>Tenk slik:</em> I a) er fellesnevneren $6x$. I b) er nevnerne to ulike parenteser. Fellesnevneren er derfor produktet av dem.</p>
+    <div class="brok-math">a) $\dfrac{3}{2x}+\dfrac{5}{3x}=\dfrac{9}{6x}+\dfrac{10}{6x}=\dfrac{19}{6x}$, for $x\neq 0$</div>
+    <div class="brok-math">b) $\dfrac{2}{x-1}+\dfrac{3}{x+1}=\dfrac{2(x+1)+3(x-1)}{(x-1)(x+1)}=\dfrac{5x-1}{(x-1)(x+1)}$, for $x\neq 1$ og $x\neq -1$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Trekk sammen $\dfrac{x+5}{x-2}-\dfrac{x-1}{x-2}$.</p>
+    <p><em>Tenk slik:</em> Her er nevnerne like. Sett telleren i den andre brøken i parentes, siden minus gjelder alle leddene.</p>
+    <div class="brok-math">$\dfrac{x+5}{x-2}-\dfrac{x-1}{x-2}=\dfrac{(x+5)-(x-1)}{x-2}=\dfrac{x+5-x+1}{x-2}=\dfrac{6}{x-2}$, for $x\neq 2$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Trekk sammen $\dfrac{1}{x-3}-\dfrac{6}{x^2-9}$.</p>
+    <p><em>Tenk slik:</em> Faktoriser nevneren: $x^2-9=(x-3)(x+3)$. Den første brøken må utvides med $(x+3)$.</p>
+    <div class="brok-math">$\dfrac{1}{x-3}-\dfrac{6}{x^2-9}=\dfrac{x+3}{(x-3)(x+3)}-\dfrac{6}{(x-3)(x+3)}=\dfrac{x-3}{(x-3)(x+3)}=\dfrac{1}{x+3}$, for $x\neq 3$ og $x\neq -3$</div>
+  </div>
+  <h5>Gange og dele</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Regn ut $\dfrac{x^2-4}{3x}\cdot\dfrac{6x}{x+2}$.</p>
+    <p><em>Tenk slik:</em> Skriv alt som ett produkt og forkort faktorer.</p>
+    <div class="brok-math">$\dfrac{x^2-4}{3x}\cdot\dfrac{6x}{x+2}=\dfrac{(x-2)(x+2)\cdot 6x}{3x(x+2)}=2(x-2)$, for $x\neq 0$ og $x\neq -2$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Regn ut $\dfrac{4x}{x-1}:\dfrac{8}{x^2-1}$.</p>
+    <p><em>Tenk slik:</em> Snu den andre brøken og gang. Faktoriser $x^2-1$ og forkort.</p>
+    <div class="brok-math">$\dfrac{4x}{x-1}\cdot\dfrac{x^2-1}{8}=\dfrac{4x(x-1)(x+1)}{8(x-1)}=\dfrac{x(x+1)}{2}$, for $x\neq 1$ og $x\neq -1$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> Forenkle den bruddne brøken $\dfrac{\frac{1}{x}+\frac{1}{2}}{\frac{1}{x}-\frac{1}{2}}$.</p>
+    <p><em>Tenk slik:</em> Slå sammen teller og nevner til én brøk hver. Del så den ene på den andre.</p>
+    <div class="brok-math">$\dfrac{1}{x}+\dfrac{1}{2}=\dfrac{2+x}{2x}$ og $\dfrac{1}{x}-\dfrac{1}{2}=\dfrac{2-x}{2x}$</div>
+    <div class="brok-math">$\dfrac{2+x}{2x}\cdot\dfrac{2x}{2-x}=\dfrac{2+x}{2-x}$, for $x\neq 0$ og $x\neq 2$</div>
+  </div>
+</section>
+
+<section class="brok-section" id="ab-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å stryke et tall som bare står i ett ledd.</strong></p>
+    <div class="brok-math">$\dfrac{3x+6}{3} \neq x+6$</div>
+    <p>Faktoren $3$ må gå opp i alle leddene i telleren: $\dfrac{3x+6}{3}=\dfrac{3(x+2)}{3}=x+2$. Prøv med $x=1$. Venstre side er $3$, og den gale høyresiden gir $7$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å legge sammen både tellere og nevnere.</strong></p>
+    <div class="brok-math">$\dfrac{1}{a}+\dfrac{1}{b} \neq \dfrac{2}{a+b}$</div>
+    <p>Riktig er $\dfrac{1}{a}+\dfrac{1}{b}=\dfrac{b+a}{ab}$. Prøv med $a=2$ og $b=3$. Venstre side er $\dfrac{5}{6}$, og den gale høyresiden gir $\dfrac{2}{5}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å glemme parentes når det er minus foran en brøk.</strong></p>
+    <div class="brok-math">$\dfrac{5}{x}-\dfrac{x-1}{x} \neq \dfrac{5-x-1}{x}$</div>
+    <p>Minus gjelder hele telleren. Riktig er $\dfrac{5-(x-1)}{x}=\dfrac{6-x}{x}$. Prøv med $x=2$. Venstre side er $2$, og den gale høyresiden gir $1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å glemme de forbudte verdiene.</strong></p>
+    <p>Du kan skrive $\dfrac{x^2-4}{x-2}=x+2$, men bare for $x\neq 2$. For $x=2$ er venstre side ikke definert, fordi nevneren da er $0$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å utvide bare nevneren.</strong></p>
+    <div class="brok-math">$\dfrac{2}{x} \neq \dfrac{2}{x(x+1)}$</div>
+    <p>Når du utvider, må du gange både teller og nevner: $\dfrac{2}{x}=\dfrac{2(x+1)}{x(x+1)}$, for $x\neq 0$ og $x\neq -1$. Prøv med $x=1$. Venstre side er $2$, og den gale høyresiden gir $1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å dele på en brøk uten å snu den.</strong></p>
+    <div class="brok-math">$\dfrac{1}{2}:\dfrac{1}{4} \neq \dfrac{1}{2}\cdot\dfrac{1}{4}$</div>
+    <p>Riktig er $\dfrac{1}{2}\cdot\dfrac{4}{1}=2$. Den gale utregningen gir $\dfrac{1}{8}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv med tall.</strong> Sett inn et tall som ikke er forbudt, for eksempel $x=5$, i det opprinnelige uttrykket og i svaret ditt. Ulike svar betyr at du har regnet feil. Like svar for ett tall er ingen garanti. Prøv gjerne et tall til. Velg aldri et forbudt tall.
+  </div>
+</section>
+
+<section class="brok-section" id="ab-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere svaret ditt.</p>
+  <ul class="brok-list">
+    <li><code>Forenkle((x^2-9)/(x-3))</code> gir $x+3$. CAS-svaret sier ikke at $x\neq 3$, så den opplysningen må du føye til selv. Det er det samme som i <a href="/oppgaver/kap2/2D#oppgave-2.36">oppgave 2.36 d</a> i 2D.</li>
+    <li><code>Faktoriser(x^2-5x+6)</code> gir et uttrykk lik $(x-2)(x-3)$, som du kan bruke til å forkorte.</li>
+    <li><code>Forenkle(3/(2x)+5/(3x))</code> skal gi et uttrykk lik $\dfrac{19}{6x}$.</li>
+  </ul>
+  <p>CAS kan skrive svaret i en annen form enn du ville gjort.</p>
+  <p><strong>Python.</strong> Programmet regner ut $\dfrac{x^2-9}{x-3}$ for tre tall og sammenligner med $x+3$. For $x=3$ gir Python en feilmelding. Programmet fanger den opp.</p>
+  <pre><code>def f(x):
+    return (x**2 - 9) / (x - 3)
+
+for x in [2, 4, 5]:
+    print(f(x), x + 3)   # 5.0 5  /  7.0 7  /  8.0 8
+
+try:
+    print(f(3))
+except ZeroDivisionError:
+    print("x = 3 er ikke tillatt")</code></pre>
+</section>
+
+<section class="brok-section" id="ab-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.12">Oppgave 2.12</a></td><td>Oppvarming: brøker og røtter som tall</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.13">Oppgave 2.13</a></td><td>Forkorte, med felles faktor og konjugatsetning</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.14">Oppgave 2.14</a></td><td>Trekke sammen, gange, dele og brudden brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.27">Ekstraøving 1 (2.27)</a></td><td>Forkorte</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.28">Ekstraøving 2 (2.28)</a></td><td>Trekke sammen til én brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.51">Ekstraøving 3 (2.51)</a></td><td>Forkorte og oppgi forbudte verdier</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.52">Ekstraøving 4 (2.52)</a></td><td>Trekke sammen med fellesnevner</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2E#oppgave-2.53">Ekstraøving 5 (2.53)</a></td><td>Gange, dele og en vanlig felle</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.36">Oppgave 2.36 d (ligger i 2D)</a></td><td>CAS forenkler en brøk uten å oppgi den forbudte verdien</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 2E har 11 spørsmål. Delkapitlet har to videoer: Brøkregning med bokstaver og Brudden brøk. Likninger med brøker kommer i <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="ab-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Regneart</th><th>Regel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Forkorte</td><td>$\dfrac{ac}{bc}=\dfrac{a}{b}$</td><td>Bare faktorer, aldri ledd</td></tr>
+        <tr><td>Pluss og minus</td><td>$\dfrac{a}{c}\pm\dfrac{b}{c}=\dfrac{a\pm b}{c}$</td><td>Parentes i telleren etter minus</td></tr>
+        <tr><td>Gange</td><td>$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{ac}{bd}$</td><td>Forkort før du ganger</td></tr>
+        <tr><td>Dele</td><td>$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$</td><td>Snu den siste</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Faktoriser teller og nevner først.</li>
+    <li>Nevneren kan aldri være $0$. Oppgi forbudte verdier ut fra den opprinnelige nevneren.</li>
+    <li>Ved pluss og minus faktoriserer du nevnerne, finner fellesnevner og utvider både teller og nevner.</li>
+    <li>Husk at $1-x=-(x-1)$.</li>
+    <li>Kontroller med et tall som ikke er forbudt.</li>
+  </ul>
+</section>

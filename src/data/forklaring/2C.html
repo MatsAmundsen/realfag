@@ -1,0 +1,295 @@
+<p class="brok-lead">Å sette felles faktor utenfor parentes er distributiv lov baklengs. Teknikken gjør uttrykk kortere og tydeligere. Den er nøkkelen når du skal bevise noe om hele tall. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#ff-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#ff-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#ff-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#ff-regler" class="brok-nav-card"><span>4</span>Definisjoner og metoder</a>
+  <a href="#ff-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#ff-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#ff-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#ff-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ff-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#ff-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="ff-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å faktorisere et tall i primtall</li>
+    <li>å sette felles faktor utenfor parentes, med tall, bokstaver og hele parenteser som felles faktor</li>
+    <li>å gruppere ledd når uttrykket har fire ledd</li>
+    <li>å bruke faktorisering til å forenkle kvadratrøtter</li>
+    <li>å skrive partall, oddetall og påfølgende tall med bokstaver og bevise påstander om hele tall</li>
+    <li>å bruke et moteksempel til å vise at en påstand er feil</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ff-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Å gange inn i parentes: $a(b+c)=ab+ac$. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>. I dette temaet bruker du regelen baklengs.</li>
+    <li>Primtall, primtallsfaktorisering og kvadratrøtter. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Største felles faktor. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+    <li>Kvadratsetningene fra <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>. Første kvadratsetning, $(a+b)^2=a^2+2ab+b^2$, brukes i Eksempel 8, og konjugatsetningen $(a+b)(a-b)=a^2-b^2$ brukes baklengs i tabellen. I 2B lærte du også forskjellen på test og bevis. Her øver du på å bevise.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ff-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>Å <strong>faktorisere</strong> betyr å skrive noe som et produkt. Tallet $12$ kan skrives som $3\cdot 4$ eller som $2\cdot 2\cdot 3$. Det siste kalles <strong>primtallsfaktorisering</strong>, fordi alle faktorene er primtall. Et primtall er et helt tall større enn $1$ som bare kan deles på $1$ og seg selv.</p>
+  <h5>Felles faktor</h5>
+  <p>I uttrykket $12x-18$ går $6$ opp i begge leddene: $12=6\cdot 2$ og $18=6\cdot 3$. Da kan du skrive $6$ utenfor en parentes og la det som blir igjen stå inni:</p>
+  <div class="brok-math">$12x-18=6\cdot 2x-6\cdot 3=6(2x-3)$</div>
+  <p>Slik finner du den felles faktoren:</p>
+  <ul class="brok-list">
+    <li><strong>Steg 1.</strong> Finn det største tallet som går opp i alle leddene.</li>
+    <li><strong>Steg 2.</strong> Ta med hver bokstav som står i alle leddene, med den laveste potensen.</li>
+    <li><strong>Steg 3.</strong> Del hvert ledd på faktoren. Det som blir igjen, skriver du i parentesen.</li>
+    <li><strong>Steg 4.</strong> Kontroller ved å gange ut igjen. Du skal få det du startet med.</li>
+  </ul>
+  <p>I steg 1 er «tallet» koeffisienten, altså tallet som står foran bokstaven. Er første ledd negativt, kan du ta ut minus sammen med tallet. Både $-3x-6=-3(x+2)$ og $-3x-6=3(-x-2)$ er riktige. Den første er vanligvis penest.</p>
+  <p>Felles faktor kan også være en hel parentes. I $3x(x-2)+5(x-2)$ står $(x-2)$ i begge leddene.</p>
+  <h5>Å gruppere</h5>
+  <p>Du kan ta to og to ledd for seg når uttrykket har fire ledd og ingen felles faktor i alle fire. Hvis du er heldig, får du den samme parentesen to ganger. Da er parentesen felles faktor.</p>
+  <h5>Røtter</h5>
+  <p>Faktorisering hjelper også med kvadratrøtter. Du skriver tallet under rottegnet som et produkt der den ene faktoren er et kvadrattall, for eksempel $\sqrt{75}=\sqrt{25\cdot 3}=5\sqrt{3}$.</p>
+  <h5>Bevis med bokstaver</h5>
+  <p>Når du skal vise noe for <em>alle</em> hele tall, kan du ikke prøve alle. Da skriver du tallene med bokstaver. Et <strong>partall</strong> kan skrives $2n$ og et <strong>oddetall</strong> kan skrives $2n+1$, der $n$ er et helt tall. Tre tall som følger etter hverandre kan skrives $n$, $n+1$ og $n+2$. Så regner du med uttrykkene og setter felles faktor utenfor.</p>
+</section>
+
+<section class="brok-section" id="ff-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjoner og metoder</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Felles faktor</strong>
+    <div class="brok-math">$ab+ac=a(b+c)$</div>
+    <strong>Delelig med $k$</strong>
+    <p>Et helt tall er delelig med et helt tall $k\neq 0$ hvis det kan skrives som $k$ ganger et helt tall.</p>
+    <strong>Partall og oddetall</strong>
+    <div class="brok-math">$\text{partall}=2n \qquad \text{oddetall}=2n+1$</div>
+    <p>Her er $n$ et helt tall.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Hva ser du?</th><th>Hva gjør du?</th><th>Eksempel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Tall og bokstaver som går igjen</td><td>Ta ut felles tall og bokstaver</td><td>$8x^3-12x^2=4x^2(2x-3)$</td></tr>
+        <tr><td>En hel parentes går igjen</td><td>Ta ut parentesen</td><td>$3x(x-2)+5(x-2)=(x-2)(3x+5)$</td></tr>
+        <tr><td>Fire ledd</td><td>Grupper to og to</td><td>$xy+4x+3y+12=(x+3)(y+4)$</td></tr>
+        <tr><td>To kvadrater med minus</td><td>Konjugatsetningen baklengs</td><td>$x^2-9=(x+3)(x-3)$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Et <strong>bevis</strong> viser at en påstand er sann for alle tilfeller. Et <strong>moteksempel</strong> er ett eneste tilfelle som viser at en påstand om «alle» er feil.</p>
+</section>
+
+<section class="brok-section" id="ff-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Felles faktor</h5>
+  <p>Distributiv lov sier $a(b+c)=ab+ac$. Når du setter felles faktor utenfor, leser du den samme likheten fra høyre mot venstre. Tegn et rektangel som er $6$ høyt og $2x$ bredt. Det har areal $12x$. Ta bort en del som er $6$ høy og $3$ bred, med areal $18$. Det som er igjen, er $6$ høyt og $2x-3$ bredt, og arealet er både $12x-18$ og $6(2x-3)$. Figuren gir bare mening når $2x-3>0$.</p>
+  <p>Kontroller alltid ved å gange ut: $6(2x-3)=12x-18$.</p>
+  <h5>Hvorfor den laveste potensen?</h5>
+  <p>I $6x^3+9x^2$ er $x^2$ felles, men ikke $x^3$. Leddet $9x^2$ har bare to $x$-er å gi bort. Riktig er $6x^3+9x^2=3x^2(2x+3)$.</p>
+  <h5>Hva blir igjen når alt tas ut?</h5>
+  <p>Når du tar hele leddet ut, blir det $1$ igjen. For eksempel er $4x+4=4\cdot x+4\cdot 1=4(x+1)$. Parentesen kan ikke bli tom.</p>
+  <h5>Bevis med $2n$ og $2n+1$</h5>
+  <p>Alle partall kan skrives på formen $2n$, der $n$ er et helt tall, fordi et partall er delelig med $2$. Et oddetall er ett mer enn et partall, så det kan skrives $2n+1$. Siden $n$ kan være et hvilket som helst helt tall, dekker uttrykkene alle partall og alle oddetall.</p>
+  <h5>Hvorfor et tall-eksempel ikke er bevis</h5>
+  <p>Påstanden «$n^2-n+11$ er et primtall» stemmer for $n=1,2,\dots,10$. Verdiene er $11,13,17,23,31,41,53,67,83,101$. Alle er primtall. Likevel er påstanden feil. Med $n=11$ får du $11^2-11+11=121=11\cdot 11$. Ti riktige eksempler beviser ingenting. Ett moteksempel er nok til å avvise påstanden.</p>
+  <div class="brok-box brok-box-tip">
+    <strong>Test og bevis er ikke det samme.</strong> Å prøve noen tall kan gi deg en idé om hva som er sant. Et bevis må gjelde alle tall i påstanden. Dette er samme prinsipp som i <a href="/oppgaver/kap2/2B">2B</a>.
+  </div>
+</section>
+
+<section class="brok-section" id="ff-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <h5>Felles faktor</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Faktoriser a) $18x-24$ og b) $90x+84y$.</p>
+    <p><em>Tenk slik:</em> Primtallsfaktoriser tallene for å finne den største felles faktoren. $90=2\cdot 3^2\cdot 5$ og $84=2^2\cdot 3\cdot 7$. Felles er $2\cdot 3=6$.</p>
+    <div class="brok-math">a) $18x-24=6\cdot 3x-6\cdot 4=6(3x-4)$</div>
+    <div class="brok-math">b) $90x+84y=6\cdot 15x+6\cdot 14y=6(15x+14y)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Faktoriser $20a^2b+15ab^2$.</p>
+    <p><em>Tenk slik:</em> Tall: $5$ er største felles faktor. Bokstaver: $a$ og $b$ står i begge ledd, med laveste potens $a^1$ og $b^1$. Felles faktor er $5ab$.</p>
+    <div class="brok-math">$20a^2b+15ab^2=5ab\cdot 4a+5ab\cdot 3b=5ab(4a+3b)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Faktoriser a) $8x^3-12x^2$ og b) $7y+7$ og c) $x^2+x$.</p>
+    <p><em>Tenk slik:</em> I a) er $4x^2$ felles. I b) og c) blir det $1$ igjen i parentesen.</p>
+    <div class="brok-math">a) $8x^3-12x^2=4x^2(2x-3)$</div>
+    <div class="brok-math">b) $7y+7=7(y+1)$</div>
+    <div class="brok-math">c) $x^2+x=x(x+1)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Faktoriser $3x(x-2)+5(x-2)$.</p>
+    <p><em>Tenk slik:</em> Parentesen $(x-2)$ står i begge ledd. Den er felles faktor.</p>
+    <div class="brok-math">$3x(x-2)+5(x-2)=(x-2)(3x+5)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Faktoriser $xy+4x+3y+12$.</p>
+    <p><em>Tenk slik:</em> Ta $x$ ut av de to første leddene og $3$ ut av de to siste. Da står $(y+4)$ i begge.</p>
+    <div class="brok-math">$xy+4x+3y+12=x(y+4)+3(y+4)=(x+3)(y+4)$</div>
+  </div>
+  <h5>Røtter</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Forenkle $\sqrt{75}+\sqrt{27}$.</p>
+    <p><em>Tenk slik:</em> Finn det største kvadrattallet som går opp i hvert tall. $75=25\cdot 3$ og $27=9\cdot 3$. Da er begge røttene et tall ganger $\sqrt{3}$. De kan slås sammen.</p>
+    <div class="brok-math">$\sqrt{75}+\sqrt{27}=5\sqrt{3}+3\sqrt{3}=(5+3)\sqrt{3}=8\sqrt{3}$</div>
+  </div>
+  <h5>Bevis og moteksempel</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Vis at summen av fem hele tall som følger etter hverandre, alltid er delelig med $5$.</p>
+    <p><em>Tenk slik:</em> Kall det første tallet $n$. Da er de fem tallene $n$, $n+1$, $n+2$, $n+3$ og $n+4$.</p>
+    <div class="brok-math">$n+(n+1)+(n+2)+(n+3)+(n+4)=5n+10=5(n+2)$</div>
+    <p>Summen er $5$ ganger et helt tall. Derfor er den delelig med $5$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> Vis at differansen mellom kvadratene til to partall som følger etter hverandre, er delelig med $4$.</p>
+    <p><em>Tenk slik:</em> To partall som følger etter hverandre er $2n$ og $2n+2$.</p>
+    <div class="brok-math">$(2n+2)^2-(2n)^2=4n^2+8n+4-4n^2=8n+4=4(2n+1)$</div>
+    <p>Svaret er $4$ ganger et helt tall.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> Vis at summen av et partall og et oddetall er et oddetall.</p>
+    <p><em>Tenk slik:</em> Skriv partallet som $2n$ og oddetallet som $2m+1$. Bokstavene $n$ og $m$ er to hele tall som ikke trenger å være like.</p>
+    <div class="brok-math">$2n+(2m+1)=2(n+m)+1$</div>
+    <p>Summen er et partall pluss $1$. Fordi $n+m$ er et helt tall, er $2(n+m)+1$ på formen $2k+1$. Da er summen et oddetall.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> Påstand: «$n^2-n+11$ er et primtall for alle naturlige tall $n$.» Er den sann?</p>
+    <p><em>Tenk slik:</em> Se etter et moteksempel. Her fungerer $n=11$, siden da er alle tre ledd delelige med $11$.</p>
+    <div class="brok-math">$11^2-11+11=121=11\cdot 11$</div>
+    <p>Tallet $121$ er ikke et primtall. Påstanden er feil.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="ff-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme at det blir 1 igjen.</strong></p>
+    <div class="brok-math">$4x+4 \neq 4(x)$</div>
+    <p>Riktig er $4x+4=4(x+1)$. Skriv gjerne $4\cdot x+4\cdot 1$ først. Prøv med $x=1$. Venstre side er $8$, og den gale høyresiden gir $4$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta ut en bokstav som ikke står i alle ledd.</strong></p>
+    <div class="brok-math">$6a^2+9b \neq 3a(2a+3b)$</div>
+    <p>Bokstaven $a$ står ikke i leddet $9b$. Riktig er $6a^2+9b=3(2a^2+3b)$. Prøv med $a=2$ og $b=1$. Venstre side er $33$, og den gale høyresiden gir $42$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: fortegnsfeil inni parentesen.</strong></p>
+    <div class="brok-math">$-3x-6 \neq -3(x-2)$</div>
+    <p>Når $-3$ ganges med $-2$, blir det $+6$. Riktig er $-3x-6=-3(x+2)$. Prøv med $x=1$. Venstre side er $-9$, og den gale høyresiden gir $3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å tro at noen tall er bevis.</strong></p>
+    <p>Påstanden om $n^2-n+11$ stemte for ti tall på rad og var likevel feil. For å bevise noe om alle hele tall må du regne med bokstaver, ikke bare prøve tall. Å motbevise en påstand krever bare ett moteksempel.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å trekke rota av en sum del for del.</strong></p>
+    <div class="brok-math">$\sqrt{9+16} \neq \sqrt{9}+\sqrt{16}$</div>
+    <p>Venstre side er $\sqrt{25}=5$, og høyre side er $3+4=7$. Du kan dele rota opp i faktorer, $\sqrt{9\cdot 16}=\sqrt{9}\cdot\sqrt{16}$, men ikke i ledd.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Gang ut parentesen du har laget. Du skal få uttrykket du startet med. Hvis ikke, har du tatt ut for mye, for lite eller byttet fortegn.
+  </div>
+</section>
+
+<section class="brok-section" id="ff-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere det du har gjort for hånd.</p>
+  <ul class="brok-list">
+    <li><code>Faktoriser(12x-18)</code> gir et uttrykk lik $6(2x-3)$.</li>
+    <li><code>Faktoriser(x*y+4x+3y+12)</code> gir et uttrykk lik $(x+3)(y+4)$.</li>
+    <li><code>Forenkle(sqrt(75)+sqrt(27))</code> gir et uttrykk lik $8\sqrt{3}$.</li>
+  </ul>
+  <p>CAS kan skrive faktorene i en annen rekkefølge enn du ville gjort.</p>
+  <p><strong>Python.</strong> Programmet leter etter det første naturlige tallet $n$ der $n^2-n+11$ ikke er et primtall. Programmet finner et moteksempel. Det kan ikke bevise at noe alltid stemmer.</p>
+  <pre><code>n = 1
+while True:
+    t = n**2 - n + 11
+    if any(t % d == 0 for d in range(2, t)):
+        print(n, t)   # 11 121
+        break
+    n = n + 1</code></pre>
+</section>
+
+<section class="brok-section" id="ff-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.7">Oppgave 2.7</a></td><td>Primtallsfaktorisering og første felles faktor</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.8">Oppgave 2.8</a></td><td>Felles faktor med tall og bokstaver, og røtter</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.9">Oppgave 2.9</a></td><td>Første algebraiske bevis: summen av to partall</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.23">Ekstraøving 1 (2.23)</a></td><td>Sette felles faktor utenfor</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.24">Ekstraøving 2 (2.24)</a></td><td>Røtter og felles parentes</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.44">Ekstraøving 3 (2.44)</a></td><td>Ta ut så mye som mulig</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.45">Ekstraøving 4 (2.45)</a></td><td>Parentes som felles faktor og gruppering</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.46">Ekstraøving 5 (2.46)</a></td><td>Hvor langt kan du faktorisere?</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.34">Ekstraøving 6 (2.34)</a></td><td>Bevis eller moteksempel</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 2C har 12 spørsmål. Delkapitlet har én video: Felles faktor og faktorisering. Neste tema er <a href="/oppgaver/kap2/2D">2D Faktorisering</a>. Der faktoriserer du andregradsuttrykk.</p>
+</section>
+
+<section class="brok-section" id="ff-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Metode</th><th>Formel eller mønster</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Felles faktor</td><td>$ab+ac=a(b+c)$</td><td>Sjekk ved å gange ut</td></tr>
+        <tr><td>Gruppering</td><td>$ab+ac+pb+pc=(a+p)(b+c)$</td><td>Parentesen må bli lik</td></tr>
+        <tr><td>Partall og oddetall</td><td>$2n$ og $2n+1$</td><td>$n$ er et helt tall</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Å faktorisere er å skrive som produkt. Felles faktor er distributiv lov baklengs.</li>
+    <li>Ta med største felles tall og hver felles bokstav med laveste potens.</li>
+    <li>Når hele leddet tas ut, blir det $1$ igjen.</li>
+    <li>I et bevis skriver du tallene med bokstaver og regner. Så viser du at svaret har ønsket form, for eksempel $k$ ganger et helt tall.</li>
+    <li>Ett moteksempel er nok for å vise at en påstand er feil.</li>
+  </ul>
+</section>

@@ -1,0 +1,266 @@
+<p class="brok-lead">Et nullpunkt er en $x$-verdi som gir funksjonsverdien $0$. Når du kjenner nullpunktene til et andregradsuttrykk, kan du skrive det som et produkt. Det bruker du for å faktorisere og for å forkorte brøker. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#nf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#nf-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#nf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#nf-regler" class="brok-nav-card"><span>4</span>Nullpunkter og faktorisering</a>
+  <a href="#nf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#nf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#nf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#nf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#nf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#nf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="nf-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva en funksjon og et nullpunkt er</li>
+    <li>å sjekke om et tall er et nullpunkt ved å sette det inn</li>
+    <li>å finne nullpunktene til et andregradsuttrykk</li>
+    <li>å faktorisere med nullpunktfaktorisering, $a(x-x_1)(x-x_2)$, også når $a\neq 1$</li>
+    <li>å forkorte brøker med andregradsuttrykk og å oppgi forbudte verdier</li>
+    <li>å vite når et uttrykk ikke kan skrives som et produkt av to førstegradsuttrykk med reelle tall</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="nf-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Å løse andregradslikninger. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</li>
+    <li>Abc-formelen og diskriminanten, som er hovedverktøyet her. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Å faktorisere med sum og produkt og med konjugatsetningen. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Å forkorte algebraiske brøker og oppgi forbudte verdier. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Å sette tall inn i et uttrykk. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="nf-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En <strong>funksjon</strong> er en regel som gir nøyaktig én utverdi for hver tillatte innverdi. Vi skriver $f(x)$. Med $f(x)=x^2+x-2$ betyr $f(-1)$ at vi setter inn $x=-1$: $f(-1)=1-1-2=-2$.</p>
+  <p>Et <strong>nullpunkt</strong> er en $x$-verdi der $f(x)=0$. På grafen er det der kurven krysser eller berører $x$-aksen. Et andregradsuttrykk har formen $ax^2+bx+c$ med $a\neq 0$. Nullpunktene til $f(x)=ax^2+bx+c$ er løsningene av $ax^2+bx+c=0$.</p>
+  <h5>Nullpunktfaktorisering</h5>
+  <p>Hvis $x_1$ og $x_2$ er nullpunktene til $ax^2+bx+c$ med $a\neq 0$, er</p>
+  <div class="brok-math">$ax^2+bx+c=a(x-x_1)(x-x_2)$</div>
+  <p>Metoden kalles <strong>nullpunktfaktorisering</strong>. I oppgavene kalles metoden også nullpunktmetoden. Den fungerer for alle andregradsuttrykk som har nullpunkter. Den er hovedmetoden når tallet foran $x^2$ ikke er $1$. Vi bruker den for å forkorte brøker og senere til å tegne fortegnsskjema.</p>
+  <h5>Fem steg</h5>
+  <ul class="brok-list">
+    <li><strong>Steg 1.</strong> Sett uttrykket lik $0$.</li>
+    <li><strong>Steg 2.</strong> Finn løsningene $x_1$ og $x_2$ med abc-formelen (eller en enkel metode fra 2D og 3C: kvadratrot, felles faktor eller sum og produkt).</li>
+    <li><strong>Steg 3.</strong> Skriv $a(x-x_1)(x-x_2)$, og husk $a$.</li>
+    <li><strong>Steg 4.</strong> Hvis en løsning er en brøk, kan du gange nevneren inn i en av parentesene, så lenge nevneren går opp i $a$. Har du to brøker, må begge nevnerne gå opp i $a$ ved hjelp av hver sin faktor. Du kan gange nevneren inn i parentesen for å bli kvitt brøken (se eksempel 3). Eksempel: $6\left(x-\dfrac{1}{2}\right)\left(x-\dfrac{1}{3}\right)=(2x-1)(3x-1)$.</li>
+    <li><strong>Steg 5.</strong> Sjekk ved å gange ut.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="nf-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Funksjoner, nullpunkter og nullpunktfaktorisering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Diskriminanten $D=b^2-4ac$</th><th>Nullpunkter</th><th>Faktorisering</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$D>0$</td><td>To, $x_1$ og $x_2$</td><td>$a(x-x_1)(x-x_2)$</td></tr>
+        <tr><td>$D=0$</td><td>Ett, $x_1$</td><td>$a(x-x_1)^2$</td></tr>
+        <tr><td>$D<0$</td><td>Ingen</td><td>Kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Å lese nullpunkter fra faktorisert form</strong>
+    <p>Fra $f(x)=a(x-x_1)(x-x_2)$ med $a\neq 0$ ser du nullpunktene direkte: $x_1$ og $x_2$. Hver faktor $x-p$ gir nullpunktet $x=p$. Pass derfor på fortegnet. For en faktor som $3x+1$ løser du $3x+1=0$, og får $x=-\dfrac{1}{3}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Alternative metoder</strong>
+    <p>Når $a=1$, kan du finne to tall med riktig sum og produkt, som i 2D. Hvis $a\neq 1$, kan ac-metoden fra 2D gi faktorene direkte. Den kan brukes som alternativ.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Forkorting</strong>
+    <p>Du kan bare forkorte felles faktorer, ikke ledd. Oppgi alltid de verdiene som gjør en nevner $0$ i den opprinnelige brøken.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="nf-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor gir faktorene nullpunktene?</h5>
+  <p>I 3D viste vi at $a(x-x_1)(x-x_2)=ax^2+bx+c$ når $x_1$ og $x_2$ er løsningene. Da er de to uttrykkene like for alle $x$, og de har de samme nullpunktene. Kontroll: setter du inn $x=x_1$ i den faktoriserte formen, blir faktoren $x-x_1$ lik $0$, og hele produktet blir $0$.</p>
+  <h5>Hvorfor må $a$ være med?</h5>
+  <p>Hvis du ganger ut $(x-x_1)(x-x_2)$, er tallet foran $x^2$ lik $1$. Hvis uttrykket skal ha tallet $a$ foran $x^2$, må produktet ganges med $a$. Nullpunktene endres ikke av $a$ når $a\neq 0$, men uttrykket gjør det.</p>
+  <h5>Hvorfor ingen faktorisering når $D<0$?</h5>
+  <p>Hvis uttrykket hadde latt seg skrive som $a(x-p)(x-q)$ med reelle $p$ og $q$, ville $p$ og $q$ vært nullpunkter. Men det finnes ingen reelle nullpunkter når $D<0$.</p>
+  <h5>Hvorfor forbudte verdier etter forkorting?</h5>
+  <p>Brøken vi starter med, er ikke definert når nevneren er $0$. Etter forkorting kan den nye brøken være definert i et punkt der den første ikke var det. De to brøkene er like for alle verdier som er tillatt i begge. En verdi som gjorde den opprinnelige nevneren lik $0$, er bare tillatt i den nye brøken.</p>
+</section>
+
+<section class="brok-section" id="nf-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Er $x=-2$ og $x=3$ nullpunkter for $f(x)=x^2+x-2$?</p>
+    <p><em>Tenk slik:</em> Sett inn og se om svaret er $0$.</p>
+    <div class="brok-math">$f(-2)=4-2-2=0\qquad f(3)=9+3-2=10$</div>
+    <p>Altså er $-2$ et nullpunkt, men $3$ er ikke det.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Finn nullpunktene til $f(x)=x^2-4x-5$, og faktoriser.</p>
+    <p><em>Tenk slik:</em> Sett $f(x)=0$ og bruk abc-formelen med $a=1$, $b=-4$ og $c=-5$.</p>
+    <div class="brok-math">$x=\dfrac{4\pm\sqrt{16+20}}{2}=\dfrac{4\pm 6}{2}\ \Rightarrow\ x_1=5\ \text{og}\ x_2=-1$</div>
+    <div class="brok-math">$x^2-4x-5=(x-5)(x+1)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Faktoriser $3x^2-5x-2$.</p>
+    <p><em>Tenk slik:</em> Tallet foran $x^2$ er $3$. Finn nullpunktene, og husk $a=3$.</p>
+    <div class="brok-math">$x=\dfrac{5\pm\sqrt{25+24}}{6}=\dfrac{5\pm 7}{6}\ \Rightarrow\ x_1=2\ \text{og}\ x_2=-\dfrac{1}{3}$</div>
+    <div class="brok-math">$3x^2-5x-2=3(x-2)\left(x+\dfrac{1}{3}\right)=(x-2)(3x+1)$</div>
+    <p><strong>Alternativ måte (ac-metoden).</strong> Produktet av $3$ og $-2$ er $-6$. To tall med produkt $-6$ og sum $-5$ er $-6$ og $1$. Del midtleddet og grupper: $3x^2-6x+x-2=3x(x-2)+(x-2)=(x-2)(3x+1)$. Begge metodene gir samme svar.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Faktoriser $-2x^2+6x+8$.</p>
+    <p><em>Tenk slik:</em> Her er $a=-2$. Det negative tallet er en del av faktoren foran parentesene.</p>
+    <div class="brok-math">$x=\dfrac{-6\pm\sqrt{36+64}}{-4}=\dfrac{-6\pm 10}{-4}\ \Rightarrow\ x_1=-1\ \text{og}\ x_2=4$</div>
+    <div class="brok-math">$-2x^2+6x+8=-2(x+1)(x-4)$</div>
+    <p>Sjekk: $-2(x^2-3x-4)=-2x^2+6x+8$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Faktoriser $x^2-6x+9$.</p>
+    <p><em>Tenk slik:</em> Regn ut diskriminanten.</p>
+    <div class="brok-math">$D=36-36=0\ \Rightarrow\ x_1=3\ \Rightarrow\ x^2-6x+9=(x-3)^2$</div>
+    <p>Dette er den andre kvadratsetningen baklengs, fra 2B.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Kan $x^2+x+3$ faktoriseres?</p>
+    <p><em>Tenk slik:</em> Se på diskriminanten.</p>
+    <div class="brok-math">$D=1-12=-11<0$</div>
+    <p>Det finnes ingen reelle nullpunkter. Derfor kan uttrykket ikke skrives som et produkt av to førstegradsuttrykk med reelle tall.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Forkort $\dfrac{2x^2-3x-2}{x^2-4}$.</p>
+    <p><em>Tenk slik:</em> Faktoriser teller og nevner, og forkort felles faktor. $2x^2-3x-2=0$ gir $x=\dfrac{3\pm\sqrt{9+16}}{4}=\dfrac{3\pm 5}{4}$, altså $x_1=2$ og $x_2=-\dfrac{1}{2}$.</p>
+    <div class="brok-math">$2x^2-3x-2=2(x-2)\left(x+\dfrac{1}{2}\right)=(x-2)(2x+1)\qquad x^2-4=(x-2)(x+2)$</div>
+    <div class="brok-math">$\dfrac{(x-2)(2x+1)}{(x-2)(x+2)}=\dfrac{2x+1}{x+2}\quad\text{med}\ x\neq 2\ \text{og}\ x\neq -2$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> En andregradsfunksjon har nullpunktene $2$ og $5$ og går gjennom punktet $(0,20)$. Finn funksjonen.</p>
+    <p><em>Tenk slik:</em> Nullpunktene gir faktorene. Tallet $a$ finner du fra punktet.</p>
+    <div class="brok-math">$f(x)=a(x-2)(x-5)\ \Rightarrow\ f(0)=a\cdot 10=20\ \Rightarrow\ a=2$</div>
+    <div class="brok-math">$f(x)=2(x-2)(x-5)=2x^2-14x+20$</div>
+  </div>
+</section>
+
+<section class="brok-section" id="nf-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme $a$.</strong></p>
+    <div class="brok-math">$3x^2-5x-2 \neq (x-2)\left(x+\dfrac{1}{3}\right)$</div>
+    <p>Prøv med $x=0$. Venstre side er $-2$, og høyre side er $-\dfrac{2}{3}$. Riktig er $3(x-2)\left(x+\dfrac{1}{3}\right)$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: feil fortegn i faktorene.</strong></p>
+    <div class="brok-math">$x^2-5x+6 \neq (x+2)(x+3)$</div>
+    <p>Nullpunktene er $2$ og $3$, så faktorene er $x-2$ og $x-3$. Prøv med $x=1$. Venstre side er $2$, og høyre side er $12$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å forveksle nullpunkt og $f(0)$.</strong></p>
+    <p>For $f(x)=x^2-4x-5$ er $f(0)=-5$. Det er der grafen krysser $y$-aksen. Nullpunktene er $x=5$ og $x=-1$, der grafen krysser $x$-aksen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å forkorte ledd i stedet for faktorer.</strong></p>
+    <div class="brok-math">$\dfrac{x^2-x-6}{x^2-9} \neq \dfrac{-x-6}{-9}$</div>
+    <p>Prøv med $x=1$. Venstre side er $\dfrac{-6}{-8}=\dfrac{3}{4}$, og høyre side er $\dfrac{-7}{-9}=\dfrac{7}{9}$. Faktoriser først: $\dfrac{(x-3)(x+2)}{(x-3)(x+3)}=\dfrac{x+2}{x+3}$ med $x\neq 3$ og $x\neq -3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme forbudte verdier etter forkorting.</strong></p>
+    <p>I eksempel 7 er svaret $\dfrac{2x+1}{x+2}$, men $x=2$ er fortsatt forbudt, fordi den opprinnelige nevneren er $0$ der.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Gang ut faktorene og se om du får uttrykket du startet med. Sett også inn nullpunktene i det opprinnelige uttrykket. Svaret skal bli $0$.
+  </div>
+</section>
+
+<section class="brok-section" id="nf-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere nullpunktene og faktoriseringen.</p>
+  <ul class="brok-list">
+    <li><code>Løs(3x^2-5x-2=0)</code> skal gi $x=2$ og $x=-\dfrac{1}{3}$.</li>
+    <li><code>Faktoriser(3x^2-5x-2)</code> skal gi et uttrykk lik $(x-2)(3x+1)$.</li>
+  </ul>
+  <p><strong>Regneark.</strong> Skriv en verdi for $x$ i A1 og funksjonsverdien i B1: <code>=3*A1^2-5*A1-2</code>. For <code>A1=2</code> er svaret $0$. Prøv også <code>A1=3</code> og se at svaret ikke er $0$.</p>
+  <p><strong>Python.</strong> Programmet regner ut $f(x)=3x^2-5x-2$ for de to nullpunktene fra eksempel 3. Brøken $-\dfrac{1}{3}$ er skrevet som en <code>Fraction</code> slik at svaret blir nøyaktig.</p>
+  <pre><code>from fractions import Fraction
+def f(x):
+    return 3*x**2 - 5*x - 2
+print(f(2), f(Fraction(-1, 3)))   # 0 0</code></pre>
+</section>
+
+<section class="brok-section" id="nf-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>. Dette delkapitlet har ingen ekstraøvinger.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3F#oppgave-3.57">Oppgave 3.57 (Funksjoner)</a></td><td>Funksjon, nullpunkt og nullpunktfaktorisering med egne ord</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3F#oppgave-3.58">Oppgave 3.58</a></td><td>Sjekk om $-1$ er et nullpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3F#oppgave-3.59">Oppgave 3.59</a></td><td>Faktoriser og forkort brøker med nullpunkter</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 3F har 8 spørsmål. Delkapitlet har fire videoer om nullpunktfaktorisering og om nullpunkter og faktorisering. Neste tema er <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>, der samme idé brukes på uttrykk av høyere grad.</p>
+</section>
+
+<section class="brok-section" id="nf-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nullpunkt</td><td>$f(x_1)=0$</td><td>Der grafen treffer $x$-aksen</td></tr>
+        <tr><td>Faktorisering</td><td>$ax^2+bx+c=a(x-x_1)(x-x_2)$</td><td>Husk $a$</td></tr>
+        <tr><td>Ett nullpunkt</td><td>$x^2-6x+9=(x-3)^2$</td><td>$D=0$</td></tr>
+        <tr><td>Ingen faktorisering</td><td>$x^2+x+3$</td><td>$D<0$</td></tr>
+        <tr><td>Forkorting</td><td>$\dfrac{2x^2-3x-2}{x^2-4}=\dfrac{2x+1}{x+2}$</td><td>$x\neq\pm 2$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Nullpunktfaktorisering er hovedmetoden, særlig når $a\neq 1$. Sum og produkt (når $a=1$) og ac-metoden fra 2D er alternativer.</li>
+    <li>Fortegnet i faktoren er motsatt av fortegnet på nullpunktet.</li>
+    <li>Forkort faktorer, ikke ledd, og oppgi forbudte verdier.</li>
+  </ul>
+</section>

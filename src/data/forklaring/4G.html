@@ -1,0 +1,262 @@
+<p class="brok-lead">Vekstfart forteller hvor fort noe endrer seg: hvor mange grader i minuttet en ovn blir varmere, eller hvor mange kroner i året et beløp vokser. Her lærer du forskjellen på gjennomsnittlig og momentan vekstfart og hvordan du finner begge. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#vf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#vf-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#vf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#vf-regler" class="brok-nav-card"><span>4</span>Sekant og tangent</a>
+  <a href="#vf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#vf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#vf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#vf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#vf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#vf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="vf-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å regne ut gjennomsnittlig vekstfart i et intervall og gi svaret med riktig enhet</li>
+    <li>å forklare at gjennomsnittlig vekstfart er stigningstallet til en sekant</li>
+    <li>å forklare at momentan vekstfart er stigningstallet til tangenten i ett punkt</li>
+    <li>å anslå momentan vekstfart med et lite intervall, grafisk eller digitalt</li>
+    <li>å bruke en tangent til å anslå funksjonsverdier nær punktet</li>
+    <li>å tolke vekstfart i praktiske sammenhenger</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="vf-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Stigningstall og topunktsformelen. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Å regne ut funksjonsverdier og forenkle uttrykk. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a> og <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Andregradsfunksjoner og eksponentialfunksjoner. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> og <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="vf-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: gjennomsnittlig vekstfart</h5>
+  <p>Den <strong>gjennomsnittlige vekstfarten</strong> til $f$ fra $x_1$ til $x_2$ er endringen i $y$ delt på endringen i $x$:</p>
+  <div class="brok-math">$\dfrac{\Delta y}{\Delta x}=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$</div>
+  <p>Den sier hvor mye $y$ endrer seg per enhet $x$ i snitt. Enheten er enheten til $y$ delt på enheten til $x$, for eksempel km per time eller kroner per år. På siden kalles den også gjennomsnittsfarten.</p>
+  <h5>Steg 2: sekanten</h5>
+  <p>En <strong>sekant</strong> er en rett linje gjennom to punkter på grafen. Den gjennomsnittlige vekstfarten er stigningstallet til sekanten gjennom $(x_1,f(x_1))$ og $(x_2,f(x_2))$. Det er topunktsformelen fra 4B brukt på to punkter på en krum graf.</p>
+  <h5>Steg 3: momentan vekstfart</h5>
+  <p>La det andre punktet gli nærmere og nærmere det første. Da nærmer sekanten seg <strong>tangenten</strong>, linja som berører grafen i punktet og er like bratt som grafen der. Den <strong>momentane vekstfarten</strong> i et punkt er stigningstallet til tangenten i punktet. Den sier hvor fort $f$ endrer seg akkurat der.</p>
+  <h5>Steg 4: tre måter å finne momentan vekstfart</h5>
+  <ul class="brok-list">
+    <li>Grafisk: tegn tangenten, les av to punkter på den og regn ut stigningstallet.</li>
+    <li>Med et lite intervall: regn ut gjennomsnittlig vekstfart fra $x$ til $x+0{,}01$ eller over et lite intervall rundt $x$.</li>
+    <li>Digitalt: la GeoGebra tegne tangenten og regne ut stigningstallet. I 4H lærer du å regne det ut eksakt.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="vf-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Sekant, tangent og de to vekstfartene</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Gjennomsnittlig vekstfart</strong>
+    <p>$\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$, stigningstallet til sekanten. Enhet: enhet for $y$ per enhet for $x$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Momentan vekstfart</strong>
+    <p>Stigningstallet til tangenten i punktet. I et toppunkt eller bunnpunkt er tangenten vannrett, og den momentane vekstfarten er $0$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th></th><th>Gjennomsnittlig</th><th>Momentan</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Gjelder</td><td>Et intervall</td><td>Ett punkt</td></tr>
+        <tr><td>Linje</td><td>Sekant</td><td>Tangent</td></tr>
+        <tr><td>Finnes ved</td><td>Formelen over</td><td>Tangent, lite intervall eller digitalt</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="vf-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor nærmer sekanten seg tangenten?</h5>
+  <p>Se på $f(x)=x^2$ og punktet der $x=1$. Gjennomsnittlig vekstfart fra $1$ til $1+h$ er</p>
+  <div class="brok-math">$\dfrac{(1+h)^2-1^2}{h}=\dfrac{2h+h^2}{h}=2+h$</div>
+  <p>for $h\neq 0$. Når intervallet blir kortere, blir $h$ mindre. Da kommer $2+h$ nærmere og nærmere $2$. Tangenten i $(1,1)$ har derfor stigningstall $2$. Vi kan ikke sette $h=0$ direkte, for da får vi null i nevneren. Det er derfor vi lar $h$ bli liten i stedet.</p>
+  <h5>Hvorfor er vekstfarten $0$ i et toppunkt?</h5>
+  <p>Like før toppen stiger grafen, og like etter synker den. I selve toppunktet ligger tangenten vannrett. En vannrett linje har stigningstall $0$.</p>
+</section>
+
+<section class="brok-section" id="vf-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Finn gjennomsnittlig vekstfart til $f(x)=x^2-2x$ i intervallet $[1,4]$.</p>
+    <p><em>Tenk slik:</em> Regn ut funksjonsverdiene i endepunktene først.</p>
+    <div class="brok-math">$f(1)=-1\qquad f(4)=8$</div>
+    <div class="brok-math">$\dfrac{f(4)-f(1)}{4-1}=\dfrac{8-(-1)}{3}=3$</div>
+    <p>I snitt øker $f$ med $3$ for hver enhet $x$ øker. Sekanten gjennom $(1,-1)$ og $(4,8)$ har stigningstall $3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> På en sykkeltur er strekningen målt hver time.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$t$ (timer)</th><th>$0$</th><th>$1$</th><th>$2$</th><th>$3$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$s$ (km)</td><td>$0$</td><td>$18$</td><td>$30$</td><td>$45$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><em>Tenk slik:</em> Vekstfarten har enheten km per time.</p>
+    <div class="brok-math">$\dfrac{45-0}{3-0}=15\qquad \dfrac{30-18}{2-1}=12$</div>
+    <p>Hele turen gikk i snitt $15$ km/h. Den andre timen gikk saktere, $12$ km/h.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Anslå den momentane vekstfarten til $g(x)=x^3$ i $x=1$.</p>
+    <p><em>Tenk slik:</em> Bruk stadig mindre intervaller som starter i $x=1$.</p>
+    <div class="brok-math">$\dfrac{1{,}1^3-1}{0{,}1}=3{,}31\qquad \dfrac{1{,}01^3-1}{0{,}01}=3{,}0301$</div>
+    <p>Tallene nærmer seg $3$. Den momentane vekstfarten i $x=1$ er omtrent $3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> En tangent til grafen til $f$ i punktet $(1,2)$ går også gjennom $(3,8)$. Hva er den momentane vekstfarten i $x=1$, og hva er likningen for tangenten?</p>
+    <p><em>Tenk slik:</em> Tangenten er en rett linje. Bruk topunktsformelen.</p>
+    <div class="brok-math">$a=\dfrac{8-2}{3-1}=3\qquad y=3(x-1)+2=3x-1$</div>
+    <p>Den momentane vekstfarten i $x=1$ er $3$, og tangenten er $y=3x-1$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Vi vet at $f(2)=5$ og at den momentane vekstfarten i $x=2$ er $4$. Anslå $f(2{,}1)$.</p>
+    <p><em>Tenk slik:</em> Nær punktet ligger en glatt graf nesten oppå tangenten.</p>
+    <div class="brok-math">$y=4(x-2)+5\qquad 4\cdot 0{,}1+5=5{,}4$</div>
+    <p>Et anslag er $f(2{,}1)\approx 5{,}4$. Anslaget er best når vi er nær $x=2$, og det blir som regel dårligere jo lenger bort vi går. Med bare $f(2)$ og $f'(2)$ kan vi ikke vite hvor god tilnærmingen er.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Finn gjennomsnittlig vekstfart til $p(x)=-(x-2)^2+4$ i $[0,4]$.</p>
+    <p><em>Tenk slik:</em> Regn ut endepunktene.</p>
+    <div class="brok-math">$p(0)=0\qquad p(4)=0\qquad \dfrac{0-0}{4-0}=0$</div>
+    <p>Gjennomsnittet er $0$, selv om funksjonen stiger opp til toppunktet $(2,4)$ og synker etterpå. Snittet sier bare noe om endepunktene.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="vf-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: ulik rekkefølge i teller og nevner.</strong></p>
+    <div class="brok-math">$\dfrac{f(x_2)-f(x_1)}{x_1-x_2} \neq \dfrac{f(x_2)-f(x_1)}{x_2-x_1}$</div>
+    <p>Hvis du trekker fra i motsatt rekkefølge i nevneren, får du feil fortegn. I eksempel 1 gir $\dfrac{8-(-1)}{1-4}=-3$ i stedet for $3$. Start med samme punkt både oppe og nede.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å dele på $x_2$ i stedet for $x_2-x_1$.</strong></p>
+    <p>I eksempel 2 er intervallet fra $t=1$ til $t=2$ én time langt. Å dele $12$ km på $2$ gir $6$ km/h, som er feil.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å blande funksjonsverdi og vekstfart.</strong></p>
+    <p>$f(2)=5$ sier hvor høyt grafen ligger. Vekstfarten $4$ sier hvor bratt den er. To grafer kan ha samme verdi og helt ulik vekstfart i samme punkt.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å tro at gjennomsnittet gjelder overalt.</strong></p>
+    <p>Gjennomsnittlig vekstfart $0$ betyr bare at $f(x_1)=f(x_2)$. Funksjonen kan ha steget og sunket imellom, slik som i eksempel 6.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme enheten.</strong></p>
+    <p>Svaret $15$ i eksempel 2 betyr ingenting alene. Skriv $15$ km/h.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Hvis grafen stiger på hele intervallet, skal gjennomsnittlig vekstfart være positiv. Hvis den synker på hele intervallet, skal den være negativ. Stiger grafen i en del og synker i en annen, kan svaret bli hva som helst, også $0$ (eksempel 6).
+  </div>
+</section>
+
+<section class="brok-section" id="vf-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Momentan vekstfart finner du raskt digitalt.</p>
+  <ul class="brok-list">
+    <li>Skriv <code>f(x)=x^3</code> og så <code>t=Tangent(1,f)</code>. Da tegnes tangenten i $x=1$.</li>
+    <li><code>Stigning(t)</code> gir stigningstallet til tangenten, her $3$.</li>
+    <li>En sekant tegner du med <code>Linje((1,f(1)),(1.1,f(1.1)))</code>. Flytt det andre punktet nærmere og se at sekanten nærmer seg tangenten.</li>
+    <li>I CAS kan du skrive <code>(f(4)-f(1))/(4-1)</code> for gjennomsnittlig vekstfart.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet regner ut gjennomsnittlig vekstfart over et lite intervall, som i eksempel 3.</p>
+  <pre><code>def g(x):
+    return x**3
+
+h = 0.01
+print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
+  <p>Prøv med <code>h = 0.0001</code> og se at svaret kommer enda nærmere $3$.</p>
+</section>
+
+<section class="brok-section" id="vf-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4G">4G Vekstfart</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.44">Oppgave 4.44</a></td><td>Forklar de to vekstfartene og hvordan de regnes ut</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.45">Oppgave 4.45</a></td><td>Sekanter og tangenter til en parabel</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.46">Oppgave 4.46</a></td><td>Bruk en tangent til å anslå en funksjonsverdi</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.47">Oppgave 4.47</a></td><td>Temperaturen i en industriovn</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.48">Oppgave 4.48</a></td><td>Tangenter til en tredjegradsfunksjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.49">Oppgave 4.49</a></td><td>Lag en funksjon med gitte vekstfarter</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.7">Ekstraøving 1 (4G.7)</a></td><td>Fra stort til lite intervall</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.8">Ekstraøving 2 (4G.8)</a></td><td>Vekstfart fra en tabell</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.9">Ekstraøving 3 (4G.9)</a></td><td>Ballkast og vekstfart nær toppen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.10">Ekstraøving 4 (4G.10)</a></td><td>Vekstfart for et bankinnskudd</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4G har 8 spørsmål. Delkapitlet har én video: Gjennomsnittlig vekstfart. Neste tema er <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>.</p>
+</section>
+
+<section class="brok-section" id="vf-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Gjennomsnittlig vekstfart</td><td>$\dfrac{8-(-1)}{4-1}=3$</td><td>Stigningstallet til sekanten</td></tr>
+        <tr><td>Momentan vekstfart</td><td>Tangent i punktet</td><td>Lite intervall gir et anslag</td></tr>
+        <tr><td>Anslå en verdi</td><td>$f(2{,}1)\approx 5{,}4$</td><td>Bruk tangenten nær punktet</td></tr>
+        <tr><td>Toppunkt og bunnpunkt</td><td>Vannrett tangent</td><td>Momentan vekstfart $0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Gjennomsnitt gjelder et intervall, momentan gjelder ett punkt.</li>
+    <li>Samme rekkefølge i teller og nevner.</li>
+    <li>Ta alltid med enheten.</li>
+  </ul>
+</section>

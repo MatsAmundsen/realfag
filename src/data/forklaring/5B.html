@@ -1,0 +1,232 @@
+<p class="brok-lead">Mange praktiske problemer har to ukjente størrelser og to opplysninger om dem: to priser og to kvitteringer, eller to blandinger og en totalmengde. Her lærer du å oversette slike tekster til et likningssett, løse det og svare på det spørsmålet som faktisk ble stilt. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#mls-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#mls-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#mls-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#mls-regler" class="brok-nav-card"><span>4</span>Fra tekst til likning</a>
+  <a href="#mls-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#mls-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#mls-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#mls-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#mls-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#mls-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="mls-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å velge ukjente og skrive hva de betyr, med enhet</li>
+    <li>å oversette opplysninger i en tekst til likninger</li>
+    <li>å skrive prosent og rabatt som desimaltall i likningene</li>
+    <li>å finne en lineær modell $y=ax+b$ fra to opplysninger</li>
+    <li>å løse settet og svare med enhet på spørsmålet i teksten</li>
+    <li>å se når opplysningene ikke er nok til å finne svaret</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="mls-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Likningssett med innsetting og addisjon. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+    <li>Lineære funksjoner og hva stigningstall og konstantledd betyr. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Prosent som desimaltall og vekstfaktor. Se <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="mls-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: velg ukjente</h5>
+  <p>Skriv opp hva hver bokstav står for, og med hvilken enhet. For eksempel: «$v$ er antall voksenbilletter» eller «$e$ er prisen i kroner per liter eplemost». Velg gjerne bokstaver som minner om størrelsen.</p>
+  <h5>Steg 2: én opplysning gir én likning</h5>
+  <p>Let etter to opplysninger som hver sier noe om begge de ukjente. Ofte er den ene en sum av antall (hvor mange til sammen) og den andre en sum av verdier (hva det kostet til sammen). Sjekk at begge sider av hver likning har samme enhet.</p>
+  <h5>Steg 3: prosent og rabatt</h5>
+  <p>$25\,\%$ av $g$ skrives $0{,}25g$. En rabatt på $15\,\%$ betyr at du betaler $85\,\%$, så beløpet blir $0{,}85$ ganger ordinær pris. Rabatten gjelder hele summen, så sett parentes: $0{,}85(3v+4b)$.</p>
+  <h5>Steg 4: løs og svar</h5>
+  <p>Løs settet med en metode fra 5A eller med CAS. Svar så på spørsmålet i teksten, som ikke alltid er $x$ og $y$ direkte. Sjekk at tallene passer med opplysningene i teksten, og at svaret er rimelig. Et negativt antall eller et halvt menneske er et varsel om feil.</p>
+  <h5>Steg 5: modell fra to punkter</h5>
+  <p>En lineær modell $y=ax+b$ har to ukjente, $a$ og $b$. To opplysninger av typen «når $x$ er … er $y$ …» gir to likninger. Trekk den ene fra den andre, så forsvinner $b$.</p>
+</section>
+
+<section class="brok-section" id="mls-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Fra tekst til likningssett</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Oppskrift</strong>
+    <p>1. Definer de ukjente med enhet. 2. Skriv én likning per opplysning. 3. Løs. 4. Svar på spørsmålet med enhet. 5. Sjekk mot teksten.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>I teksten</th><th>I likningen</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$40\,\%$ av jentene</td><td>$0{,}40j$</td></tr>
+        <tr><td>$15\,\%$ rabatt på det hele</td><td>$0{,}85\cdot(\text{hele beløpet})$</td></tr>
+        <tr><td>$x$ liter med $10\,\%$ salt</td><td>$0{,}10x$ liter salt</td></tr>
+        <tr><td>Dobbelt så mange $A$ som $B$</td><td>$A=2B$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="mls-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor trenger vi to opplysninger?</h5>
+  <p>Én likning med to ukjente, som $v+b=300$, har uendelig mange løsninger. Alle parene ligger på en linje. En opplysning til gir en linje til, og skjæringspunktet er det eneste paret som passer med begge. Hvis den andre opplysningen bare sier det samme på en ny måte, for eksempel $2v+2b=600$, får du samme linje og ikke noe nytt.</p>
+  <h5>Hvorfor forsvinner $b$ i en lineær modell?</h5>
+  <p>Fra $5a+b=175$ og $12a+b=322$ gir subtraksjon $7a=147$. Konstantleddet $b$ er det samme i begge likningene, så det faller bort. Det er samme idé som topunktsformelen fra 4B: $a=\dfrac{322-175}{12-5}$.</p>
+</section>
+
+<section class="brok-section" id="mls-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> En taxitur på $5$ km koster $175$ kr, og en tur på $12$ km koster $322$ kr. Prisen er $P=ax+b$, der $x$ er antall km. Finn modellen og prisen for $20$ km.</p>
+    <p><em>Tenk slik:</em> Hver tur gir én likning.</p>
+    <div class="brok-math">$5a+b=175\qquad 12a+b=322$</div>
+    <p>Subtraksjon gir $7a=147$, altså $a=21$. Da er $b=175-105=70$, og $P=21x+70$. En tur på $20$ km koster $21\cdot 20+70=490$ kr. Tolkning: $21$ kr per km og $70$ kr i startpris.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Til en konsert ble det solgt $300$ billetter. Voksenbilletten kostet $150$ kr og barnebilletten $90$ kr. Inntekten var $37\,800$ kr. Hvor mange av hver ble solgt?</p>
+    <p><em>Tenk slik:</em> La $v$ være antall voksenbilletter og $b$ antall barnebilletter. Én likning for antall, én for kroner.</p>
+    <div class="brok-math">$v+b=300\qquad 150v+90b=37800$</div>
+    <p>Fra den første er $b=300-v$. Innsetting gir $150v+27000-90v=37800$, altså $60v=10800$ og $v=180$. Da er $b=120$. Sjekk: $150\cdot 180+90\cdot 120=27000+10800=37800$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> En klasse har $30$ elever. $20\,\%$ av guttene og $50\,\%$ av jentene spiller håndball, til sammen $12$ elever. Hvor mange gutter og jenter er det?</p>
+    <p><em>Tenk slik:</em> Prosent blir desimaltall foran den ukjente.</p>
+    <div class="brok-math">$g+j=30\qquad 0{,}2g+0{,}5j=12$</div>
+    <p>Innsetting av $g=30-j$ gir $6+0{,}3j=12$, altså $j=20$ og $g=10$. Sjekk: $0{,}2\cdot 10+0{,}5\cdot 20=2+10=12$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Du skal blande saftkonsentrat med $10\,\%$ sukker og $25\,\%$ sukker til $6$ liter med $15\,\%$ sukker. Hvor mye av hver trenger du?</p>
+    <p><em>Tenk slik:</em> Én likning for liter blanding, én for liter sukker. $15\,\%$ av $6$ liter er $0{,}9$ liter sukker.</p>
+    <div class="brok-math">$x+y=6\qquad 0{,}10x+0{,}25y=0{,}9$</div>
+    <p>Med $x=6-y$ får vi $0{,}6+0{,}15y=0{,}9$, altså $y=2$ og $x=4$. Du trenger $4$ liter med $10\,\%$ og $2$ liter med $25\,\%$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Treningssenter A koster $150$ kr i måneden pluss $30$ kr per time i sal. Senter B koster $60$ kr pluss $50$ kr per time. Når koster de like mye, og når er A billigst?</p>
+    <p><em>Tenk slik:</em> Sett kostnadene like.</p>
+    <div class="brok-math">$150+30x=60+50x\ \Rightarrow\ 90=20x\ \Rightarrow\ x=4{,}5$</div>
+    <p>Ved $4{,}5$ timer i måneden koster begge $285$ kr. A har lavest timepris, så A er billigst når du trener mer enn $4{,}5$ timer.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="mls-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å skrive prosenten som et helt tall.</strong></p>
+    <div class="brok-math">$20\cdot g \neq 0{,}2\cdot g$</div>
+    <p>$20\,\%$ av $10$ gutter er $2$, ikke $200$. Prosent betyr hundredeler.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å blande størrelser i samme likning.</strong></p>
+    <p>I eksempel 4 er $x+y=6$ liter blanding og $0{,}10x+0{,}25y=0{,}9$ liter sukker. Å skrive $0{,}10x+0{,}25y=6$ blander sukker og blanding.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: rabatt bare på ett ledd.</strong></p>
+    <div class="brok-math">$0{,}85(3v+4b) \neq 0{,}85\cdot 3v+4b$</div>
+    <p>Rabatten gjelder hele beløpet. Prøv med $v=b=100$. Da er $0{,}85\cdot 700=595$, men $255+400=655$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: to likninger som sier det samme.</strong></p>
+    <p>$v+b=300$ og $2v+2b=600$ er samme opplysning. Settet har da uendelig mange løsninger. Du trenger en ny opplysning.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å svare på feil spørsmål.</strong></p>
+    <p>Hvis teksten spør hvor mange jenter som spiller håndball, er svaret $0{,}5\cdot 20=10$, ikke $j=20$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Les teksten på nytt med svaret ditt. Stemmer hver eneste opplysning?
+  </div>
+</section>
+
+<section class="brok-section" id="mls-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> CAS løser settet når tallene er stygge.</p>
+  <ul class="brok-list">
+    <li><code>Løs({v+b=300, 150v+90b=37800},{v,b})</code> gir $v=180$ og $b=120$.</li>
+    <li>Prosent skriver du som desimaltall med punktum: <code>Løs({g+j=30, 0.2g+0.5j=12},{g,j})</code>.</li>
+    <li>For eksempel 5 kan du tegne <code>f(x)=150+30x</code> og <code>g(x)=60+50x</code> og bruke <code>Skjæring</code>.</li>
+  </ul>
+  <p><strong>Python.</strong> Når de ukjente er hele antall, kan du prøve alle muligheter. Programmet finner billettfordelingen i eksempel 2.</p>
+  <pre><code>for v in range(301):
+    b = 300 - v
+    if 150*v + 90*b == 37800:
+        print(v, b)   # 180 120</code></pre>
+</section>
+
+<section class="brok-section" id="mls-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.9">Oppgave 5.9</a></td><td>Finn en lineær modell fra to opplysninger</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.10">Oppgave 5.10</a></td><td>Prosent av gutter og jenter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.11">Oppgave 5.11</a></td><td>Literpriser fra to kvitteringer</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.12">Oppgave 5.12</a></td><td>Sammenlign to abonnementer</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.13">Oppgave 5.13</a></td><td>Bland to saltløsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.14">Oppgave 5.14</a></td><td>Antall kaker av to typer</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.15">Oppgave 5.15</a></td><td>Inntekt og kostnad som parallelle linjer</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5B.7">Oppgave 5B.7</a></td><td>Billettpriser med rabatt på det hele</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5B har 5 spørsmål. Delkapitlet har én video: Likningssett, del 1. Neste tema er <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
+</section>
+
+<section class="brok-section" id="mls-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Type tekst</th><th>Typisk likningssett</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Antall og total pris</td><td>$v+b=300$ og $150v+90b=37800$</td></tr>
+        <tr><td>Prosent av to grupper</td><td>$g+j=30$ og $0{,}2g+0{,}5j=12$</td></tr>
+        <tr><td>Blanding</td><td>$x+y=6$ og $0{,}10x+0{,}25y=0{,}9$</td></tr>
+        <tr><td>Lineær modell</td><td>$5a+b=175$ og $12a+b=322$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Skriv hva hver ukjent betyr, med enhet.</li>
+    <li>Én opplysning gir én likning, og begge sider skal ha samme enhet.</li>
+    <li>Svar på spørsmålet i teksten, og sjekk mot alle opplysningene.</li>
+  </ul>
+</section>

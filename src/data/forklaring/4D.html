@@ -1,0 +1,252 @@
+<p class="brok-lead">En rasjonal funksjon er en brøk med polynomer i teller og nevner. Grafen har ofte to greiner og linjer den nærmer seg, kalt asymptoter. Her lærer du å finne dem og forklare hvorfor de er der. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#raf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#raf-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#raf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#raf-regler" class="brok-nav-card"><span>4</span>Asymptoter</a>
+  <a href="#raf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#raf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#raf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#raf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#raf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#raf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="raf-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen en rasjonal funksjon</li>
+    <li>å finne definisjonsmengden, nullpunktene og skjæringen med $y$-aksen</li>
+    <li>å finne loddrette asymptoter og skille dem fra hull i grafen</li>
+    <li>å finne vannrett asymptote ved å sammenligne gradene i teller og nevner</li>
+    <li>å bestemme $f(x)=\dfrac{ax+b}{x-c}$ fra asymptotene og ett punkt</li>
+    <li>å bruke polynomdivisjon til å se hva grafen gjør for store $x$</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="raf-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Algebraiske brøker, og at nevneren ikke kan være $0$. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Definisjonsmengde, verdimengde og nullpunkt. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>Polynomfunksjoner og grad. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+    <li>Polynomdivisjon. Se <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="raf-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: hva er en rasjonal funksjon?</h5>
+  <p>En <strong>rasjonal funksjon</strong> er en brøk der både teller og nevner er polynomer. En polynomfunksjon er et spesialtilfelle med konstant nevner. I dette delkapitlet ser vi på de rasjonale funksjonene der nevneren inneholder $x$. Eksempler er $\dfrac{1}{x}$ og $\dfrac{2x+1}{x-1}$.</p>
+  <h5>Steg 2: definisjonsmengden</h5>
+  <p>Du kan ikke dele på $0$. Finn derfor nullpunktene til nevneren, og ta dem ut. For $\dfrac{2x+1}{x-1}$ er $D_f=\mathbb{R}\setminus\{1\}$, som leses «alle reelle tall unntatt $1$».</p>
+  <h5>Steg 3: nullpunkter</h5>
+  <p>En brøk er $0$ når telleren er $0$ og nevneren ikke er $0$. Nullpunktene finner du altså i telleren.</p>
+  <h5>Steg 4: loddrett asymptote</h5>
+  <p>Nær et tall der nevneren er $0$ og telleren ikke er $0$, deler du et tall som ikke er lite på et svært lite tall. Da blir funksjonsverdien svært stor positiv eller negativ. Grafen nærmer seg en loddrett linje $x=k$ uten å nå den. Linja kalles en <strong>loddrett asymptote</strong>. Hvis telleren også er $0$ i samme punkt, må du forkorte først. Er nevneren fortsatt $0$ etter forkortingen, er det en loddrett asymptote. Er den ikke det, blir det et <strong>hull</strong> i grafen.</p>
+  <h5>Steg 5: vannrett asymptote</h5>
+  <p>For store positive og negative $x$ er det leddene med høyest grad som teller mest. Grafen kan da nærme seg en vannrett linje $y=L$, kalt en <strong>vannrett asymptote</strong>. Sammenlign graden i teller og nevner (se boksen under).</p>
+</section>
+
+<section class="brok-section" id="raf-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjonsmengde, nullpunkt og asymptoter</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Hva</th><th>Slik finner du det</th><th>Skrives</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Definisjonsmengde</td><td>Ta ut alle $x$ der nevneren er $0$</td><td>$D_f=\mathbb{R}\setminus\{k\}$</td></tr>
+        <tr><td>Nullpunkt</td><td>Teller $=0$ og nevner $\neq 0$</td><td>$x=\ldots$</td></tr>
+        <tr><td>Loddrett asymptote</td><td>Nevner $=0$ og teller $\neq 0$</td><td>$x=k$</td></tr>
+        <tr><td>Hull</td><td>Teller og nevner er begge $0$, og nevneren er ikke $0$ etter forkorting</td><td>Punktet er tatt ut av grafen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Asymptoter og gradene</strong>
+    <ul class="brok-list">
+      <li>Graden i telleren er lavere enn i nevneren: $y=0$.</li>
+      <li>Gradene er like: $y=$ tallet foran høyeste potens i telleren delt på tallet foran høyeste potens i nevneren.</li>
+      <li>Telleren har én grad mer: ingen vannrett asymptote. Etter polynomdivisjon følger grafen en linje $y=ax+b$ for store $|x|$.</li>
+    </ul>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Skrivemåten $a+\dfrac{r}{x-c}$</strong>
+    <p>En funksjon $\dfrac{ax+b}{x-c}$ kan alltid skrives som $a+\dfrac{r}{x-c}$, der $r=ac+b$. Hvis $r\neq 0$, ser du begge asymptotene direkte: $x=c$ og $y=a$. Funksjonen tar da aldri verdien $a$, og $V_f=\mathbb{R}\setminus\{a\}$. Hvis $r=0$, er $f(x)=a$ for $x\neq c$. Da er det et hull i $x=c$, ikke en asymptote.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="raf-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor nærmer grafen seg asymptotene?</h5>
+  <p>Ta $f(x)=\dfrac{2x+1}{x-1}$. Skriv telleren som $2(x-1)+3$. Da blir</p>
+  <div class="brok-math">$\dfrac{2x+1}{x-1}=\dfrac{2(x-1)+3}{x-1}=2+\dfrac{3}{x-1}$</div>
+  <p>Når $x$ blir svært stor, positiv eller negativ, blir $\dfrac{3}{x-1}$ svært liten. Da kommer $f(x)$ nær $2$. Det er den vannrette asymptoten $y=2$. Brøken $\dfrac{3}{x-1}$ blir aldri $0$, så $f(x)$ blir aldri nøyaktig $2$.</p>
+  <p>Når $x$ kommer nær $1$, er nevneren $x-1$ svært liten. Da blir $\dfrac{3}{x-1}$ svært stor. Hvis $x$ er litt større enn $1$, er brøken stor og positiv. Hvis $x$ er litt mindre enn $1$, er den stor og negativ. Det er den loddrette asymptoten $x=1$. Du kan sjekke med tall: $f(1{,}01)=302$ og $f(0{,}99)=-298$.</p>
+</section>
+
+<section class="brok-section" id="raf-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Gitt $f(x)=\dfrac{2x+1}{x-1}$. Finn $D_f$, nullpunkt, skjæring med $y$-aksen, asymptoter og $V_f$.</p>
+    <p><em>Tenk slik:</em> Nevneren gir $D_f$ og den loddrette asymptoten. Telleren gir nullpunktet.</p>
+    <p>Nevneren er $0$ for $x=1$. Telleren er da $3\neq 0$. Altså er $D_f=\mathbb{R}\setminus\{1\}$, og $x=1$ er loddrett asymptote. Telleren er $0$ for $x=-\dfrac{1}{2}$, som er nullpunktet.</p>
+    <div class="brok-math">$f(0)=\dfrac{1}{-1}=-1$</div>
+    <p>Gradene er like, så den vannrette asymptoten er $y=\dfrac{2}{1}=2$. Siden $f(x)=2+\dfrac{3}{x-1}$ aldri er $2$, er $V_f=\mathbb{R}\setminus\{2\}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Gitt $g(x)=\dfrac{x+3}{x^2-9}$. Finn asymptotene, og avgjør om grafen har et hull.</p>
+    <p><em>Tenk slik:</em> Faktoriser nevneren med konjugatsetningen, og se etter en felles faktor.</p>
+    <div class="brok-math">$\dfrac{x+3}{x^2-9}=\dfrac{x+3}{(x-3)(x+3)}=\dfrac{1}{x-3}\quad\text{for}\ x\neq -3$</div>
+    <p>Nevneren er $0$ for $x=3$ og $x=-3$. I $x=-3$ er også telleren $0$, så der er det et hull, ikke en asymptote. Hullet ligger der $\dfrac{1}{x-3}$ ville vært $-\dfrac{1}{6}$. I $x=3$ er det en loddrett asymptote. Telleren har lavere grad enn nevneren, så $y=0$ er vannrett asymptote.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Har $h(x)=\dfrac{4x^2}{x^2+1}$ asymptoter?</p>
+    <p><em>Tenk slik:</em> Kan nevneren bli $0$? Sammenlign så gradene.</p>
+    <p>$x^2+1\geq 1$ for alle $x$, så nevneren blir aldri $0$. Det finnes ingen loddrett asymptote. $D_h=\mathbb{R}$. Gradene er like, så $y=\dfrac{4}{1}=4$ er vannrett asymptote. Nullpunktet er $x=0$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Funksjonen $f(x)=\dfrac{ax+b}{x-c}$ har loddrett asymptote $x=-1$, vannrett asymptote $y=2$ og nullpunkt $x=1$. Finn $a$, $b$ og $c$.</p>
+    <p><em>Tenk slik:</em> Den loddrette asymptoten gir $c$, den vannrette gir $a$, og nullpunktet gir $b$.</p>
+    <p>$c=-1$ og $a=2$, så $f(x)=\dfrac{2x+b}{x+1}$. Nullpunktet gir $2\cdot 1+b=0$, altså $b=-2$.</p>
+    <div class="brok-math">$f(x)=\dfrac{2x-2}{x+1}$</div>
+    <p>Sjekk: telleren er $-4\neq 0$ når $x=-1$, så $x=-1$ er virkelig en asymptote.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Gitt $r(x)=\dfrac{x^2+x-4}{x-1}$. Hva gjør grafen for store $|x|$?</p>
+    <p><em>Tenk slik:</em> Telleren har én grad mer enn nevneren. Bruk polynomdivisjon.</p>
+    <div class="brok-math">$x^2+x-4=(x-1)(x+2)-2\ \text{gir}\ r(x)=x+2-\dfrac{2}{x-1}$</div>
+    <p>Brøken $\dfrac{2}{x-1}$ går mot $0$ for store $|x|$, så grafen følger linja $y=x+2$. Det finnes ingen vannrett asymptote. Loddrett asymptote er $x=1$, fordi telleren er $-2$ der.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> En bedrift har faste kostnader på $2000$ kroner og $15$ kroner i kostnad per vare. Gjennomsnittskostnaden per vare er $G(x)=\dfrac{2000+15x}{x}$ for $x>0$ varer. Hva er $G(100)$, og hva skjer når $x$ blir stor?</p>
+    <p><em>Tenk slik:</em> Del hvert ledd i telleren på $x$.</p>
+    <div class="brok-math">$G(x)=15+\dfrac{2000}{x}\qquad G(100)=15+20=35$</div>
+    <p>Når $x$ blir stor, går $\dfrac{2000}{x}$ mot $0$. Da nærmer $G(x)$ seg $15$ kroner. De faste kostnadene fordeles på flere varer. Den vannrette asymptoten er $y=15$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="raf-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å lete etter nullpunktet i nevneren.</strong></p>
+    <p>For $f(x)=\dfrac{2x+1}{x-1}$ er $x=1$ ikke et nullpunkt. Der er funksjonen ikke definert. Nullpunktet er $x=-\dfrac{1}{2}$, der telleren er $0$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å sette asymptote ved alle nullpunkter i nevneren.</strong></p>
+    <p>I eksempel 2 er nevneren $0$ for $x=-3$, men telleren er også $0$ der. Det gir et hull, ikke en asymptote. Sjekk alltid telleren.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å bruke feil regel for vannrett asymptote.</strong></p>
+    <p>For $\dfrac{4x^2}{x^2+1}$ er gradene like, så asymptoten er $y=4$, ikke $y=0$. Prøv med tall: $h(100)\approx 3{,}9996$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å forkorte ledd i stedet for faktorer.</strong></p>
+    <div class="brok-math">$\dfrac{x+3}{x+5} \neq \dfrac{3}{5}$</div>
+    <p>Du kan bare forkorte en faktor som står i hele telleren og hele nevneren. Prøv med $x=1$. Venstre side er $\dfrac{4}{6}=\dfrac{2}{3}$, ikke $\dfrac{3}{5}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme $x$-verdien som ble forkortet bort.</strong></p>
+    <p>$g(x)=\dfrac{x+3}{x^2-9}$ og $\dfrac{1}{x-3}$ er like bare når $x\neq -3$. Definisjonsmengden til $g$ er $\mathbb{R}\setminus\{-3,3\}$, ikke $\mathbb{R}\setminus\{3\}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Regn ut funksjonsverdien for en stor $x$, for eksempel $x=1000$, og se at den er nær den vannrette asymptoten. Regn ut verdier like på hver side av den loddrette asymptoten.
+  </div>
+</section>
+
+<section class="brok-section" id="raf-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Skriv <code>f(x)=(2x+1)/(x-1)</code> i algebrafeltet.</p>
+  <ul class="brok-list">
+    <li><code>Asymptote(f)</code> skal gi linjene $x=1$ og $y=2$.</li>
+    <li><code>Nullpunkt(f)</code> skal gi punktet $\left(-\dfrac{1}{2},0\right)$, vist som desimaltall.</li>
+    <li>For eksempel 5 skal <code>Asymptote((x^2+x-4)/(x-1))</code> gi $x=1$ og linja $y=x+2$.</li>
+    <li>Graftegneren viser ikke alltid hull. Se etter felles faktorer selv, som i eksempel 2.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet regner ut funksjonsverdier nær asymptotene i eksempel 1.</p>
+  <pre><code>def f(x):
+    return (2*x + 1) / (x - 1)
+
+print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
+</section>
+
+<section class="brok-section" id="raf-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.23">Oppgave 4.23</a></td><td>Forklar hva en rasjonal funksjon er, med eget eksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.24">Oppgave 4.24</a></td><td>Hva er en asymptote, og hvilke typer finnes?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.25">Oppgave 4.25</a></td><td>Slik finner og skriver du asymptotene</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.26">Oppgave 4.26</a></td><td>Nullpunkt, asymptoter, $D_k$ og $V_k$ for $\dfrac{3x-6}{x+2}$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.27">Oppgave 4.27</a></td><td>Velg riktig uttrykk til en graf</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.28">Oppgave 4.28</a></td><td>Teller med høyere grad og polynomdivisjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.29">Oppgave 4.29</a></td><td>Finn $a$, $b$ og $c$ fra asymptoter og et punkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.30">Oppgave 4.30</a></td><td>Polynomdivisjon og oppførsel for store $x$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4D.8">Ekstraøving 1 (4D.8)</a></td><td>Hvilke funksjoner er rasjonale?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4D.9">Ekstraøving 2 (4D.9)</a></td><td>Hvor mange opplysninger trenger du for å låse $\dfrac{ax+b}{x-c}$?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4D har 8 spørsmål. Delkapitlet har én video: Rasjonale funksjoner og asymptoter. Neste tema er <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="raf-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel: $\dfrac{2x+1}{x-1}$</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Definisjonsmengde</td><td>$\mathbb{R}\setminus\{1\}$</td><td>Nevner $\neq 0$</td></tr>
+        <tr><td>Nullpunkt</td><td>$x=-\dfrac{1}{2}$</td><td>Fra telleren</td></tr>
+        <tr><td>Loddrett asymptote</td><td>$x=1$</td><td>Sjekk at telleren ikke er $0$</td></tr>
+        <tr><td>Vannrett asymptote</td><td>$y=2$</td><td>Sammenlign gradene</td></tr>
+        <tr><td>Verdimengde</td><td>$\mathbb{R}\setminus\{2\}$</td><td>Skriv om til $2+\dfrac{3}{x-1}$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Felles nullpunkt i teller og nevner: forkort først. Da får du enten et hull eller en asymptote.</li>
+    <li>Telleren med én grad mer: ingen vannrett asymptote. Bruk polynomdivisjon.</li>
+    <li>Forkort bare faktorer, og husk verdiene som ble forkortet bort.</li>
+  </ul>
+</section>

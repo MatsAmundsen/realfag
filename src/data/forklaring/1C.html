@@ -1,0 +1,258 @@
+<p class="brok-lead">For å forkorte en brøk trenger du den største felles faktoren til teller og nevner. For å legge sammen brøker trenger du en felles nevner. Her lærer du å finne begge, og du får alle reglene for brøkregning samlet. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#fob-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#fob-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#fob-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#fob-regler" class="brok-nav-card"><span>4</span>Regler</a>
+  <a href="#fob-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fob-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#fob-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#fob-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fob-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#fob-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="fob-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å finne største felles faktor (SFF) med Euklids algoritme og med primtallsfaktorisering</li>
+    <li>å finne minste felles multiplum (MFM) og bruke det som fellesnevner</li>
+    <li>å utvide og forkorte brøker</li>
+    <li>å legge sammen, trekke fra, gange og dele brøker</li>
+    <li>å regne med blandede tall, negative tall og enkle algebraiske brøker</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fob-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Primtallsfaktorisering. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Rasjonale tall og regnerekkefølge. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="fob-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: SFF og MFM</h5>
+  <p>En <strong>faktor</strong> i et tall går opp i tallet. Et <strong>multiplum</strong> av et tall er tallet ganget med et helt tall. Den største faktoren to tall har felles, kalles SFF. Det minste tallet begge går opp i, kalles MFM. Med primtallsfaktorisering tar du for SFF med hver felles primfaktor så mange ganger som den står i <em>begge</em> tallene. For MFM tar du med hver primfaktor så mange ganger som den står i det tallet der den står flest ganger.</p>
+  <h5>Steg 2: Euklids algoritme</h5>
+  <p>Del det største tallet på det minste og finn resten. Del så det minste tallet på resten. Fortsett til resten blir $0$. Tallet du delte på i det siste steget, er SFF.</p>
+  <h5>Steg 3: utvide og forkorte</h5>
+  <p>Hvis du ganger teller og nevner med samme tall, <strong>utvider</strong> du brøken. Hvis du deler begge på samme tall, <strong>forkorter</strong> du. Verdien endres ikke. Hvis du deler på SFF av teller og nevner, er brøken forkortet så langt det går.</p>
+  <h5>Steg 4: pluss og minus</h5>
+  <p>Brøkene må ha samme nevner. Bruk MFM av nevnerne som fellesnevner, utvid hver brøk, og legg sammen eller trekk fra tellerne. Nevneren står uendret.</p>
+  <h5>Steg 5: gange og dele</h5>
+  <p>Gang teller med teller og nevner med nevner. Å dele på en brøk er det samme som å gange med den omvendte brøken, der teller og nevner har byttet plass. Et blandet tall som $2\tfrac{1}{4}$ betyr $2+\dfrac{1}{4}$. Skriv det om til en uekte brøk før du regner.</p>
+</section>
+
+<section class="brok-section" id="fob-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>SFF, MFM og brøkregler</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Brøkregler</strong>
+    <p>For heltall $a$, $b$, $c$, $d$ der nevnerne ikke er $0$:</p>
+    <div class="brok-math">$\dfrac{a}{b}+\dfrac{c}{b}=\dfrac{a+c}{b}$</div>
+    <div class="brok-math">$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}$</div>
+    <div class="brok-math">$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$</div>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Begrep</th><th>Betyr</th><th>Eksempel med $12$ og $18$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>SFF</td><td>Største tall som går opp i begge</td><td>$6$</td></tr>
+        <tr><td>MFM</td><td>Minste tall begge går opp i</td><td>$36$</td></tr>
+        <tr><td>Sammenheng</td><td>$\text{SFF}\cdot\text{MFM}$ er produktet av tallene</td><td>$6\cdot 36=12\cdot 18$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="fob-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor endres ikke verdien når du utvider?</h5>
+  <p>Å gange teller og nevner med $3$ er det samme som å gange hele brøken med $\dfrac{3}{3}=1$. Å gange med $1$ endrer ingenting.</p>
+  <h5>Hvorfor ganger vi med den omvendte?</h5>
+  <p>$\dfrac{a}{b}:\dfrac{c}{d}$ spør hvilket tall som ganget med $\dfrac{c}{d}$ gir $\dfrac{a}{b}$. Prøv med $\dfrac{a}{b}\cdot\dfrac{d}{c}$. Hvis du ganger det med $\dfrac{c}{d}$, står det $\dfrac{a}{b}\cdot\dfrac{d\cdot c}{c\cdot d}=\dfrac{a}{b}$. Det passer.</p>
+  <h5>Hvorfor virker Euklids algoritme?</h5>
+  <p>Skriv $a=q\cdot b+r$. Et tall som går opp i både $a$ og $b$, går også opp i $r=a-q\cdot b$. Og et tall som går opp i $b$ og $r$, går opp i $a$. Derfor har $a$ og $b$ samme felles faktorer som $b$ og $r$. Tallene blir mindre for hvert steg, og til slutt går divisjonen opp.</p>
+</section>
+
+<section class="brok-section" id="fob-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Finn SFF og MFM av $84$ og $36$.</p>
+    <p><em>Tenk slik:</em> Bruk Euklids algoritme for SFF, og sjekk med primtallsfaktorisering.</p>
+    <p>$84=2\cdot 36+12$ og $36=3\cdot 12+0$. Resten ble $0$ i det siste steget, og da var divisoren $12$, så SFF er $12$.</p>
+    <p>Sjekk: $84=2^2\cdot 3\cdot 7$ og $36=2^2\cdot 3^2$. Felles er $2^2\cdot 3=12$. MFM er $2^2\cdot 3^2\cdot 7=252$, og $12\cdot 252=3024=84\cdot 36$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Forkort $\dfrac{84}{36}$ så langt det går.</p>
+    <p><em>Tenk slik:</em> Del teller og nevner på SFF, som er $12$.</p>
+    <div class="brok-math">$\dfrac{84}{36}=\dfrac{84:12}{36:12}=\dfrac{7}{3}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Regn ut $\dfrac{3}{10}+\dfrac{4}{15}$.</p>
+    <p><em>Tenk slik:</em> $10=2\cdot 5$ og $15=3\cdot 5$, så MFM er $2\cdot 3\cdot 5=30$.</p>
+    <div class="brok-math">$\dfrac{3}{10}+\dfrac{4}{15}=\dfrac{9}{30}+\dfrac{8}{30}=\dfrac{17}{30}$</div>
+    <p>$17$ er et primtall som ikke går opp i $30$, så brøken kan ikke forkortes.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Regn ut $\dfrac{4}{9}\cdot\dfrac{3}{8}$ og $\dfrac{5}{6}:\dfrac{10}{9}$.</p>
+    <p><em>Tenk slik:</em> Forkort gjerne før du ganger, så blir tallene små.</p>
+    <div class="brok-math">$\dfrac{4}{9}\cdot\dfrac{3}{8}=\dfrac{12}{72}=\dfrac{1}{6}$</div>
+    <div class="brok-math">$\dfrac{5}{6}:\dfrac{10}{9}=\dfrac{5}{6}\cdot\dfrac{9}{10}=\dfrac{45}{60}=\dfrac{3}{4}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Regn ut $2\tfrac{1}{4}$ minus $1\tfrac{2}{3}$.</p>
+    <p><em>Tenk slik:</em> Gjør om til uekte brøker først: $2+\dfrac{1}{4}=\dfrac{9}{4}$ og $1+\dfrac{2}{3}=\dfrac{5}{3}$.</p>
+    <div class="brok-math">$\dfrac{9}{4}-\dfrac{5}{3}=\dfrac{27}{12}-\dfrac{20}{12}=\dfrac{7}{12}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Regn ut $-3-(-8)+2\cdot(-4)$ og $\dfrac{x}{3}+\dfrac{x}{4}$.</p>
+    <p><em>Tenk slik:</em> Minus foran minus blir pluss. Ganging før pluss. I brøken med $x$ finner du fellesnevner som med tall.</p>
+    <div class="brok-math">$-3-(-8)+2\cdot(-4)=-3+8-8=-3$</div>
+    <div class="brok-math">$\dfrac{x}{3}+\dfrac{x}{4}=\dfrac{4x}{12}+\dfrac{3x}{12}=\dfrac{7x}{12}$</div>
+  </div>
+</section>
+
+<section class="brok-section" id="fob-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å legge sammen nevnerne.</strong></p>
+    <div class="brok-math">$\dfrac{1}{2}+\dfrac{1}{3} \neq \dfrac{2}{5}$</div>
+    <p>Riktig er $\dfrac{3}{6}+\dfrac{2}{6}=\dfrac{5}{6}$. Summen må være større enn $\dfrac{1}{2}$, og $\dfrac{2}{5}$ er mindre.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å forkorte bare ett ledd.</strong></p>
+    <div class="brok-math">$\dfrac{x+6}{3} \neq x+2$</div>
+    <p>Prøv med $x=3$. Venstre side er $3$, og høyre side er $5$. Du må dele begge leddene: $\dfrac{x+6}{3}=\dfrac{x}{3}+2$. Du kan bare forkorte faktorer, ikke ledd.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å snu feil brøk ved deling.</strong></p>
+    <div class="brok-math">$\dfrac{2}{3}:\dfrac{4}{5} \neq \dfrac{3}{2}\cdot\dfrac{4}{5}$</div>
+    <p>Det er brøken du deler <em>på</em> som snus. Riktig er $\dfrac{2}{3}\cdot\dfrac{5}{4}=\dfrac{5}{6}$, mens høyre side er $\dfrac{6}{5}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: minus foran parentes.</strong></p>
+    <div class="brok-math">$-(x-3) \neq -x-3$</div>
+    <p>Prøv med $x=0$. Venstre side er $3$, og høyre side er $-3$. Minuset skifter fortegn på alle leddene: $-(x-3)=-x+3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å lese et blandet tall som ganging.</strong></p>
+    <p>$2\tfrac{1}{4}$ betyr $2+\dfrac{1}{4}=\dfrac{9}{4}$, ikke $2\cdot\dfrac{1}{4}=\dfrac{1}{2}$. Skriv om til uekte brøk før du regner videre.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Regn om svaret til desimaltall og sammenlign med et overslag. $\dfrac{17}{30}$ er litt mer enn $\dfrac{1}{2}$, og $0{,}3+0{,}27$ er også litt mer enn $0{,}5$.
+  </div>
+</section>
+
+<section class="brok-section" id="fob-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> CAS regner eksakt med brøker.</p>
+  <ul class="brok-list">
+    <li><code>3/10+4/15</code> gir $\dfrac{17}{30}$.</li>
+    <li><code>SFD(84,36)</code> gir $12$, og <code>MFM(84,36)</code> gir $252$. De engelske navnene <code>GCD</code> og <code>LCM</code> er også oppgitt i den offisielle manualen.</li>
+  </ul>
+  <p><strong>Python.</strong> Euklids algoritme er få linjer, og <code>Fraction</code> regner eksakt med brøker.</p>
+  <pre><code>from fractions import Fraction
+a, b = 84, 36
+while b &gt; 0:
+    a, b = b, a % b
+print(a)
+print(Fraction(3, 10) + Fraction(4, 15))
+# 12
+# 17/30</code></pre>
+  <p>Linja <code>a, b = b, a % b</code> er nøyaktig steget i Euklids algoritme: det minste tallet og resten tar plassen til de to tallene.</p>
+</section>
+
+<section class="brok-section" id="fob-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.37">Oppgave 1.37</a></td><td>Euklids algoritme og SFF</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.38">Oppgave 1.38</a></td><td>Regnerekkefølge med parentes</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.39">Oppgave 1.39</a></td><td>Tallalgoritme og algebraisk uttrykk</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.40">Oppgave 1.40</a></td><td>Brøkstrek som parentes</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.41">Oppgave 1.41</a></td><td>Fra tekst til regnestykke</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.42">Oppgave 1.42</a></td><td>Negative tall og parenteser</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.43">Oppgave 1.43</a></td><td>MFM med primtallsfaktorisering</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.44">Oppgave 1.44</a></td><td>Fellesnevner fra MFM</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.45">Oppgave 1.45</a></td><td>Gange og dele brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.46">Oppgave 1.46</a></td><td>Teller, nevner og ekte brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.47">Oppgave 1.47</a></td><td>Utvide brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.48">Oppgave 1.48</a></td><td>Forkorte med SFF</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.49">Oppgave 1.49</a></td><td>Samme nevner</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.50">Oppgave 1.50</a></td><td>Ulik nevner</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.51">Oppgave 1.51</a></td><td>Gange brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.52">Oppgave 1.52</a></td><td>Dele på en brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.53">Oppgave 1.53</a></td><td>Blandede tall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E1">Ekstraøving 1 (1C-E1)</a></td><td>Sammenligne brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E2">Ekstraøving 2 (1C-E2)</a></td><td>Regnerekkefølge med brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E3">Ekstraøving 3 (1C-E3)</a></td><td>Brøk i en praktisk situasjon</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E4">Ekstraøving 4 (1C-E4)</a></td><td>Fellesnevner som ikke er en av nevnerne</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E5">Ekstraøving 5 (1C-E5)</a></td><td>Algebraiske brøker</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 1C har 12 spørsmål. Delkapitlet har én video: Brøkregning. Neste delkapittel er <a href="/oppgaver/kap1/1D">1D Potenser</a>.</p>
+</section>
+
+<section class="brok-section" id="fob-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Regneart</th><th>Slik gjør du</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pluss og minus</td><td>Fellesnevner (MFM), så tellerne</td></tr>
+        <tr><td>Gange</td><td>Teller med teller, nevner med nevner</td></tr>
+        <tr><td>Dele</td><td>Gang med den omvendte brøken</td></tr>
+        <tr><td>Forkorte</td><td>Del teller og nevner på SFF</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Euklid: del med rest til resten er $0$. Tallet du delte på i det siste steget, er SFF.</li>
+    <li>Du kan bare forkorte faktorer, ikke ledd.</li>
+    <li>Skriv blandede tall som uekte brøker før du regner.</li>
+  </ul>
+</section>

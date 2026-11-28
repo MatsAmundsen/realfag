@@ -1,0 +1,244 @@
+<p class="brok-lead">Et likningssett består av to likninger med to ukjente, for eksempel $x$ og $y$. Løsningen er tallparet som passer i begge samtidig. Her lærer du å finne det grafisk, med innsetting og med addisjon, og å se når det ikke finnes ett slikt par. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#tu-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#tu-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#tu-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#tu-regler" class="brok-nav-card"><span>4</span>Metodene</a>
+  <a href="#tu-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#tu-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#tu-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#tu-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tu-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#tu-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="tu-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva som er en løsning av et likningssett med to ukjente</li>
+    <li>å løse et likningssett grafisk ved å finne skjæringspunktet mellom to linjer</li>
+    <li>å løse med innsettingsmetoden og med addisjonsmetoden</li>
+    <li>å rydde likninger med brøker før du løser</li>
+    <li>å avgjøre om settet har én, ingen eller uendelig mange løsninger</li>
+    <li>å kontrollere svaret i begge likningene og å bruke CAS</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tu-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Førstegradslikninger og å gange med fellesnevner. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Lineære funksjoner, stigningstall og skjæringspunkt mellom linjer. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Å løse en formel med hensyn på én bokstav. Se <a href="/oppgaver/kap3/3B">3B Formler</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tu-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: hva er en løsning?</h5>
+  <p>En likning som $x+y=5$ har mange løsninger: $(1,4)$, $(2,3)$, $(0,5)$ og så videre. Alle disse parene ligger på en rett linje. Hvis vi får en likning til, for eksempel $x-y=1$, er det bare ett par som passer i begge: $(3,2)$. En <strong>løsning av likningssettet</strong> er et par $(x,y)$ som gjør begge likningene sanne samtidig.</p>
+  <h5>Steg 2: grafisk</h5>
+  <p>Skriv begge likningene på formen $y=ax+b$ og tegn linjene. Skjæringspunktet er løsningen, fordi punktet ligger på begge linjene. Avlesning gir ofte bare et omtrentlig svar. Sjekk derfor ved regning.</p>
+  <h5>Steg 3: innsettingsmetoden</h5>
+  <p>Løs den ene likningen med hensyn på én ukjent, for eksempel $y$. Sett uttrykket inn i den andre likningen. Da får du én likning med én ukjent. Løs den, og regn så ut den andre ukjente. Metoden passer godt når en ukjent står alene, uten tall foran.</p>
+  <h5>Steg 4: addisjonsmetoden</h5>
+  <p>Gang den ene eller begge likningene med tall, slik at tallene foran én ukjent blir motsatte, for eksempel $2y$ og $-2y$. Legg så likningene sammen. Da faller den ukjente bort. Metoden passer godt når tallene foran $x$ eller $y$ allerede er like eller motsatte.</p>
+  <h5>Steg 5: tre mulige utfall</h5>
+  <p>To rette linjer kan skjære hverandre i ett punkt, være parallelle eller være den samme linja. Det gir én løsning, ingen løsning eller uendelig mange løsninger. I regningen ser du det slik. Hvis du får en påstand som $0=2$, er det ingen løsning. Hvis du får $0=0$, er det uendelig mange.</p>
+</section>
+
+<section class="brok-section" id="tu-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Tre metoder og tre mulige utfall</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Løsning av et likningssett</strong>
+    <p>Et par $(x,y)$ som passer i begge likningene. Grafisk: skjæringspunktet mellom de to linjene.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Linjene</th><th>Stigningstall</th><th>Regningen gir</th><th>Løsninger</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Skjærer hverandre</td><td>Ulike</td><td>Ett par</td><td>Nøyaktig én</td></tr>
+        <tr><td>Parallelle</td><td>Like, ulike konstantledd</td><td>Usann påstand, som $0=2$</td><td>Ingen</td></tr>
+        <tr><td>Samme linje</td><td>Like, like konstantledd</td><td>$0=0$</td><td>Uendelig mange</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="tu-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor kan vi legge sammen likninger?</h5>
+  <p>Hvis $A=B$ og $C=D$ for et bestemt par $(x,y)$, er også $A+C=B+D$ for det paret. Du legger like mye til på begge sider. Den nye likningen er derfor sann for løsningen. Hvis du i tillegg beholder én av de opprinnelige likningene, har det nye settet nøyaktig de samme løsningene som det gamle.</p>
+  <h5>Hvorfor gir innsetting riktig svar?</h5>
+  <p>I løsningen er $y$ et bestemt tall. Hvis det står $y=11-2x$ i den ene likningen, er $y$ og $11-2x$ det samme tallet. Da kan du bytte det ene med det andre i den andre likningen uten å endre noe.</p>
+  <h5>Hvorfor betyr $0=0$ uendelig mange løsninger?</h5>
+  <p>Når begge ukjente faller bort og det står $0=0$, var den ene likningen bare et multiplum av den andre. Da beskriver de den samme linja, og alle punktene på linja passer.</p>
+</section>
+
+<section class="brok-section" id="tu-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Løs grafisk og kontroller: $y=x+1$ og $y=-2x+7$.</p>
+    <p><em>Tenk slik:</em> Tegn begge linjene og finn skjæringspunktet. Regn så ut for å være sikker.</p>
+    <div class="brok-math">$x+1=-2x+7\ \Rightarrow\ 3x=6\ \Rightarrow\ x=2$</div>
+    <p>Da er $y=2+1=3$. Sjekk i den andre: $-2\cdot 2+7=3$. Linjene skjærer hverandre i $(2,3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs med innsettingsmetoden: $2x+y=11$ og $3x-2y=6$.</p>
+    <p><em>Tenk slik:</em> $y$ står uten tall foran i den første likningen. Løs den for $y$.</p>
+    <div class="brok-math">$y=11-2x$</div>
+    <div class="brok-math">$3x-2(11-2x)=6\ \Rightarrow\ 7x-22=6\ \Rightarrow\ x=4$</div>
+    <p>Da er $y=11-8=3$. Sjekk: $2\cdot 4+3=11$ og $3\cdot 4-2\cdot 3=6$. Løsningen er $(4,3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Løs med addisjonsmetoden: $3x+2y=16$ og $5x-2y=0$.</p>
+    <p><em>Tenk slik:</em> $2y$ og $-2y$ er allerede motsatte. Legg likningene sammen.</p>
+    <div class="brok-math">$(3x+2y)+(5x-2y)=16+0\ \Rightarrow\ 8x=16\ \Rightarrow\ x=2$</div>
+    <p>Innsetting i den første gir $6+2y=16$, altså $y=5$. Sjekk i den andre: $10-10=0$. Løsningen er $(2,5)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $2x+3y=12$ og $3x+4y=17$.</p>
+    <p><em>Tenk slik:</em> Ingen ukjente har like tall foran. Gang den første med $3$ og den andre med $2$, slik at begge får $6x$.</p>
+    <div class="brok-math">$6x+9y=36\qquad 6x+8y=34$</div>
+    <p>Trekk den andre fra den første: $y=2$. Da er $2x+6=12$, altså $x=3$. Sjekk: $3\cdot 3+4\cdot 2=17$. Løsningen er $(3,2)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Løs $\dfrac{x}{2}+\dfrac{y}{3}=4$ og $x-y=3$.</p>
+    <p><em>Tenk slik:</em> Fjern brøkene først. Fellesnevneren er $6$.</p>
+    <div class="brok-math">$6\cdot\dfrac{x}{2}+6\cdot\dfrac{y}{3}=6\cdot 4\ \Rightarrow\ 3x+2y=24$</div>
+    <p>Fra den andre er $x=y+3$. Innsetting gir $3(y+3)+2y=24$, altså $5y=15$ og $y=3$. Da er $x=6$. Sjekk: $\dfrac{6}{2}+\dfrac{3}{3}=3+1=4$. Løsningen er $(6,3)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Hvor mange løsninger har settene (a) $x+2y=4$ og $x+2y=6$, og (b) $x+2y=4$ og $2x+4y=8$?</p>
+    <p><em>Tenk slik:</em> Trekk den ene likningen fra den andre, eventuelt etter å ha ganget med $2$.</p>
+    <p>(a) Hvis vi trekker den første fra den andre, får vi $0=2$, som er usant. Linjene er parallelle, og settet har ingen løsning.</p>
+    <p>(b) Den andre er den første ganget med $2$. Hvis vi ganger den første med $2$ og trekker fra, får vi $0=0$. Det er samme linje, og settet har uendelig mange løsninger, for eksempel $(0,2)$ og $(4,0)$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tu-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å kontrollere bare i én likning.</strong></p>
+    <p>Paret $(1,4)$ passer i $x+y=5$, men ikke i $x-y=1$. Et par er bare en løsning hvis det passer i begge.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: fortegnsfeil når du trekker fra.</strong></p>
+    <div class="brok-math">$(3x+2y)-(x-2y) \neq 2x$</div>
+    <p>Minus foran parentesen snur begge fortegnene: $(3x+2y)-(x-2y)=2x+4y$. Prøv med $x=0$ og $y=1$. Venstre side er $4$, og høyre side er $0$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å gange bare den ene siden.</strong></p>
+    <p>Hvis du ganger $x+y=5$ med $2$, må du gange begge sider: $2x+2y=10$, ikke $2x+2y=5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å lese $0=0$ som $x=0$.</strong></p>
+    <p>$0=0$ sier ingenting om $x$. Det betyr at likningene beskriver samme linje.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å stoppe etter én ukjent.</strong></p>
+    <p>Svaret er et par. Når du har funnet $x$, må du også regne ut $y$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett paret inn i begge de opprinnelige likningene, ikke i de omskrevne.
+  </div>
+</section>
+
+<section class="brok-section" id="tu-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Både grafisk og i CAS.</p>
+  <ul class="brok-list">
+    <li>Skriv <code>2x+y=11</code> og <code>3x-2y=6</code> i algebrafeltet. Bruk <code>Skjæring</code> og klikk på begge linjene. Da får du punktet $(4,3)$.</li>
+    <li>I CAS gir <code>Løs({2x+y=11, 3x-2y=6},{x,y})</code> svaret $x=4$ og $y=3$.</li>
+    <li>Skriv alltid opp kommandoen du brukte, og kontroller svaret ved innsetting.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet løser $ax+by=c$ og $dx+ey=f$ med formler som kommer fra addisjonsmetoden regnet med bokstaver. Hvis $ae-bd=0$, har linjene samme stigningstall. Da finnes ikke nøyaktig én løsning.</p>
+  <pre><code>a, b, c = 2, 1, 11
+d, e, f = 3, -2, 6
+D = a*e - b*d
+if D == 0:
+    print("ingen eller uendelig mange")
+else:
+    print((c*e - b*f) / D, (a*f - c*d) / D)   # 4.0 3.0</code></pre>
+</section>
+
+<section class="brok-section" id="tu-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.1">Oppgave 5.1</a></td><td>Les av skjæringspunktet og kontroller i begge likningene</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.2">Oppgave 5.2</a></td><td>Innsettingsmetoden</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.3">Oppgave 5.3</a></td><td>Addisjonsmetoden</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.4">Oppgave 5.4</a></td><td>Gang med fellesnevner først</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.5">Oppgave 5.5</a></td><td>Rydd likningene før du løser</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.6">Oppgave 5.6</a></td><td>Parallelle linjer og ingen løsning</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.7">Oppgave 5.7</a></td><td>Hvor mange løsninger, avhengig av et tall $m$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.8">Oppgave 5.8</a></td><td>Løs på to måter og kontroller</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.9">Oppgave 5A.9</a></td><td>Løs med CAS og kontroller</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.10">Oppgave 5A.10</a></td><td>Addisjonsmetoden steg for steg</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5A har 4 spørsmål. Delkapitlet har én video: Lineære likningssystemer. Neste tema er <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</p>
+</section>
+
+<section class="brok-section" id="tu-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Metode</th><th>Passer når</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Grafisk</td><td>Du vil se løsningen</td><td>Avlesning er omtrentlig, kontroller</td></tr>
+        <tr><td>Innsetting</td><td>En ukjent står alene</td><td>Parentes rundt uttrykket du setter inn</td></tr>
+        <tr><td>Addisjon</td><td>Tallene foran en ukjent er like eller motsatte</td><td>Gang hele likningen</td></tr>
+        <tr><td>CAS</td><td>Tallene er stygge</td><td>Skriv kommandoen og kontroller</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Løsningen er et par $(x,y)$ som passer i begge likningene.</li>
+    <li>$0=2$ betyr ingen løsning, $0=0$ betyr uendelig mange.</li>
+    <li>Sjekk alltid i begge de opprinnelige likningene.</li>
+  </ul>
+</section>

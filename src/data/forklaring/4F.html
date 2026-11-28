@@ -1,0 +1,268 @@
+<p class="brok-lead">En eksponentialfunksjon beskriver noe som endres med samme prosent hver gang, som renter, bakterievekst eller verditap. Her lærer du å sette opp funksjonsuttrykket, finne det fra to punkter og regne med halveringstid. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#eks-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#eks-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#eks-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#eks-regler" class="brok-nav-card"><span>4</span>Vekstfaktor</a>
+  <a href="#eks-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#eks-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#eks-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#eks-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#eks-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#eks-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="eks-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen en eksponentialfunksjon $f(x)=a\cdot b^x$ og forklare hva $a$ og $b$ betyr</li>
+    <li>å gå fra prosentvis endring til vekstfaktor og tilbake</li>
+    <li>å finne funksjonsuttrykket fra to punkter</li>
+    <li>å regne forover og bakover i tid</li>
+    <li>å forklare og finne halveringstid og doblingstid</li>
+    <li>å skille eksponentiell vekst fra lineær vekst</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="eks-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Potensregler og negative eksponenter. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Prosentregning: å finne $p\,\%$ av et tall og å regne ut en ny verdi etter en økning eller nedgang. Vekstfaktor brukes igjen i <a href="/oppgaver/kap6/6A">6A Matematiske modeller</a>.</li>
+    <li>Lineære funksjoner. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Potensfunksjoner, der variabelen står i grunntallet. Se <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="eks-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: formen</h5>
+  <p>En <strong>eksponentialfunksjon</strong> kan skrives $f(x)=a\cdot b^x$, der $a\neq 0$, $b>0$ og $b\neq 1$. Variabelen $x$ står i eksponenten. Tallet $a$ er <strong>startverdien</strong>, fordi $f(0)=a\cdot b^0=a$. Tallet $b$ er <strong>vekstfaktoren</strong>. Hvis $a=0$, er funksjonen bare $0$, og den regnes ikke som en eksponentialfunksjon.</p>
+  <h5>Steg 2: fra prosent til vekstfaktor</h5>
+  <p>Hvis noe øker med $p\,\%$ per tidsenhet, er vekstfaktoren $b=1+\dfrac{p}{100}$. Hvis det minker med $p\,\%$, er $b=1-\dfrac{p}{100}$. En økning på $4\,\%$ gir $b=1{,}04$, og en nedgang på $20\,\%$ gir $b=0{,}8$.</p>
+  <h5>Steg 3: grafen</h5>
+  <ul class="brok-list">
+    <li>Hvis $a>0$ og $b>1$, stiger grafen raskere og raskere. Det kalles eksponentiell vekst.</li>
+    <li>Hvis $a>0$ og $0\lt b\lt 1$, synker grafen og flater ut. Det kalles eksponentiell nedgang.</li>
+    <li>$b^x$ er alltid positiv. Grafen krysser derfor aldri $x$-aksen. Den nærmer seg linja $y=0$, som er en vannrett asymptote.</li>
+  </ul>
+  <h5>Steg 4: to punkter gir uttrykket</h5>
+  <p>Hvis du kjenner to punkter, setter du dem inn i $a\cdot b^x$. Da får du to likninger. Hvis det ene punktet har $x=0$, får du $a$ direkte. Ellers deler du den ene likningen på den andre, slik at $a$ forsvinner. Det fungerer fordi uttrykket er et produkt.</p>
+  <h5>Steg 5: halveringstid og doblingstid</h5>
+  <p><strong>Halveringstiden</strong> er tiden det tar før verdien er halvert. <strong>Doblingstiden</strong> er tiden det tar før den er doblet. For en eksponentialfunksjon er disse tidene de samme uansett hvor du starter. Du finner dem ved å løse $b^T=0{,}5$ eller $b^T=2$, digitalt eller ved å prøve deg fram.</p>
+</section>
+
+<section class="brok-section" id="eks-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Eksponentialfunksjoner og vekstfaktor</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Eksponentialfunksjon</strong>
+    <p>$f(x)=a\cdot b^x$ med $a\neq 0$, $b>0$ og $b\neq 1$. Startverdi $f(0)=a$. Vekstfaktor $b=1\pm\dfrac{p}{100}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Like steg i $x$ gir samme faktor</strong>
+    <p>Hvis $x$ øker med $1$, ganges $f(x)$ med $b$. Hvis $x$ øker med $n$, ganges $f(x)$ med $b^n$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Endring per tidsenhet</th><th>Vekstfaktor $b$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Økning $3\,\%$</td><td>$1{,}03$</td></tr>
+        <tr><td>Økning $25\,\%$</td><td>$1{,}25$</td></tr>
+        <tr><td>Nedgang $15\,\%$</td><td>$0{,}85$</td></tr>
+        <tr><td>Halvering</td><td>$0{,}5$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="eks-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor ganges verdien med $b$ for hvert steg?</h5>
+  <p>Med potensregelen $b^{x+1}=b^x\cdot b$ får vi</p>
+  <div class="brok-math">$f(x+1)=a\cdot b^{x+1}=a\cdot b^x\cdot b=f(x)\cdot b$</div>
+  <p>En lineær funksjon legger til det samme tallet for hvert steg. En eksponentialfunksjon ganger med det samme tallet. Det er hele forskjellen.</p>
+  <h5>Hvorfor er halveringstiden konstant?</h5>
+  <p>Samme regning med $x+T$ i stedet for $x+1$ gir $f(x+T)=f(x)\cdot b^T$. Faktoren $b^T$ avhenger bare av $b$ og $T$, ikke av hvor du starter. Hele argumentet gjør du selv i oppgave 4.43.</p>
+  <h5>Hvorfor betyr negativ $x$ tilbake i tid?</h5>
+  <p>Fordi $b^{-n}=\dfrac{1}{b^n}$. Å gå $n$ steg bakover er å dele på $b^n$.</p>
+</section>
+
+<section class="brok-section" id="eks-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Du setter inn $5000$ kr med $4\,\%$ rente per år. Skriv et uttrykk for beløpet etter $x$ år, og regn ut beløpet etter $3$ år.</p>
+    <p><em>Tenk slik:</em> Startverdi $5000$ og vekstfaktor $1{,}04$.</p>
+    <div class="brok-math">$S(x)=5000\cdot 1{,}04^x\qquad S(3)=5000\cdot 1{,}04^3=5624{,}32$</div>
+    <p>Etter $3$ år er beløpet $5624{,}32$ kr.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> En pasient får $200$ mg av et legemiddel. Mengden i kroppen minker med $20\,\%$ per time. Hvor mye er igjen etter $2$ timer, og omtrent hva er halveringstiden?</p>
+    <p><em>Tenk slik:</em> Nedgang $20\,\%$ gir $b=0{,}8$.</p>
+    <div class="brok-math">$M(t)=200\cdot 0{,}8^t\qquad M(2)=200\cdot 0{,}64=128$</div>
+    <p>Etter $2$ timer er $128$ mg igjen. Halveringstiden er løsningen av $0{,}8^T=0{,}5$. Prøving gir $0{,}8^3=0{,}512$ og $0{,}8^4=0{,}4096$. Derfor er $T$ litt over $3$. Digitalt får du $T\approx 3{,}11$ timer.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> En eksponentialfunksjon går gjennom $(0,3)$ og $(2,48)$. Finn uttrykket.</p>
+    <p><em>Tenk slik:</em> Punktet med $x=0$ gir startverdien.</p>
+    <div class="brok-math">$a=3\qquad 3\cdot b^2=48\ \Rightarrow\ b^2=16$</div>
+    <p>Likningen $b^2=16$ har løsningene $4$ og $-4$. Vi bruker bare $b=4$, fordi $b$ må være positiv. Svaret er $f(x)=3\cdot 4^x$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> En eksponentialfunksjon går gjennom $(2,18)$ og $(4,162)$. Finn uttrykket.</p>
+    <p><em>Tenk slik:</em> Ingen av punktene har $x=0$. Del den ene likningen på den andre.</p>
+    <div class="brok-math">$\dfrac{a\cdot b^4}{a\cdot b^2}=\dfrac{162}{18}$</div>
+    <p>Da forsvinner $a$, og vi får $b^2=9$, altså $b=3$. Innsetting i $a\cdot 3^2=18$ gir $a=2$. Svaret er $f(x)=2\cdot 3^x$. Sjekk: $2\cdot 3^4=162$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Sammenlign $L(x)=100+20x$ og $E(x)=100\cdot 1{,}2^x$.</p>
+    <p><em>Tenk slik:</em> Den ene legger til $20$, den andre ganger med $1{,}2$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$0$</th><th>$1$</th><th>$2$</th><th>$3$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$L(x)$</td><td>$100$</td><td>$120$</td><td>$140$</td><td>$160$</td></tr>
+          <tr><td>$E(x)$</td><td>$100$</td><td>$120$</td><td>$144$</td><td>$172{,}8$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Etter ett steg er de like. Deretter drar eksponentialfunksjonen fra.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> En pris øker med $5\,\%$ per år i $3$ år. Hvor stor er den samlede økningen? Hva var prisen for $4$ år siden, hvis den har økt med $2\,\%$ per år og er $50\,000$ kr nå?</p>
+    <p><em>Tenk slik:</em> Gang vekstfaktorene. Gå bakover ved å dele.</p>
+    <div class="brok-math">$1{,}05^3=1{,}157625$</div>
+    <p>Den samlede økningen er omtrent $15{,}8\,\%$, ikke $15\,\%$. For den andre prisen deler vi på $1{,}02^4$:</p>
+    <div class="brok-math">$50000\cdot 1{,}02^{-4}\approx 46192$</div>
+    <p>Prisen var omtrent $46\,192$ kr.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="eks-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: feil vekstfaktor.</strong></p>
+    <p>En økning på $3\,\%$ gir $b=1{,}03$, ikke $1{,}3$ og ikke $0{,}03$. Med $b=0{,}03$ ville verdien nesten forsvinne etter ett steg.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å legge sammen prosentene.</strong></p>
+    <div class="brok-math">$1{,}05^3 \neq 1{,}15$</div>
+    <p>Tre år med $5\,\%$ gir $1{,}05^3\approx 1{,}158$, altså en større økning enn $15\,\%$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å gange $a$ inn i potensen.</strong></p>
+    <div class="brok-math">$2\cdot 3^x \neq 6^x$</div>
+    <p>Prøv med $x=2$. Da er $2\cdot 3^2=18$, men $6^2=36$. Potensen regnes ut før du ganger med $a$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å tro at opp og ned med samme prosent går i null.</strong></p>
+    <p>En nedgang på $20\,\%$ og så en økning på $20\,\%$ gir $0{,}8\cdot 1{,}2=0{,}96$. Du ender $4\,\%$ under startverdien.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å blande med potensfunksjon.</strong></p>
+    <p>I $3\cdot x^{1{,}2}$ står variabelen i grunntallet. Det er en potensfunksjon, ikke en eksponentialfunksjon.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Er $b>1$ når noe øker og $0\lt b\lt 1$ når noe minker? Gir $f(0)$ startverdien?
+  </div>
+</section>
+
+<section class="brok-section" id="eks-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Halveringstid og doblingstid finner du raskest digitalt.</p>
+  <ul class="brok-list">
+    <li>Skriv <code>M(x)=200*0.8^x</code> og <code>y=100</code>. Bruk <code>Skjæring</code> for å finne halveringstiden fra eksempel 2.</li>
+    <li>I CAS kan du skrive <code>Løs(200*0.8^x=100)</code>. CAS kan vise et eksakt svar med logaritmer, som du lærer mer om senere. Velg tilnærmet svar, så får du omtrent $x=3{,}11$.</li>
+    <li>Eksponentialmodeller fra målinger lager du med regresjon i kapittel 6.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet ganger med $0{,}8$ én time om gangen til mengden fra eksempel 2 er under $100$ mg.</p>
+  <pre><code>m = 200
+t = 0
+while m &gt; 100:
+    m = m * 0.8
+    t = t + 1
+print(t, round(m, 1))   # 4 81.9</code></pre>
+  <p>Etter $4$ hele timer er mengden for første gang under halvparten. Det stemmer med at halveringstiden er litt over $3$ timer.</p>
+</section>
+
+<section class="brok-section" id="eks-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.37">Oppgave 4.37</a></td><td>Formen $a\cdot b^x$ og uttrykket fra to punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.38">Oppgave 4.38</a></td><td>Bakterievekst med $3\,\%$ per døgn</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.39">Oppgave 4.39</a></td><td>Verditap for en bil og halveringstid</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.40">Oppgave 4.40</a></td><td>Uttrykket fra $(0,5)$ og $(3,40)$, og en likning</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.41">Oppgave 4.41</a></td><td>Fast prosentvis nedgang over flere år</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.42">Oppgave 4.42</a></td><td>Regn forover og bakover i tid</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4.43">Oppgave 4.43</a></td><td>Vis at $b^T=0{,}5$ for halveringstiden</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4F.8">Ekstraøving 1 (4F.8)</a></td><td>Hvilken funksjonstype er det?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4F#oppgave-4F.9">Ekstraøving 2 (4F.9)</a></td><td>Uttrykket fra to punkter uten $x=0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4F har 8 spørsmål. Delkapitlet har én video: Eksponentialfunksjoner. Neste tema er <a href="/oppgaver/kap4/4G">4G Vekstfart</a>.</p>
+</section>
+
+<section class="brok-section" id="eks-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Startverdi</td><td>$f(0)=a$</td><td>$b^0=1$</td></tr>
+        <tr><td>Vekstfaktor</td><td>$+4\,\%$ gir $1{,}04$</td><td>$-20\,\%$ gir $0{,}8$</td></tr>
+        <tr><td>To punkter</td><td>$(2,18)$ og $(4,162)$</td><td>Del likningene, $a$ forsvinner</td></tr>
+        <tr><td>Bakover i tid</td><td>Del på $b^n$</td><td>Samme som $b^{-n}$</td></tr>
+        <tr><td>Halveringstid</td><td>$b^T=0{,}5$</td><td>Løs digitalt eller ved prøving</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Lineær vekst legger til, eksponentiell vekst ganger.</li>
+    <li>Prosentene over flere år ganges, de legges ikke sammen.</li>
+    <li>Halveringstiden er den samme uansett startpunkt.</li>
+  </ul>
+</section>

@@ -1,0 +1,254 @@
+<p class="brok-lead">En lineær funksjon har en rett linje som graf. Alt du trenger, står i to tall: stigningstallet og konstantleddet. Her lærer du å finne dem, tolke dem og bruke dem. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#lin-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#lin-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#lin-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#lin-regler" class="brok-nav-card"><span>4</span>Regler for linjer</a>
+  <a href="#lin-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#lin-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#lin-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#lin-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#lin-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#lin-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="lin-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva $a$ og $b$ betyr i $f(x)=ax+b$</li>
+    <li>å finne stigningstallet fra to punkter og konstantleddet fra ett punkt</li>
+    <li>å finne nullpunktet og skjæringen med $y$-aksen</li>
+    <li>å skrive om en linje på formen $px+qy=r$ til $y=ax+b$</li>
+    <li>å avgjøre om to linjer er parallelle eller står vinkelrett på hverandre</li>
+    <li>å finne skjæringspunktet mellom to linjer ved regning</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="lin-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Funksjonsbegrepet, koordinatsystemet og innsetting. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>Å løse førstegradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Å omforme formler. Se <a href="/oppgaver/kap3/3B">3B Formler</a>.</li>
+    <li>Brøkregning med negative tall. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="lin-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>En <strong>lineær funksjon</strong> kan skrives som $f(x)=ax+b$, der $a$ og $b$ er tall. Grafen er en rett linje.</p>
+  <h5>Steg 1: konstantleddet $b$</h5>
+  <p>Sett inn $x=0$: $f(0)=a\cdot 0+b=b$. Konstantleddet er altså verdien når $x=0$. Linja skjærer $y$-aksen i $(0,b)$.</p>
+  <h5>Steg 2: stigningstallet $a$</h5>
+  <p>Når $x$ øker med $1$, øker $f(x)$ med $a$. Hvis $a>0$, stiger linja. Hvis $a<0$, synker den. Hvis $a=0$, er linja vannrett. Da er funksjonen konstant. Stigningstallet er det samme for hele linja.</p>
+  <h5>Steg 3: stigningstall fra to punkter</h5>
+  <p>Hvis linja går gjennom $(x_1,y_1)$ og $(x_2,y_2)$, deler du endringen i $y$ på endringen i $x$.</p>
+  <div class="brok-math">$a=\dfrac{y_2-y_1}{x_2-x_1}$</div>
+  <p>Denne formelen kalles ofte topunktsformelen. Når du har $a$, setter du inn ett av punktene i $y=ax+b$ og løser for $b$.</p>
+  <h5>Steg 4: nullpunkt</h5>
+  <p>Nullpunktet finner du ved å løse $ax+b=0$. Når $a\neq 0$, gir det $x=-\dfrac{b}{a}$.</p>
+  <h5>Steg 5: to linjer</h5>
+  <p>To linjer skjærer hverandre der de har samme $x$ og samme $y$. Du finner $x$ ved å løse $f(x)=g(x)$, og $y$ ved å sette $x$ inn i en av dem. Hvis linjene har samme stigningstall og ulike konstantledd, er de parallelle. Har de også samme konstantledd, er linjene sammenfallende.</p>
+</section>
+
+<section class="brok-section" id="lin-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler for rette linjer</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Hva</th><th>Regel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Lineær funksjon</td><td>$f(x)=ax+b$</td><td>Grafen er en rett linje</td></tr>
+        <tr><td>Stigningstall</td><td>$a=\dfrac{y_2-y_1}{x_2-x_1}$</td><td>Samme rekkefølge oppe og nede</td></tr>
+        <tr><td>Konstantledd</td><td>$b=f(0)$</td><td>Skjæring med $y$-aksen i $(0,b)$</td></tr>
+        <tr><td>Nullpunkt</td><td>$x=-\dfrac{b}{a}$</td><td>Bare når $a\neq 0$</td></tr>
+        <tr><td>Formen $px+qy=r$</td><td>$y=-\dfrac{p}{q}x+\dfrac{r}{q}$</td><td>Bare når $q\neq 0$</td></tr>
+        <tr><td>Parallelle linjer</td><td>$a_1=a_2$</td><td>Ulike konstantledd, ingen skjæring</td></tr>
+        <tr><td>Vinkelrette linjer</td><td>$a_1\cdot a_2=-1$</td><td>Ingen av linjene er vannrett</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Vannrett og loddrett</strong>
+    <p>$y=3$ er en konstant funksjon med stigningstall $0$. En loddrett linje som $x=3$ er ikke grafen til en funksjon, fordi én $x$ hører til mange $y$. Den har heller ikke noe stigningstall.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="lin-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor er stigningstallet det samme overalt?</h5>
+  <p>Ta to vilkårlige punkter på grafen til $f(x)=ax+b$, med $x$-verdiene $x_1$ og $x_2$. Endringen i $y$ er</p>
+  <div class="brok-math">$f(x_2)-f(x_1)=ax_2+b-(ax_1+b)=a(x_2-x_1)$</div>
+  <p>Hvis du deler på $x_2-x_1$, står bare $a$ igjen. Det spiller altså ingen rolle hvilke to punkter du velger. Derfor gir topunktsformelen samme svar uansett punkter. Derfor er grafen en rett linje.</p>
+  <h5>Hvorfor betyr samme stigningstall parallelle linjer?</h5>
+  <p>Hvis $f(x)=ax+b_1$ og $g(x)=ax+b_2$ med $b_1\neq b_2$, gir $f(x)=g(x)$ at $b_1=b_2$, som er usant. Likningen har ingen løsning. Derfor møtes linjene aldri. Hvis $b_1=b_2$, er $f$ og $g$ samme funksjon, og linjene er sammenfallende.</p>
+</section>
+
+<section class="brok-section" id="lin-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> En linje går gjennom $(2,1)$ og $(6,9)$. Finn funksjonsuttrykket og nullpunktet. Ligger $(5,7)$ på linja?</p>
+    <p><em>Tenk slik:</em> Finn $a$ med topunktsformelen, og sett inn ett punkt for å finne $b$.</p>
+    <div class="brok-math">$a=\dfrac{9-1}{6-2}=\dfrac{8}{4}=2$</div>
+    <div class="brok-math">$1=2\cdot 2+b\ \Rightarrow\ b=-3$</div>
+    <p>Altså er $f(x)=2x-3$. Nullpunktet er $x=\dfrac{3}{2}$. Siden $f(5)=10-3=7$, ligger $(5,7)$ på linja.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> En linje skjærer $y$-aksen i $(0,4)$ og $x$-aksen i $(6,0)$. Finn likningen.</p>
+    <p><em>Tenk slik:</em> Skjæringen med $y$-aksen gir $b$ direkte.</p>
+    <div class="brok-math">$b=4\qquad a=\dfrac{0-4}{6-0}=-\dfrac{2}{3}$</div>
+    <p>Likningen er $y=-\dfrac{2}{3}x+4$. Linja synker, fordi $a<0$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Linja $3x+4y=24$ er gitt. Skriv den på formen $y=ax+b$, og finn skjæringene med aksene.</p>
+    <p><em>Tenk slik:</em> Få $y$ alene. Del hele høyre side på $4$.</p>
+    <div class="brok-math">$4y=-3x+24\ \Rightarrow\ y=-\dfrac{3}{4}x+6$</div>
+    <p>Med $x=0$ får du $y=6$, og med $y=0$ får du $3x=24$, altså $x=8$. Linja går gjennom $(0,6)$ og $(8,0)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Finn skjæringspunktet mellom $f(x)=3x-4$ og $g(x)=-x+8$.</p>
+    <p><em>Tenk slik:</em> Sett uttrykkene lik hverandre.</p>
+    <div class="brok-math">$3x-4=-x+8\ \Rightarrow\ 4x=12\ \Rightarrow\ x=3$</div>
+    <p>$f(3)=9-4=5$. Sjekk: $g(3)=-3+8=5$. Skjæringspunktet er $(3,5)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Linja $\ell$ er gitt ved $y=2x+1$. Finn linja som går gjennom $(2,3)$ og er parallell med $\ell$, og linja som går gjennom $(2,3)$ og står vinkelrett på $\ell$.</p>
+    <p><em>Tenk slik:</em> Parallell gir samme stigningstall. Vinkelrett gir $2\cdot a_2=-1$.</p>
+    <p>Parallell: $a=2$, og $3=2\cdot 2+b$ gir $b=-1$. Linja er $y=2x-1$.</p>
+    <p>Vinkelrett: $a_2=-\dfrac{1}{2}$, og $3=-\dfrac{1}{2}\cdot 2+b$ gir $b=4$. Linja er $y=-\dfrac{1}{2}x+4$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Et stearinlys er $18$ cm høyt og brenner ned $1{,}5$ cm i timen. Skriv høyden $h(t)$ som funksjon av tiden $t$ i timer. Når er lyset $6$ cm høyt, og hva er definisjonsmengden?</p>
+    <p><em>Tenk slik:</em> Startverdien er konstantleddet. Endringen per time er stigningstallet, og den er negativ.</p>
+    <div class="brok-math">$h(t)=18-1{,}5t$</div>
+    <div class="brok-math">$18-1{,}5t=6\ \Rightarrow\ 1{,}5t=12\ \Rightarrow\ t=8$</div>
+    <p>Lyset er $6$ cm høyt etter $8$ timer. Det er brent helt ned når $18-1{,}5t=0$, altså etter $12$ timer. Derfor er $D_h=[0,12]$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="lin-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: ulik rekkefølge i telleren og nevneren.</strong></p>
+    <p>For punktene $(2,1)$ og $(6,9)$ gir $\dfrac{9-1}{2-6}=-2$. Det er feil fortegn. Hvis du starter med punktet $(6,9)$ oppe, må du starte med det samme punktet nede: $\dfrac{9-1}{6-2}=2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å bytte om $a$ og $b$.</strong></p>
+    <p>I $y=5-2x$ er stigningstallet $-2$ og konstantleddet $5$. Tallet som står først, er ikke alltid stigningstallet. Det er tallet foran $x$ som er $a$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å dele bare ett ledd.</strong></p>
+    <div class="brok-math">$\dfrac{24-3x}{4} \neq 6-3x$</div>
+    <p>Hele telleren skal deles på $4$: $\dfrac{24-3x}{4}=6-\dfrac{3}{4}x$. Prøv med $x=4$. Venstre side er $3$, men $6-3x$ gir $-6$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å bruke motsatt tall i stedet for negativ invers.</strong></p>
+    <p>En linje som står vinkelrett på $y=2x+1$, har ikke stigningstallet $-2$, for $2\cdot(-2)=-4$, ikke $-1$. Riktig er $-\dfrac{1}{2}$, fordi $2\cdot\left(-\dfrac{1}{2}\right)=-1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å kalle $x=3$ en funksjon.</strong></p>
+    <p>En loddrett linje gir mange $y$ for samme $x$. Den kan ikke skrives som $y=ax+b$. Den vannrette linja $y=3$ er derimot en funksjon med $a=0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett begge punktene inn i svaret ditt. Begge skal passe. Sjekk også at fortegnet på $a$ stemmer med om linja stiger eller synker.
+  </div>
+</section>
+
+<section class="brok-section" id="lin-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Tegn og kontroller linjene fra eksemplene.</p>
+  <ul class="brok-list">
+    <li><code>Linje((2,1),(6,9))</code> skal gi linja $y=2x-3$ fra eksempel 1.</li>
+    <li><code>Stigning(f)</code> gir stigningstallet til en lineær funksjon $f$.</li>
+    <li>Skriv <code>f(x)=3x-4</code> og <code>g(x)=-x+8</code>. Da skal <code>Skjæring(f,g)</code> gi punktet $(3,5)$.</li>
+    <li>I CAS skal <code>Løs(3x+4y=24,y)</code> gi $y=-\dfrac{3}{4}x+6$, eventuelt skrevet på en annen, lik form.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet finner $a$ og $b$ fra to punkter, som i eksempel 1.</p>
+  <pre><code>x1, y1 = 2, 1
+x2, y2 = 6, 9
+a = (y2 - y1) / (x2 - x1)
+b = y1 - a*x1
+print(a, b)   # 2.0 -3.0</code></pre>
+</section>
+
+<section class="brok-section" id="lin-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.8">Oppgave 4.8</a></td><td>Tegn en lineær funksjon og forklar formen $ax+b$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.9">Oppgave 4.9</a></td><td>Fire linjer: hvilke skjærer hverandre, og hvor?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.10">Oppgave 4.10</a></td><td>Funksjonsuttrykk fra to punkter, og nullpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.11">Oppgave 4.11</a></td><td>Linje fra skjæringene med aksene</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.12">Oppgave 4.12</a></td><td>Skjæring med aksene for $15x+45y=900$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.13">Oppgave 4.13</a></td><td>To linjer med samme definisjonsmengde og verdimengde</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.14">Oppgave 4.14</a></td><td>Linje som står vinkelrett på en annen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.15">Oppgave 4.15</a></td><td>To linjer og skjæringspunktet eksakt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.16">Oppgave 4.16</a></td><td>Stigningstall og konstantledd for $px+qy=r$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4B.7">Ekstraøving 1 (4B.7)</a></td><td>Hvilke uttrykk er førstegradsfunksjoner?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4B.8">Ekstraøving 2 (4B.8)</a></td><td>Hvor mange opplysninger trenger du for å finne en linje?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 4B har 8 spørsmål. Delkapitlet har én video: Lineære funksjoner. Neste tema er <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="lin-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>To punkter</td><td>$(2,1)$ og $(6,9)$ gir $a=2$</td><td>Samme rekkefølge oppe og nede</td></tr>
+        <tr><td>Finn $b$</td><td>$1=2\cdot 2+b$ gir $b=-3$</td><td>Sett inn ett punkt</td></tr>
+        <tr><td>Formen $px+qy=r$</td><td>$3x+4y=24$ gir $y=-\dfrac{3}{4}x+6$</td><td>Del alle ledd</td></tr>
+        <tr><td>Skjæring</td><td>$3x-4=-x+8$ gir $(3,5)$</td><td>Finn også $y$</td></tr>
+        <tr><td>Parallell og vinkelrett</td><td>$a=2$ og $a=-\dfrac{1}{2}$</td><td>$a_1\cdot a_2=-1$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>$a$ er endringen i $y$ når $x$ øker med $1$. $b$ er verdien når $x=0$.</li>
+    <li>To punkter bestemmer en rett linje.</li>
+    <li>Sett alltid inn begge punktene i svaret som sjekk.</li>
+  </ul>
+</section>

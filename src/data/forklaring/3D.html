@@ -1,0 +1,289 @@
+<p class="brok-lead">ABC-formelen finner alle reelle løsninger av en andregradslikning. Den viser deg også, før du løser, hvor mange løsninger det finnes. Den gir deg nullpunktene du trenger for å faktorisere. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#abc-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#abc-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#abc-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#abc-regler" class="brok-nav-card"><span>4</span>ABC-formelen og diskriminanten</a>
+  <a href="#abc-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#abc-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#abc-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#abc-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#abc-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#abc-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="abc-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å skrive en andregradslikning på standardform og lese av $a$, $b$ og $c$ med riktig fortegn</li>
+    <li>å bruke abc-formelen og regne ut diskriminanten</li>
+    <li>å bruke diskriminanten til å avgjøre om det er to, én eller ingen løsninger</li>
+    <li>å gi eksakte svar med kvadratrot og forenkle roten</li>
+    <li>å faktorisere $ax^2+bx+c$ som $a(x-x_1)(x-x_2)$ med nullpunktene fra formelen</li>
+    <li>å forstå hvorfor formelen stemmer, ved å fullføre kvadratet</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="abc-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Å løse andregradslikninger med kvadratrot og produktregelen. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</li>
+    <li>Den første kvadratsetningen, også baklengs. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</li>
+    <li>Å faktorisere andregradsuttrykk og fullføre kvadratet. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Å forenkle algebraiske brøker. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Kvadratrot og å forenkle røtter. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="abc-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>Mange andregradslikninger lar seg ikke faktorisere i hodet. Da bruker du <strong>abc-formelen</strong>. Likningen må stå på standardform $ax^2+bx+c=0$, med $a\neq 0$. Tallene $a$, $b$ og $c$ er tallene foran $x^2$ og $x$, og konstantleddet, med fortegn.</p>
+  <div class="brok-math">$x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$</div>
+  <p>Uttrykket under rottegnet kalles <strong>diskriminanten</strong>. Vi skriver $D=b^2-4ac$. Den forteller hvor mange løsninger likningen har, før du regner ut resten. I 1T leter vi bare etter reelle løsninger. Derfor betyr «ingen løsning» at det ikke finnes noe reelt tall som passer, og formelen krever $b^2-4ac\geq 0$.</p>
+  <h5>Fem steg</h5>
+  <ul class="brok-list">
+    <li><strong>Steg 1.</strong> Flytt alle ledd til én side, slik at likningen står som $ax^2+bx+c=0$.</li>
+    <li><strong>Steg 2.</strong> Les av $a$, $b$ og $c$, med fortegn.</li>
+    <li><strong>Steg 3.</strong> Regn ut $D=b^2-4ac$. Hvis $D<0$, er du ferdig. Da finnes det ingen reell løsning.</li>
+    <li><strong>Steg 4.</strong> Sett inn i formelen. Regn ut roten, og forenkle den hvis du kan.</li>
+    <li><strong>Steg 5.</strong> Skriv de to svarene (eller ett), og sett prøve.</li>
+  </ul>
+  <h5>Faktorisering med nullpunkter</h5>
+  <p>Hvis $x_1$ og $x_2$ er løsningene av $ax^2+bx+c=0$, kan uttrykket skrives som $a(x-x_1)(x-x_2)$. Dette er nullpunktfaktorisering. Det er hovedmetoden når tallet foran $x^2$ ikke er $1$. Husk faktoren $a$ foran parentesene.</p>
+</section>
+
+<section class="brok-section" id="abc-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>ABC-formelen og diskriminanten</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Diskriminanten</th><th>Antall løsninger</th><th>Løsningene</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$D>0$</td><td>To</td><td>$x=\dfrac{-b+\sqrt{D}}{2a}$ og $x=\dfrac{-b-\sqrt{D}}{2a}$</td></tr>
+        <tr><td>$D=0$</td><td>Én</td><td>$x=\dfrac{-b}{2a}$</td></tr>
+        <tr><td>$D<0$</td><td>Ingen</td><td>$L=\emptyset$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Nullpunktfaktorisering</strong>
+    <p>To løsninger: $ax^2+bx+c=a(x-x_1)(x-x_2)$. Én løsning: $ax^2+bx+c=a(x-x_1)^2$. Ingen løsning: uttrykket kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sum og produkt av løsningene</strong>
+    <p>Når $D\geq 0$, er $x_1+x_2=-\dfrac{b}{a}$ og $x_1\cdot x_2=\dfrac{c}{a}$ (ved $D=0$ er $x_1=x_2$). Det kan du bruke som kontroll.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <strong>Fortegn og parenteser</strong>
+    <p>Hvis $b=-5$, er $-b=5$ og $b^2=(-5)^2=25$. Sett alltid negative tall i parentes når du setter inn.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="abc-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Utledning: fullfør kvadratet</h5>
+  <p>Vi starter med $ax^2+bx+c=0$ og bruker fullføring av kvadratet fra <a href="/oppgaver/kap2/2D">2D</a> og den første kvadratsetningen fra <a href="/oppgaver/kap2/2B">2B</a>: $(x+p)^2=x^2+2px+p^2$.</p>
+  <p><strong>Steg 1.</strong> Del begge sider på $a$ (det går fordi $a\neq 0$), og flytt konstantleddet over.</p>
+  <div class="brok-math">$x^2+\dfrac{b}{a}x=-\dfrac{c}{a}$</div>
+  <p><strong>Steg 2.</strong> Tallet foran $x$ er $\dfrac{b}{a}$. Det skal være $2p$. Da er $p=\dfrac{b}{2a}$. Legg til $p^2=\left(\dfrac{b}{2a}\right)^2$ på begge sider.</p>
+  <div class="brok-math">$x^2+\dfrac{b}{a}x+\left(\dfrac{b}{2a}\right)^2=\left(\dfrac{b}{2a}\right)^2-\dfrac{c}{a}$</div>
+  <p><strong>Steg 3.</strong> Venstre side er nå $\left(x+\dfrac{b}{2a}\right)^2$ ifølge kvadratsetningen. Høyre side får felles nevner $4a^2$.</p>
+  <div class="brok-math">$\left(x+\dfrac{b}{2a}\right)^2=\dfrac{b^2}{4a^2}-\dfrac{4ac}{4a^2}=\dfrac{b^2-4ac}{4a^2}$</div>
+  <p><strong>Steg 4.</strong> Kvadratet av et reelt tall kan ikke være negativt. Hvis $b^2-4ac<0$, er høyre side negativ. Da har likningen ingen reell løsning. Ellers tar vi kvadratroten på begge sider, med både pluss og minus. Roten av nevneren $4a^2$ er $2|a|$, fordi en kvadratrot ikke er negativ. Fortegnet til $a$ dekkes av $\pm$, så vi skriver $2a$ i nevneren.</p>
+  <div class="brok-math">$x+\dfrac{b}{2a}=\pm\dfrac{\sqrt{b^2-4ac}}{2a}$</div>
+  <p><strong>Steg 5.</strong> Trekk fra $\dfrac{b}{2a}$ på begge sider, og sett på felles brøkstrek.</p>
+  <div class="brok-math">$x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$</div>
+  <h5>Hvorfor tre tilfeller?</h5>
+  <p>Av steg 4 ser vi at alt avhenger av $D=b^2-4ac$. Hvis $D>0$, gir $\pm$ to ulike verdier. Hvis $D=0$, er $\pm 0=0$. Da får vi bare $x=\dfrac{-b}{2a}$. Hvis $D<0$, finnes ingen reell kvadratrot.</p>
+  <h5>Hvorfor $a(x-x_1)(x-x_2)$?</h5>
+  <p>Av formelen følger $x_1+x_2=\dfrac{-2b}{2a}=-\dfrac{b}{a}$ og $x_1x_2=\dfrac{b^2-D}{4a^2}=\dfrac{4ac}{4a^2}=\dfrac{c}{a}$. Gang ut:</p>
+  <div class="brok-math">$a(x-x_1)(x-x_2)=a\left(x^2-(x_1+x_2)x+x_1x_2\right)=a\left(x^2+\dfrac{b}{a}x+\dfrac{c}{a}\right)=ax^2+bx+c$</div>
+  <h5>Se utledningen med tall</h5>
+  <p>Ta $x^2+6x-7=0$. Her er $p=3$. Vi legger til $9$: $x^2+6x+9=16$, altså $(x+3)^2=16$. Da er $x+3=\pm 4$. Dermed er $x=1$ eller $x=-7$. ABC-formelen gir samme svar: $\dfrac{-6\pm\sqrt{36+28}}{2}=\dfrac{-6\pm 8}{2}$.</p>
+</section>
+
+<section class="brok-section" id="abc-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Løs $2x^2-3x-2=0$.</p>
+    <p><em>Tenk slik:</em> Likningen står på standardform med $a=2$, $b=-3$ og $c=-2$. Regn ut $D$ først.</p>
+    <div class="brok-math">$D=(-3)^2-4\cdot 2\cdot(-2)=9+16=25$</div>
+    <div class="brok-math">$x=\dfrac{3\pm 5}{4}\ \Rightarrow\ x=2\ \text{eller}\ x=-\dfrac{1}{2}$</div>
+    <p>Prøve for $x=-\dfrac{1}{2}$: $2\cdot\dfrac{1}{4}+\dfrac{3}{2}-2=0$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Løs $x^2+4x-1=0$ med eksakt svar.</p>
+    <p><em>Tenk slik:</em> Diskriminanten er ikke et kvadrattall. Skriv roten ut, og forenkle den.</p>
+    <div class="brok-math">$D=16+4=20=4\cdot 5\ \Rightarrow\ x=\dfrac{-4\pm 2\sqrt{5}}{2}=-2\pm\sqrt{5}$</div>
+    <p>Forkort med $2$ i hele telleren. Omtrent er $x\approx 0{,}24$ eller $x\approx -4{,}24$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Løs $4x^2+12x+9=0$.</p>
+    <p><em>Tenk slik:</em> Regn ut $D$. Hvis den blir $0$, er det bare én løsning.</p>
+    <div class="brok-math">$D=12^2-4\cdot 4\cdot 9=144-144=0\ \Rightarrow\ x=\dfrac{-12}{8}=-\dfrac{3}{2}$</div>
+    <p>Dette passer med første kvadratsetning (2B): $4x^2+12x+9=(2x+3)^2$. Med nullpunktfaktorisering får vi $4\left(x+\dfrac{3}{2}\right)^2$, som er det samme, siden $4\left(x+\dfrac{3}{2}\right)^2=(2x+3)^2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Løs $x^2+2x+5=0$.</p>
+    <p><em>Tenk slik:</em> Se på diskriminanten.</p>
+    <div class="brok-math">$D=2^2-4\cdot 1\cdot 5=4-20=-16$</div>
+    <p>Diskriminanten er negativ. Derfor har likningen ingen løsning. $L=\emptyset$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Løs $3x^2=7x+6$.</p>
+    <p><em>Tenk slik:</em> Flytt først alt til venstre side. Da er $a=3$, $b=-7$ og $c=-6$.</p>
+    <div class="brok-math">$3x^2-7x-6=0\ \Rightarrow\ D=49+72=121\ \Rightarrow\ x=\dfrac{7\pm 11}{6}$</div>
+    <div class="brok-math">$x=3\quad\text{eller}\quad x=-\dfrac{2}{3}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> For hvilke $k$ har $2x^2+6x+k=0$ nøyaktig én løsning, og for hvilke har den ingen?</p>
+    <p><em>Tenk slik:</em> Skriv $D$ uttrykt ved $k$, og bruk reglene for $D$.</p>
+    <div class="brok-math">$D=6^2-4\cdot 2\cdot k=36-8k$</div>
+    <p>Én løsning når $D=0$, altså $k=\dfrac{9}{2}$. Ingen løsning når $36-8k<0$, altså $k>\dfrac{9}{2}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Faktoriser $6x^2+7x-3$.</p>
+    <p><em>Tenk slik:</em> Finn nullpunktene med abc-formelen, og bruk $a(x-x_1)(x-x_2)$ med $a=6$.</p>
+    <div class="brok-math">$D=49+72=121\ \Rightarrow\ x=\dfrac{-7\pm 11}{12}\ \Rightarrow\ x_1=\dfrac{1}{3}\ \text{og}\ x_2=-\dfrac{3}{2}$</div>
+    <div class="brok-math">$6x^2+7x-3=6\left(x-\dfrac{1}{3}\right)\left(x+\dfrac{3}{2}\right)=(3x-1)(2x+3)$</div>
+    <p>Skriv $6=3\cdot 2$, og gang $3$ inn i første parentes og $2$ inn i andre: $3\left(x-\dfrac{1}{3}\right)=3x-1$ og $2\left(x+\dfrac{3}{2}\right)=2x+3$.</p>
+    <p><strong>Alternativ måte (ac-metoden).</strong> Produktet av $6$ og $-3$ er $-18$. To tall med produkt $-18$ og sum $7$ er $-2$ og $9$. Del midtleddet og grupper: $6x^2-2x+9x-3=2x(3x-1)+3(3x-1)=(3x-1)(2x+3)$. Begge metodene gir samme faktorer.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> Forenkle $\dfrac{2x^2+7x+3}{x^2+x-6}$.</p>
+    <p><em>Tenk slik:</em> Faktoriser teller og nevner med nullpunkter, og forkort felles faktor.</p>
+    <p>For telleren er $D=49-24=25$, så $x=\dfrac{-7\pm 5}{4}$, altså $-\dfrac{1}{2}$ og $-3$. For nevneren er $D=1+24=25$, så $x=\dfrac{-1\pm 5}{2}$, altså $2$ og $-3$. Telleren er $2\left(x+\dfrac{1}{2}\right)(x+3)=(2x+1)(x+3)$. Nevneren er $(x-2)(x+3)$.</p>
+    <div class="brok-math">$\dfrac{(2x+1)(x+3)}{(x-2)(x+3)}=\dfrac{2x+1}{x-2}\quad\text{med}\ x\neq 2\ \text{og}\ x\neq -3$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> En ball kastes opp. Høyden er $h(t)=-5t^2+30t$ meter etter $t$ sekunder. Når er høyden $40$ meter, og når er den $50$ meter?</p>
+    <p><em>Tenk slik:</em> Sett $h(t)$ lik høyden, flytt alt til én side, og del på $-5$.</p>
+    <div class="brok-math">$-5t^2+30t-40=0\ \Rightarrow\ t^2-6t+8=0\ \Rightarrow\ t=\dfrac{6\pm 2}{2}\ \Rightarrow\ t=2\ \text{eller}\ t=4$</div>
+    <p>For $50$ meter får vi $t^2-6t+10=0$ med $D=36-40=-4$. Ballen når aldri $50$ meter.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="abc-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall. I Feil 3 er begge sider tall, og tallene er ulike. I Feil 5 er sidene like bare for $x=2$ og $x=3$, og ulike for alle andre $x$.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: feil fortegn på $b$.</strong></p>
+    <p>I $x^2-5x+6=0$ er $b=-5$, så $-b=5$. Hvis du setter inn $-5$ der $-b$ skal stå, får du $x=\dfrac{-5\pm 1}{2}$, altså $-2$ og $-3$. Prøv med $x=-2$. Da er $4+10+6=20$, ikke $0$. Riktig svar er $2$ og $3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å bruke formelen før alt står på én side.</strong></p>
+    <p>Likningen $x^2+5=6x$ står ikke på standardform, fordi $6x$ står på høyre side. Hvis du leser av $b=6$ og $c=5$, får du $x^2+6x+5=0$ med $x=-1$ eller $x=-5$. Prøv med $x=-1$: Venstre side er $(-1)^2+5=6$, men høyre side er $6\cdot(-1)=-6$. Flytt først: $x^2-6x+5=0$. Da er $b=-6$ og $c=5$. Svaret er $x=1$ eller $x=5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å forkorte bare ett ledd.</strong></p>
+    <div class="brok-math">$\dfrac{-4+2\sqrt{5}}{2} \neq -4+\sqrt{5}$</div>
+    <p>Nevneren $2$ deler hele telleren: $\dfrac{-4+2\sqrt{5}}{2}=-2+\sqrt{5}$. Prøv med tall. Venstre side er omtrent $0{,}24$, og høyre side er omtrent $-1{,}76$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: $b^2$ uten parentes.</strong></p>
+    <p>Hvis $b=-5$, er $b^2=(-5)^2=25$. Hvis du skriver $-5^2$, får du $-25$. Da blir $D=-25-24=-49$. Da konkluderer du feilaktig at det ikke finnes løsning for $x^2-5x+6=0$. Riktig er $D=25-24=1$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme $a$ i faktoriseringen.</strong></p>
+    <div class="brok-math">$2x^2-10x+12 \neq (x-2)(x-3)$</div>
+    <p>Nullpunktene er $2$ og $3$, men faktoren $a=2$ må med: $2(x-2)(x-3)$. Prøv med $x=0$. Venstre side er $12$, men $(0-2)(0-3)=6$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett løsningene inn i den opprinnelige likningen. Sjekk også at $x_1+x_2=-\dfrac{b}{a}$ og $x_1x_2=\dfrac{c}{a}$.
+  </div>
+</section>
+
+<section class="brok-section" id="abc-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere løsningene og faktoriseringene.</p>
+  <ul class="brok-list">
+    <li><code>Løs(2x^2-3x-2=0)</code> skal gi løsningene $x=2$ og $x=-\dfrac{1}{2}$.</li>
+    <li><code>Faktoriser(6x^2+7x-3)</code> skal gi et uttrykk lik $(3x-1)(2x+3)$.</li>
+  </ul>
+  <p><strong>Regneark.</strong> Legg $a$, $b$ og $c$ i A1, B1 og C1. Skriv diskriminanten i D1: <code>=B1^2-4*A1*C1</code>. Skriv den ene løsningen i E1: <code>=(-B1+D1^(1/2))/(2*A1)</code>. Skriv den andre i F1: <code>=(-B1-D1^(1/2))/(2*A1)</code>. Hvis $D$ er negativ, gir regnearket en feilkode eller et spørsmålstegn, avhengig av programmet. Det viser at det ikke finnes noen reell løsning.</p>
+  <p><strong>Python.</strong> Programmet løser likningen fra eksempel 1.</p>
+  <pre><code>a, b, c = 2, -3, -2
+D = b**2 - 4*a*c
+x1 = (-b + D**0.5) / (2*a)
+x2 = (-b - D**0.5) / (2*a)
+print(D, x1, x2)   # 25 2.0 -0.5</code></pre>
+</section>
+
+<section class="brok-section" id="abc-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.10">Oppgave 3.10</a></td><td>Sauegjerde: sider i et rektangel med gitt areal</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.11">Oppgave 3.11</a></td><td>Skriv opp formelen, og forklar når det er ulikt antall løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.12">Oppgave 3.12</a></td><td>Løs med abc-formelen, og forenkle en brøk med nullpunkter</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.13">Oppgave 3.13</a></td><td>Rektangel med areal $45\,\mathrm{cm}^2$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.30">Ekstraøving 1 (3.30)</a></td><td>Eksakte svar med kvadratrot</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.31">Ekstraøving 2 (3.31)</a></td><td>Finn $k$ slik at det er én løsning</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.47">Ekstraøving 3 (3.47)</a></td><td>Fem likninger, også en uten reelle løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.48">Ekstraøving 4 (3.48)</a></td><td>Diskriminanten uttrykt ved $k$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3D#oppgave-3.49">Ekstraøving 5 (3.49)</a></td><td>Velg metode, og en kasteoppgave</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 3D har 13 spørsmål. Delkapitlet har én video: ABC-formelen og diskriminanten. Neste tema er <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
+</section>
+
+<section class="brok-section" id="abc-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Formelen</td><td>$x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$</td><td>Standardform først</td></tr>
+        <tr><td>To løsninger</td><td>$D=25>0$</td><td>$x_1$ og $x_2$</td></tr>
+        <tr><td>Én løsning</td><td>$D=0$</td><td>$x=\dfrac{-b}{2a}$</td></tr>
+        <tr><td>Ingen løsning</td><td>$D=-16<0$</td><td>$L=\emptyset$</td></tr>
+        <tr><td>Faktorisering</td><td>$6x^2+7x-3=6\left(x-\dfrac{1}{3}\right)\left(x+\dfrac{3}{2}\right)$</td><td>Ta med $a$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Sett negative tall i parentes når du setter inn i formelen.</li>
+    <li>Regn ut diskriminanten først, og forenkle roten til slutt.</li>
+    <li>Nullpunktfaktorisering er hovedmetoden for faktorisering når $a\neq 1$. ac-metoden fra 2D er et alternativ.</li>
+  </ul>
+</section>

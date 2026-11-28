@@ -1,0 +1,259 @@
+<p class="brok-lead">En potens er en kort måte å skrive gjentatt ganging på. Med noen få regler kan du forenkle store uttrykk med potenser, regne med null og negative eksponenter, og forstå hva en brøk i eksponenten betyr. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#ptn-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#ptn-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#ptn-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#ptn-regler" class="brok-nav-card"><span>4</span>Potensreglene</a>
+  <a href="#ptn-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#ptn-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#ptn-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#ptn-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ptn-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#ptn-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="ptn-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare grunntall og eksponent</li>
+    <li>å bruke reglene for ganging, deling og potens av potens</li>
+    <li>å regne med eksponenten $0$ og negative eksponenter</li>
+    <li>å skrive tall med samme grunntall før du forenkler</li>
+    <li>å regne med brøkeksponenter som $a^{\frac{1}{2}}=\sqrt{a}$</li>
+    <li>å faktorisere ut en felles potens, som i $3^{n+2}-3^n$</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ptn-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Regnerekkefølge og at $-3^2$ ikke er det samme som $(-3)^2$. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Kvadratrot og primtallsfaktorisering. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Brøkregning. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ptn-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: grunntall og eksponent</h5>
+  <p>I $a^n$ er $a$ <strong>grunntallet</strong> og $n$ <strong>eksponenten</strong>. Når $n$ er et naturlig tall, betyr $a^n$ at du ganger $a$ med seg selv $n$ ganger: $2^4=2\cdot 2\cdot 2\cdot 2=16$.</p>
+  <h5>Steg 2: ganging og deling med samme grunntall</h5>
+  <p>$a^3\cdot a^2$ er tre faktorer $a$ og så to til, altså $a^5$. Ved ganging legger du sammen eksponentene. Ved deling stryker du like mange faktorer oppe og nede, så du trekker fra eksponentene.</p>
+  <h5>Steg 3: parenteser</h5>
+  <p>$(a^3)^2=a^3\cdot a^3=a^6$, så ved potens av en potens ganger du eksponentene. En eksponent utenfor en parentes med et produkt eller en brøk gjelder hver faktor inni: $(2x)^3=2^3x^3=8x^3$.</p>
+  <h5>Steg 4: null og negative eksponenter</h5>
+  <p>For $a\neq 0$ er $a^0=1$ og $a^{-n}=\dfrac{1}{a^n}$. En negativ eksponent på en brøk snur brøken: $\left(\dfrac{2}{3}\right)^{-1}=\dfrac{3}{2}$.</p>
+  <h5>Steg 5: samme grunntall</h5>
+  <p>Å legge sammen eller trekke fra eksponentene virker bare når grunntallene er like: $a^m\cdot a^n=a^{m+n}$ og $\dfrac{a^m}{a^n}=a^{m-n}$. Skriv derfor om først: $4=2^2$, $8=2^3$, $9=3^2$, $27=3^3$. Er eksponentene like og grunntallene ulike, bruker du produktregelen: $2^3\cdot 3^3=6^3$.</p>
+  <h5>Steg 6: brøkeksponenter</h5>
+  <p>$a^{\frac{1}{n}}$ er $n$-te roten av $a$, og $a^{\frac{m}{n}}$ er $n$-te roten opphøyd i $m$. Regn helst roten først, så blir tallene små. Her er $a>0$.</p>
+</section>
+
+<section class="brok-section" id="ptn-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Potensreglene samlet</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Potensreglene</strong>
+    <p>For $a\neq 0$, $b\neq 0$ og hele tall $m$ og $n$. Brøkeksponenter bruker vi bare når $a>0$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Regel</th><th>Formel</th><th>Eksempel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Ganging</td><td>$a^m\cdot a^n=a^{m+n}$</td><td>$x^2\cdot x^5=x^7$</td></tr>
+        <tr><td>Deling</td><td>$\dfrac{a^m}{a^n}=a^{m-n}$</td><td>$\dfrac{y^6}{y^2}=y^4$</td></tr>
+        <tr><td>Potens av potens</td><td>$(a^m)^n=a^{m\cdot n}$</td><td>$(x^3)^4=x^{12}$</td></tr>
+        <tr><td>Produkt</td><td>$(a\cdot b)^n=a^n\cdot b^n$</td><td>$(3x)^2=9x^2$</td></tr>
+        <tr><td>Brøk</td><td>$\left(\dfrac{a}{b}\right)^n=\dfrac{a^n}{b^n}$</td><td>$\left(\dfrac{x}{2}\right)^3=\dfrac{x^3}{8}$</td></tr>
+        <tr><td>Null</td><td>$a^0=1$</td><td>$7^0=1$</td></tr>
+        <tr><td>Negativ</td><td>$a^{-n}=\dfrac{1}{a^n}$</td><td>$5^{-2}=\dfrac{1}{25}$</td></tr>
+        <tr><td>Brøkeksponent</td><td>$a^{\frac{1}{n}}=\sqrt[n]{a}$</td><td>$8^{\frac{1}{3}}=2$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="ptn-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor er $a^0=1$?</h5>
+  <p>Delingsregelen gir $\dfrac{a^3}{a^3}=a^{3-3}=a^0$. Men et tall delt på seg selv er $1$. Hvis regelen skal gjelde også her, må $a^0=1$. Derfor må $a\neq 0$.</p>
+  <h5>Hvorfor er $a^{-n}=\dfrac{1}{a^n}$?</h5>
+  <p>$\dfrac{a^2}{a^5}$ gir $a^{2-5}=a^{-3}$ med regelen. Hvis du stryker to faktorer oppe og nede, står det $\dfrac{1}{a^3}$. Begge må være riktige, så $a^{-3}=\dfrac{1}{a^3}$.</p>
+  <h5>Hvorfor er $a^{\frac{1}{2}}=\sqrt{a}$?</h5>
+  <p>Med regelen for potens av potens er $\left(a^{\frac{1}{2}}\right)^2=a^{\frac{1}{2}\cdot 2}=a$. Tallet $a^{\frac{1}{2}}$ er altså et positivt tall som ganget med seg selv gir $a$. Det er definisjonen av $\sqrt{a}$.</p>
+</section>
+
+<section class="brok-section" id="ptn-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Forenkle $\dfrac{x^4\cdot x^5}{x^6}$.</p>
+    <p><em>Tenk slik:</em> Legg sammen i telleren, trekk fra nevneren.</p>
+    <div class="brok-math">$\dfrac{x^4\cdot x^5}{x^6}=\dfrac{x^9}{x^6}=x^3$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Forenkle $(3x^2)^3$ og $\left(\dfrac{2}{3}\right)^{-2}$.</p>
+    <p><em>Tenk slik:</em> Eksponenten utenfor gjelder hver faktor. Negativ eksponent snur brøken.</p>
+    <div class="brok-math">$(3x^2)^3=3^3\cdot x^{2\cdot 3}=27x^6$</div>
+    <div class="brok-math">$\left(\dfrac{2}{3}\right)^{-2}=\left(\dfrac{3}{2}\right)^{2}=\dfrac{9}{4}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Forenkle $\dfrac{(2a^3b^{-2})^2}{8a^4b^{-1}}$ og skriv svaret med positive eksponenter.</p>
+    <p><em>Tenk slik:</em> Løs opp parentesen, og ta så ett grunntall om gangen.</p>
+    <div class="brok-math">$\dfrac{(2a^3b^{-2})^2}{8a^4b^{-1}}=\dfrac{4a^6b^{-4}}{8a^4b^{-1}}=\dfrac{1}{2}a^{2}b^{-3}=\dfrac{a^2}{2b^3}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Regn ut $\dfrac{9^3\cdot 3^{-2}}{27}$.</p>
+    <p><em>Tenk slik:</em> Skriv alt med grunntall $3$: $9^3=(3^2)^3=3^6$ og $27=3^3$.</p>
+    <div class="brok-math">$\dfrac{3^6\cdot 3^{-2}}{3^3}=3^{6-2-3}=3^1=3$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Regn ut $25^{\frac{3}{2}}$ og $32^{-\frac{1}{5}}$.</p>
+    <p><em>Tenk slik:</em> Roten først. $\sqrt{25}=5$, og femteroten av $32$ er $2$, fordi $2^5=32$.</p>
+    <div class="brok-math">$25^{\frac{3}{2}}=5^3=125$</div>
+    <div class="brok-math">$32^{-\frac{1}{5}}=\dfrac{1}{2}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Forenkle $3^{n+2}-3^n$.</p>
+    <p><em>Tenk slik:</em> $3^{n+2}=3^2\cdot 3^n=9\cdot 3^n$. Da har begge leddene faktoren $3^n$.</p>
+    <div class="brok-math">$3^{n+2}-3^n=9\cdot 3^n-3^n=8\cdot 3^n$</div>
+    <p>Sjekk med $n=1$: $3^3-3=24$ og $8\cdot 3=24$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="ptn-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å gange eksponentene ved ganging.</strong></p>
+    <div class="brok-math">$x^2\cdot x^4 \neq x^8$</div>
+    <p>Prøv med $x=2$. Venstre side er $4\cdot 16=64$, og høyre side er $256$. Riktig er $x^6$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta potensen ledd for ledd.</strong></p>
+    <div class="brok-math">$(a+b)^2 \neq a^2+b^2$</div>
+    <p>Prøv med $a=b=1$. Venstre side er $4$, og høyre side er $2$. Produktregelen gjelder for ganging, ikke for pluss.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å gange grunntallene.</strong></p>
+    <div class="brok-math">$2^3\cdot 2^4 \neq 4^7$</div>
+    <p>Grunntallet står uendret: $2^3\cdot 2^4=2^7=128$, mens $4^7=16384$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å lese negativ eksponent som negativt tall.</strong></p>
+    <div class="brok-math">$a^{-2} \neq -a^2$</div>
+    <p>Prøv med $a=2$. Venstre side er $\dfrac{1}{4}$, og høyre side er $-4$. Negativ eksponent gir en brøk, ikke et negativt tall.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme at eksponenten gjelder tallet foran.</strong></p>
+    <div class="brok-math">$(2x)^3 \neq 2x^3$</div>
+    <p>Prøv med $x=1$. Venstre side er $8$, og høyre side er $2$. I $2x^3$ gjelder eksponenten bare $x$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett inn et lite tall, som $2$, i det opprinnelige uttrykket og i svaret ditt. Hvis du får samme verdi, er forenklingen trolig riktig.
+  </div>
+</section>
+
+<section class="brok-section" id="ptn-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> CAS forenkler potensuttrykk og regner eksakt.</p>
+  <ul class="brok-list">
+    <li><code>Forenkle((2a^3 b^(-2))^2/(8a^4 b^(-1)))</code> gir $\dfrac{a^2}{2b^3}$.</li>
+    <li><code>25^(3/2)</code> gir $125$.</li>
+  </ul>
+  <p><strong>Python.</strong> I Python skrives potens med <code>**</code>.</p>
+  <pre><code>print(2**10, 10**3)
+print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
+# 1024 1000
+# 125.0 24 24</code></pre>
+  <p>Den andre linja sjekker eksempel 5 og eksempel 6 med $n=1$. Python skriver $125{,}0$ fordi $\frac{3}{2}$ blir et desimaltall.</p>
+</section>
+
+<section class="brok-section" id="ptn-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1D">1D Potenser</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.54">Oppgave 1.54</a></td><td>Ganging og deling med samme grunntall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.55">Oppgave 1.55</a></td><td>Negative tall, null og negative eksponenter</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.56">Oppgave 1.56</a></td><td>Negativ eksponent og brøk som grunntall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.57">Oppgave 1.57</a></td><td>Forenkle et sammensatt uttrykk</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.58">Oppgave 1.58</a></td><td>Finn feilene i to løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.59">Oppgave 1.59</a></td><td>Bevis med felles faktor $4^x$</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.60">Oppgave 1.60</a></td><td>Regler for kvadratrot</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.61">Oppgave 1.61</a></td><td>Forenkle en kvadratrot</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.62">Oppgave 1.62</a></td><td>Hva en potens er</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.63">Oppgave 1.63</a></td><td>Ganging og deling</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.64">Oppgave 1.64</a></td><td>Potens av potens og av et produkt</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.65">Oppgave 1.65</a></td><td>Null og negative eksponenter</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.66">Oppgave 1.66</a></td><td>Forenkle med positive eksponenter</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.67">Oppgave 1.67</a></td><td>Brøk som grunntall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.68">Oppgave 1.68</a></td><td>Finn feilen</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.69">Oppgave 1.69</a></td><td>Samme grunntall først</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.70">Oppgave 1.70</a></td><td>Brøkeksponenter og røtter</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.71">Oppgave 1.71</a></td><td>Faktorisere ut felles potens</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.72">Oppgave 1.72</a></td><td>Blandede utfordringer</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.73">Oppgave 1.73</a></td><td>Regnerekkefølge med potenser</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 1D har 20 spørsmål. Delkapitlet har én video: Potenser. Neste delkapittel er <a href="/oppgaver/kap1/1E">1E Standardform</a>.</p>
+</section>
+
+<section class="brok-section" id="ptn-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Gjør dette</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Ganging, samme grunntall</td><td>Legg sammen eksponentene</td></tr>
+        <tr><td>Deling, samme grunntall</td><td>Trekk fra eksponentene</td></tr>
+        <tr><td>Potens av potens</td><td>Gang eksponentene</td></tr>
+        <tr><td>Negativ eksponent</td><td>Skriv som brøk</td></tr>
+        <tr><td>Ulike grunntall</td><td>Skriv om til samme grunntall først</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>$a^0=1$ og $a^{-n}=\dfrac{1}{a^n}$ når $a\neq 0$.</li>
+    <li>Det finnes ingen regel for $a^m+a^n$. Faktoriser heller ut en felles potens.</li>
+    <li>Sjekk med et lite tall.</li>
+  </ul>
+</section>

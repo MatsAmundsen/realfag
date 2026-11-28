@@ -1,0 +1,250 @@
+<p class="brok-lead">Svært store og svært små tall er vanskelige å lese med alle nullene. På standardform skriver du dem som et tall mellom $1$ og $10$ ganget med en tierpotens. Her lærer du å skrive om, regne med standardform, bruke prefikser og runde av med riktig antall gjeldende siffer. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#stf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#stf-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#stf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#stf-regler" class="brok-nav-card"><span>4</span>Regler</a>
+  <a href="#stf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#stf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#stf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#stf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#stf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#stf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="stf-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å skrive store og små tall på standardform og tilbake</li>
+    <li>å gange og dele tall på standardform</li>
+    <li>å legge sammen tall på standardform</li>
+    <li>å bruke prefikser som kilo, mikro og nano</li>
+    <li>å telle gjeldende siffer og runde av et svar</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="stf-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Potensreglene, spesielt $10^m\cdot 10^n=10^{m+n}$ og $10^{-n}=\dfrac{1}{10^n}$. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Desimaltall og plassverdi. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="stf-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: hva standardform er</h5>
+  <p>Et tall er på <strong>standardform</strong> når det er skrevet som $a\cdot 10^n$, der $1\leq a\lt 10$ og $n$ er et helt tall. $4{,}5\cdot 10^3$ er på standardform. $45\cdot 10^2$ er ikke det, fordi $45$ er større enn $10$.</p>
+  <h5>Steg 2: skrive om</h5>
+  <p>Flytt kommaet til det står ett siffer som ikke er null foran det. Tell hvor mange plasser du flyttet. Hvis tallet var større enn $10$, er eksponenten positiv. Hvis tallet var mindre enn $1$, er den negativ. $52\,000\,000=5{,}2\cdot 10^7$ og $0{,}00038=3{,}8\cdot 10^{-4}$.</p>
+  <h5>Steg 3: gange og dele</h5>
+  <p>Gang eller del tallene foran for seg og tierpotensene for seg. Bruk potensreglene på tierpotensene. Hvis tallet foran ikke er mellom $1$ og $10$ etterpå, justerer du til slutt.</p>
+  <h5>Steg 4: legge sammen</h5>
+  <p>Her finnes ingen snarvei med eksponentene. Skriv begge tallene med samme tierpotens, og legg sammen tallene foran.</p>
+  <h5>Steg 5: gjeldende siffer</h5>
+  <p>Gjeldende siffer viser hvor nøyaktig et tall er. Alle siffer som ikke er null, teller. Nuller mellom slike siffer teller. Nuller foran det første sifferet som ikke er null, teller ikke. Nuller til slutt etter kommaet teller, for de viser at du har målt så nøyaktig. Når tallene er målinger eller avrundede tall, skal svaret ved ganging og deling ha like mange gjeldende siffer som tallet med færrest. I rene regnestykker med nøyaktige tall gjelder ikke dette.</p>
+</section>
+
+<section class="brok-section" id="stf-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Standardform, prefikser og gjeldende siffer</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Standardform</strong>
+    <p>$a\cdot 10^n$ med $1\leq a\lt 10$ og $n$ helt. Gang og del tallene og potensene hver for seg. Legg sammen bare med samme tierpotens.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Prefiks</th><th>Symbol</th><th>Faktor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>giga</td><td>G</td><td>$10^9$</td></tr>
+        <tr><td>mega</td><td>M</td><td>$10^6$</td></tr>
+        <tr><td>kilo</td><td>k</td><td>$10^3$</td></tr>
+        <tr><td>milli</td><td>m</td><td>$10^{-3}$</td></tr>
+        <tr><td>mikro</td><td>$\mu$</td><td>$10^{-6}$</td></tr>
+        <tr><td>nano</td><td>n</td><td>$10^{-9}$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Tall</th><th>Gjeldende siffer</th><th>Hvorfor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$3{,}07$</td><td>$3$</td><td>Nullen står mellom to siffer</td></tr>
+        <tr><td>$0{,}050$</td><td>$2$</td><td>Nullene foran teller ikke, nullen til slutt teller</td></tr>
+        <tr><td>$2{,}40\cdot 10^5$</td><td>$3$</td><td>Tallet foran tierpotensen viser nøyaktigheten</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="stf-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor flytter tierpotensen kommaet?</h5>
+  <p>Å gange med $10$ flytter kommaet én plass til høyre. Å gange med $10^7$ er å gange med $10$ sju ganger, så kommaet flyttes sju plasser. $10^{-4}=\dfrac{1}{10^4}$, så å gange med $10^{-4}$ er å dele på $10$ fire ganger.</p>
+  <h5>Hvorfor kan vi gange tallene og potensene hver for seg?</h5>
+  <p>Ganging kan gjøres i hvilken som helst rekkefølge. Derfor er $(4\cdot 10^5)\cdot(6\cdot 10^{-2})=(4\cdot 6)\cdot(10^5\cdot 10^{-2})$. Ved pluss går ikke dette, og derfor må tierpotensene være like.</p>
+  <h5>Hvorfor er standardform nyttig for gjeldende siffer?</h5>
+  <p>Tallet $300$ kan ha ett, to eller tre gjeldende siffer. Hvis du skriver $3{,}0\cdot 10^2$, ser alle at det er to.</p>
+</section>
+
+<section class="brok-section" id="stf-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Skriv $52\,000\,000$ og $0{,}00038$ på standardform.</p>
+    <p><em>Tenk slik:</em> Flytt kommaet til det står ett siffer foran det, og tell plassene.</p>
+    <p>Kommaet flyttes sju plasser til venstre i det første tallet og fire plasser til høyre i det andre.</p>
+    <div class="brok-math">$52\,000\,000=5{,}2\cdot 10^7$</div>
+    <div class="brok-math">$0{,}00038=3{,}8\cdot 10^{-4}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Regn ut $(4\cdot 10^5)\cdot(6\cdot 10^{-2})$.</p>
+    <p><em>Tenk slik:</em> Tallene for seg, potensene for seg, og juster til slutt.</p>
+    <div class="brok-math">$(4\cdot 10^5)\cdot(6\cdot 10^{-2})=24\cdot 10^{3}=2{,}4\cdot 10^4$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Regn ut $\dfrac{6{,}3\cdot 10^8}{9\cdot 10^3}$.</p>
+    <p><em>Tenk slik:</em> $6{,}3:9=0{,}7$, som er mindre enn $1$. Da må du justere.</p>
+    <div class="brok-math">$\dfrac{6{,}3\cdot 10^8}{9\cdot 10^3}=0{,}7\cdot 10^5=7\cdot 10^4$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Regn ut $6\cdot 10^5+4\cdot 10^4$.</p>
+    <p><em>Tenk slik:</em> Skriv $4\cdot 10^4$ med $10^5$.</p>
+    <div class="brok-math">$6\cdot 10^5+4\cdot 10^4=6\cdot 10^5+0{,}4\cdot 10^5=6{,}4\cdot 10^5$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Bølgelengden til blått lys er omtrent $0{,}00000045$ m. Skriv den på standardform og med et passende prefiks.</p>
+    <p><em>Tenk slik:</em> $10^{-7}$ har ikke eget prefiks, men $10^{-9}$ er nano.</p>
+    <div class="brok-math">$4{,}5\cdot 10^{-7}=450\cdot 10^{-9}$</div>
+    <p>Bølgelengden er $450$ nm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> En sykkel triller med farten $2{,}4$ m/s i $125$ s. Hvor langt kommer den?</p>
+    <p><em>Tenk slik:</em> $2{,}4$ har to gjeldende siffer og $125$ har tre. Svaret får to.</p>
+    <p>$2{,}4\cdot 125=300$. Med to gjeldende siffer skriver vi $3{,}0\cdot 10^2$ m.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="stf-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å flytte kommaet uten å endre eksponenten.</strong></p>
+    <div class="brok-math">$45\cdot 10^3 \neq 4{,}5\cdot 10^3$</div>
+    <p>Venstre side er $45\,000$, høyre side er $4\,500$. Når kommaet flyttes én plass til venstre, må eksponenten øke med $1$: $45\cdot 10^3=4{,}5\cdot 10^4$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å telle plassene feil i små tall.</strong></p>
+    <div class="brok-math">$0{,}0072 \neq 7{,}2\cdot 10^{-2}$</div>
+    <p>$7{,}2\cdot 10^{-2}=0{,}072$. Kommaet må flyttes tre plasser, så $0{,}0072=7{,}2\cdot 10^{-3}$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å legge sammen eksponentene ved pluss.</strong></p>
+    <div class="brok-math">$2\cdot 10^3+3\cdot 10^4 \neq 5\cdot 10^7$</div>
+    <p>Venstre side er $32\,000$. Riktig er $0{,}2\cdot 10^4+3\cdot 10^4=3{,}2\cdot 10^4$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å glemme å justere til slutt.</strong></p>
+    <p>$(5\cdot 10^3)\cdot(4\cdot 10^2)=20\cdot 10^5$ er riktig regnet, men ikke på standardform. Svaret er $2\cdot 10^6$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å telle nullene foran.</strong></p>
+    <p>$0{,}050$ har to gjeldende siffer, ikke fire. Nullene foran viser bare hvor kommaet står.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Er tallet foran tierpotensen minst $1$ og mindre enn $10$? Sammenlign med tallet du startet med. Hvis det var $10$ eller større, skal eksponenten være positiv. Hvis det var mindre enn $1$, skal den være negativ. Hvis det lå mellom $1$ og $10$, er eksponenten $0$.
+  </div>
+</section>
+
+<section class="brok-section" id="stf-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Skriv tierpotenser med <code>^</code>.</p>
+  <ul class="brok-list">
+    <li><code>(4*10^5)*(6*10^(-2))</code> gir $24000$.</li>
+    <li>I menyen Innstillinger kan du velge hvor mange desimaler eller gjeldende siffer GeoGebra viser på skjermen.</li>
+  </ul>
+  <p><strong>Python.</strong> I Python skrives $4\cdot 10^5$ som <code>4e5</code>, og <code>:.1e</code> viser svaret på standardform med én desimal.</p>
+  <pre><code>print(4e5 * 6e-2, 6.3e8 / 9e3)
+print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
+# 24000.0 70000.0
+# 2.4e+04 3.0e+02</code></pre>
+  <p>Python skriver <code>2.4e+04</code> for $2{,}4\cdot 10^4$. Den siste verdien er svaret i eksempel 6 med to gjeldende siffer.</p>
+</section>
+
+<section class="brok-section" id="stf-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1E">1E Standardform</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.74">Oppgave 1.74</a></td><td>Lite tall på standardform, og deling</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.75">Oppgave 1.75</a></td><td>Sammenligne tall på ulik form</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.76">Oppgave 1.76</a></td><td>Prefiks for $10^{-6}$</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.77">Oppgave 1.77</a></td><td>Standardform i en praktisk situasjon</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.78">Oppgave 1.78</a></td><td>Fra kilogram til gram</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.79">Oppgave 1.79</a></td><td>Deling med standardform</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.80">Oppgave 1.80</a></td><td>Telle gjeldende siffer</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.81">Oppgave 1.81</a></td><td>Areal med riktig antall gjeldende siffer</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 1E har 11 spørsmål. Delkapitlet har én video: Standardform. Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
+</section>
+
+<section class="brok-section" id="stf-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Gjør dette</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Skrive om</td><td>Ett siffer foran kommaet, tell plassene</td></tr>
+        <tr><td>Gange og dele</td><td>Tallene for seg, potensene for seg, juster</td></tr>
+        <tr><td>Legge sammen</td><td>Samme tierpotens først</td></tr>
+        <tr><td>Avrunde</td><td>Målinger som ganges eller deles: like mange gjeldende siffer som tallet med færrest</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>$1\leq a\lt 10$ i $a\cdot 10^n$.</li>
+    <li>Tall mindre enn $1$ har negativ eksponent.</li>
+    <li>Nullene foran teller ikke som gjeldende siffer.</li>
+  </ul>
+</section>

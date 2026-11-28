@@ -1,0 +1,301 @@
+<p class="brok-lead">Tre regler lar deg skrive om $(a+b)^2$, $(a-b)^2$ og $(a+b)(a-b)$ uten å gange ut ledd for ledd. Du kan også bruke dem baklengs for å skrive et uttrykk som et produkt. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#kv-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#kv-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#kv-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#kv-setninger" class="brok-nav-card"><span>4</span>Setningene</a>
+  <a href="#kv-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#kv-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#kv-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#kv-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#kv-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#kv-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="kv-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å skrive opp de tre kvadratsetningene og bruke dem riktig, også når $a$ og $b$ er uttrykk som $3x$ eller $x^2$</li>
+    <li>å forklare hvorfor de stemmer, både med regning og med areal</li>
+    <li>å bruke dem begge veier: gange ut og kjenne igjen mønsteret for å skrive om til faktorer</li>
+    <li>å skille mellom uttrykk, likning og identitet</li>
+    <li>å oppdage og rette de vanligste feilene ved å sette inn tall</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="kv-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Gange ut parenteser: $a(b+c)=ab+ac$ og $(a+b)(c+d)=ac+ad+bc+bd$. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Potensregler, for eksempel $(xy)^2=x^2y^2$ og $(x^2)^2=x^4$. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Fortegn: minus ganger minus gir pluss.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="kv-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <p>Skrivemåten $(a+b)^2$ betyr $(a+b)\cdot(a+b)$. Det er ikke det samme som $a^2+b^2$. Prøv med $a=3$ og $b=4$:</p>
+  <div class="brok-box brok-box-example">
+    <div class="brok-math">$(3+4)^2=7^2=49$ &nbsp;&nbsp; men &nbsp;&nbsp; $3^2+4^2=9+16=25$</div>
+    <p>Forskjellen er $49-25=24$. Det er akkurat $2\cdot 3\cdot 4$. Dette «dobbelte produktet» er leddet som mangler hvis du bare kvadrerer hvert tall for seg.</p>
+  </div>
+  <p>Kvadratsetningene sier hva som alltid kommer ut når du kvadrerer en sum eller en differanse. Bokstavene $a$ og $b$ er plassholdere. De kan stå for tall, bokstaver eller hele uttrykk.</p>
+  <h5>Første kvadratsetning: kvadrat av en sum</h5>
+  <p>Du får kvadratet av første ledd, pluss to ganger produktet av første og andre ledd, pluss kvadratet av andre ledd.</p>
+  <div class="brok-math">$(a+b)^2=a^2+2ab+b^2$</div>
+  <p>Sjekk med $a=3$ og $b=4$: $9+24+16=49$.</p>
+  <h5>Andre kvadratsetning: kvadrat av en differanse</h5>
+  <p>Du bruker samme mønster, men det dobbelte produktet får minus. Leddet $b^2$ er fortsatt pluss.</p>
+  <div class="brok-math">$(a-b)^2=a^2-2ab+b^2$</div>
+  <p>Sjekk med $a=5$ og $b=2$: $(5-2)^2=9$ og $25-20+4=9$.</p>
+  <h5>Konjugatsetningen: sum ganger differanse</h5>
+  <p>Parentesene er <strong>konjugerte</strong> når de har de samme to leddene, men pluss i den ene og minus i den andre. Da forsvinner mellomleddene mot hverandre. Det er bare to kvadrater igjen.</p>
+  <div class="brok-math">$(a+b)(a-b)=a^2-b^2$</div>
+  <p>Sjekk med $a=7$ og $b=3$: $10\cdot 4=40$ og $49-9=40$. Konjugatsetningen kalles også tredje kvadratsetning.</p>
+  <p>Du velger først hva som er $a$ og hva som er $b$ når du skal bruke en setning. I $(3x+2)^2$ er $a=3x$ og $b=2$. Da blir $a^2=(3x)^2=9x^2$.</p>
+</section>
+
+<section class="brok-section" id="kv-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjoner og setninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Første kvadratsetning</strong>
+    <div class="brok-math">$(a+b)^2=a^2+2ab+b^2$</div>
+    <strong>Andre kvadratsetning</strong>
+    <div class="brok-math">$(a-b)^2=a^2-2ab+b^2$</div>
+    <strong>Konjugatsetningen (tredje kvadratsetning)</strong>
+    <div class="brok-math">$(a+b)(a-b)=a^2-b^2$</div>
+    <p>Setningene gjelder for alle verdier av $a$ og $b$.</p>
+  </div>
+  <p>Setningene er <strong>identiteter</strong>. En identitet er en likhet som er sann for alle verdier av variablene, så lenge begge sidene er definert. Det skiller identiteten fra en likning, som bare er sann for noen verdier.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Type</th><th>Eksempel</th><th>Når er det sant?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Uttrykk</td><td>$4x-1$</td><td>Har ikke likhetstegn. Uttrykket har en verdi når $x$ er valgt.</td></tr>
+        <tr><td>Likning</td><td>$4x-1=15$</td><td>Bare for $x=4$.</td></tr>
+        <tr><td>Identitet</td><td>$(x-2)^2=x^2-4x+4$</td><td>For alle $x$.</td></tr>
+        <tr><td>Likning (ikke identitet)</td><td>$(x-2)^2=x^2+4$</td><td>Bare for $x=0$.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Setningene brukes <strong>begge veier</strong>:</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Gange ut (fra venstre mot høyre)</th><th>Faktorisere (fra høyre mot venstre)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$(a+b)^2 \rightarrow a^2+2ab+b^2$</td><td>$a^2+2ab+b^2 \rightarrow (a+b)^2$</td></tr>
+        <tr><td>$(a-b)^2 \rightarrow a^2-2ab+b^2$</td><td>$a^2-2ab+b^2 \rightarrow (a-b)^2$</td></tr>
+        <tr><td>$(a+b)(a-b) \rightarrow a^2-b^2$</td><td>$a^2-b^2 \rightarrow (a+b)(a-b)$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Et uttrykk som kan skrives som $(a+b)^2$ eller $(a-b)^2$ kalles et <strong>fullstendig kvadrat</strong>. For eksempel er $x^2+16x+64=(x+8)^2$ et fullstendig kvadrat.</p>
+  <p>Det finnes ingen kvadratsetning som gir en sum av kvadrater som $a^2+b^2$. For eksempel kan $x^2+4$ ikke faktoriseres med reelle tall. Du finner mer om faktorisering i <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</p>
+</section>
+
+<section class="brok-section" id="kv-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Med regning</h5>
+  <p>Vi ganger bare ut to parenteser, ledd for ledd.</p>
+  <div class="brok-math">$(a+b)^2=(a+b)(a+b)=a\cdot a+a\cdot b+b\cdot a+b\cdot b=a^2+2ab+b^2$</div>
+  <div class="brok-math">$(a-b)^2=(a-b)(a-b)=a\cdot a-a\cdot b-b\cdot a+b\cdot b=a^2-2ab+b^2$</div>
+  <div class="brok-math">$(a+b)(a-b)=a\cdot a-a\cdot b+b\cdot a-b\cdot b=a^2-b^2$</div>
+  <p>I den andre setningen er siste ledd pluss fordi $(-b)\cdot(-b)=+b^2$. I den tredje står $-ab$ og $+ab$ mot hverandre.</p>
+  <h5>Med areal</h5>
+  <p><strong>Første setning.</strong> Et kvadrat med side $a+b$ deles i fire deler: et kvadrat $a^2$, et kvadrat $b^2$ og to like rektangler med areal $ab$. Hele arealet er $(a+b)^2$. Summen av delene er $a^2+2ab+b^2$. Figuren finner du ved <a href="/oppgaver/kap2/2B#oppgave-2.42">Ekstraøving 5 (2.42)</a>.</p>
+  <p><strong>Andre setning.</strong> Start med et kvadrat med side $a$. Ta bort en stripe med bredde $b$ langs den ene siden. Ta også bort en stripe med bredde $b$ langs en nabokant. Hver stripe har areal $ab$. Hjørnet $b^2$ ligger i begge stripene og er tatt bort to ganger. Derfor må det legges tilbake. Det som er igjen, er et kvadrat med side $a-b$ og areal $a^2-2ab+b^2$.</p>
+  <p><strong>Konjugatsetningen.</strong> Start med et kvadrat med side $a$ og ta bort et lite kvadrat med side $b$ i et hjørne. Det som er igjen, er en L-form med areal $a^2-b^2$. Skjær L-formen i to rektangler: ett med sidene $a$ og $a-b$, og ett med sidene $b$ og $a-b$. Flytt det lille rektangelet over til siden av det store. Da får du ett rektangel med bredde $a+b$ og høyde $a-b$. Arealet er $(a+b)(a-b)$.</p>
+  <p>Arealbeviset krever at $a$ og $b$ er lengder, og at $a>b>0$ når vi trekker fra. Regningen over gjelder for alle tall.</p>
+  <div class="brok-box brok-box-tip">
+    <strong>Test og bevis er ikke det samme.</strong> Å sette inn tall er en god kontroll. Men hvis en påstand stemmer for noen tall, viser det ikke at den stemmer for alle. Et <strong>bevis</strong> må gjelde alle verdier, slik regningen over gjør. Ett eneste tall som gir ulike svar på de to sidene, er derimot nok til å vise at en påstand er feil. Et slikt tall kalles et <strong>moteksempel</strong>. Dette øver du på i <a href="/oppgaver/kap2/2B#oppgave-2.33">Ekstraøving 8 (2.33)</a>.
+  </div>
+  <p><strong>Bruk i bevis.</strong> Vis at $(3n+1)^2-(3n-1)^2$ er delelig med $12$ for alle hele tall $n$.</p>
+  <div class="brok-math">$(3n+1)^2-(3n-1)^2=(9n^2+6n+1)-(9n^2-6n+1)=12n$</div>
+  <p>Svaret er $12$ ganger et helt tall. Derfor er det delelig med $12$, uansett hvilket helt tall $n$ er.</p>
+</section>
+
+<section class="brok-section" id="kv-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <h5>Gange ut</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Regn ut $(x+6)^2$.</p>
+    <p><em>Tenk slik:</em> Her er det en sum i andre. Bruk første kvadratsetning med $a=x$ og $b=6$.</p>
+    <div class="brok-math">$(x+6)^2=x^2+2\cdot x\cdot 6+6^2=x^2+12x+36$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> Regn ut $(5t-2)^2$.</p>
+    <p><em>Tenk slik:</em> Her er det en differanse i andre. Bruk andre kvadratsetning med $a=5t$ og $b=2$. Husk å kvadrere både $5$ og $t$.</p>
+    <div class="brok-math">$(5t-2)^2=(5t)^2-2\cdot 5t\cdot 2+2^2=25t^2-20t+4$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> Regn ut a) $(7p+2q)(7p-2q)$ og b) $(\sqrt{13}+4)(\sqrt{13}-4)$.</p>
+    <p><em>Tenk slik:</em> Her er det de samme to leddene, med pluss i den ene og minus i den andre. Da er det konjugatsetningen.</p>
+    <div class="brok-math">a) $(7p+2q)(7p-2q)=(7p)^2-(2q)^2=49p^2-4q^2$</div>
+    <div class="brok-math">b) $(\sqrt{13}+4)(\sqrt{13}-4)=(\sqrt{13})^2-4^2=13-16=-3$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Regn ut $(3x^2+4y)^2$.</p>
+    <p><em>Tenk slik:</em> Her er $a=3x^2$ og $b=4y$. Bruk potensregelen $(x^2)^2=x^4$ når du kvadrerer $a$.</p>
+    <div class="brok-math">$(3x^2+4y)^2=(3x^2)^2+2\cdot 3x^2\cdot 4y+(4y)^2=9x^4+24x^2y+16y^2$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> Forenkle $3-(x+2)^2$.</p>
+    <p><em>Tenk slik:</em> Regn ut kvadratet først og sett det i en parentes. Minustegnet foran gjelder alle leddene.</p>
+    <div class="brok-math">$3-(x+2)^2=3-(x^2+4x+4)=3-x^2-4x-4=-x^2-4x-1$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Regn ut uten kalkulator: a) $47^2$ og b) $38\cdot 42$.</p>
+    <p><em>Tenk slik:</em> Skriv tallene nær et rundt tall.</p>
+    <div class="brok-math">a) $47^2=(50-3)^2=2500-300+9=2209$</div>
+    <div class="brok-math">b) $38\cdot 42=(40-2)(40+2)=1600-4=1596$</div>
+  </div>
+  <h5>Skrive om til faktorer</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> Faktoriser a) $x^2+16x+64$ og b) $9z^2-30z+25$.</p>
+    <p><em>Tenk slik:</em> Sjekk først om første og siste ledd er kvadrater. Sjekk så om leddet i midten er to ganger produktet av de to «røttene».</p>
+    <div class="brok-math">a) $x^2$ og $64=8^2$. Midten: $2\cdot x\cdot 8=16x$. Det stemmer, så $x^2+16x+64=(x+8)^2$.</div>
+    <div class="brok-math">b) $9z^2=(3z)^2$ og $25=5^2$. Midten: $2\cdot 3z\cdot 5=30z$, med minus. Altså $9z^2-30z+25=(3z-5)^2$.</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> Faktoriser a) $49-p^2$ og b) $4x^2-25y^2$.</p>
+    <p><em>Tenk slik:</em> En differanse mellom to kvadrater er konjugatsetningen baklengs.</p>
+    <div class="brok-math">a) $49-p^2=7^2-p^2=(7-p)(7+p)$</div>
+    <div class="brok-math">b) $4x^2-25y^2=(2x)^2-(5y)^2=(2x-5y)(2x+5y)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> Er $x^2+10x+16$ et fullstendig kvadrat? Og hvordan faktoriserer du $3x^2-48$?</p>
+    <p><em>Tenk slik:</em> I det første uttrykket er $16=4^2$. Midtleddet har pluss, så bare $(x+4)^2$ kunne passet. Derfor tester vi den. Midtleddet skulle da vært $2\cdot x\cdot 4=8x$, men det er $10x$. Dermed passer ikke første kvadratsetning.</p>
+    <div class="brok-math">$(x+4)^2=x^2+8x+16 \neq x^2+10x+16$</div>
+    <p>Svar: Nei, $x^2+10x+16$ er ikke et fullstendig kvadrat. Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan likevel være like for enkelte verdier. Her er de like bare for $x=0$.</p>
+    <p>I det andre uttrykket tar du ut felles faktor først. Deretter ser du konjugatsetningen:</p>
+    <div class="brok-math">$3x^2-48=3(x^2-16)=3(x-4)(x+4)$</div>
+  </div>
+</section>
+
+<section class="brok-section" id="kv-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme det dobbelte produktet.</strong></p>
+    <div class="brok-math">$(a+b)^2 \neq a^2+b^2$</div>
+    <p>Prøv med $a=3$ og $b=4$. Venstre side er $49$, og høyre side er $25$. Det som mangler, er $2ab=24$. Riktig er $(a+b)^2=a^2+2ab+b^2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å blande andre kvadratsetning og konjugatsetningen.</strong></p>
+    <div class="brok-math">$(a-b)^2 \neq a^2-b^2$</div>
+    <p>Prøv med $a=5$ og $b=2$. Venstre side er $9$, og høyre side er $21$. Uttrykket $a^2-b^2$ er svaret på $(a+b)(a-b)$, ikke på $(a-b)^2$. Riktig er $(a-b)^2=a^2-2ab+b^2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å kvadrere bare deler av leddet.</strong></p>
+    <div class="brok-math">$(3x+2)^2 \neq 3x^2+12x+4$</div>
+    <p>Hele $3x$ skal kvadreres: $(3x)^2=9x^2$. Prøv med $x=1$. Venstre side er $25$, og den gale høyresiden gir $19$. Riktig er $(3x+2)^2=9x^2+12x+4$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å glemme at minus foran gjelder hele kvadratet.</strong></p>
+    <div class="brok-math">$-(x-3)^2 \neq -x^2-6x+9$</div>
+    <p>Regn ut kvadratet først og la parentesen stå: $-(x-3)^2=-(x^2-6x+9)=-x^2+6x-9$. Prøv med $x=1$. Venstre side er $-4$, og den gale høyresiden gir $2$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv med tall.</strong> Sett inn et lite tall på begge sider, for eksempel $x=1$ eller $x=2$. Hvis svarene er ulike, er omskrivingen feil. Hvis de er like, er det bare et godt tegn. Husk at det ikke er et bevis.
+  </div>
+</section>
+
+<section class="brok-section" id="kv-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere det du har regnet for hånd. Ikke bruk det i stedet for å regne.</p>
+  <ul class="brok-list">
+    <li><code>RegnUt((3x-5)^2)</code> ganger ut og gir et uttrykk lik $9x^2-30x+25$. Det stemmer med andre kvadratsetning.</li>
+    <li><code>Faktoriser(x^2+16x+64)</code> gir et uttrykk lik $(x+8)^2$.</li>
+  </ul>
+  <p>CAS kan skrive svaret i en annen rekkefølge enn du ville gjort. Regn ut for hånd eller sett inn et tall hvis du er usikker på om to svar er like.</p>
+  <p><strong>Python.</strong> Programmet under tester setningen for ett valg av $a$ og $b$. Det er en kontroll, ikke et bevis.</p>
+  <pre><code>a = 3
+b = 4
+print((a + b)**2)                      # 49
+print(a**2 + b**2)                     # 25
+print((a + b)**2 == a**2 + 2*a*b + b**2)   # True</code></pre>
+</section>
+
+<section class="brok-section" id="kv-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.4">Oppgave 2.4</a></td><td>Skrive opp setningene og vise dem med eksempler</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.5">Oppgave 2.5</a></td><td>Gange ut med alle tre setningene</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.6">Oppgave 2.6</a></td><td>Forenkle med røtter, minus foran og potenser</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.20">Ekstraøving 1 (2.20)</a></td><td>Gange ut</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.21">Ekstraøving 2 (2.21)</a></td><td>Hoderegning med setningene</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.22">Ekstraøving 3 (2.22)</a></td><td>Forenkle differanser av kvadrater</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.41">Ekstraøving 4 (2.41)</a></td><td>Kjenne igjen mønsteret</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.42">Ekstraøving 5 (2.42)</a></td><td>Figur, areal og bevis</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.43">Ekstraøving 6 (2.43)</a></td><td>Blandede oppgaver og fullstendig kvadrat</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.32">Ekstraøving 7 (2.32)</a></td><td>Uttrykk, likning eller identitet</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.33">Ekstraøving 8 (2.33)</a></td><td>Bevis eller moteksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2B#oppgave-2.35">Ekstraøving 9 (2.35)</a></td><td>Teste en påstand i Python</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Du kan gå til <a href="/oppgaver/kap2/2D">2D Faktorisering</a> for å øve mer på å faktorisere, og til <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a> for flere bevis. Quizen i 2B har 13 spørsmål. Delkapitlet har tre videoer: Første kvadratsetning, Andre kvadratsetning og Konjugatsetningen.</p>
+</section>
+
+<section class="brok-section" id="kv-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Setning</th><th>Formel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Første kvadratsetning</td><td>$(a+b)^2=a^2+2ab+b^2$</td><td>Alle ledd er pluss</td></tr>
+        <tr><td>Andre kvadratsetning</td><td>$(a-b)^2=a^2-2ab+b^2$</td><td>Bare midtleddet har minus</td></tr>
+        <tr><td>Konjugatsetningen</td><td>$(a+b)(a-b)=a^2-b^2$</td><td>Ingen midtledd</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Velg først hva som er $a$ og hva som er $b$. Kvadrer hele leddet, også tallet foran bokstaven.</li>
+    <li>Setningene er identiteter, og de virker begge veier.</li>
+    <li>Når du skal faktorisere et fullstendig kvadrat, sjekker du at midtleddet er to ganger produktet av de to «røttene».</li>
+    <li>En differanse mellom to kvadrater faktoriserer du med konjugatsetningen.</li>
+    <li>Tallsjekk avslører feil, men er ikke bevis. Et bevis gjelder alle verdier.</li>
+  </ul>
+</section>

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
-import { CircleHelp } from "lucide-react";
+import { BookOpen, CircleHelp } from "lucide-react";
 import { CHAPTER_META, fagsok, findKap, findSub, videosForSub } from "@/data/content";
 import { ChapterSidebar } from "@/components/ChapterSidebar";
 import { MobilDelkapNav } from "@/components/MobilDelkapNav";
@@ -13,6 +13,7 @@ import { QuizOverlay } from "@/components/QuizOverlay";
 import { PrereqMini } from "@/components/PrereqMini";
 import { PREREQS } from "@/data/mindmap";
 import { countSubchapter, isOvingDelkap } from "@/lib/progress";
+import { harForklaring } from "@/data/forklaring";
 import { seoHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/oppgaver/$kapId/$subId")({
@@ -161,6 +162,15 @@ function SubchapterPage() {
           </OveprovRunner>
         ) : (
           <>
+            {harForklaring(subId) ? (
+              <div className="forklaring-invite">
+                <p>Ny i temaet? Les forklaringen med eksempler og typiske feil før du øver.</p>
+                <Link to="/oppgaver/$kapId/$subId/forklaring" params={{ kapId, subId }} className="btn-primary forklaring-invite-btn">
+                  <BookOpen size={16} aria-hidden="true" /> Les forklaringen
+                </Link>
+              </div>
+            ) : null}
+
             {topicVideos.length > 0 ? <TopicVideoInvite videos={topicVideos} /> : null}
 
             {hasPrereq && (

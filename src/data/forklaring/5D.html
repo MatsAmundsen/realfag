@@ -1,0 +1,246 @@
+<p class="brok-lead">En andregradsfunksjon $ax^2+bx+c$ har tre ukjente tall. Tre punkter med ulike $x$-verdier, som ikke ligger på en rett linje, låser den. Her lærer du å finne funksjonen fra tre punkter med et likningssett, eller raskere fra nullpunktene med faktorform, og å bruke modellen til å svare på spørsmål. Trykk på et kort for å hoppe til temaet.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#agm-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#agm-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#agm-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#agm-regler" class="brok-nav-card"><span>4</span>Tre punkter og faktorform</a>
+  <a href="#agm-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#agm-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#agm-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#agm-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#agm-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#agm-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="agm-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å sette opp og løse et likningssett for $a$, $b$ og $c$ fra tre punkter</li>
+    <li>å skrive en andregradsfunksjon på faktorform $a(x-x_1)(x-x_2)$ fra nullpunktene</li>
+    <li>å finne $p$ og $q$ i $x^2+px+q$ fra løsningene av likningen</li>
+    <li>å finne en tredjegradsfunksjon fra tre nullpunkter og ett punkt til</li>
+    <li>å bruke modellen til å finne toppunkt, nullpunkter og funksjonsverdier</li>
+    <li>å løse likninger og ulikheter grafisk</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="agm-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Likningssett med tre ukjente. Se <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</li>
+    <li>abc-formelen. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>Andregradsfunksjoner, symmetrilinje og toppunkt. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="agm-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: tre punkter gir tre likninger</h5>
+  <p>Hvis punktet $(1,3)$ ligger på grafen til $f(x)=ax^2+bx+c$, er $f(1)=3$, altså $a+b+c=3$. Hvert punkt gir en likning med $a$, $b$ og $c$. Tre punkter gir tre likninger. Settet løser du som i 5C. Et lurt første steg er å trekke likningene fra hverandre parvis. Da forsvinner $c$.</p>
+  <h5>Steg 2: et punkt med $x=0$ gir $c$ direkte</h5>
+  <p>$f(0)=a\cdot 0+b\cdot 0+c=c$. Hvis du kjenner skjæringen med $y$-aksen, kjenner du $c$. Da har du bare to ukjente igjen.</p>
+  <h5>Steg 3: nullpunkter gir faktorform</h5>
+  <p>Hvis $f$ har nullpunktene $x_1$ og $x_2$, kan den skrives $f(x)=a(x-x_1)(x-x_2)$. Det kalles <strong>faktorform</strong>. Det er nullpunktfaktorisering fra 3F lest baklengs. Tallet $a$ finner du med ett punkt til. For tredjegradsfunksjoner gjelder det samme: tre nullpunkter gir $a(x-x_1)(x-x_2)(x-x_3)$, og ett punkt til låser $a$.</p>
+  <h5>Steg 4: $p$ og $q$ fra løsningene</h5>
+  <p>Hvis $x^2+px+q=0$ har løsningene $r$ og $s$, er $x^2+px+q=(x-r)(x-s)=x^2-(r+s)x+rs$. Derfor er $p=-(r+s)$ og $q=r\cdot s$.</p>
+  <h5>Steg 5: grafisk løsning</h5>
+  <p>Likningen $f(x)=g(x)$ løses grafisk ved å lese av $x$-verdiene der grafene skjærer hverandre. Ulikheten $f(x)\leq g(x)$ er oppfylt der grafen til $f$ ligger under eller på grafen til $g$.</p>
+</section>
+
+<section class="brok-section" id="agm-regler">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Tre punkter, nullpunkter og faktorform</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Faktorform</strong>
+    <p>Nullpunkter $x_1$ og $x_2$: $f(x)=a(x-x_1)(x-x_2)$. Tallet $a$ er det samme som i $ax^2+bx+c$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sum og produkt av løsningene</strong>
+    <p>$x^2+px+q=0$ med løsningene $r$ og $s$: $r+s=-p$ og $r\cdot s=q$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Skriv</th><th>Ukjente igjen</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Tre punkter med ulike $x$-verdier</td><td>$ax^2+bx+c$</td><td>$a$, $b$, $c$</td></tr>
+        <tr><td>Skjæring med $y$-aksen og to punkter</td><td>$ax^2+bx+c$ med kjent $c$</td><td>$a$, $b$</td></tr>
+        <tr><td>To nullpunkter og ett punkt</td><td>$a(x-x_1)(x-x_2)$</td><td>$a$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="agm-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor er tre punkter akkurat nok?</h5>
+  <p>Det er tre ukjente tall, $a$, $b$ og $c$. Med to punkter med ulike $x$-verdier får du to likninger og uendelig mange parabler som passer. Med tre punkter som har ulike $x$-verdier og ikke ligger på en rett linje, får du nøyaktig én parabel. Ligger de på en rett linje, blir $a=0$. Et fjerde punkt kan passe eller ikke. Hvis det ikke passer, er ikke en andregradsfunksjon en god modell.</p>
+  <h5>Hvorfor stemmer faktorformen?</h5>
+  <p>Hvis du setter $x=x_1$ inn i $a(x-x_1)(x-x_2)$, blir den første parentesen $0$. Da blir hele produktet $0$. Det samme skjer for $x=x_2$. Hvis du ganger ut, får du et andregradsuttrykk med $a$ foran $x^2$. Det er den samme funksjonen, bare skrevet på en annen måte.</p>
+</section>
+
+<section class="brok-section" id="agm-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> Finn andregradsfunksjonen $f$ med $f(1)=3$, $f(2)=6$ og $f(3)=13$.</p>
+    <p><em>Tenk slik:</em> Tre likninger. Trekk fra parvis, så forsvinner $c$.</p>
+    <ul class="brok-list">
+      <li>(1) $a+b+c=3$</li>
+      <li>(2) $4a+2b+c=6$</li>
+      <li>(3) $9a+3b+c=13$</li>
+    </ul>
+    <p>(2) minus (1) gir $3a+b=3$. (3) minus (2) gir $5a+b=7$. Hvis vi trekker disse fra hverandre, får vi $2a=4$, så $a=2$. Da er $b=3-6=-3$ og $c=3-2+3=4$. Svaret er $f(x)=2x^2-3x+4$. Sjekk: $f(3)=18-9+4=13$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> En ball kastes. Høyden er $1$ m ved $t=0$, $6$ m ved $t=1$ og $1$ m ved $t=2$. Finn modellen $h(t)=at^2+bt+c$, den største høyden og når ballen treffer bakken.</p>
+    <p><em>Tenk slik:</em> $h(0)=1$ gir $c=1$ direkte.</p>
+    <div class="brok-math">$a+b+1=6\qquad 4a+2b+1=1$</div>
+    <p>Den første gir $a+b=5$, den andre $2a+b=0$. Subtraksjon gir $a=-5$, og da er $b=10$. Modellen er $h(t)=-5t^2+10t+1$. Symmetrilinja er $t=-\dfrac{10}{2\cdot(-5)}=1$, så den største høyden er $h(1)=6$ m.</p>
+    <p>Ballen treffer bakken når $h(t)=0$. abc-formelen gir $t=1\pm\dfrac{\sqrt{30}}{5}$. Bare den positive løsningen gir mening: $t\approx 2{,}10$ s.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> En parabel har nullpunktene $1$ og $5$ og går gjennom $(0,10)$. Finn uttrykket.</p>
+    <p><em>Tenk slik:</em> Bruk faktorform og finn $a$ med det tredje punktet.</p>
+    <div class="brok-math">$f(x)=a(x-1)(x-5)\qquad f(0)=a\cdot(-1)\cdot(-5)=5a=10$</div>
+    <p>Altså $a=2$, og $f(x)=2(x-1)(x-5)=2x^2-12x+10$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> Likningen $x^2+px+q=0$ har løsningene $3$ og $-2$. Finn $p$ og $q$.</p>
+    <p><em>Tenk slik:</em> Skriv venstresiden som produkt og gang ut.</p>
+    <div class="brok-math">$(x-3)(x+2)=x^2-x-6$</div>
+    <p>Altså er $p=-1$ og $q=-6$. Sjekk: $3+(-2)=1=-p$ og $3\cdot(-2)=-6=q$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> En tredjegradsfunksjon har nullpunktene $-2$, $1$ og $3$, og $p(0)=12$. Finn $p(x)$ og $p(2)$.</p>
+    <p><em>Tenk slik:</em> Tre nullpunkter gir tre faktorer.</p>
+    <div class="brok-math">$p(x)=a(x+2)(x-1)(x-3)\qquad p(0)=a\cdot 2\cdot(-1)\cdot(-3)=6a=12$</div>
+    <p>Altså $a=2$. Da er $p(2)=2\cdot 4\cdot 1\cdot(-1)=-8$, så grafen ligger under $x$-aksen der.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> Grafene til $f(x)=x^2$ og $g(x)=x+2$ skjærer hverandre i $x=-1$ og $x=2$. Løs $f(x)\leq g(x)$.</p>
+    <p><em>Tenk slik:</em> Hvor ligger parabelen under eller på linja?</p>
+    <p>Mellom skjæringspunktene ligger parabelen under linja. Prøv med $x=0$. Da stemmer $0\leq 2$. Løsningen er $x\in[-1,2]$. Sjekk ved regning: $x^2-x-2=(x-2)(x+1)$ har nullpunktene $2$ og $-1$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="agm-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: feil fortegn i faktoren.</strong></p>
+    <p>Nullpunktet $3$ gir faktoren $x-3$, ikke $x+3$. Sjekk: $x+3$ blir $6$ når $x=3$, ikke $0$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme $a$ i faktorform.</strong></p>
+    <div class="brok-math">$(x-1)(x-5) \neq 2(x-1)(x-5)$</div>
+    <p>Begge har nullpunktene $1$ og $5$, men bare den ene går gjennom $(0,10)$. Prøv med $x=0$: $5$ mot $10$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å trekke fra bare noen av leddene.</strong></p>
+    <p>Når du trekker (1) fra (2), skal hvert ledd trekkes fra: $4a-a$, $2b-b$, $c-c$ og $6-3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å tro at to punkter er nok.</strong></p>
+    <p>Både $x^2$ og $2x^2-x$ går gjennom $(0,0)$ og $(1,1)$. To punkter låser ikke en parabel.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å godta en løsning som ikke gir mening.</strong></p>
+    <p>I eksempel 2 gir abc-formelen også en negativ tid. Ballen ble kastet ved $t=0$, så den løsningen forkastes.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett alle de gitte punktene inn i svaret ditt. Alle skal passe.
+  </div>
+</section>
+
+<section class="brok-section" id="agm-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>GeoGebra.</strong> Du kan løse settet i CAS eller la GeoGebra finne polynomet direkte.</p>
+  <ul class="brok-list">
+    <li><code>Løs({a+b+c=3, 4a+2b+c=6, 9a+3b+c=13},{a,b,c})</code> gir $a=2$, $b=-3$ og $c=4$.</li>
+    <li><code>Polynom({(1,3),(2,6),(3,13)})</code> skal gi polynomet gjennom de tre punktene.</li>
+    <li>Grafisk løsning: tegn begge funksjonene og bruk <code>Skjæring</code>.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet prøver alle hele tall fra $-5$ til $5$ for $a$, $b$ og $c$ og skriver ut kombinasjonen som passer med de tre punktene i eksempel 1.</p>
+  <pre><code>for a in range(-5, 6):
+    for b in range(-5, 6):
+        for c in range(-5, 6):
+            if a+b+c == 3 and 4*a+2*b+c == 6 and 9*a+3*b+c == 13:
+                print(a, b, c)   # 2 -3 4</code></pre>
+</section>
+
+<section class="brok-section" id="agm-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap5/5D">5D Andregradsmodeller og polynomer</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.23">Oppgave 5.23</a></td><td>Kostnadsmodell fra tre punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.24">Oppgave 5.24</a></td><td>Finn $p$ og $q$ fra løsningene</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.25">Oppgave 5.25</a></td><td>Andregradsfunksjon fra tre punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.26">Oppgave 5.26</a></td><td>Tredjegradsfunksjon fra nullpunkter og ett punkt</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.27">Oppgave 5.27</a></td><td>Toppunkt og eksakte nullpunkter</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.28">Oppgave 5.28</a></td><td>Faktorform når du kjenner nullpunktene</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.29">Oppgave 5.29</a></td><td>Hvorfor tre punkter er akkurat nok</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5D.7">Oppgave 5D.7</a></td><td>Løs likning og ulikheter grafisk</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Quizen i 5D har 4 spørsmål. Delkapitlet har én video: Praktisk bruk av andregradslikninger. Neste tema er <a href="/oppgaver/kap5/5E">5E Ikkelineære likningssett</a>.</p>
+</section>
+
+<section class="brok-section" id="agm-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Tre punkter</td><td>$f(x)=2x^2-3x+4$</td><td>Trekk fra parvis, $c$ forsvinner</td></tr>
+        <tr><td>Nullpunkter og ett punkt</td><td>$2(x-1)(x-5)$</td><td>Finn $a$ til slutt</td></tr>
+        <tr><td>$p$ og $q$</td><td>Løsningene $3$ og $-2$</td><td>$p=-(r+s)$, $q=rs$</td></tr>
+        <tr><td>Grafisk ulikhet</td><td>$x^2\leq x+2$</td><td>Under eller på den andre grafen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Tre ukjente tall krever tre opplysninger.</li>
+    <li>Nullpunktene $x_1$ og $x_2$ gir faktorene $x-x_1$ og $x-x_2$.</li>
+    <li>Sjekk med alle punktene, og forkast løsninger som ikke gir mening.</li>
+  </ul>
+</section>

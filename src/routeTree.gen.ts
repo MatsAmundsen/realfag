@@ -33,6 +33,7 @@ import { Route as OppgaverKapIdIndexRouteImport } from './routes/oppgaver.$kapId
 import { Route as OppgaverKapIdSubIdRouteImport } from './routes/oppgaver.$kapId.$subId'
 import { Route as R1pOppgaverKapIdIndexRouteImport } from './routes/1p.oppgaver.$kapId.index'
 import { Route as R1pOppgaverKapIdSubIdRouteImport } from './routes/1p.oppgaver.$kapId.$subId'
+import { Route as OppgaverKapIdSubIdForklaringRouteImport } from './routes/oppgaver.$kapId.$subId_.forklaring'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -154,6 +155,12 @@ const R1pOppgaverKapIdSubIdRoute = R1pOppgaverKapIdSubIdRouteImport.update({
   path: '/$subId',
   getParentRoute: () => R1pOppgaverKapIdRoute,
 } as any)
+const OppgaverKapIdSubIdForklaringRoute =
+  OppgaverKapIdSubIdForklaringRouteImport.update({
+    id: '/$subId_/forklaring',
+    path: '/$subId/forklaring',
+    getParentRoute: () => OppgaverKapIdRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -179,6 +186,7 @@ export interface FileRoutesByFullPath {
   '/1p/oppgaver/': typeof R1pOppgaverIndexRoute
   '/oppgaver/$kapId/': typeof OppgaverKapIdIndexRoute
   '/1p/oppgaver/$kapId/$subId': typeof R1pOppgaverKapIdSubIdRoute
+  '/oppgaver/$kapId/$subId/forklaring': typeof OppgaverKapIdSubIdForklaringRoute
   '/1p/oppgaver/$kapId/': typeof R1pOppgaverKapIdIndexRoute
 }
 export interface FileRoutesByTo {
@@ -198,6 +206,7 @@ export interface FileRoutesByTo {
   '/1p/oppgaver': typeof R1pOppgaverIndexRoute
   '/oppgaver/$kapId': typeof OppgaverKapIdIndexRoute
   '/1p/oppgaver/$kapId/$subId': typeof R1pOppgaverKapIdSubIdRoute
+  '/oppgaver/$kapId/$subId/forklaring': typeof OppgaverKapIdSubIdForklaringRoute
   '/1p/oppgaver/$kapId': typeof R1pOppgaverKapIdIndexRoute
 }
 export interface FileRoutesById {
@@ -225,6 +234,7 @@ export interface FileRoutesById {
   '/1p/oppgaver/': typeof R1pOppgaverIndexRoute
   '/oppgaver/$kapId/': typeof OppgaverKapIdIndexRoute
   '/1p/oppgaver/$kapId/$subId': typeof R1pOppgaverKapIdSubIdRoute
+  '/oppgaver/$kapId/$subId_/forklaring': typeof OppgaverKapIdSubIdForklaringRoute
   '/1p/oppgaver/$kapId/': typeof R1pOppgaverKapIdIndexRoute
 }
 export interface FileRouteTypes {
@@ -253,6 +263,7 @@ export interface FileRouteTypes {
     | '/1p/oppgaver/'
     | '/oppgaver/$kapId/'
     | '/1p/oppgaver/$kapId/$subId'
+    | '/oppgaver/$kapId/$subId/forklaring'
     | '/1p/oppgaver/$kapId/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -272,6 +283,7 @@ export interface FileRouteTypes {
     | '/1p/oppgaver'
     | '/oppgaver/$kapId'
     | '/1p/oppgaver/$kapId/$subId'
+    | '/oppgaver/$kapId/$subId/forklaring'
     | '/1p/oppgaver/$kapId'
   id:
     | '__root__'
@@ -298,6 +310,7 @@ export interface FileRouteTypes {
     | '/1p/oppgaver/'
     | '/oppgaver/$kapId/'
     | '/1p/oppgaver/$kapId/$subId'
+    | '/oppgaver/$kapId/$subId_/forklaring'
     | '/1p/oppgaver/$kapId/'
   fileRoutesById: FileRoutesById
 }
@@ -484,6 +497,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof R1pOppgaverKapIdSubIdRouteImport
       parentRoute: typeof R1pOppgaverKapIdRoute
     }
+    '/oppgaver/$kapId/$subId_/forklaring': {
+      id: '/oppgaver/$kapId/$subId_/forklaring'
+      path: '/$subId/forklaring'
+      fullPath: '/oppgaver/$kapId/$subId/forklaring'
+      preLoaderRoute: typeof OppgaverKapIdSubIdForklaringRouteImport
+      parentRoute: typeof OppgaverKapIdRoute
+    }
   }
 }
 
@@ -503,11 +523,13 @@ const EksamenRouteWithChildren =
 interface OppgaverKapIdRouteChildren {
   OppgaverKapIdSubIdRoute: typeof OppgaverKapIdSubIdRoute
   OppgaverKapIdIndexRoute: typeof OppgaverKapIdIndexRoute
+  OppgaverKapIdSubIdForklaringRoute: typeof OppgaverKapIdSubIdForklaringRoute
 }
 
 const OppgaverKapIdRouteChildren: OppgaverKapIdRouteChildren = {
   OppgaverKapIdSubIdRoute: OppgaverKapIdSubIdRoute,
   OppgaverKapIdIndexRoute: OppgaverKapIdIndexRoute,
+  OppgaverKapIdSubIdForklaringRoute: OppgaverKapIdSubIdForklaringRoute,
 }
 
 const OppgaverKapIdRouteWithChildren = OppgaverKapIdRoute._addFileChildren(
