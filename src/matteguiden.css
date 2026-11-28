@@ -5364,3 +5364,34 @@ header.navbar[data-fag="1P"] .nav-btn.fag-switch,
 }
 .forklaring-article h1.task-title { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
 .sub-nav a.btn-primary, .sub-nav a.hint-btn { text-decoration: none; }
+
+/* Figurer i forklaringene (inline SVG). Tegningene bruker --fig-ink for tekst og akser. */
+.fm-figur {
+    --fig-ink: var(--text-main);
+    --fig-guide: #a3b1c6;
+    --fig-guide2: #8b9ab0;
+    --fig-grid: rgba(148, 163, 184, 0.22);
+    --fig-blue: #4aa8e8;
+    margin: 1.1rem auto;
+    max-width: 560px;
+    text-align: center;
+}
+[data-theme="light"] .fm-figur {
+    --fig-ink: #222;
+    --fig-guide: #555;
+    --fig-guide2: #9aa0a8;
+    --fig-grid: #e5e8ec;
+    --fig-blue: #0072b2;
+}
+.fm-figur .fm-svg { display: block; width: 100%; max-width: 100%; height: auto; margin: 0 auto; overflow: visible; }
+.fm-figur figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Mobil: hopp-kortene (10 stk.) skal ikke ligge fast og dekke teksten og figurene, og kortet får smalere polstring. */
+@media (max-width: 640px) {
+    .forklaring-article .brok-overview { position: static; background: none; padding: 0; }
+    .task-card.forklaring-article { padding: 1.25rem 0.9rem; }
+}

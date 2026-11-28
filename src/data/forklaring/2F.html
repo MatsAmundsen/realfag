@@ -97,12 +97,117 @@
   <h5>Trekanttallene</h5>
   <p>Trekanttallet $T_n$ er summen $1+2+\dots+n$. Legg to like trekanter mot hverandre, den ene snudd. Da får du et rektangel med $n$ rader og $n+1$ prikker i hver rad, altså $n(n+1)$ prikker. Hver trekant er halvparten:</p>
   <div class="brok-math">$T_n=\dfrac{n(n+1)}{2}$</div>
+  <figure class="fm-figur" id="fig-2F-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 308" role="img" aria-labelledby="t-2F-1 d-2F-1" style="max-width:100%;height:auto">
+<title id="t-2F-1">To like trekanter av prikker danner et rektangel</title>
+<desc id="d-2F-1">Prikker i et rektangel med 4 rader og 5 prikker i hver rad, til sammen 20 prikker. I rad 1 til 4 er det henholdsvis 1, 2, 3 og 4 fylte blå prikker fra venstre: de danner en trekant med 1 + 2 + 3 + 4 = 10 prikker. De resterende prikkene er åpne oransje ringer, henholdsvis 4, 3, 2 og 1 fra høyre: de danner en like stor trekant som er snudd, også med 10 prikker. Sammen gir de to trekantene n(n + 1) = 4 · 5 = 20 prikker, og én trekant er halvparten: 10.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<circle cx="150" cy="44" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="194" cy="44" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="238" cy="44" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="282" cy="44" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="326" cy="44" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="150" cy="88" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="194" cy="88" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="238" cy="88" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="282" cy="88" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="326" cy="88" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="150" cy="132" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="194" cy="132" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="238" cy="132" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="282" cy="132" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="326" cy="132" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<circle cx="150" cy="176" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="194" cy="176" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="238" cy="176" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="282" cy="176" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="326" cy="176" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<line x1="114" y1="40" x2="114" y2="180" stroke-width="1.5"/>
+<line x1="119" y1="40" x2="109" y2="40" stroke-width="1.5"/>
+<line x1="119" y1="180" x2="109" y2="180" stroke-width="1.5"/>
+<text stroke="none" x="102" y="106" font-size="18" text-anchor="end"><tspan font-style="italic">n</tspan><tspan> = 4</tspan></text>
+<text stroke="none" x="102" y="128" font-size="18" text-anchor="end"><tspan>rader</tspan></text>
+<line x1="146" y1="212" x2="330" y2="212" stroke-width="1.5"/>
+<line x1="146" y1="207" x2="146" y2="217" stroke-width="1.5"/>
+<line x1="330" y1="207" x2="330" y2="217" stroke-width="1.5"/>
+<text stroke="none" x="238" y="240" font-size="18" text-anchor="middle"><tspan font-style="italic">n</tspan><tspan> + 1 = 5 prikker</tspan></text>
+<text stroke="none" x="240" y="282" font-size="20" text-anchor="middle"><tspan font-style="italic">n</tspan><tspan>(</tspan><tspan font-style="italic">n</tspan><tspan> + 1) = 4 · 5 = 20</tspan></text>
+<circle cx="356" cy="62" r="10" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<text stroke="none" x="374" y="56" font-size="17"><tspan>første</tspan></text>
+<text stroke="none" x="374" y="77" font-size="17"><tspan>trekant: 10</tspan></text>
+<circle cx="356" cy="128" r="8.5" fill="none" stroke="#D55E00" stroke-width="3"/>
+<text stroke="none" x="374" y="122" font-size="17"><tspan>snudd</tspan></text>
+<text stroke="none" x="374" y="143" font-size="17"><tspan>trekant: 10</tspan></text>
+</g>
+</svg>
+    <figcaption>To like trekanter av prikker danner et rektangel med n(n + 1) prikker.</figcaption>
+  </figure>
   <p>Samme begrunnelse uten figur: Skriv summen to ganger, én gang framlengs og én gang baklengs. Da står $1+n$, $2+(n-1)$, $3+(n-2)$ og så videre i par. Hver av de $n$ søylene summerer til $n+1$.</p>
   <div class="brok-math">$2T_n=\underbrace{(n+1)+(n+1)+\dots+(n+1)}_{n\text{ ledd}}=n(n+1)$</div>
   <p>Det gir også rektangeltallene: de er $2T_n=n(n+1)$.</p>
   <h5>Sentrerte sekskanttall</h5>
   <p>Figur $n$ har én prikk i midten og $n-1$ ringer rundt. Ring nummer $k$ har $6k$ prikker. Da er</p>
   <div class="brok-math">$C_n=1+6\cdot(1+2+\dots+(n-1))=1+6\cdot\dfrac{(n-1)n}{2}=1+3n(n-1)=3n^2-3n+1$</div>
+  <figure class="fm-figur" id="fig-2F-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t-2F-2 d-2F-2" style="max-width:100%;height:auto">
+<title id="t-2F-2">Sentrerte sekskanttall: figur 4 med ringer</title>
+<desc id="d-2F-2">Figur 4 av de sentrerte sekskanttallene, laget av prikker i sekskantmønster. Det er én prikk i midten og tre ringer rundt. Ring 1 har 6 prikker, ring 2 har 12 prikker og ring 3 har 18 prikker. Ring k har 6k prikker. Til sammen er det 1 + 6 + 12 + 18 = 37 prikker, som er C₄ = 3 · 4² − 3 · 4 + 1 = 37.</desc>
+<g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" style="fill:var(--fig-ink,#222);stroke:var(--fig-ink,#222)" >
+<path d="M159 140 L143.5 166.85 L112.5 166.85 L97 140 L112.5 113.15 L143.5 113.15 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M190 140 L159 193.69 L97 193.69 L66 140 L97 86.31 L159 86.31 Z" fill="none" stroke="#D55E00" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M221 140 L174.5 220.54 L81.5 220.54 L35 140 L81.5 59.46 L174.5 59.46 Z" fill="none" stroke="#009E73" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<circle cx="35" cy="140" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="50.5" cy="166.85" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="66" cy="193.69" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="81.5" cy="220.54" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="50.5" cy="113.15" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="112.5" cy="220.54" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="66" cy="86.31" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="143.5" cy="220.54" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="81.5" cy="59.46" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="174.5" cy="220.54" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="112.5" cy="59.46" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="190" cy="193.69" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="143.5" cy="59.46" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="205.5" cy="166.85" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="174.5" cy="59.46" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="190" cy="86.31" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="205.5" cy="113.15" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="221" cy="140" r="8.5" fill="#009E73" stroke="none"/>
+<circle cx="66" cy="140" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="81.5" cy="166.85" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="97" cy="193.69" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="81.5" cy="113.15" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="128" cy="193.69" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="97" cy="86.31" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="159" cy="193.69" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="128" cy="86.31" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="174.5" cy="166.85" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="159" cy="86.31" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="174.5" cy="113.15" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="190" cy="140" r="8.5" fill="#D55E00" stroke="none"/>
+<circle cx="97" cy="140" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="112.5" cy="166.85" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="112.5" cy="113.15" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="143.5" cy="166.85" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="143.5" cy="113.15" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="159" cy="140" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<circle cx="128" cy="140" r="8.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="268" y="52" font-size="19"><tspan>Figur 4 (</tspan><tspan font-style="italic">n</tspan><tspan> = 4)</tspan></text>
+<circle cx="276" cy="87" r="8.5" fill="#CC79A7" stroke="none"/>
+<text stroke="none" x="294" y="92" font-size="17"><tspan>midten: 1 prikk</tspan></text>
+<circle cx="276" cy="121" r="8.5" fill="var(--fig-blue,#0072B2)" stroke="none"/>
+<text stroke="none" x="294" y="126" font-size="17"><tspan>ring 1: 6 prikker</tspan></text>
+<circle cx="276" cy="155" r="8.5" fill="#D55E00" stroke="none"/>
+<text stroke="none" x="294" y="160" font-size="17"><tspan>ring 2: 12 prikker</tspan></text>
+<circle cx="276" cy="189" r="8.5" fill="#009E73" stroke="none"/>
+<text stroke="none" x="294" y="194" font-size="17"><tspan>ring 3: 18 prikker</tspan></text>
+<text stroke="none" x="268" y="240" font-size="17"><tspan>Ring </tspan><tspan font-style="italic">k</tspan><tspan> har 6</tspan><tspan font-style="italic">k</tspan><tspan> prikker</tspan></text>
+<text stroke="none" x="240" y="284" font-size="21" text-anchor="middle"><tspan>1 + 6 + 12 + 18 = 37 = </tspan><tspan font-style="italic">C</tspan><tspan dy="4.62" font-size="16">4</tspan><tspan dy="-4.62"></tspan></text>
+</g>
+</svg>
+    <figcaption>Sentrerte sekskanttall: én prikk i midten og ringer med 6, 12, 18, … prikker.</figcaption>
+  </figure>
   <h5>Hvorfor snu formelen på denne måten?</h5>
   <p>En formel er en likhet. Hvis du gjør det samme på begge sidene, er det fortsatt en likhet. Fra $A=\dfrac{gh}{2}$ får du $2A=gh$ ved å gange begge sider med $2$, og $h=\dfrac{2A}{g}$ ved å dele begge sider på $g$ (med $g\neq 0$). Fra $A=h^2$ tar du kvadratroten på begge sider. Siden $h$ er en lengde, er $h=\sqrt{A}$ den eneste løsningen som passer. Tallet $-\sqrt{A}$ er negativt.</p>
   <h5>Hvorfor må en formel begrunnes?</h5>
