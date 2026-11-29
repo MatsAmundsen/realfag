@@ -9,6 +9,7 @@
   <a href="#fu-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fu-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fu-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fu-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fu-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fu-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -61,6 +62,11 @@
     <p>Midtleddene $5x$ og $2x$ er like ledd. De trekkes sammen til $7x$.</p>
   </div>
   <p>Framgangsmåten er alltid den samme. Først ganger du ut, så trekker du sammen.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: parenteser inni parenteser</h5>
+  <p>Står det parenteser inni hverandre, løser du opp den innerste først, akkurat som i regnerekkefølgen. Skriv ett nytt uttrykk for hvert steg, og trekk sammen like ledd før du går videre. Da blir uttrykket kortere for hvert steg, og fortegnsfeil blir lettere å se.</p>
+  <p>Når tre parenteser står etter hverandre, ganger du to av dem først. Resultatet ganger du så med den tredje. Rekkefølgen spiller ingen rolle for svaret, så velg de to som gir enklest regning.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fu-regler">
@@ -176,6 +182,20 @@
     <div class="brok-math">Omkrets: $2\big((2x+1)+(x+3)\big)=2(3x+4)=6x+8$</div>
     <p>Sjekk: For $x=3$ er sidene $7$ og $6$. Arealet er $42$ og omkretsen er $26$. Formlene gir $2\cdot 3^2+7\cdot 3+3=42$ og $6\cdot 3+8=26$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-2">Middels</span> Forenkle $2x-[3-(x-4)]$.</p>
+    <p><em>Tenk slik:</em> Løs opp den runde parentesen først. Minus foran parentesen skifter fortegn på hvert ledd inni.</p>
+    <div class="brok-math">$2x-[3-(x-4)]=2x-[3-x+4]=2x-[7-x]=2x-7+x=3x-7$</div>
+    <p>Sjekk med $x=1$: $2-[3-(-3)]=2-6=-4$ og $3\cdot 1-7=-4$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Regn ut $(x+1)(x-2)(x+3)$.</p>
+    <p><em>Tenk slik:</em> Gang de to første parentesene, trekk sammen, og gang så med den tredje.</p>
+    <div class="brok-math">$(x+1)(x-2)=x^2-x-2$</div>
+    <div class="brok-math">$(x^2-x-2)(x+3)=x^3+3x^2-x^2-3x-2x-6=x^3+2x^2-5x-6$</div>
+    <p>Sjekk med $x=1$: $2\cdot(-1)\cdot 4=-8$ og $1+2-5-6=-8$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fu-feil">
@@ -233,6 +253,30 @@ for x in range(-5, 6):
 print(ok)   # True</code></pre>
 </section>
 
+<section class="brok-section" id="fu-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $3x$ og $3x^2$ like ledd?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Like ledd har samme bokstaver med samme eksponenter.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Forenkle $-(2a-5)+3a$.</span></summary>
+    <div class="brok-sjekk-svar">$-2a+5+3a=a+5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvor mange produkter får du når du ganger $(a+b)(c+d+e)$?</span></summary>
+    <div class="brok-sjekk-svar">Seks: hvert av de to leddene ganges med hvert av de tre.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvordan kan du kontrollere en forenkling raskt?</span></summary>
+    <div class="brok-sjekk-svar">Sett inn et tall, for eksempel $x=2$, i både det opprinnelige uttrykket og svaret. Verdiene skal være like.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fu-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -257,7 +301,7 @@ print(ok)   # True</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2A har 15 spørsmål. Delkapitlet har én video: Regning med bokstavuttrykk. Neste tema er <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>. Oppgave 2.3 og Ekstraøving 2 bruker kvadratsetningene. Du kan derfor gjerne se på 2B først.</p>
+  <p>Quizen i 2A har 15 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>. Oppgave 2.3 og Ekstraøving 2 bruker kvadratsetningene. Du kan derfor gjerne se på 2B først.</p>
 </section>
 
 <section class="brok-section" id="fu-oppsummering">

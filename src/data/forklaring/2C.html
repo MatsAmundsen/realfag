@@ -9,6 +9,7 @@
   <a href="#ff-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ff-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#ff-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ff-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#ff-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#ff-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -65,6 +66,10 @@
   <p>Faktorisering hjelper også med kvadratrøtter. Du skriver tallet under rottegnet som et produkt der den ene faktoren er et kvadrattall, for eksempel $\sqrt{75}=\sqrt{25\cdot 3}=5\sqrt{3}$.</p>
   <h5>Bevis med bokstaver</h5>
   <p>Når du skal vise noe for <em>alle</em> hele tall, kan du ikke prøve alle. Da skriver du tallene med bokstaver. Et <strong>partall</strong> kan skrives $2n$ og et <strong>oddetall</strong> kan skrives $2n+1$, der $n$ er et helt tall. Tre tall som følger etter hverandre kan skrives $n$, $n+1$ og $n+2$. Så regner du med uttrykkene og setter felles faktor utenfor.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: hvor mye skal ut?</h5>
+  <p>Den største felles faktoren består av tre deler: SFF av tallene, hver bokstav som står i alle ledd med den laveste eksponenten, og eventuelt et minustegn. Det er vanlig å ta ut minus når det første leddet er negativt, slik at parentesen starter med et positivt ledd. Kontroller alltid ved å gange inn igjen.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ff-regler">
@@ -183,6 +188,13 @@
     <div class="brok-math">$11^2-11+11=121=11\cdot 11$</div>
     <p>Tallet $121$ er ikke et primtall. Påstanden er feil.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $-6x^3+9x^2-3x$.</p>
+    <p><em>Tenk slik:</em> SFF av $6$, $9$ og $3$ er $3$. Laveste potens av $x$ er $x$. Første ledd er negativt, så ta ut $-3x$.</p>
+    <div class="brok-math">$-6x^3+9x^2-3x=-3x(2x^2-3x+1)$</div>
+    <p>Gang inn for å sjekke: $-3x\cdot 2x^2=-6x^3$, $-3x\cdot(-3x)=9x^2$ og $-3x\cdot 1=-3x$. Parentesen kan faktoriseres videre til $(2x-1)(x-1)$, se 2D.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ff-feil">
@@ -241,6 +253,30 @@ while True:
     n = n + 1</code></pre>
 </section>
 
+<section class="brok-section" id="ff-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Faktoriser $14a^2b-21ab^2$.</span></summary>
+    <div class="brok-sjekk-svar">$7ab(2a-3b)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva blir igjen inni parentesen når du tar $5x$ ut av $5x$?</span></summary>
+    <div class="brok-sjekk-svar">$1$. $5x=5x\cdot 1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Faktoriser $a(b+2)-3(b+2)$.</span></summary>
+    <div class="brok-sjekk-svar">$(b+2)(a-3)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Bevis at $2n+2n+2$ alltid er et partall.</span></summary>
+    <div class="brok-sjekk-svar">$4n+2=2(2n+1)$, altså $2$ ganger et heltall.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="ff-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -265,7 +301,7 @@ while True:
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2C har 12 spørsmål. Delkapitlet har én video: Felles faktor og faktorisering. Neste tema er <a href="/oppgaver/kap2/2D">2D Faktorisering</a>. Der faktoriserer du andregradsuttrykk.</p>
+  <p>Quizen i 2C har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap2/2D">2D Faktorisering</a>. Der faktoriserer du andregradsuttrykk.</p>
 </section>
 
 <section class="brok-section" id="ff-oppsummering">

@@ -9,6 +9,7 @@
   <a href="#abc-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#abc-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#abc-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#abc-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#abc-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#abc-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -60,6 +61,17 @@
   </ul>
   <h5>Faktorisering med nullpunkter</h5>
   <p>Hvis $x_1$ og $x_2$ er løsningene av $ax^2+bx+c=0$, kan uttrykket skrives som $a(x-x_1)(x-x_2)$. Dette er nullpunktfaktorisering. Det er hovedmetoden når tallet foran $x^2$ ikke er $1$. Husk faktoren $a$ foran parentesene.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: en kontrollrutine for abc-formelen</h5>
+  <p>De fleste feil med abc-formelen skjer før du setter inn. Bruk denne rutinen:</p>
+  <ol class="brok-list">
+    <li>Skriv likningen som $ax^2+bx+c=0$, med alt på venstre side.</li>
+    <li>Skriv $a=\ldots$, $b=\ldots$ og $c=\ldots$ med fortegn.</li>
+    <li>Regn ut diskriminanten $D=b^2-4ac$ for seg. Bruk parentes rundt negative tall: $(-3)^2=9$.</li>
+    <li>Er $D\lt 0$, er du ferdig: ingen reelle løsninger.</li>
+    <li>Sett inn, og kontroller én løsning i den opprinnelige likningen.</li>
+  </ol>
+  </div>
 </section>
 
 <section class="brok-section" id="abc-regler">
@@ -272,6 +284,19 @@
     <div class="brok-math">$-5t^2+30t-40=0\ \Rightarrow\ t^2-6t+8=0\ \Rightarrow\ t=\dfrac{6\pm 2}{2}\ \Rightarrow\ t=2\ \text{eller}\ t=4$</div>
     <p>For $50$ meter får vi $t^2-6t+10=0$ med $D=36-40=-4$. Ballen når aldri $50$ meter.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{1}{2}x^2-x-4=0$.</p>
+    <p><em>Tenk slik:</em> Gang med $2$ først, så slipper du brøker i formelen.</p>
+    <div class="brok-math">$x^2-2x-8=0$</div>
+    <div class="brok-math">$x=\dfrac{2\pm\sqrt{4+32}}{2}=\dfrac{2\pm 6}{2} \ \Rightarrow\ x=4 \ \text{eller}\ x=-2$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Bestem $k$ slik at $x^2+kx+9=0$ har nøyaktig én løsning, og finn løsningen.</p>
+    <p><em>Tenk slik:</em> Nøyaktig én løsning betyr $D=0$.</p>
+    <div class="brok-math">$D=k^2-4\cdot 1\cdot 9=k^2-36=0 \ \Rightarrow\ k=6 \ \text{eller}\ k=-6$</div>
+    <p>$k=6$ gir $(x+3)^2=0$, altså $x=-3$. $k=-6$ gir $(x-3)^2=0$, altså $x=3$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="abc-feil">
@@ -326,6 +351,30 @@ x2 = (-b - D**0.5) / (2*a)
 print(D, x1, x2)   # 25 2.0 -0.5</code></pre>
 </section>
 
+<section class="brok-section" id="abc-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er $a$, $b$ og $c$ i $3-2x^2=5x$?</span></summary>
+    <div class="brok-sjekk-svar">Skriv om: $-2x^2-5x+3=0$. Da er $a=-2$, $b=-5$ og $c=3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor mange løsninger har $x^2+x+1=0$?</span></summary>
+    <div class="brok-sjekk-svar">Ingen. $D=1-4=-3\lt 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva betyr $D=0$ for grafen?</span></summary>
+    <div class="brok-sjekk-svar">Grafen berører $x$-aksen i ett punkt, bunnpunktet eller toppunktet.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Løs $x^2-5x+6=0$.</span></summary>
+    <div class="brok-sjekk-svar">$x=2$ eller $x=3$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="abc-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -350,7 +399,7 @@ print(D, x1, x2)   # 25 2.0 -0.5</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3D har 13 spørsmål. Delkapitlet har én video: ABC-formelen og diskriminanten. Neste tema er <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
+  <p>Quizen i 3D har 13 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="abc-oppsummering">

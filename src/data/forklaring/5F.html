@@ -9,6 +9,7 @@
   <a href="#fgu-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fgu-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fgu-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fgu-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fgu-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fgu-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -170,6 +171,11 @@
   </figure>
   <h5>Steg 5: sjekk med et testtall</h5>
   <p>Velg et tall i løsningen og et tall utenfor. Sett dem inn i den opprinnelige ulikheten. Tallet i løsningen skal gi en sann påstand, tallet utenfor en usann.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: hva du har lov til med en ulikhet</h5>
+  <p>Du kan legge til og trekke fra det samme på begge sider, og du kan gange eller dele med et positivt tall. Da beholder du tegnet. Ganger eller deler du med et negativt tall, må du snu tegnet. Ganger du med et uttrykk der du ikke vet fortegnet, som $x$ eller $x-2$, vet du ikke om tegnet skal snus. Det er derfor rasjonale ulikheter løses med fortegnslinje i 5H.</p>
+  <p>Akkurat som likninger kan en ulikhet ha ingen løsning eller alle tall som løsning. Ender du med en påstand uten $x$, som $0\lt 5$, er den sann for alle $x$. Ender du med $0>5$, er den aldri sann.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fgu-regler">
@@ -303,6 +309,21 @@
 </svg>
     <figcaption>Grafene til f og g; f ligger over g til høyre for x = 2.</figcaption>
   </figure>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $2(x-3)\geq 2x-1$ og $3x+4\gt 3(x-1)$.</p>
+    <p><em>Tenk slik:</em> Gang ut parentesene. Se hva som blir igjen når $x$-leddene faller bort.</p>
+    <div class="brok-math">$2x-6\geq 2x-1 \ \Rightarrow\ -6\geq -1$</div>
+    <p>Det er usant, så den første ulikheten har ingen løsning.</p>
+    <div class="brok-math">$3x+4\gt 3x-3 \ \Rightarrow\ 4\gt -3$</div>
+    <p>Det er alltid sant, så den andre ulikheten gjelder for alle $x\in\mathbb{R}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Mobilabonnement A koster $199$ kr i måneden og $0{,}49$ kr per MB. Abonnement B koster $299$ kr og $0{,}19$ kr per MB. For hvilket forbruk er B billigst?</p>
+    <p><em>Tenk slik:</em> La $x$ være antall MB. Sett opp ulikheten «B koster mindre enn A».</p>
+    <div class="brok-math">$299+0{,}19x\lt 199+0{,}49x \ \Rightarrow\ 100\lt 0{,}30x \ \Rightarrow\ x\gt 333{,}3\ldots$</div>
+    <p>B er billigst når du bruker mer enn ca. $333$ MB i måneden, altså fra $334$ MB hvis du regner i hele MB.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fgu-feil">
@@ -355,6 +376,30 @@ while not (300 + 60*x &lt; 110*x):
 print(x)   # 7</code></pre>
 </section>
 
+<section class="brok-section" id="fgu-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $-2x\lt 8$.</span></summary>
+    <div class="brok-sjekk-svar">Del på $-2$ og snu tegnet: $x\gt -4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Skriv $x\leq 3$ som et intervall.</span></summary>
+    <div class="brok-sjekk-svar">$\langle\leftarrow,3]$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Er $x=2$ en løsning av $5-x\geq 3$?</span></summary>
+    <div class="brok-sjekk-svar">Ja, $5-2=3\geq 3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvorfor kan du ikke gange med $x$ på begge sider av en ulikhet?</span></summary>
+    <div class="brok-sjekk-svar">Du vet ikke om $x$ er positiv eller negativ, og dermed ikke om tegnet skal snus.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fgu-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -380,7 +425,7 @@ print(x)   # 7</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5F har 4 spørsmål. Delkapitlet har to videoer: Førstegradsulikheter og Ulikheter. Neste tema er <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</p>
+  <p>Quizen i 5F har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</p>
 </section>
 
 <section class="brok-section" id="fgu-oppsummering">

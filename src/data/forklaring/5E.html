@@ -9,6 +9,7 @@
   <a href="#ils-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ils-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#ils-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ils-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#ils-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#ils-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -55,6 +56,12 @@
   <p>Hver $x$ gir sin egen $y$. Regn ut $y$ i den lineære likningen, og skriv svaret som par. To $x$-verdier gir to par.</p>
   <h5>Steg 5: antall løsninger og diskriminanten</h5>
   <p>Grafisk er løsningene skjæringspunktene mellom grafene. En linje og en parabel kan skjære hverandre i to punkter, berøre hverandre i ett punkt, eller ikke møtes. Diskriminanten $D=b^2-4ac$ i andregradslikningen fra steg 2 avgjør det: $D>0$ gir to løsninger, $D=0$ gir én og $D\lt 0$ gir ingen.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: linje og parabel kan møtes 0, 1 eller 2 ganger</h5>
+  <p>Tegn en parabel og flytt en rett linje rundt. Linja kan skjære parabelen i to punkter, berøre den i ett punkt (da er linja en tangent), eller gå helt utenom. Derfor kan et ikkelineært sett med én andregradslikning og én lineær likning ha $2$, $1$ eller $0$ løsninger. Det er aldri flere enn to, fordi innsetting gir en andregradslikning.</p>
+  <p>Når du setter inn, får du en andregradslikning i én ukjent. Diskriminanten til denne likningen forteller hvor mange løsninger settet har: $D>0$ gir to, $D=0$ gir én og $D\lt 0$ ingen. Husk at hver $x$ gir sin egen $y$. Svaret er tallpar, ikke bare $x$-verdier.</p>
+  <p>To parabler kan også skjære hverandre i høyst to punkter, så lenge $x^2$-leddene ikke faller bort.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ils-regler">
@@ -186,6 +193,21 @@
     <div class="brok-math">$x^2-4=-x^2+2x\ \Rightarrow\ 2x^2-2x-4=0\ \Rightarrow\ x^2-x-2=0$</div>
     <p>Som i eksempel 1 er $x=2$ eller $x=-1$. Det gir $(2,0)$ og $(-1,-3)$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+y^2=25$ og $y=x+1$.</p>
+    <p><em>Tenk slik:</em> Sett $y=x+1$ inn i den første likningen.</p>
+    <div class="brok-math">$x^2+(x+1)^2=25 \ \Rightarrow\ 2x^2+2x-24=0 \ \Rightarrow\ x^2+x-12=0$</div>
+    <div class="brok-math">$(x+4)(x-3)=0 \ \Rightarrow\ x=-4 \ \text{eller}\ x=3$</div>
+    <p>$x=-4$ gir $y=-3$, og $x=3$ gir $y=4$. Løsningene er $(-4,-3)$ og $(3,4)$. Grafisk er dette punktene der linja skjærer sirkelen med sentrum i origo og radius $5$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Et rektangel har areal $24$ cm² og omkrets $20$ cm. Finn sidene.</p>
+    <p><em>Tenk slik:</em> La sidene være $x$ og $y$. Arealet gir $xy=24$, omkretsen gir $2x+2y=20$.</p>
+    <div class="brok-math">$y=10-x,\qquad x(10-x)=24 \ \Rightarrow\ x^2-10x+24=0$</div>
+    <div class="brok-math">$(x-4)(x-6)=0 \ \Rightarrow\ x=4 \ \text{eller}\ x=6$</div>
+    <p>Begge løsningene gir det samme rektangelet: sidene er $4$ cm og $6$ cm. Kontroll: $4\cdot 6=24$ og $2\cdot 4+2\cdot 6=20$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ils-feil">
@@ -236,6 +258,30 @@
 print(par)   # [(3, 4), (4, 3)]</code></pre>
 </section>
 
+<section class="brok-section" id="ils-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange løsninger kan et sett med en parabel og en linje ha?</span></summary>
+    <div class="brok-sjekk-svar">$0$, $1$ eller $2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva betyr $D=0$ etter innsetting?</span></summary>
+    <div class="brok-sjekk-svar">Linja er en tangent til parabelen. Settet har én løsning.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Du har funnet $x=2$ og $x=-1$. Er du ferdig?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Finn $y$ til hver $x$ og skriv svaret som tallpar.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvorfor bør du ikke dele på $x$ i $x^2=3x$?</span></summary>
+    <div class="brok-sjekk-svar">Du mister løsningen $x=0$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="ils-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -260,7 +306,7 @@ print(par)   # [(3, 4), (4, 3)]</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5E har 4 spørsmål. Delkapitlet har én video: Ikke-lineære likningssystemer. Neste tema er <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</p>
+  <p>Quizen i 5E har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</p>
 </section>
 
 <section class="brok-section" id="ils-oppsummering">

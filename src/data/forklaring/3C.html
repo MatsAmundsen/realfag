@@ -9,6 +9,7 @@
   <a href="#al-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#al-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#al-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#al-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#al-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#al-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -59,6 +60,15 @@
     <li><strong>Steg 4.</strong> Står et kvadrat av en parentes alene på én side, ta kvadratroten med både pluss og minus og løs to førstegradslikninger. Er det tre ledd? Faktoriser som i 2D. Hvis tallet foran $x^2$ ikke er $1$, finn nullpunktene med abc-formelen (3D) og skriv $a(x-x_1)(x-x_2)$.</li>
     <li><strong>Steg 5.</strong> Bruk produktregelen på faktorene, løs hver faktor lik $0$, og sett prøve.</li>
   </ul>
+  <div class="brok-utdyp">
+  <h5>Utdyping: se på likningen før du regner</h5>
+  <ul class="brok-list">
+    <li><strong>Mangler $x$-leddet</strong>, som $3x^2-12=0$: isoler $x^2$ og ta kvadratrot. Husk $\pm$.</li>
+    <li><strong>Mangler konstantleddet</strong>, som $x^2-5x=0$: sett $x$ utenfor parentes og bruk produktregelen. Ikke del på $x$.</li>
+    <li><strong>Er venstresiden et produkt og høyresiden $0$</strong>: produktregelen direkte.</li>
+    <li><strong>Alle tre leddene er med</strong>: prøv sum og produkt hvis tallene er små, ellers abc-formelen (3D).</li>
+  </ul>
+  </div>
 </section>
 
 <section class="brok-section" id="al-regler">
@@ -216,6 +226,20 @@
     <div class="brok-math">$x(x+4)=60\ \Rightarrow\ x^2+4x-60=0\ \Rightarrow\ (x+10)(x-6)=0$</div>
     <p>Løsningene er $x=-10$ og $x=6$. En bredde kan ikke være negativ. Derfor er $x=6$. Sidene er $6$ og $10$. Prøve: $6\cdot 10=60$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $5x^2=20x$.</p>
+    <p><em>Tenk slik:</em> Samle alt på én side og sett felles faktor utenfor.</p>
+    <div class="brok-math">$5x^2-20x=0 \ \Rightarrow\ 5x(x-4)=0 \ \Rightarrow\ x=0 \ \text{eller}\ x=4$</div>
+    <p>Hadde du delt på $x$, ville du mistet løsningen $x=0$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $(2x-1)^2=9$ og $x^2-6x+9=0$.</p>
+    <p><em>Tenk slik:</em> Den første har et kvadrat alene på venstre side. Den andre er et fullstendig kvadrat.</p>
+    <div class="brok-math">$2x-1=\pm 3 \ \Rightarrow\ x=2 \ \text{eller}\ x=-1$</div>
+    <div class="brok-math">$x^2-6x+9=(x-3)^2=0 \ \Rightarrow\ x=3$</div>
+    <p>Den andre likningen har bare én løsning. Begge faktorene $(x-3)$ gir samme tall.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="al-feil">
@@ -266,6 +290,30 @@
     print(x**2 + x - 12)   # 0 og 0</code></pre>
 </section>
 
+<section class="brok-section" id="al-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $x^2=49$.</span></summary>
+    <div class="brok-sjekk-svar">$x=7$ eller $x=-7$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $x(x+3)=0$.</span></summary>
+    <div class="brok-sjekk-svar">$x=0$ eller $x=-3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor har $x^2=-4$ ingen reell løsning?</span></summary>
+    <div class="brok-sjekk-svar">Et kvadrat av et reelt tall er aldri negativt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Kan du bruke produktregelen på $(x-1)(x+2)=4$?</span></summary>
+    <div class="brok-sjekk-svar">Nei, produktet må være $0$. Gang ut og samle alt på én side først.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="al-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -289,7 +337,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3C har 14 spørsmål. Delkapitlet har én video: Andregradslikninger. Neste tema er <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>, som løser alle andregradslikninger.</p>
+  <p>Quizen i 3C har 14 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>, som løser alle andregradslikninger.</p>
 </section>
 
 <section class="brok-section" id="al-oppsummering">

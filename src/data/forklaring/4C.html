@@ -9,6 +9,7 @@
   <a href="#pol-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#pol-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#pol-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pol-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#pol-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#pol-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -115,6 +116,17 @@
   </ul>
   <h5>Steg 4: polynom av høyere grad</h5>
   <p>Et polynom av grad $n$ har høyst $n$ nullpunkter. Hvis $x_1$ er et nullpunkt, er $x-x_1$ en faktor (nullpunktsetningen fra 3G). Har en tredjegradsfunksjon tre ulike nullpunkter $x_1$, $x_2$ og $x_3$, kan den derfor skrives $a(x-x_1)(x-x_2)(x-x_3)$. Tallet $a$ finner du med ett punkt til. Topp- og bunnpunktene til en tredjegradsfunksjon er lokale, og grafen er ikke symmetrisk om en loddrett linje.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: tre former av samme andregradsfunksjon</h5>
+  <p>En andregradsfunksjon kan skrives på tre måter, og hver form viser noe forskjellig:</p>
+  <ul class="brok-list">
+    <li><strong>Vanlig form</strong> $f(x)=ax^2+bx+c$: $c$ er skjæringen med $y$-aksen.</li>
+    <li><strong>Faktorform</strong> $f(x)=a(x-x_1)(x-x_2)$: nullpunktene $x_1$ og $x_2$ står rett i uttrykket.</li>
+    <li><strong>Toppunktform</strong> $f(x)=a(x-p)^2+q$: ekstremalpunktet er $(p,q)$. Symmetrilinja er $x=p$.</li>
+  </ul>
+  <p>Tallet $a$ er det samme i alle tre. $a>0$ gir en parabel som vender opp (bunnpunkt), $a\lt 0$ en som vender ned (toppunkt). Jo større $|a|$, jo smalere parabel.</p>
+  <p>For polynomer av høyere grad bestemmer leddet med høyest grad hvordan grafen oppfører seg langt ute til venstre og høyre. En tredjegradsfunksjon med positivt tall foran $x^3$ går mot $-\infty$ til venstre og mot $+\infty$ til høyre.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="pol-regler">
@@ -211,6 +223,21 @@
     <div class="brok-math">$x=-\dfrac{2}{2\cdot(-0{,}02)}=50\qquad h(50)=-50+100=50$</div>
     <p>Buen er $100$ meter bred og $50$ meter høy. Her er $D_h=[0,100]$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Skriv $f(x)=x^2-6x+5$ på toppunktform og faktorform. Hva viser hver form?</p>
+    <p><em>Tenk slik:</em> Fullfør kvadratet for toppunktformen. Finn nullpunktene for faktorformen.</p>
+    <div class="brok-math">$x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4$</div>
+    <div class="brok-math">$x^2-6x+5=(x-1)(x-5)$</div>
+    <p>Toppunktformen viser bunnpunktet $(3,-4)$. Faktorformen viser nullpunktene $1$ og $5$. Den vanlige formen viser skjæringen $(0,5)$ med $y$-aksen. Bunnpunktet ligger midt mellom nullpunktene, som det skal.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En ball sparkes, og høyden er $h(x)=-0{,}05x^2+x$ meter når ballen er $x$ meter fra startpunktet. Hvor høyt kommer ballen, og hvor langt går den før den lander?</p>
+    <p><em>Tenk slik:</em> Toppunktet ligger på $x=-\dfrac{b}{2a}$. Ballen lander i nullpunktet som ikke er $0$.</p>
+    <div class="brok-math">$x=-\dfrac{1}{2\cdot(-0{,}05)}=10,\qquad h(10)=-5+10=5$</div>
+    <div class="brok-math">$-0{,}05x^2+x=x(1-0{,}05x)=0 \ \Rightarrow\ x=0 \ \text{eller}\ x=20$</div>
+    <p>Ballen kommer $5$ m opp og lander $20$ m unna. Toppunktet ligger midt mellom nullpunktene.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="pol-feil">
@@ -263,6 +290,30 @@ xs = -b / (2*a)
 print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
 </section>
 
+<section class="brok-section" id="pol-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er ekstremalpunktet til $f(x)=2(x+1)^2-3$?</span></summary>
+    <div class="brok-sjekk-svar">Bunnpunktet $(-1,-3)$, fordi $a=2>0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Har $f(x)=-x^2+4$ toppunkt eller bunnpunkt?</span></summary>
+    <div class="brok-sjekk-svar">Toppunkt i $(0,4)$, fordi $a\lt 0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er graden til $p(x)=3x^2-x^4+1$?</span></summary>
+    <div class="brok-sjekk-svar">$4$. Det er den høyeste potensen, uansett rekkefølge.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er symmetrilinja til $f(x)=x^2-8x+1$?</span></summary>
+    <div class="brok-sjekk-svar">$x=-\dfrac{-8}{2}=4$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="pol-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -286,7 +337,7 @@ print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4C har 8 spørsmål. Delkapitlet har én video: Polynomfunksjoner. Neste tema er <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</p>
+  <p>Quizen i 4C har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="pol-oppsummering">

@@ -9,6 +9,7 @@
   <a href="#fob-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fob-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fob-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fob-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fob-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fob-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -53,6 +54,11 @@
   <p>Brøkene må ha samme nevner. Bruk MFM av nevnerne som fellesnevner, utvid hver brøk, og legg sammen eller trekk fra tellerne. Nevneren står uendret.</p>
   <h5>Steg 5: gange og dele</h5>
   <p>Gang teller med teller og nevner med nevner. Å dele på en brøk er det samme som å gange med den omvendte brøken, der teller og nevner har byttet plass. Et blandet tall som $2\tfrac{1}{4}$ betyr $2+\dfrac{1}{4}$. Skriv det om til en uekte brøk før du regner.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: SFF forkorter, MFM legger sammen</h5>
+  <p>Primtallsfaktorene til to tall gir både SFF og MFM. Skriv $84=2^2\cdot 3\cdot 7$ og $36=2^2\cdot 3^2$. SFF tar med de primfaktorene som finnes i <em>begge</em> tallene, med den laveste eksponenten: $2^2\cdot 3=12$. MFM tar med <em>alle</em> primfaktorene, med den høyeste eksponenten: $2^2\cdot 3^2\cdot 7=252$. Det gjelder alltid at $\text{SFF}\cdot\text{MFM}=a\cdot b$. Her er $12\cdot 252=3024=84\cdot 36$.</p>
+  <p>Du kan alltid bruke produktet av nevnerne som fellesnevner. MFM gir bare mindre tall underveis og mindre å forkorte til slutt. Ved ganging og deling trenger du ingen fellesnevner i det hele tatt. Der forkorter du på kryss før du ganger.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fob-regler">
@@ -133,6 +139,25 @@
     <div class="brok-math">$-3-(-8)+2\cdot(-4)=-3+8-8=-3$</div>
     <div class="brok-math">$\dfrac{x}{3}+\dfrac{x}{4}=\dfrac{4x}{12}+\dfrac{3x}{12}=\dfrac{7x}{12}$</div>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Regn ut $\dfrac{5}{12}\cdot\dfrac{18}{25}$ ved å forkorte før du ganger.</p>
+    <p><em>Tenk slik:</em> $5$ og $25$ har felles faktor $5$. $12$ og $18$ har felles faktor $6$.</p>
+    <div class="brok-math">$\dfrac{5}{12}\cdot\dfrac{18}{25}=\dfrac{1}{2}\cdot\dfrac{3}{5}=\dfrac{3}{10}$</div>
+    <p>Ganger du først, får du $\dfrac{90}{300}$, som også blir $\dfrac{3}{10}$, men med større tall underveis.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $\dfrac{1}{6}+\dfrac{3}{8}-\dfrac{5}{12}$.</p>
+    <p><em>Tenk slik:</em> Finn MFM av $6$, $8$ og $12$: $6=2\cdot 3$, $8=2^3$, $12=2^2\cdot 3$. MFM er $2^3\cdot 3=24$.</p>
+    <div class="brok-math">$\dfrac{4}{24}+\dfrac{9}{24}-\dfrac{10}{24}=\dfrac{3}{24}=\dfrac{1}{8}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Regn ut $\dfrac{\frac{2}{3}-\frac{1}{4}}{\frac{5}{6}}$ og forenkle $\dfrac{a}{6}-\dfrac{a}{9}$.</p>
+    <p><em>Tenk slik:</em> En brudden brøk er en deling. Regn telleren for seg og del så på nevneren. Med bokstaver gjør du det samme som med tall.</p>
+    <div class="brok-math">$\dfrac{2}{3}-\dfrac{1}{4}=\dfrac{8}{12}-\dfrac{3}{12}=\dfrac{5}{12}$</div>
+    <div class="brok-math">$\dfrac{5}{12}:\dfrac{5}{6}=\dfrac{5}{12}\cdot\dfrac{6}{5}=\dfrac{1}{2}$</div>
+    <div class="brok-math">$\dfrac{a}{6}-\dfrac{a}{9}=\dfrac{3a}{18}-\dfrac{2a}{18}=\dfrac{a}{18}$</div>
+  </div>
 </section>
 
 <section class="brok-section" id="fob-feil">
@@ -192,6 +217,30 @@ print(Fraction(3, 10) + Fraction(4, 15))
   <p>Linja <code>a, b = b, a % b</code> gjør ett steg i Euklids algoritme: det minste tallet blir det nye største tallet, og resten blir det nye minste.</p>
 </section>
 
+<section class="brok-section" id="fob-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Finn SFF og MFM av $18$ og $30$.</span></summary>
+    <div class="brok-sjekk-svar">$18=2\cdot 3^2$ og $30=2\cdot 3\cdot 5$. SFF $=6$ og MFM $=90$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvorfor kan du ikke forkorte $\dfrac{3+x}{3}$ til $x$?</span></summary>
+    <div class="brok-sjekk-svar">$3$ er et ledd i telleren, ikke en faktor. Med $x=3$ blir uttrykket $2$, ikke $3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Regn ut $\dfrac{3}{4}:\dfrac{9}{10}$.</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{3}{4}\cdot\dfrac{10}{9}=\dfrac{30}{36}=\dfrac{5}{6}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv $3\tfrac{2}{5}$ som en uekte brøk.</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{3\cdot 5+2}{5}=\dfrac{17}{5}$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fob-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -229,7 +278,7 @@ print(Fraction(3, 10) + Fraction(4, 15))
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1C har 12 spørsmål. Delkapitlet har én video: Brøkregning. Neste delkapittel er <a href="/oppgaver/kap1/1D">1D Potenser</a>.</p>
+  <p>Quizen i 1C har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1D">1D Potenser</a>.</p>
 </section>
 
 <section class="brok-section" id="fob-oppsummering">

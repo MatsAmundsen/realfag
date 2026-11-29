@@ -9,6 +9,7 @@
   <a href="#tml-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#tml-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#tml-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tml-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#tml-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#tml-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -194,6 +195,12 @@
   </figure>
   <h5>Steg 5: regnerekkefølge</h5>
   <p>Regn i denne rekkefølgen: parenteser, potenser, ganging og deling fra venstre mot høyre, og til slutt pluss og minus fra venstre mot høyre.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: tallinja binder alt sammen</h5>
+  <p>Alle de fire temaene i delkapitlet kan tegnes på den samme tallinja. Tallmengdene sier hvilke punkter vi har lov til å bruke. Et intervall er et sammenhengende stykke av linja. Absoluttverdien $|a-b|$ er lengden av stykket mellom $a$ og $b$. Når du er usikker, tegn tallinja først og skriv symbolene etterpå.</p>
+  <p>Avstandstolkningen gjør mange oppgaver enklere. $|x-5|\leq 3$ betyr «$x$ ligger høyst $3$ fra $5$». Gå tre steg til hver side av $5$, så får du $[2,8]$. $|x-5|>3$ betyr det motsatte: $x$ ligger mer enn $3$ fra $5$. Da får du to stykker, $x\lt 2$ eller $x>8$. To stykker skriver vi med tegnet $\cup$, som betyr «eller»: $\langle\leftarrow,2\rangle\cup\langle 8,\rightarrow\rangle$.</p>
+  <p>Legg merke til at $|x+1|$ er det samme som $|x-(-1)|$. Det er avstanden fra $x$ til $-1$, ikke til $1$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="tml-regler">
@@ -283,6 +290,32 @@
     <p><em>Tenk slik:</em> Begge grensene er med.</p>
     <p>Kravet er $T\in[-24,-16]$. Lengden av intervallet er $|-16-(-24)|=8$ grader.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Avgjør om påstandene er sanne eller usanne: a) $-2\in\mathbb{N}$ b) $\dfrac{12}{4}\in\mathbb{Z}$ c) $\pi\in\mathbb{Q}$ d) $0{,}\overline{6}\in\mathbb{Q}$</p>
+    <p><em>Tenk slik:</em> Forenkle tallet først, og spør så om det kan skrives som en brøk med heltall.</p>
+    <ul class="brok-list">
+      <li>a) Usann. De naturlige tallene starter på $1$.</li>
+      <li>b) Sann. $\dfrac{12}{4}=3$, og $3$ er et heltall. Det er verdien som avgjør, ikke hvordan tallet er skrevet.</li>
+      <li>c) Usann. $\pi$ er irrasjonal. $3{,}14$ og $\dfrac{22}{7}$ er bare tilnærminger.</li>
+      <li>d) Sann. $0{,}\overline{6}=\dfrac{2}{3}$. Alle desimaltall som gjentar seg, er rasjonale.</li>
+    </ul>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Skriv mengden av alle $x$ som ligger høyst $3$ fra $5$, og mengden av alle $x$ som ligger mer enn $3$ fra $5$, som intervaller.</p>
+    <p><em>Tenk slik:</em> Avstanden fra $x$ til $5$ er $|x-5|$. Tegn $5$ på tallinja og gå tre steg til hver side.</p>
+    <div class="brok-math">$|x-5|\leq 3 \iff 2\leq x\leq 8 \iff x\in[2,8]$</div>
+    <div class="brok-math">$|x-5|>3 \iff x\lt 2 \ \text{eller}\ x>8 \iff x\in\langle\leftarrow,2\rangle\cup\langle 8,\rightarrow\rangle$</div>
+    <p>Grensene $2$ og $8$ er med i det første svaret, fordi avstanden der er nøyaktig $3$. I det andre svaret er de ikke med.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $|2x-1|=7$, og regn ut $-2^2+(-2)^2-2\cdot|3-7|$.</p>
+    <p><em>Tenk slik:</em> Tallet inni absoluttverdien er enten $7$ eller $-7$. I regnestykket: potens før minus, og regn inni absoluttverditegnet først.</p>
+    <div class="brok-math">$2x-1=7 \ \Rightarrow\ x=4 \qquad 2x-1=-7 \ \Rightarrow\ x=-3$</div>
+    <p>Sjekk: $|2\cdot 4-1|=7$ og $|2\cdot(-3)-1|=|-7|=7$.</p>
+    <div class="brok-math">$-2^2+(-2)^2-2\cdot|3-7|=-4+4-2\cdot 4=-8$</div>
+    <p>$-2^2$ betyr $-(2\cdot 2)$, mens $(-2)^2=(-2)\cdot(-2)$. Derfor blir de to første leddene $-4$ og $4$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="tml-feil">
@@ -337,6 +370,30 @@ print([n for n in range(-5, 6) if -1 &lt; n &lt;= 4])
   <p>Den andre linja gir heltallene i $\langle -1,4]$ fra eksempel 2.</p>
 </section>
 
+<section class="brok-section" id="tml-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $\sqrt{16}$ et naturlig tall?</span></summary>
+    <div class="brok-sjekk-svar">Ja. $\sqrt{16}=4$, og $4\in\mathbb{N}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvilke heltall ligger i $\langle -3,2]$?</span></summary>
+    <div class="brok-sjekk-svar">$-2$, $-1$, $0$, $1$ og $2$. $-3$ er ikke med, fordi parentesen er en vinkelparentes.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er avstanden mellom $-7$ og $-2$?</span></summary>
+    <div class="brok-sjekk-svar">$|-7-(-2)|=|-5|=5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv $|x|\lt 4$ som et intervall.</span></summary>
+    <div class="brok-sjekk-svar">$x$ ligger mindre enn $4$ fra $0$, altså $\langle -4,4\rangle$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="tml-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -361,7 +418,7 @@ print([n for n in range(-5, 6) if -1 &lt; n &lt;= 4])
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1A har 12 spørsmål. Delkapitlet har én video: Regnerekkefølge og parenteser. Neste delkapittel er <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</p>
+  <p>Quizen i 1A har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</p>
 </section>
 
 <section class="brok-section" id="tml-oppsummering">

@@ -9,6 +9,7 @@
   <a href="#fl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fl-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fl-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fl-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -59,6 +60,15 @@
   </ul>
   <h5>Fra tekst til likning</h5>
   <p>Velg en bokstav for det du ikke vet. Skriv de andre størrelsene med den bokstaven. Finn en sammenheng i teksten som gir en likning. Løs den, og skriv svaret med enhet og i en setning. Sett til slutt prøve på teksten, ikke bare på likningen.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: fra tekst til likning i fire trinn</h5>
+  <ol class="brok-list">
+    <li>Bestem hva $x$ skal være, og skriv det med ord og enhet: «$x$ er prisen på én billett i kroner».</li>
+    <li>Uttrykk de andre størrelsene med $x$.</li>
+    <li>Finn opplysningen som sier at to ting er like. Den blir likningen.</li>
+    <li>Løs, sett prøve i teksten (ikke bare i likningen), og svar med en hel setning og enhet.</li>
+  </ol>
+  </div>
 </section>
 
 <section class="brok-section" id="fl-regler">
@@ -153,6 +163,19 @@
     <div class="brok-math">$2(b+3b-2)=36\ \Rightarrow\ 8b-4=36\ \Rightarrow\ 8b=40\ \Rightarrow\ b=5$</div>
     <p>Bredden er $5$ cm og lengden er $3\cdot 5-2=13$ cm. Sjekk: $2\cdot(5+13)=36$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $0{,}4x-1{,}2=0{,}1x+0{,}6$.</p>
+    <p><em>Tenk slik:</em> Gang begge sider med $10$ for å bli kvitt desimaltallene, eller regn direkte med desimaler.</p>
+    <div class="brok-math">$4x-12=x+6 \ \Rightarrow\ 3x=18 \ \Rightarrow\ x=6$</div>
+    <p>Prøve: $0{,}4\cdot 6-1{,}2=1{,}2$ og $0{,}1\cdot 6+0{,}6=1{,}2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En jakke er satt ned med $30\ \%$ og koster nå $840$ kr. Hva kostet den før?</p>
+    <p><em>Tenk slik:</em> La $x$ være den gamle prisen. Etter rabatten er $70\ \%$ igjen, altså $0{,}7x$.</p>
+    <div class="brok-math">$0{,}7x=840 \ \Rightarrow\ x=\dfrac{840}{0{,}7}=1200$</div>
+    <p>Jakka kostet $1200$ kr. Det er feil å legge $30\ \%$ til $840$ kr, for rabatten ble regnet av den gamle prisen, ikke av den nye.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fl-feil">
@@ -204,6 +227,30 @@
         print(x)   # 4</code></pre>
 </section>
 
+<section class="brok-section" id="fl-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $7-x=2x+1$.</span></summary>
+    <div class="brok-sjekk-svar">$6=3x$, så $x=2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor mange løsninger har $2(x+1)=2x+2$?</span></summary>
+    <div class="brok-sjekk-svar">Uendelig mange. Likningen er sann for alle $x$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor setter vi prøve?</span></summary>
+    <div class="brok-sjekk-svar">For å oppdage regnefeil. En prøve sjekker at tallet faktisk passer i den opprinnelige likningen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Løs $\dfrac{x}{4}=\dfrac{3}{2}$.</span></summary>
+    <div class="brok-sjekk-svar">$x=6$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fl-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -226,7 +273,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3A har 15 spørsmål. Delkapitlet har én video: 3A Lineære likninger. Neste tema er <a href="/oppgaver/kap3/3B">3B Formler</a>, der du bruker de samme reglene på formler.</p>
+  <p>Quizen i 3A har 15 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap3/3B">3B Formler</a>, der du bruker de samme reglene på formler.</p>
 </section>
 
 <section class="brok-section" id="fl-oppsummering">

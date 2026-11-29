@@ -9,6 +9,7 @@
   <a href="#mls-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#mls-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#mls-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#mls-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#mls-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#mls-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -55,6 +56,11 @@
   <p>Løs settet med en metode fra 5A eller med CAS. Svar så på spørsmålet i teksten, som ikke alltid er $x$ og $y$ direkte. Sjekk at tallene passer med opplysningene i teksten, og at svaret er rimelig. Et negativt antall eller et halvt menneske er et varsel om feil.</p>
   <h5>Steg 5: modell fra to punkter</h5>
   <p>En lineær modell $y=ax+b$ har to ukjente, $a$ og $b$. To opplysninger av typen «når $x$ er … er $y$ …» gir to likninger. Trekk den ene fra den andre, så forsvinner $b$.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: skriv en tabell før du skriver likninger</h5>
+  <p>Når teksten har mange tall, hjelper det å sette opp en tabell med én rad for hver ukjent og én kolonne for hver størrelse: antall, pris, sum, prosent. Hver kolonne som har en kjent total, gir én likning. Det gjør det lettere å se at du har to opplysninger som sier noe nytt hver.</p>
+  <p>Kontroller svaret i teksten, ikke bare i likningene. Det fanger opp feil i oppsettet. Spør også om svaret er rimelig: antall personer skal være hele tall, og en blanding med $15\ \%$ må ligge mellom de to blandingene du startet med.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="mls-regler">
@@ -175,6 +181,22 @@
 </svg>
     <figcaption>To abonnement: kostnaden som funksjon av antall timer.</figcaption>
   </figure>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> En båt bruker $2$ timer på $36$ km med strømmen og $3$ timer på den samme strekningen mot strømmen. Hva er farten til båten i stille vann, og hva er farten til strømmen?</p>
+    <p><em>Tenk slik:</em> La $b$ være båtens fart og $s$ strømmens fart. Med strømmen er farten $b+s$, mot strømmen $b-s$.</p>
+    <div class="brok-math">$2(b+s)=36 \ \Rightarrow\ b+s=18 \qquad 3(b-s)=36 \ \Rightarrow\ b-s=12$</div>
+    <div class="brok-math">$2b=30 \ \Rightarrow\ b=15,\qquad s=3$</div>
+    <p>Båten har farten $15$ km/t i stille vann, og strømmen går med $3$ km/t.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Om $5$ år er mor tre ganger så gammel som datteren. For $5$ år siden var hun sju ganger så gammel. Hvor gamle er de nå?</p>
+    <p><em>Tenk slik:</em> La $m$ og $d$ være alderen nå. Legg til eller trekk fra $5$ for begge.</p>
+    <div class="brok-math">$m+5=3(d+5) \ \Rightarrow\ m=3d+10$</div>
+    <div class="brok-math">$m-5=7(d-5) \ \Rightarrow\ m=7d-30$</div>
+    <div class="brok-math">$3d+10=7d-30 \ \Rightarrow\ d=10,\qquad m=40$</div>
+    <p>Kontroll i teksten: om $5$ år er de $45$ og $15$, og $45=3\cdot 15$. For $5$ år siden var de $35$ og $5$, og $35=7\cdot 5$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="mls-feil">
@@ -228,6 +250,30 @@
         print(v, b)   # 180 120</code></pre>
 </section>
 
+<section class="brok-section" id="mls-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor trenger du to likninger for å finne to ukjente?</span></summary>
+    <div class="brok-sjekk-svar">Én likning har uendelig mange løsningspar. Den andre opplysningen plukker ut ett av dem.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">$15\ \%$ av $x$ og $40\ \%$ av $y$ er til sammen $27$. Skriv likningen.</span></summary>
+    <div class="brok-sjekk-svar">$0{,}15x+0{,}40y=27$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Du får $x=12{,}5$ personer. Hva gjør du?</span></summary>
+    <div class="brok-sjekk-svar">Antall personer må være et helt tall. Kontroller oppsettet og regningen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">En linje går gjennom $(0,b)$ og $(4,b+8)$. Hva er stigningstallet?</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{8}{4}=2$. $b$ forsvinner i differansen.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="mls-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -251,7 +297,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5B har 5 spørsmål. Delkapitlet har én video: Likningssett, del 1. Neste tema er <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
+  <p>Quizen i 5B har 5 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
 </section>
 
 <section class="brok-section" id="mls-oppsummering">

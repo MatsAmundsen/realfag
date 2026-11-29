@@ -9,6 +9,7 @@
   <a href="#tre-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#tre-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#tre-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tre-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#tre-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#tre-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -55,6 +56,18 @@
   <p>Velg én ukjent du vil fjerne, for eksempel $z$. Kombiner likning (1) og (2) slik at $z$ faller bort. Kombiner så (1) og (3), eller (2) og (3), slik at $z$ faller bort igjen. Nå har du to likninger med to ukjente, som i 5A. Det viktige er at du fjerner <em>samme</em> ukjent begge gangene.</p>
   <h5>Steg 5: legg sammen alt</h5>
   <p>Hvis settet er symmetrisk, som $a+b=9$, $b+c=11$ og $a+c=12$, kan du legge sammen alle tre. Da får du $2(a+b+c)$ på venstre side. Dermed blir summen $a+b+c$ kjent. Hver ukjent finner du så ved å trekke fra én av de opprinnelige likningene.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: nummerer likningene og skriv hva du gjør</h5>
+  <p>Med tre likninger er det lett å miste oversikten. Gi likningene nummer (1), (2) og (3), og skriv hva du gjør ved hver ny likning, for eksempel «(1) + (2)» eller «(2) − 2 · (3)». Gi de nye likningene nye nummer, (4) og (5). Da kan du og andre følge regningen og finne feil.</p>
+  <p>Planen er alltid den samme:</p>
+  <ol class="brok-list">
+    <li>Velg én ukjent som skal bort, gjerne den som er enklest å fjerne.</li>
+    <li>Fjern den fra to <em>ulike</em> par av likninger. Da får du (4) og (5) med to ukjente.</li>
+    <li>Løs (4) og (5) som i 5A.</li>
+    <li>Sett inn i en av de opprinnelige likningene og finn den siste ukjente.</li>
+    <li>Kontroller i alle tre likningene.</li>
+  </ol>
+  </div>
 </section>
 
 <section class="brok-section" id="tre-regler">
@@ -138,6 +151,25 @@
     <p><em>Tenk slik:</em> Er noen av likningene like?</p>
     <p>Den andre er den første ganget med $2$. Det er bare to ulike opplysninger. For eksempel passer både $(1,1,1)$ og $(0,0,3)$, så settet har uendelig mange løsninger.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs settet (1) $x+y+z=6$, (2) $2x-y+z=3$, (3) $x+2y-z=2$.</p>
+    <p><em>Tenk slik:</em> $z$ har tallet $1$ eller $-1$ foran seg i alle likningene. Fjern $z$.</p>
+    <div class="brok-math">(1) + (3): $2x+3y=8 \quad (4)$</div>
+    <div class="brok-math">(2) + (3): $3x+y=5 \quad (5)$</div>
+    <div class="brok-math">(5) gir $y=5-3x$. Inn i (4): $2x+15-9x=8 \Rightarrow x=1,\ y=2$</div>
+    <div class="brok-math">(1): $1+2+z=6 \Rightarrow z=3$</div>
+    <p>Kontroll: (1) $1+2+3=6$, (2) $2-2+3=3$, (3) $1+4-3=2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En andregradsfunksjon $f(x)=ax^2+bx+c$ går gjennom $(-1,8)$, $(1,2)$ og $(2,5)$. Finn $a$, $b$ og $c$.</p>
+    <p><em>Tenk slik:</em> Hvert punkt gir én likning. Sett inn $x$ og $y$.</p>
+    <div class="brok-math">(1) $a-b+c=8 \qquad$ (2) $a+b+c=2 \qquad$ (3) $4a+2b+c=5$</div>
+    <div class="brok-math">(2) − (1): $2b=-6 \Rightarrow b=-3$</div>
+    <div class="brok-math">(3) − (2): $3a+b=3 \Rightarrow 3a=6 \Rightarrow a=2$</div>
+    <div class="brok-math">(2): $2-3+c=2 \Rightarrow c=3$</div>
+    <p>$f(x)=2x^2-3x+3$. Denne typen oppgave er temaet i 5D.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="tre-feil">
@@ -191,6 +223,30 @@
   <p>Programmet bruker (1) til å regne ut $z$, og prøver de to andre likningene.</p>
 </section>
 
+<section class="brok-section" id="tre-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange likninger trenger du vanligvis for å finne tre ukjente?</span></summary>
+    <div class="brok-sjekk-svar">Tre, som hver sier noe nytt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvorfor må du fjerne den samme ukjente fra begge parene?</span></summary>
+    <div class="brok-sjekk-svar">Ellers får du to likninger med ulike par av ukjente, og da står du igjen med tre ukjente.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Løs $x=2$, $x+y=5$, $x+y+z=9$.</span></summary>
+    <div class="brok-sjekk-svar">$x=2$, $y=3$, $z=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er summen $a+b+c$ når $a+b=7$, $b+c=9$ og $a+c=8$?</span></summary>
+    <div class="brok-sjekk-svar">Legg sammen alle tre: $2(a+b+c)=24$, så $a+b+c=12$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="tre-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -213,7 +269,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5C har 4 spørsmål. Delkapitlet har én video: Likningssystemer med flere enn to ukjente. Neste tema er <a href="/oppgaver/kap5/5D">5D Andregradsmodeller og polynomer</a>.</p>
+  <p>Quizen i 5C har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5D">5D Andregradsmodeller og polynomer</a>.</p>
 </section>
 
 <section class="brok-section" id="tre-oppsummering">

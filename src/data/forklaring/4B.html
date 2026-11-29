@@ -9,6 +9,7 @@
   <a href="#lin-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#lin-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#lin-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#lin-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#lin-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#lin-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -59,6 +60,14 @@
   <p>Nullpunktet finner du ved å løse $ax+b=0$. Når $a\neq 0$, gir det $x=-\dfrac{b}{a}$.</p>
   <h5>Steg 5: to linjer</h5>
   <p>To linjer skjærer hverandre der de har samme $x$ og samme $y$. Du finner $x$ ved å løse $f(x)=g(x)$, og $y$ ved å sette $x$ inn i en av dem. Hvis linjene har samme stigningstall og ulike konstantledd, er de parallelle. Har de også samme konstantledd, er linjene sammenfallende.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: hva $a$ og $b$ betyr i praksis, og ettpunktsformelen</h5>
+  <p>I en praktisk modell har både $a$ og $b$ enhet. Er $K(x)=12x+300$ kostnaden i kroner for $x$ kilo, er $b=300$ kroner (det du betaler uansett) og $a=12$ kroner per kilo (det kostnaden øker med for hver ekstra kilo). Stigningstallet er alltid «$y$-enhet per $x$-enhet».</p>
+  <p>Kjenner du stigningstallet $a$ og ett punkt $(x_1,y_1)$, kan du skrive likningen direkte med <strong>ettpunktsformelen</strong>:</p>
+  <div class="brok-math">$y-y_1=a(x-x_1)$</div>
+  <p>Formelen sier bare at stigningstallet fra $(x_1,y_1)$ til et vilkårlig punkt $(x,y)$ på linja er $a$. Løs opp parentesen hvis du vil ha formen $y=ax+b$.</p>
+  <p>Fortegnet til $a$ gir retningen: $a>0$ betyr at linja stiger mot høyre, $a\lt 0$ at den synker, og $a=0$ at den er vannrett.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="lin-regler">
@@ -207,6 +216,27 @@
     <div class="brok-math">$18-1{,}5t=6\ \Rightarrow\ 1{,}5t=12\ \Rightarrow\ t=8$</div>
     <p>Lyset er $6$ cm høyt etter $8$ timer. Det er brent helt ned når $18-1{,}5t=0$, altså etter $12$ timer. Derfor er $D_h=[0,12]$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn likningen til linja med stigningstall $-2$ som går gjennom $(3,1)$.</p>
+    <p><em>Tenk slik:</em> Bruk ettpunktsformelen.</p>
+    <div class="brok-math">$y-1=-2(x-3) \ \Rightarrow\ y=-2x+7$</div>
+    <p>Sjekk: $-2\cdot 3+7=1$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> En taxi koster $K(x)=15x+60$ kroner for $x$ km. Tolk $15$ og $60$. Hvor langt kan du kjøre for $300$ kr?</p>
+    <p><em>Tenk slik:</em> $b$ er det du betaler før du har kjørt, $a$ er tillegget per km.</p>
+    <p>$60$ kr er startprisen. $15$ kr er prisen per kilometer.</p>
+    <div class="brok-math">$15x+60=300 \ \Rightarrow\ 15x=240 \ \Rightarrow\ x=16$</div>
+    <p>Du kan kjøre $16$ km.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Linja $\ell$ går gjennom $(-1,4)$ og $(3,-4)$. Finn likningen til $\ell$ og til linja $m$ som er parallell med $\ell$ og går gjennom origo. Hvor skjærer $\ell$ $x$-aksen?</p>
+    <p><em>Tenk slik:</em> Finn stigningstallet først. Parallelle linjer har samme stigningstall.</p>
+    <div class="brok-math">$a=\dfrac{-4-4}{3-(-1)}=\dfrac{-8}{4}=-2$</div>
+    <div class="brok-math">$\ell:\ y-4=-2(x+1) \ \Rightarrow\ y=-2x+2 \qquad m:\ y=-2x$</div>
+    <p>Nullpunkt: $-2x+2=0$ gir $x=1$. Linja $\ell$ skjærer $x$-aksen i $(1,0)$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="lin-feil">
@@ -261,6 +291,30 @@ b = y1 - a*x1
 print(a, b)   # 2.0 -3.0</code></pre>
 </section>
 
+<section class="brok-section" id="lin-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er stigningstallet mellom $(1,2)$ og $(4,11)$?</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{11-2}{4-1}=3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor skjærer $y=4x-8$ $y$-aksen og $x$-aksen?</span></summary>
+    <div class="brok-sjekk-svar">$y$-aksen i $(0,-8)$ og $x$-aksen i $(2,0)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Er linjene $y=3x+1$ og $y=3x-5$ parallelle?</span></summary>
+    <div class="brok-sjekk-svar">Ja, de har samme stigningstall $3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva betyr $a=-1{,}5$ i en modell for høyden til et lys i cm etter $t$ timer?</span></summary>
+    <div class="brok-sjekk-svar">Lyset blir $1{,}5$ cm kortere hver time.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="lin-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -287,7 +341,7 @@ print(a, b)   # 2.0 -3.0</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4B har 8 spørsmål. Delkapitlet har én video: Lineære funksjoner. Neste tema er <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</p>
+  <p>Quizen i 4B har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="lin-oppsummering">

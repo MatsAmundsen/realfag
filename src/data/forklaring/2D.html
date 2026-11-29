@@ -9,6 +9,7 @@
   <a href="#fk-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fk-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fk-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fk-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fk-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fk-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -63,6 +64,16 @@
   <p>Det finnes også en alternativ måte, ac-metoden. Du multipliserer $a$ med konstantleddet, deler midtleddet i to ledd og grupperer som i 2C. Den er vist som alternativ i Eksempel 4.</p>
   <h5>Fullstendige kvadraters metode</h5>
   <p>Noen uttrykk er nesten et fullstendig kvadrat. Uttrykket $x^2+6x$ mangler tallet $9$. Du legger til $9$ og trekker fra $9$, slik at verdien ikke endres. Da får du $(x+3)^2-9$. Dette er en differanse mellom to kvadrater. Da kan du bruke konjugatsetningen.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: hvilken metode skal jeg velge?</h5>
+  <ol class="brok-list">
+    <li>Er det en felles faktor? Ta den ut først, for eksempel $2x^2-18=2(x^2-9)$.</li>
+    <li>Er det to kvadrater med minus imellom? Bruk konjugatsetningen.</li>
+    <li>Er første og siste ledd kvadrater, og er midtleddet det dobbelte produktet? Bruk første eller andre kvadratsetning.</li>
+    <li>Er tallet foran $x^2$ lik $1$ og finner du to heltall med riktig sum og produkt? Bruk sum og produkt.</li>
+    <li>Ellers: fullfør kvadratet, eller finn nullpunktene med abc-formelen (3D og 3F).</li>
+  </ol>
+  </div>
 </section>
 
 <section class="brok-section" id="fk-regler">
@@ -240,6 +251,13 @@
     <div class="brok-math">a) $x^2-16=(x-4)(x+4)$</div>
     <p>b) Nei. $x^2+16$ kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Faktoriser $x^4-16$ så langt det går med reelle tall.</p>
+    <p><em>Tenk slik:</em> $x^4=(x^2)^2$ og $16=4^2$. Bruk konjugatsetningen, og se etter om en av faktorene kan faktoriseres videre.</p>
+    <div class="brok-math">$x^4-16=(x^2-4)(x^2+4)=(x-2)(x+2)(x^2+4)$</div>
+    <p>$x^2+4$ kan ikke faktoriseres med reelle tall, fordi $x^2+4$ aldri blir $0$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fk-feil">
@@ -301,6 +319,30 @@ for p in range(-20, 21):
             print(p, q)   # -5 4  og  4 -5</code></pre>
 </section>
 
+<section class="brok-section" id="fk-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Faktoriser $x^2-7x+12$.</span></summary>
+    <div class="brok-sjekk-svar">To tall med sum $-7$ og produkt $12$: $-3$ og $-4$. Svaret er $(x-3)(x-4)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Faktoriser $3x^2-12$.</span></summary>
+    <div class="brok-sjekk-svar">$3(x^2-4)=3(x-2)(x+2)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvilket tall mangler for at $x^2+8x+\square$ skal bli et fullstendig kvadrat?</span></summary>
+    <div class="brok-sjekk-svar">$\left(\dfrac{8}{2}\right)^2=16$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Kan $x^2+2x+5$ faktoriseres med reelle tall?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $x^2+2x+5=(x+1)^2+4$, som aldri blir $0$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fk-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -327,7 +369,7 @@ for p in range(-20, 21):
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2D har 11 spørsmål. Delkapitlet har tre videoer: Faktorisering med kvadratsetninger, Gjenkjenne fullstendige kvadrater og Fullstendige kvadraters metode. Faktorisering brukes videre i <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a> og i <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</p>
+  <p>Quizen i 2D har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Faktorisering brukes videre i <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a> og i <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</p>
 </section>
 
 <section class="brok-section" id="fk-oppsummering">

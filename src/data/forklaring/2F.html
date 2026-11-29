@@ -9,6 +9,7 @@
   <a href="#fg-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fg-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fg-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fg-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fg-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fg-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -270,6 +271,13 @@
     <p><strong>Eksempel 8.</strong> Hvilken er den første figuren i eksempel 6 som har mer enn $1000$ prikker? Se programmet under «Med digitale verktøy».</p>
     <p><em>Tenk slik:</em> Vi trenger $n(n+1)>1000$. Med $n=31$ er $31\cdot 32=992$, som er for lite. Med $n=32$ er $32\cdot 33=1056$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Figur $n$ er et kvadrat med $n$ prikker på hver side, men bare kanten er tegnet. Finn en formel for antall prikker, og begrunn den ut fra figuren.</p>
+    <p><em>Tenk slik:</em> Tell de fire sidene, men pass på at hjørnene ikke telles to ganger.</p>
+    <p>Hver side har $n$ prikker. Fire sider gir $4n$, men da er de fire hjørnene telt to ganger. Antallet er derfor $4n-4$, for $n\geq 2$.</p>
+    <p>Sjekk: $n=2$ gir $4$ prikker (bare hjørnene), og $n=3$ gir $8$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fg-feil">
@@ -323,6 +331,30 @@ while n*(n + 1) &lt;= 1000:
 print(n, n*(n + 1))   # 32 1056</code></pre>
 </section>
 
+<section class="brok-section" id="fg-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Snu formelen $v=\dfrac{s}{t}$ slik at $t$ står alene.</span></summary>
+    <div class="brok-sjekk-svar">$t=\dfrac{s}{v}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En formel gir $3,\ 7,\ 11,\ 15$. Hva er formelen?</span></summary>
+    <div class="brok-sjekk-svar">$4n-1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor er ikke tre riktige verdier nok til å vise at en formel stemmer?</span></summary>
+    <div class="brok-sjekk-svar">Formelen skal gjelde for alle figurer. Du må begrunne den ut fra hvordan figurene er bygd opp.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva skjer med arealet av et kvadrat når siden tredobles?</span></summary>
+    <div class="brok-sjekk-svar">Arealet blir $9$ ganger så stort, fordi $(3s)^2=9s^2$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fg-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -347,7 +379,7 @@ print(n, n*(n + 1))   # 32 1056</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2F har 11 spørsmål. Delkapitlet har tre videoer: Formler for figurtall, Å lage formler og uttrykk og Omgjøring av formler. Neste kapittel begynner med <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</p>
+  <p>Quizen i 2F har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste kapittel begynner med <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</p>
 </section>
 
 <section class="brok-section" id="fg-oppsummering">

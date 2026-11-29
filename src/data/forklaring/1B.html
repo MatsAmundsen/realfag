@@ -9,6 +9,7 @@
   <a href="#fpk-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fpk-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fpk-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fpk-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fpk-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fpk-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -54,6 +55,11 @@
   <p>Del på det minste primtallet som går opp, og fortsett med svaret til du står igjen med $1$. Samle like faktorer som potenser. Hvert naturlig tall større enn $1$ har bare én primtallsfaktorisering, bortsett fra rekkefølgen.</p>
   <h5>Steg 5: kvadratrot</h5>
   <p>$\sqrt{a}$ er det tallet som er $0$ eller positivt, og som ganget med seg selv gir $a$. Derfor er $\sqrt{25}=5$ og ikke $-5$. Roten av et negativt tall er ikke et reelt tall. For å forenkle en rot finner du det største kvadrattallet som er en faktor under rottegnet, og trekker roten av det ut foran.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: fra mønster til formel, og fra faktorer til røtter</h5>
+  <p><strong>Finn formelen i tre trinn.</strong> 1) Skriv opp antallet i figur $1$, $2$, $3$, $4$. 2) Regn ut hvor mye det øker fra figur til figur. 3) Er økningen den samme hver gang, er formelen på formen $a\cdot n+b$, der $a$ er økningen. Øker økningen med det samme hver gang, inneholder formelen $n^2$. Kvadrattallene $n^2$ og trekanttallene $\dfrac{n(n+1)}{2}$ er de to du oftest møter.</p>
+  <p><strong>Primtallsfaktorer forteller alt om et tall.</strong> Når du har skrevet et tall som et produkt av primtall, kan du lese av hva det er delelig med, om det er et kvadrattall, og hvordan roten kan forenkles. $72=2^3\cdot 3^2$. Alle eksponentene må være partall for at tallet skal være et kvadrattall, så $72$ er ikke et. Til roten tar du ut parene: $\sqrt{72}=\sqrt{2^2\cdot 3^2\cdot 2}=2\cdot 3\cdot\sqrt{2}=6\sqrt{2}$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fpk-regler">
@@ -228,6 +234,26 @@
     <p><em>Tenk slik:</em> Gang teller og nevner med $\sqrt{2}$. Da blir nevneren $\sqrt{2}\cdot\sqrt{2}=2$.</p>
     <div class="brok-math">$\dfrac{6}{\sqrt{2}}=\dfrac{6\sqrt{2}}{2}=3\sqrt{2}$</div>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Er $91$ et primtall? Er $97$ et primtall?</p>
+    <p><em>Tenk slik:</em> Du trenger bare å prøve primtall opp til $\sqrt{n}$. Har tallet en faktor større enn roten, har det også en mindre.</p>
+    <p>$\sqrt{91}\approx 9{,}5$, så vi prøver $2$, $3$, $5$ og $7$. $91=7\cdot 13$, så $91$ er ikke et primtall.</p>
+    <p>$\sqrt{97}\approx 9{,}8$. $97$ er ikke delelig med $2$, $3$, $5$ eller $7$. Da er $97$ et primtall.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Figur $1$ har $2$ prikker, figur $2$ har $6$, figur $3$ har $12$ og figur $4$ har $20$. Finn en formel for figur $n$, og finn figur $10$.</p>
+    <p><em>Tenk slik:</em> Økningen er $4$, $6$, $8$. Den øker med $2$ hver gang, så formelen har et $n^2$-ledd. Prøv å skrive tallene som et produkt.</p>
+    <div class="brok-math">$2=1\cdot 2,\quad 6=2\cdot 3,\quad 12=3\cdot 4,\quad 20=4\cdot 5$</div>
+    <p>Mønsteret er $n(n+1)=n^2+n$. Figur $10$ har $10\cdot 11=110$ prikker. Dette er rektangeltall, og de er det dobbelte av trekanttallene.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Forenkle $\sqrt{50}-\sqrt{18}+\sqrt{8}$ og $\dfrac{\sqrt{45}}{\sqrt{5}}$.</p>
+    <p><em>Tenk slik:</em> Primtallsfaktoriser tallet under roten og ta ut kvadratfaktorene. Bare like røtter kan legges sammen.</p>
+    <div class="brok-math">$\sqrt{50}=\sqrt{25\cdot 2}=5\sqrt{2},\quad \sqrt{18}=3\sqrt{2},\quad \sqrt{8}=2\sqrt{2}$</div>
+    <div class="brok-math">$5\sqrt{2}-3\sqrt{2}+2\sqrt{2}=4\sqrt{2}$</div>
+    <div class="brok-math">$\dfrac{\sqrt{45}}{\sqrt{5}}=\sqrt{\dfrac{45}{5}}=\sqrt{9}=3$</div>
+  </div>
 </section>
 
 <section class="brok-section" id="fpk-feil">
@@ -290,6 +316,30 @@ print([k * (k + 1) // 2 for k in range(1, 6)])
   <p>Programmet prøver også $d=4$, men da er alle toerne allerede delt bort, så $4$ går aldri opp.</p>
 </section>
 
+<section class="brok-section" id="fpk-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor er $2$ det eneste primtallet som er et partall?</span></summary>
+    <div class="brok-sjekk-svar">Alle andre partall er delelige med $2$ og har dermed minst tre faktorer: $1$, $2$ og seg selv.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Primtallsfaktoriser $180$.</span></summary>
+    <div class="brok-sjekk-svar">$180=2^2\cdot 3^2\cdot 5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Er $\sqrt{2}+\sqrt{3}=\sqrt{5}$?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $\sqrt{2}+\sqrt{3}\approx 3{,}15$, mens $\sqrt{5}\approx 2{,}24$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Et mønster øker med $5$ hver gang og starter med $3$ i figur $1$. Hva er formelen?</span></summary>
+    <div class="brok-sjekk-svar">$5n-2$. Sjekk: figur $1$ gir $3$, figur $2$ gir $8$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fpk-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -316,7 +366,7 @@ print([k * (k + 1) // 2 for k in range(1, 6)])
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1B har 12 spørsmål. Delkapitlet har én video: Kvadratrøtter. Neste delkapittel er <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</p>
+  <p>Quizen i 1B har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</p>
 </section>
 
 <section class="brok-section" id="fpk-oppsummering">

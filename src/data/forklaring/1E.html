@@ -9,6 +9,7 @@
   <a href="#stf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#stf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#stf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#stf-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#stf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#stf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -53,6 +54,12 @@
   <p>Her finnes ingen snarvei med eksponentene. Skriv begge tallene med samme tierpotens, og legg sammen tallene foran.</p>
   <h5>Steg 5: gjeldende siffer</h5>
   <p>Gjeldende siffer viser hvor nøyaktig et tall er. Alle siffer som ikke er null, teller. Nuller mellom slike siffer teller. Nuller foran det første sifferet som ikke er null, teller ikke. Nuller til slutt etter kommaet teller, for de viser at du har målt så nøyaktig. Når tallene er målinger eller avrundede tall, skal svaret ved ganging og deling ha like mange gjeldende siffer som tallet med færrest. I rene regnestykker med nøyaktige tall gjelder ikke dette.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: eksponenten er størrelsesordenen</h5>
+  <p>Eksponenten i $a\cdot 10^n$ sier hvor stort tallet er, omtrent. Tall med samme eksponent ligger innenfor en faktor $10$ fra hverandre. Vil du sammenligne to tall på standardform, ser du derfor først på eksponenten. Bare hvis eksponentene er like, sammenligner du $a$.</p>
+  <p>Når du ganger eller deler, regner du med tallene for seg og potensene for seg. Når du legger sammen, må potensene være like først. Det er samme logikk som med enheter: $3$ meter pluss $40$ centimeter er ikke $43$ av noe, før du har gjort om til samme enhet.</p>
+  <p>Ved ganging og deling skal svaret ha like mange gjeldende siffer som det tallet i oppgaven som har færrest. Rund av til slutt, ikke underveis.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="stf-regler">
@@ -144,6 +151,26 @@
     <p><em>Tenk slik:</em> $2{,}4$ har to gjeldende siffer og $125$ har tre. Svaret får to.</p>
     <p>$2{,}4\cdot 125=300$. Med to gjeldende siffer skriver vi $3{,}0\cdot 10^2$ m.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Ordne fra minst til størst: $3{,}2\cdot 10^{-4}$, $9{,}1\cdot 10^{-5}$, $1{,}5\cdot 10^{-4}$.</p>
+    <p><em>Tenk slik:</em> Minst eksponent betyr minst tall, fordi alle $a$ ligger mellom $1$ og $10$.</p>
+    <p>$10^{-5}$ er minst, så $9{,}1\cdot 10^{-5}$ er minst. Av de to med $10^{-4}$ er $1{,}5$ minst.</p>
+    <div class="brok-math">$9{,}1\cdot 10^{-5}\lt 1{,}5\cdot 10^{-4}\lt 3{,}2\cdot 10^{-4}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $(3\cdot 10^4)^2$ og $\sqrt{1{,}6\cdot 10^{9}}$.</p>
+    <p><em>Tenk slik:</em> Potens av et produkt: hver faktor opphøyes. For roten må eksponenten være et partall, så skriv om først.</p>
+    <div class="brok-math">$(3\cdot 10^4)^2=9\cdot 10^8$</div>
+    <div class="brok-math">$\sqrt{1{,}6\cdot 10^{9}}=\sqrt{16\cdot 10^{8}}=4\cdot 10^{4}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Jorda har masse $5{,}97\cdot 10^{24}$ kg og Månen $7{,}35\cdot 10^{22}$ kg. Hvor mange ganger tyngre er jorda, og hva er den samlede massen?</p>
+    <p><em>Tenk slik:</em> Deling: tall for seg og potenser for seg. Sum: gjør potensene like først.</p>
+    <div class="brok-math">$\dfrac{5{,}97\cdot 10^{24}}{7{,}35\cdot 10^{22}}=0{,}812\ldots\cdot 10^{2}\approx 81{,}2$</div>
+    <div class="brok-math">$5{,}97\cdot 10^{24}+0{,}0735\cdot 10^{24}=6{,}0435\cdot 10^{24}\approx 6{,}04\cdot 10^{24}\ \text{kg}$</div>
+    <p>Jorda er omtrent $81$ ganger tyngre. Begge massene er oppgitt med tre gjeldende siffer, så svarene får også tre.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="stf-feil">
@@ -198,6 +225,30 @@ print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
   <p>Python skriver <code>2.4e+04</code> for $2{,}4\cdot 10^4$. Den siste verdien er svaret i eksempel 6 med to gjeldende siffer.</p>
 </section>
 
+<section class="brok-section" id="stf-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Skriv $0{,}000\,705$ på standardform.</span></summary>
+    <div class="brok-sjekk-svar">$7{,}05\cdot 10^{-4}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor mange gjeldende siffer har $0{,}0300$?</span></summary>
+    <div class="brok-sjekk-svar">Tre: $3$, $0$, $0$. Nullene foran teller ikke, nullene bak teller.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Regn ut $\dfrac{8\cdot 10^{3}}{2\cdot 10^{-2}}$.</span></summary>
+    <div class="brok-sjekk-svar">$4\cdot 10^{5}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Er $12\cdot 10^5$ på standardform?</span></summary>
+    <div class="brok-sjekk-svar">Nei, $12$ er større enn $10$. Riktig er $1{,}2\cdot 10^6$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="stf-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -221,7 +272,7 @@ print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1E har 11 spørsmål. Delkapitlet har én video: Standardform. Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
+  <p>Quizen i 1E har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
 </section>
 
 <section class="brok-section" id="stf-oppsummering">

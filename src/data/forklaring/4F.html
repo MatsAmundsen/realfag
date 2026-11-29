@@ -9,6 +9,7 @@
   <a href="#eks-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#eks-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#eks-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#eks-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#eks-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#eks-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -60,6 +61,12 @@
   <p>Hvis du kjenner to punkter, setter du dem inn i $a\cdot b^x$. Da får du to likninger. Hvis det ene punktet har $x=0$, får du $a$ direkte. Ellers deler du den ene likningen på den andre, slik at $a$ forsvinner. Det fungerer fordi uttrykket er et produkt.</p>
   <h5>Steg 5: halveringstid og doblingstid</h5>
   <p><strong>Halveringstiden</strong> er tiden det tar før verdien er halvert. <strong>Doblingstiden</strong> er tiden det tar før den er doblet. For en eksponentialfunksjon er disse tidene de samme uansett hvor du starter. Du finner dem ved å løse $b^T=0{,}5$ eller $b^T=2$, digitalt eller ved å prøve deg fram.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: lineær vekst legger til, eksponentiell vekst ganger</h5>
+  <p>Den viktigste forskjellen er hva som skjer for hvert steg. Ved lineær vekst <em>legges</em> det samme tallet til hver gang: $100$, $120$, $140$, $160$. Ved eksponentiell vekst <em>ganges</em> det med det samme tallet hver gang: $100$, $120$, $144$, $172{,}8$. Se på en tabell: er differansene like, er veksten lineær. Er forholdene like, er den eksponentiell.</p>
+  <p>I $f(x)=a\cdot b^x$ er $a=f(0)$ startverdien, og $b$ er vekstfaktoren. Vekstfaktoren $b=1+\dfrac{p}{100}$ ved vekst og $b=1-\dfrac{p}{100}$ ved nedgang. $b>1$ gir vekst og $0\lt b\lt 1$ gir nedgang.</p>
+  <p>Over lang tid vinner eksponentiell vekst alltid over lineær vekst, selv om den starter langsommere.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="eks-regler">
@@ -200,6 +207,20 @@
     <div class="brok-math">$50000\cdot 1{,}02^{-4}\approx 46192$</div>
     <p>I (b) var prisen omtrent $46\,192$ kr.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Avgjør om tabellene viser lineær eller eksponentiell vekst: A: $5,\ 8,\ 11,\ 14$. B: $5,\ 10,\ 20,\ 40$. C: $200,\ 180,\ 162,\ 145{,}8$.</p>
+    <p><em>Tenk slik:</em> Regn ut differansene og forholdene mellom tall som følger etter hverandre.</p>
+    <p>A: differansen er alltid $3$, så veksten er lineær: $f(x)=3x+5$.</p>
+    <p>B: forholdet er alltid $2$, så veksten er eksponentiell: $f(x)=5\cdot 2^x$.</p>
+    <p>C: forholdet er alltid $0{,}9$, så det er eksponentiell nedgang med $10\ \%$: $f(x)=200\cdot 0{,}9^x$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> En bil kostet $400\,000$ kr og taper $15\ \%$ av verdien hvert år. Hva er verdien etter $5$ år? Finn med GeoGebra når verdien er under halvparten.</p>
+    <p><em>Tenk slik:</em> Vekstfaktoren er $1-0{,}15=0{,}85$.</p>
+    <div class="brok-math">$V(5)=400\,000\cdot 0{,}85^5\approx 177\,482$</div>
+    <p>Verdien er omtrent $177\,000$ kr etter $5$ år. Likningen $400\,000\cdot 0{,}85^x=200\,000$ gir $x\approx 4{,}3$, så verdien er under halvparten i løpet av det femte året.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="eks-feil">
@@ -256,6 +277,30 @@ print(t, round(m, 1))   # 4 81.9</code></pre>
   <p>Etter $4$ hele timer er mengden for første gang under halvparten. Det stemmer med at halveringstiden er litt over $3$ timer.</p>
 </section>
 
+<section class="brok-section" id="eks-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er vekstfaktoren ved en økning på $3{,}5\ \%$?</span></summary>
+    <div class="brok-sjekk-svar">$1{,}035$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva er startverdien i $f(x)=250\cdot 1{,}08^x$?</span></summary>
+    <div class="brok-sjekk-svar">$250$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">En pris øker med $10\ \%$ og synker så med $10\ \%$. Er den tilbake der den startet?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $1{,}1\cdot 0{,}9=0{,}99$, så den er $1\ \%$ lavere.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er halveringstiden når $f(x)=80\cdot 0{,}5^{x/6}$?</span></summary>
+    <div class="brok-sjekk-svar">$6$, fordi verdien halveres hver gang $x$ øker med $6$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="eks-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -280,7 +325,7 @@ print(t, round(m, 1))   # 4 81.9</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4F har 8 spørsmål. Delkapitlet har én video: Eksponentialfunksjoner. Neste tema er <a href="/oppgaver/kap4/4G">4G Vekstfart</a>.</p>
+  <p>Quizen i 4F har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4G">4G Vekstfart</a>.</p>
 </section>
 
 <section class="brok-section" id="eks-oppsummering">

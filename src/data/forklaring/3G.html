@@ -9,6 +9,7 @@
   <a href="#pd-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#pd-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#pd-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pd-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#pd-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#pd-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -234,6 +235,13 @@
     <div class="brok-math">$P(x)=a(x+1)(x-2)(x-3)\ \Rightarrow\ P(0)=a\cdot 1\cdot(-2)\cdot(-3)=6a=12\ \Rightarrow\ a=2$</div>
     <p>Altså er $P(x)=2(x+1)(x-2)(x-3)$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-2">Middels</span> Utfør $(x^2+3x+5):(x+1)$ og skriv svaret med rest.</p>
+    <p><em>Tenk slik:</em> Divider som vanlig. Det som blir igjen til slutt, er resten.</p>
+    <div class="brok-math">$(x^2+3x+5):(x+1)=x+2+\dfrac{3}{x+1}$</div>
+    <p>Kontroll: $(x+1)(x+2)+3=x^2+3x+2+3=x^2+3x+5$. Resten $3$ er også $P(-1)=1-3+5$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="pd-feil">
@@ -283,6 +291,30 @@
 print(P(-1), P(2), P(-3))   # 0 0 0</code></pre>
 </section>
 
+<section class="brok-section" id="pd-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Går $(x^3-1):(x-1)$ opp?</span></summary>
+    <div class="brok-sjekk-svar">Ja. $P(1)=1-1=0$, så $x-1$ er en faktor.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva er resten når $x^2+4$ deles på $x-2$?</span></summary>
+    <div class="brok-sjekk-svar">$P(2)=8$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvilke heltall bør du prøve som nullpunkt for $x^3-2x^2-5x+6$?</span></summary>
+    <div class="brok-sjekk-svar">Delerne av $6$: $\pm 1$, $\pm 2$, $\pm 3$ og $\pm 6$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvorfor trenger du plassholdere som $0x$?</span></summary>
+    <div class="brok-sjekk-svar">For at leddene med samme potens skal stå under hverandre når du trekker fra.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="pd-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -307,7 +339,7 @@ print(P(-1), P(2), P(-3))   # 0 0 0</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3G har 10 spørsmål. Delkapitlet har én video: Polynomdivisjon. Dette er det siste faglige delkapitlet i kapittel 3.</p>
+  <p>Quizen i 3G har 10 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Dette er det siste faglige delkapitlet i kapittel 3.</p>
 </section>
 
 <section class="brok-section" id="pd-oppsummering">

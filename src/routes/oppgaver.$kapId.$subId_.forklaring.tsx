@@ -3,6 +3,8 @@ import { createFileRoute, Link, redirect, useNavigate } from "@tanstack/react-ro
 import { ArrowLeft } from "lucide-react";
 import { CHAPTER_META, fagsok, findKap, findSub } from "@/data/content";
 import { harForklaring, lastForklaring } from "@/data/forklaring";
+import { videoerForForklaring } from "@/data/forklaring-videoer";
+import { ForklaringVideoer } from "@/components/ForklaringVideoer";
 import { ChapterSidebar } from "@/components/ChapterSidebar";
 import { MobilDelkapNav } from "@/components/MobilDelkapNav";
 import { KatexHtml } from "@/components/KatexHtml";
@@ -37,6 +39,7 @@ function ForklaringPage() {
   const navigate = useNavigate();
   const kap = findKap(kapId);
   const dk = findSub(kapId, subId);
+  const videoer = useMemo(() => videoerForForklaring(subId), [subId]);
 
   // Forrige/neste forklaring: i rekkefølgen i fagsok, bare delkapitler som har forklaring.
   const nav = useMemo(() => {
@@ -84,7 +87,7 @@ function ForklaringPage() {
   }
 
   return (
-    <section className="view-section">
+    <section className="view-section forklaring-wide">
       <ChapterSidebar kapId={kapId} subId={subId} />
       <div className="content-area">
         <MobilDelkapNav kapId={kapId} subId={subId} />
@@ -96,14 +99,17 @@ function ForklaringPage() {
             <ArrowLeft size={16} aria-hidden="true" /> Tilbake til oppgavene i {dk.tittel}
           </Link>
         </p>
-        <article className="task-card fagstoff-article forklaring-article" onClick={onContentClick}>
-          <h1 className="task-title" style={{ marginBottom: "1rem" }}>
-            Forklaring: {dk.tittel}
-          </h1>
-          <div className="fagstoff-content">
-            <KatexHtml html={html} mode="article" />
-          </div>
-        </article>
+        <div className={`forklaring-layout${videoer.length ? " har-videoer" : ""}`}>
+          <ForklaringVideoer videoer={videoer} tema={dk.tittel} />
+          <article className="task-card fagstoff-article forklaring-article" onClick={onContentClick}>
+            <h1 className="task-title" style={{ marginBottom: "1rem" }}>
+              Forklaring: {dk.tittel}
+            </h1>
+            <div className="fagstoff-content">
+              <KatexHtml html={html} mode="article" />
+            </div>
+          </article>
+        </div>
         <div className="sub-nav">
           {nav.prev ? (
             <Link to="/oppgaver/$kapId/$subId/forklaring" params={{ kapId: nav.prev.kapId, subId: nav.prev.subId }} className="hint-btn">

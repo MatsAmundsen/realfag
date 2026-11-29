@@ -9,6 +9,7 @@
   <a href="#raf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#raf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#raf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#raf-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#raf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#raf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -56,6 +57,16 @@
   <p>Nær et tall der nevneren er $0$ og telleren ikke er $0$, deler du et tall som ikke er lite på et svært lite tall. Da blir funksjonsverdien svært stor positiv eller negativ. Grafen nærmer seg en loddrett linje $x=k$ uten å nå den. Linja kalles en <strong>loddrett asymptote</strong>. Hvis telleren også er $0$ i samme punkt, må du forkorte først. Er nevneren fortsatt $0$ etter forkortingen, er det en loddrett asymptote. Er den ikke det, blir det et <strong>hull</strong> i grafen.</p>
   <h5>Steg 5: vannrett asymptote</h5>
   <p>For store positive og negative $x$ er det leddene med høyest grad som teller mest. Grafen kan da nærme seg en vannrett linje $y=L$, kalt en <strong>vannrett asymptote</strong>. Sammenlign graden i teller og nevner (se boksen under).</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: skisser grafen i fem trinn</h5>
+  <ol class="brok-list">
+    <li>Faktoriser teller og nevner, og stryk felles faktorer. Husk at de strøkne $x$-verdiene fortsatt er utenfor definisjonsmengden (hull i grafen).</li>
+    <li>Nullpunkter i nevneren gir loddrette asymptoter.</li>
+    <li>Nullpunkter i telleren gir nullpunkter for funksjonen.</li>
+    <li>Sammenlign gradene for å finne vannrett asymptote.</li>
+    <li>Regn ut én eller to funksjonsverdier på hver side av den loddrette asymptoten, så du vet hvilken vei greinene går.</li>
+  </ol>
+  </div>
 </section>
 
 <section class="brok-section" id="raf-regler">
@@ -240,6 +251,13 @@
     <div class="brok-math">$G(x)=15+\dfrac{2000}{x}\qquad G(100)=15+20=35$</div>
     <p>Når $x$ blir stor, går $\dfrac{2000}{x}$ mot $0$. Da nærmer $G(x)$ seg $15$ kroner. De faste kostnadene fordeles på flere varer. Den vannrette asymptoten er $y=15$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Skisser $f(x)=\dfrac{x-3}{x+1}$ ved å finne asymptoter, nullpunkt og noen punkter.</p>
+    <p><em>Tenk slik:</em> Følg de fem trinnene.</p>
+    <p>Loddrett asymptote $x=-1$. Nullpunkt $x=3$. Samme grad i teller og nevner gir vannrett asymptote $y=\dfrac{1}{1}=1$.</p>
+    <p>$f(0)=-3$ og $f(-2)=\dfrac{-5}{-1}=5$. Til høyre for asymptoten ligger grafen under $y=1$ og går gjennom $(0,-3)$ og $(3,0)$. Til venstre ligger den over $y=1$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="raf-feil">
@@ -293,6 +311,30 @@
 print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
 </section>
 
+<section class="brok-section" id="raf-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er den loddrette asymptoten til $f(x)=\dfrac{2}{x-4}$?</span></summary>
+    <div class="brok-sjekk-svar">$x=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva er den vannrette asymptoten til $f(x)=\dfrac{3x+1}{x-2}$?</span></summary>
+    <div class="brok-sjekk-svar">$y=3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Har $f(x)=\dfrac{x^2-1}{x-1}$ en loddrett asymptote?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $f(x)=x+1$ for $x\neq 1$, så grafen har et hull i $(1,2)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er den vannrette asymptoten når nevneren har høyere grad enn telleren?</span></summary>
+    <div class="brok-sjekk-svar">$y=0$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="raf-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -318,7 +360,7 @@ print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4D har 8 spørsmål. Delkapitlet har én video: Rasjonale funksjoner og asymptoter. Neste tema er <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>.</p>
+  <p>Quizen i 4D har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="raf-oppsummering">

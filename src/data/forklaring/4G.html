@@ -9,6 +9,7 @@
   <a href="#vf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#vf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#vf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#vf-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#vf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#vf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -114,6 +115,13 @@
     <li>Med et lite intervall: regn ut gjennomsnittlig vekstfart fra $x$ til $x+0{,}01$ eller over et lite intervall rundt $x$.</li>
     <li>Digitalt: la GeoGebra tegne tangenten og regne ut stigningstallet. I 4H lærer du å regne det ut eksakt.</li>
   </ul>
+  <div class="brok-utdyp">
+  <h5>Utdyping: enheter, og sekanter som krymper</h5>
+  <p>Vekstfart har alltid enheten «$y$-enhet per $x$-enhet». Er $f(t)$ temperaturen i grader etter $t$ minutter, måles vekstfarten i grader per minutt. Svaret på en oppgave om vekstfart er ikke ferdig før du har skrevet enheten og sagt hva tallet betyr.</p>
+  <p>Den momentane vekstfarten i $x=a$ kan du finne tilnærmet ved å regne gjennomsnittlig vekstfart i stadig mindre intervaller $[a,a+h]$. For $f(x)=x^2$ i $x=3$:</p>
+  <div class="brok-table-wrap"><table class="brok-table"><thead><tr><th>$h$</th><th>$1$</th><th>$0{,}1$</th><th>$0{,}01$</th><th>$0{,}001$</th></tr></thead><tbody><tr><td>$\dfrac{f(3+h)-f(3)}{h}$</td><td>$7$</td><td>$6{,}1$</td><td>$6{,}01$</td><td>$6{,}001$</td></tr></tbody></table></div>
+  <p>Tallene nærmer seg $6$. Den momentane vekstfarten i $x=3$ er $6$. Det er stigningstallet til tangenten i punktet $(3,9)$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="vf-regler">
@@ -208,6 +216,21 @@
     <div class="brok-math">$p(0)=0\qquad p(4)=0\qquad \dfrac{0-0}{4-0}=0$</div>
     <p>Gjennomsnittet er $0$, selv om funksjonen stiger opp til toppunktet $(2,4)$ og synker etterpå. Snittet sier bare noe om endepunktene.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Temperaturen i en kopp te er $T(t)=20+70\cdot 0{,}9^t$ grader etter $t$ minutter. Finn den gjennomsnittlige vekstfarten de første $5$ minuttene, og tolk svaret.</p>
+    <p><em>Tenk slik:</em> Regn ut $T(0)$ og $T(5)$, og del endringen på $5$.</p>
+    <div class="brok-math">$T(0)=90,\qquad T(5)=20+70\cdot 0{,}9^5\approx 61{,}3$</div>
+    <div class="brok-math">$\dfrac{61{,}3-90}{5-0}\approx -5{,}7$</div>
+    <p>Teen ble i gjennomsnitt omtrent $5{,}7$ grader kaldere per minutt de første fem minuttene. Minustegnet betyr at temperaturen synker.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Bruk sekanter med $h=0{,}1$ og $h=0{,}01$ til å anslå den momentane vekstfarten til $f(x)=x^3$ i $x=2$.</p>
+    <p><em>Tenk slik:</em> Regn ut $\dfrac{f(2+h)-f(2)}{h}$ for hver $h$.</p>
+    <div class="brok-math">$h=0{,}1:\ \dfrac{2{,}1^3-8}{0{,}1}=\dfrac{9{,}261-8}{0{,}1}=12{,}61$</div>
+    <div class="brok-math">$h=0{,}01:\ \dfrac{2{,}01^3-8}{0{,}01}=12{,}0601$</div>
+    <p>Tallene nærmer seg $12$. Den momentane vekstfarten i $x=2$ er $12$. I 4H ser du at derivasjonsregelen gir det samme: $3\cdot 2^2=12$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="vf-feil">
@@ -263,6 +286,30 @@ print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
   <p>Prøv med <code>h = 0.0001</code> og se at svaret kommer enda nærmere $3$.</p>
 </section>
 
+<section class="brok-section" id="vf-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er gjennomsnittlig vekstfart til $f(x)=2x+5$ i $[1,10]$?</span></summary>
+    <div class="brok-sjekk-svar">$2$. For en lineær funksjon er vekstfarten lik stigningstallet overalt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En bil har kjørt $120$ km etter $2$ timer og $300$ km etter $5$ timer. Hva er gjennomsnittsfarten mellom disse tidspunktene?</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{300-120}{5-2}=60$ km/t.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er forskjellen på en sekant og en tangent?</span></summary>
+    <div class="brok-sjekk-svar">En sekant går gjennom to punkter på grafen. En tangent berører grafen i ett punkt og har samme retning som grafen der.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er den momentane vekstfarten i et toppunkt?</span></summary>
+    <div class="brok-sjekk-svar">$0$. Tangenten er vannrett.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="vf-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -288,7 +335,7 @@ print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4G har 8 spørsmål. Delkapitlet har én video: Gjennomsnittlig vekstfart. Neste tema er <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>.</p>
+  <p>Quizen i 4G har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>.</p>
 </section>
 
 <section class="brok-section" id="vf-oppsummering">

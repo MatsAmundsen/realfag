@@ -9,6 +9,7 @@
   <a href="#ab-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ab-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#ab-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ab-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#ab-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#ab-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -165,6 +166,20 @@
     <div class="brok-math">$\dfrac{1}{x}+\dfrac{1}{2}=\dfrac{2+x}{2x}$ og $\dfrac{1}{x}-\dfrac{1}{2}=\dfrac{2-x}{2x}$</div>
     <div class="brok-math">$\dfrac{2+x}{2x}\cdot\dfrac{2x}{2-x}=\dfrac{2+x}{2-x}$, for $x\neq 0$ og $x\neq 2$</div>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-2">Middels</span> Trekk sammen $\dfrac{3}{x-2}+\dfrac{x+1}{2-x}$.</p>
+    <p><em>Tenk slik:</em> $2-x=-(x-2)$. Bytt fortegn i nevneren og foran brøken, så får brøkene samme nevner.</p>
+    <div class="brok-math">$\dfrac{3}{x-2}-\dfrac{x+1}{x-2}=\dfrac{3-(x+1)}{x-2}=\dfrac{2-x}{x-2}=-1$</div>
+    <p>Svaret gjelder for $x\neq 2$. Parentesen rundt $x+1$ er nødvendig, ellers blir fortegnet på $1$ feil.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Forenkle $\left(\dfrac{x}{x-1}-\dfrac{1}{x+1}\right)\cdot\dfrac{x^2-1}{x^2+1}$.</p>
+    <p><em>Tenk slik:</em> Trekk sammen parentesen først. Faktoriser $x^2-1$ med konjugatsetningen, så kan du forkorte.</p>
+    <div class="brok-math">$\dfrac{x}{x-1}-\dfrac{1}{x+1}=\dfrac{x(x+1)-(x-1)}{(x-1)(x+1)}=\dfrac{x^2+1}{(x-1)(x+1)}$</div>
+    <div class="brok-math">$\dfrac{x^2+1}{(x-1)(x+1)}\cdot\dfrac{(x-1)(x+1)}{x^2+1}=1$</div>
+    <p>Svaret er $1$ for alle $x\neq\pm 1$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ab-feil">
@@ -231,6 +246,30 @@ except ZeroDivisionError:
     print("x = 3 er ikke tillatt")</code></pre>
 </section>
 
+<section class="brok-section" id="ab-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvilke verdier er forbudt i $\dfrac{5}{x^2-9}$?</span></summary>
+    <div class="brok-sjekk-svar">$x=3$ og $x=-3$, fordi nevneren da blir $0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Forkort $\dfrac{4x+8}{x+2}$.</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{4(x+2)}{x+2}=4$, for $x\neq -2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er fellesnevneren til $\dfrac{1}{x}$ og $\dfrac{1}{x^2}$?</span></summary>
+    <div class="brok-sjekk-svar">$x^2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvorfor kan du ikke forkorte $\dfrac{x+3}{x}$?</span></summary>
+    <div class="brok-sjekk-svar">$x$ er et ledd i telleren, ikke en faktor.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="ab-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -255,7 +294,7 @@ except ZeroDivisionError:
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2E har 11 spørsmål. Delkapitlet har to videoer: Brøkregning med bokstaver og Brudden brøk. Likninger med brøker kommer i <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
+  <p>Quizen i 2E har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Likninger med brøker kommer i <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="ab-oppsummering">

@@ -9,6 +9,7 @@
   <a href="#fsl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fsl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fsl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#fsl-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#fsl-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#fsl-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -56,6 +57,16 @@
   <p>Ulikheten $\ldots>0$ er oppfylt der produktet er positivt. Med $\geq$ eller $\leq$ er nullpunktene med, og intervallene får hakeparentes der.</p>
   <h5>Steg 5: snarvei med grafen</h5>
   <p>En parabel med $a>0$ ligger under $x$-aksen mellom nullpunktene og over utenfor. Med $a\lt 0$ er det omvendt. Hvis uttrykket ikke har nullpunkter ($D\lt 0$), har det samme fortegn for alle $x$, nemlig fortegnet til $a$.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: fortegnslinja trinn for trinn</h5>
+  <ol class="brok-list">
+    <li>Få $0$ på høyre side og faktoriser venstre side helt. Husk tallet $a$ foran.</li>
+    <li>Tegn én linje for hver faktor. Sett $0$ der faktoren er null, heltrukket strek der den er positiv og stiplet der den er negativ.</li>
+    <li>Den nederste linja er produktet. Fortegnet finner du ved å telle minustegn: et partall minus gir pluss, et oddetall gir minus.</li>
+    <li>Kontroller med et testtall i hvert intervall, for eksempel $x=0$.</li>
+    <li>Les av, og pass på om nullpunktene skal være med ($\leq$, $\geq$) eller ikke ($\lt$, $\gt$).</li>
+  </ol>
+  </div>
 </section>
 
 <section class="brok-section" id="fsl-regler">
@@ -210,6 +221,22 @@
     <div class="brok-math">$-5t^2+15t-10>0\ \Rightarrow\ t^2-3t+2\lt 0\ \Rightarrow\ (t-1)(t-2)\lt 0$</div>
     <p>Svaret er $t\in\langle 1,2\rangle$. Steinen er over $10$ m i ett sekund.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2\leq 9$.</p>
+    <p><em>Tenk slik:</em> Ikke ta kvadratroten av begge sider. Skriv $x^2-9\leq 0$ og faktoriser.</p>
+    <div class="brok-math">$(x-3)(x+3)\leq 0$</div>
+    <p>Produktet er negativt eller null mellom nullpunktene. Testtall $x=0$: $-9\leq 0$ stemmer.</p>
+    <div class="brok-math">$x\in[-3,3]$</div>
+    <p>Svaret «$x\leq 3$» er feil. Det tar med for eksempel $x=-5$, der $x^2=25$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $-2x^2+4x+6\gt 0$.</p>
+    <p><em>Tenk slik:</em> Faktoriser med $a=-2$ foran. Faktoren $-2$ er alltid negativ og må med i fortegnslinja.</p>
+    <div class="brok-math">$-2x^2+4x+6=-2(x^2-2x-3)=-2(x+1)(x-3)$</div>
+    <p>$(x+1)(x-3)$ er negativ mellom $-1$ og $3$. Ganget med $-2$ blir hele uttrykket positivt der. Testtall $x=0$: $6\gt 0$ stemmer.</p>
+    <div class="brok-math">$x\in\langle -1,3\rangle$</div>
+  </div>
 </section>
 
 <section class="brok-section" id="fsl-feil">
@@ -262,6 +289,30 @@
 print([x for x in range(-3, 6) if f(x) &lt;= 0])   # [-1, 0, 1, 2, 3]</code></pre>
 </section>
 
+<section class="brok-section" id="fsl-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $(x-1)(x-4)\gt 0$.</span></summary>
+    <div class="brok-sjekk-svar">$x\lt 1$ eller $x\gt 4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvorfor kan du ikke dele på $x$ i $x^2\gt 2x$?</span></summary>
+    <div class="brok-sjekk-svar">Du vet ikke fortegnet til $x$, og du kan miste løsninger.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er løsningen av $x^2+1\gt 0$?</span></summary>
+    <div class="brok-sjekk-svar">Alle reelle tall. $x^2+1$ er alltid positivt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er løsningen av $(x-2)^2\lt 0$?</span></summary>
+    <div class="brok-sjekk-svar">Ingen. Et kvadrat er aldri negativt.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="fsl-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -288,7 +339,7 @@ print([x for x in range(-3, 6) if f(x) &lt;= 0])   # [-1, 0, 1, 2, 3]</code></pr
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5G har 5 spørsmål. Delkapitlet har én video: Fortegnsskjema og andregradsulikheter. Neste tema er <a href="/oppgaver/kap5/5H">5H Rasjonale ulikheter</a>.</p>
+  <p>Quizen i 5G har 5 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5H">5H Rasjonale ulikheter</a>.</p>
 </section>
 
 <section class="brok-section" id="fsl-oppsummering">

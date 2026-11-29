@@ -9,6 +9,7 @@
   <a href="#ptn-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ptn-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#ptn-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ptn-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#ptn-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#ptn-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -57,6 +58,17 @@
   <p>Å legge sammen eller trekke fra eksponentene virker bare når grunntallene er like: $a^m\cdot a^n=a^{m+n}$ og $\dfrac{a^m}{a^n}=a^{m-n}$. Skriv derfor om først: $4=2^2$, $8=2^3$, $9=3^2$, $27=3^3$. Er eksponentene like og grunntallene ulike, bruker du produktregelen: $2^3\cdot 3^3=6^3$.</p>
   <h5>Steg 6: brøkeksponenter</h5>
   <p>$a^{\frac{1}{n}}$ er $n$-te roten av $a$, og $a^{\frac{m}{n}}$ er $n$-te roten opphøyd i $m$. Regn helst roten først, så blir tallene små. Her er $a>0$.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: én fast rekkefølge for store potensuttrykk</h5>
+  <p>Store uttrykk blir oversiktlige hvis du alltid går fram på samme måte:</p>
+  <ol class="brok-list">
+    <li>Skriv tallene med primtall som grunntall, for eksempel $8=2^3$ og $9=3^2$.</li>
+    <li>Løs opp parenteser med potens av potens og potens av produkt.</li>
+    <li>Ta ett grunntall om gangen. Legg sammen eksponentene i telleren og trekk fra eksponentene i nevneren.</li>
+    <li>Skriv svaret med positive eksponenter.</li>
+  </ol>
+  <p>Pass på fortegn når grunntallet er negativt. $(-2)^4=16$ og $(-2)^3=-8$: en partallseksponent gir positivt svar, en oddetallseksponent gir negativt. Men $-2^4=-16$, fordi potensen regnes før minus.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ptn-regler">
@@ -138,6 +150,25 @@
     <div class="brok-math">$3^{n+2}-3^n=9\cdot 3^n-3^n=8\cdot 3^n$</div>
     <p>Sjekk med $n=1$: $3^3-3=24$ og $8\cdot 3=24$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Regn ut $(-3)^2$, $-3^2$, $(-2)^5$ og $\left(-\dfrac{1}{2}\right)^{-3}$.</p>
+    <p><em>Tenk slik:</em> Er minus inni parentesen, er det en del av grunntallet. Negativ eksponent snur brøken.</p>
+    <div class="brok-math">$(-3)^2=9,\qquad -3^2=-9,\qquad (-2)^5=-32$</div>
+    <div class="brok-math">$\left(-\dfrac{1}{2}\right)^{-3}=(-2)^3=-8$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Forenkle $\dfrac{4^3\cdot 8^{-1}}{2^{5}}$.</p>
+    <p><em>Tenk slik:</em> Skriv alt med grunntall $2$: $4^3=(2^2)^3=2^6$ og $8^{-1}=(2^3)^{-1}=2^{-3}$.</p>
+    <div class="brok-math">$\dfrac{2^6\cdot 2^{-3}}{2^5}=2^{6-3-5}=2^{-2}=\dfrac{1}{4}$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs likningen $2^{x+1}=32$ og forenkle $\dfrac{2^{n+3}+2^{n}}{9\cdot 2^{n}}$.</p>
+    <p><em>Tenk slik:</em> Skriv begge sider med samme grunntall. Like potenser med samme grunntall har like eksponenter. I brøken faktoriserer du ut $2^n$.</p>
+    <div class="brok-math">$2^{x+1}=2^5 \ \Rightarrow\ x+1=5 \ \Rightarrow\ x=4$</div>
+    <div class="brok-math">$\dfrac{2^{n+3}+2^{n}}{9\cdot 2^{n}}=\dfrac{2^n(2^3+1)}{9\cdot 2^n}=\dfrac{9\cdot 2^n}{9\cdot 2^n}=1$</div>
+    <p>Svaret er $1$ for alle $n$. Sjekk med $n=1$: $\dfrac{16+2}{18}=1$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="ptn-feil">
@@ -194,6 +225,30 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
   <p>Den andre linja sjekker eksempel 5 og eksempel 6 med $n=1$. Python skriver <code>125.0</code>, med punktum, fordi $\frac{3}{2}$ blir et desimaltall.</p>
 </section>
 
+<section class="brok-section" id="ptn-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er $x^3\cdot x^{-3}$?</span></summary>
+    <div class="brok-sjekk-svar">$x^0=1$ (når $x\neq 0$).</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Er $(a^2)^3$ og $a^{2^3}$ det samme?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $(a^2)^3=a^6$, mens $a^{2^3}=a^8$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Regn ut $27^{\frac{2}{3}}$.</span></summary>
+    <div class="brok-sjekk-svar">Tredjeroten av $27$ er $3$, og $3^2=9$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv $\dfrac{1}{x^4}$ som en potens.</span></summary>
+    <div class="brok-sjekk-svar">$x^{-4}$.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="ptn-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -229,7 +284,7 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1D har 20 spørsmål. Delkapitlet har én video: Potenser. Neste delkapittel er <a href="/oppgaver/kap1/1E">1E Standardform</a>.</p>
+  <p>Quizen i 1D har 20 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1E">1E Standardform</a>.</p>
 </section>
 
 <section class="brok-section" id="ptn-oppsummering">

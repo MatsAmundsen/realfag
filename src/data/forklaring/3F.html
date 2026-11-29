@@ -9,6 +9,7 @@
   <a href="#nf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#nf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#nf-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#nf-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#nf-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#nf-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -61,6 +62,16 @@
     <li><strong>Steg 4.</strong> Hvis et nullpunkt er en brøk, kan du gange nevneren inn i parentesen for å bli kvitt brøken (se eksempel 3). Det går så lenge produktet av nevnerne går opp i $a$. Eksempel: $6\left(x-\dfrac{1}{2}\right)\left(x-\dfrac{1}{3}\right)=2\left(x-\dfrac{1}{2}\right)\cdot 3\left(x-\dfrac{1}{3}\right)=(2x-1)(3x-1)$.</li>
     <li><strong>Steg 5.</strong> Sjekk ved å gange ut.</li>
   </ul>
+  <div class="brok-utdyp">
+  <h5>Utdyping: tre måter å se det samme på</h5>
+  <p>For $f(x)=2x^2-2x-12$ kan du si det samme på tre måter:</p>
+  <ul class="brok-list">
+    <li><strong>Likning:</strong> $2x^2-2x-12=0$ har løsningene $x=-2$ og $x=3$.</li>
+    <li><strong>Graf:</strong> parabelen skjærer $x$-aksen i $(-2,0)$ og $(3,0)$.</li>
+    <li><strong>Faktorer:</strong> $2x^2-2x-12=2(x+2)(x-3)$.</li>
+  </ul>
+  <p>Finner du én av dem, har du de andre. Tallet $a=2$ må være med foran faktorene, ellers blir $x^2$-leddet feil.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="nf-regler">
@@ -164,6 +175,21 @@
     <div class="brok-math">$f(x)=a(x-2)(x-5)\ \Rightarrow\ f(0)=a\cdot 10=20\ \Rightarrow\ a=2$</div>
     <div class="brok-math">$f(x)=2(x-2)(x-5)=2x^2-14x+20$</div>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $x^2-2x-1$.</p>
+    <p><em>Tenk slik:</em> Sum og produkt gir ingen heltall. Finn nullpunktene med abc-formelen.</p>
+    <div class="brok-math">$x=\dfrac{2\pm\sqrt{4+4}}{2}=1\pm\sqrt{2}$</div>
+    <div class="brok-math">$x^2-2x-1=\left(x-(1+\sqrt{2})\right)\left(x-(1-\sqrt{2})\right)$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Finn andregradsfunksjonen som har nullpunktene $-1$ og $4$ og toppunkt med $y$-verdi $5$.</p>
+    <p><em>Tenk slik:</em> Faktorformen er $f(x)=a(x+1)(x-4)$. Toppunktet ligger midt mellom nullpunktene.</p>
+    <p>Midt mellom $-1$ og $4$ er $x=1{,}5$. Da er $f(1{,}5)=a\cdot 2{,}5\cdot(-2{,}5)=-6{,}25a$.</p>
+    <div class="brok-math">$-6{,}25a=5 \ \Rightarrow\ a=-0{,}8$</div>
+    <div class="brok-math">$f(x)=-0{,}8(x+1)(x-4)$</div>
+    <p>$a$ er negativ, som den skal være når grafen har et toppunkt.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="nf-feil">
@@ -259,6 +285,30 @@ def f(x):
 print(f(2), f(Fraction(-1, 3)))   # 0 0</code></pre>
 </section>
 
+<section class="brok-section" id="nf-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er nullpunktene til $f(x)=3(x-1)(x+5)$?</span></summary>
+    <div class="brok-sjekk-svar">$x=1$ og $x=-5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Faktoriser $x^2+x-6$.</span></summary>
+    <div class="brok-sjekk-svar">$(x+3)(x-2)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor kan ikke $x^2+4x+5$ faktoriseres?</span></summary>
+    <div class="brok-sjekk-svar">$D=16-20\lt 0$, så uttrykket har ingen nullpunkter.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er forskjellen på nullpunktet og $f(0)$?</span></summary>
+    <div class="brok-sjekk-svar">Nullpunktet er $x$-verdien der $f(x)=0$. $f(0)$ er $y$-verdien der grafen skjærer $y$-aksen.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="nf-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -277,7 +327,7 @@ print(f(2), f(Fraction(-1, 3)))   # 0 0</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3F har 8 spørsmål. Delkapitlet har fire videoer om nullpunktfaktorisering og om nullpunkter og faktorisering. Neste tema er <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>, der samme idé brukes på uttrykk av høyere grad.</p>
+  <p>Quizen i 3F har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>, der samme idé brukes på uttrykk av høyere grad.</p>
 </section>
 
 <section class="brok-section" id="nf-oppsummering">

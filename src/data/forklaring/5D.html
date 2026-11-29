@@ -9,6 +9,7 @@
   <a href="#agm-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#agm-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#agm-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#agm-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#agm-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#agm-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -56,6 +57,15 @@
   <p>Hvis $x^2+px+q=0$ har løsningene $r$ og $s$, er $x^2+px+q=(x-r)(x-s)=x^2-(r+s)x+rs$. Derfor er $p=-(r+s)$ og $q=r\cdot s$.</p>
   <h5>Steg 5: grafisk løsning</h5>
   <p>Likningen $f(x)=g(x)$ løses grafisk ved å lese av $x$-verdiene der grafene skjærer hverandre. Ulikheten $f(x)\leq g(x)$ er oppfylt der grafen til $f$ ligger under eller på grafen til $g$.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: velg utgangspunkt etter hva du vet</h5>
+  <ul class="brok-list">
+    <li><strong>Tre vilkårlige punkter:</strong> start med $f(x)=ax^2+bx+c$ og løs et likningssett med tre ukjente (5C).</li>
+    <li><strong>Nullpunktene og ett punkt til:</strong> start med faktorformen $f(x)=a(x-x_1)(x-x_2)$. Bare $a$ er ukjent.</li>
+    <li><strong>Toppunktet eller bunnpunktet og ett punkt til:</strong> start med toppunktformen $f(x)=a(x-p)^2+q$. Igjen er bare $a$ ukjent.</li>
+  </ul>
+  <p>Jo mer du vet om grafen, jo færre ukjente får du. Når du har funnet modellen, vurder om den er rimelig: Har $a$ riktig fortegn? Gir modellen fornuftige verdier innenfor området den skal brukes i? En modell for et kast gir negative høyder etter at ballen har landet, så den gjelder bare fram til nedslaget.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="agm-regler">
@@ -215,6 +225,21 @@
     <p><em>Tenk slik:</em> Hvor ligger parabelen under eller på linja?</p>
     <p>Mellom skjæringspunktene ligger parabelen under linja. Prøv med $x=0$. Da stemmer $0\leq 2$. Løsningen er $x\in[-1,2]$. Sjekk ved regning: $x^2-x-2=(x-2)(x+1)$ har nullpunktene $2$ og $-1$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> En parabel har toppunkt i $(2,7)$ og går gjennom $(0,3)$. Finn uttrykket.</p>
+    <p><em>Tenk slik:</em> Bruk toppunktformen. Sett inn $(0,3)$ for å finne $a$.</p>
+    <div class="brok-math">$f(x)=a(x-2)^2+7,\qquad f(0)=4a+7=3 \ \Rightarrow\ a=-1$</div>
+    <div class="brok-math">$f(x)=-(x-2)^2+7=-x^2+4x+3$</div>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En vannstråle fra en fontene starter $0{,}5$ m over bakken, er $2{,}5$ m høy $1$ m ut og treffer bakken $3$ m ut. Finn en andregradsmodell for høyden $h(x)$, og finn den største høyden.</p>
+    <p><em>Tenk slik:</em> Tre punkter: $(0;\,0{,}5)$, $(1;\,2{,}5)$ og $(3;\,0)$. Start med $h(x)=ax^2+bx+c$.</p>
+    <div class="brok-math">$c=0{,}5,\qquad a+b+0{,}5=2{,}5,\qquad 9a+3b+0{,}5=0$</div>
+    <div class="brok-math">$a+b=2 \ \text{og}\ 9a+3b=-0{,}5 \ \Rightarrow\ 6a=-6{,}5 \ \Rightarrow\ a=-\dfrac{13}{12},\quad b=\dfrac{37}{12}$</div>
+    <div class="brok-math">$x=-\dfrac{b}{2a}=\dfrac{37}{26}\approx 1{,}42,\qquad h(1{,}42)\approx 2{,}69$</div>
+    <p>Strålen er høyest omtrent $1{,}4$ m ut, ca. $2{,}7$ m over bakken. Modellen gjelder for $0\leq x\leq 3$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="agm-feil">
@@ -268,6 +293,30 @@
                 print(a, b, c)   # 2 -3 4</code></pre>
 </section>
 
+<section class="brok-section" id="agm-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange punkter trenger du for å bestemme en andregradsfunksjon?</span></summary>
+    <div class="brok-sjekk-svar">Tre punkter med ulike $x$-verdier som ikke ligger på en rett linje.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En parabel har nullpunktene $-3$ og $1$. Hvilken form starter du med?</span></summary>
+    <div class="brok-sjekk-svar">Faktorformen $f(x)=a(x+3)(x-1)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er $c$ når grafen går gjennom $(0,-4)$?</span></summary>
+    <div class="brok-sjekk-svar">$c=-4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">En modell for et kast gir $h(5)=-20$. Hva betyr det?</span></summary>
+    <div class="brok-sjekk-svar">Ballen har landet før $t=5$. Modellen gjelder ikke der.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="agm-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -291,7 +340,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5D har 4 spørsmål. Delkapitlet har én video: Praktisk bruk av andregradslikninger. Neste tema er <a href="/oppgaver/kap5/5E">5E Ikkelineære likningssett</a>.</p>
+  <p>Quizen i 5D har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5E">5E Ikkelineære likningssett</a>.</p>
 </section>
 
 <section class="brok-section" id="agm-oppsummering">

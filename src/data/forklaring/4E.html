@@ -9,6 +9,7 @@
   <a href="#pot-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#pot-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#pot-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pot-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#pot-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#pot-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -98,6 +99,17 @@
   </figure>
   <h5>Steg 4: å løse $a\cdot x^b=k$</h5>
   <p>Del først på $a$, slik at du får $x^b=\dfrac{k}{a}$. Opphøy så begge sider i $\dfrac{1}{b}$, eller løs likningen digitalt. For $b=2$ eller $b=3$ kan du bruke kvadratrot eller tredjerot.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: hvordan $b$ bestemmer formen på grafen</h5>
+  <p>For $x>0$ går alle grafene til $f(x)=a\cdot x^b$ gjennom $(1,a)$. Ellers avhenger formen av $b$:</p>
+  <ul class="brok-list">
+    <li>$b>1$: grafen stiger fortere og fortere (som $x^2$ og $x^3$).</li>
+    <li>$b=1$: en rett linje gjennom origo.</li>
+    <li>$0\lt b\lt 1$: grafen stiger, men saktere og saktere (som $\sqrt{x}=x^{0{,}5}$).</li>
+    <li>$b\lt 0$: grafen synker og nærmer seg $x$-aksen (som $\dfrac{1}{x}=x^{-1}$).</li>
+  </ul>
+  <p><strong>Ikke bland med eksponentialfunksjoner.</strong> I en potensfunksjon står $x$ i grunntallet: $x^2$. I en eksponentialfunksjon står $x$ i eksponenten: $2^x$. Potensfunksjonen gir fast prosentvis endring når $x$ endres med en fast <em>prosent</em>. Eksponentialfunksjonen gir fast prosentvis endring når $x$ øker med et fast <em>tall</em>.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="pot-regler">
@@ -188,6 +200,19 @@
     <div class="brok-math">$x^{0{,}4}=4\ \Rightarrow\ x=4^{2{,}5}=\left(\sqrt{4}\right)^5=2^5=32$</div>
     <p>Sjekk: $32^{0{,}4}=\left(\sqrt[5]{32}\right)^2=2^2=4$, og $3\cdot 4=12$. Hvis du får et tall som ikke går opp, bruker du kalkulator eller CAS.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Arealet av et kvadrat er $A(s)=s^2$. Hvor mange prosent øker arealet når siden øker med $20\ \%$?</p>
+    <p><em>Tenk slik:</em> Siden ganges med $1{,}2$. Da ganges arealet med $1{,}2^2$.</p>
+    <div class="brok-math">$A(1{,}2s)=(1{,}2s)^2=1{,}44s^2$</div>
+    <p>Arealet øker med $44\ \%$, ikke med $40\ \%$. Svaret er det samme uansett hvor stor siden er.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Pendeltiden er $T(L)=2{,}0\cdot L^{0{,}5}$ sekunder, der $L$ er lengden i meter. Hvor lang må pendelen være for at $T=3{,}0$ s?</p>
+    <p><em>Tenk slik:</em> Isoler potensen, og opphøy i $\dfrac{1}{0{,}5}=2$.</p>
+    <div class="brok-math">$2{,}0\cdot L^{0{,}5}=3{,}0 \ \Rightarrow\ L^{0{,}5}=1{,}5 \ \Rightarrow\ L=1{,}5^2=2{,}25$</div>
+    <p>Pendelen må være omtrent $2{,}3$ m lang.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="pot-feil">
@@ -240,6 +265,30 @@
   <pre><code>print(5 * 4**1.5, (10/4)**2)   # 40.0 6.25</code></pre>
 </section>
 
+<section class="brok-section" id="pot-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er $f(1)$ når $f(x)=7x^{2{,}5}$?</span></summary>
+    <div class="brok-sjekk-svar">$7$, fordi $1$ opphøyd i hva som helst er $1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Er $f(x)=3\cdot 2^x$ en potensfunksjon?</span></summary>
+    <div class="brok-sjekk-svar">Nei, $x$ står i eksponenten. Det er en eksponentialfunksjon.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Løs $x^3=64$.</span></summary>
+    <div class="brok-sjekk-svar">$x=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva skjer med volumet $V=s^3$ når $s$ dobles?</span></summary>
+    <div class="brok-sjekk-svar">Volumet blir $2^3=8$ ganger så stort.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="pot-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -265,7 +314,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4E har 8 spørsmål. Delkapitlet har én video: Potensfunksjoner. Neste tema er <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</p>
+  <p>Quizen i 4E har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="pot-oppsummering">

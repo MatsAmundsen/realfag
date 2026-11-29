@@ -9,6 +9,7 @@
   <a href="#lgb-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#lgb-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#lgb-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#lgb-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
   <a href="#lgb-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
   <a href="#lgb-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
 </nav>
@@ -89,6 +90,11 @@
   <p>Et utsagn som hevder at noe gjelder for alle tall i en mengde, kan motbevises med <strong>ett moteksempel</strong>. Det er nok at påstanden svikter for én verdi.</p>
   <p>«Alle primtall er oddetall» ser riktig ut for $3$, $5$ og $7$. Men $2$ er et primtall og et partall. Ett moteksempel er nok, og utsagnet er usant.</p>
   <p>For å vise at et «alle»-utsagn er sant, må du derimot argumentere for alle aktuelle verdier, ikke bare prøve noen.</p>
+  <div class="brok-utdyp">
+  <h5>Utdyping: hvordan et bevis ser ut på papiret</h5>
+  <p>Et direkte bevis har tre deler. 1) Skriv hva du vet, med bokstaver: «La $n$ være et heltall.» 2) Regn deg fram med lovlige omforminger. 3) Skriv konklusjonen med ord, og vis hvorfor den følger: «Uttrykket er $2\cdot(\text{heltall})$, altså et partall.»</p>
+  <p>Oversett ordene til algebra før du starter. Et partall er $2k$, et oddetall er $2k+1$, tre tall på rad er $n$, $n+1$ og $n+2$, og «delelig med $3$» betyr at tallet kan skrives som $3k$, der $k$ er et heltall. Bruk forskjellige bokstaver når tallene kan være forskjellige: to partall er $2k$ og $2m$, ikke $2k$ og $2k$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="lgb-regler">
@@ -164,6 +170,21 @@
     <div class="brok-math">$(n+1)^2-n^2=n^2+2n+1-n^2=2n+1$</div>
     <p>Venstre side er identisk med høyre side for alle $n$.</p>
   </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Vis at summen av tre tall som følger etter hverandre, alltid er delelig med $3$.</p>
+    <p><em>Tenk slik:</em> Kall tallene $n$, $n+1$ og $n+2$.</p>
+    <div class="brok-math">$n+(n+1)+(n+2)=3n+3=3(n+1)$</div>
+    <p>Summen er $3$ ganger heltallet $n+1$, og derfor delelig med $3$. Summen er også $3$ ganger det midterste tallet.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Avgjør om utsagnene er sanne. Begrunn med bevis eller moteksempel. a) «Produktet av to oddetall er et oddetall.» b) «Hvis $n^2$ er delelig med $4$, så er $n$ delelig med $4$.»</p>
+    <p><em>Tenk slik:</em> Prøv noen tall først for å få en idé. Ser det sant ut, bevis med bokstaver. Finner du ett tall som ikke passer, er utsagnet usant.</p>
+    <p>a) Sant. La tallene være $2k+1$ og $2m+1$.</p>
+    <div class="brok-math">$(2k+1)(2m+1)=4km+2k+2m+1=2(2km+k+m)+1$</div>
+    <p>Det er $2\cdot(\text{heltall})+1$, altså et oddetall.</p>
+    <p>b) Usant. Moteksempel: $n=2$ gir $n^2=4$, som er delelig med $4$, men $2$ er ikke delelig med $4$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="lgb-feil">
@@ -218,6 +239,30 @@ for n in range(1, 50):
   <p>Løkken skriver ut <code>40 1681</code>, som er moteksempelet i eksempel 3.</p>
 </section>
 
+<section class="brok-section" id="lgb-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er «$x=3\Rightarrow x^2=9$» en ekvivalens?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Den motsatte veien stemmer ikke, fordi $x=-3$ også gir $x^2=9$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor mange moteksempler trenger du for å vise at et utsagn er usant?</span></summary>
+    <div class="brok-sjekk-svar">Ett.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor er ikke «det stemmer for $n=1, 2, 3$» et bevis?</span></summary>
+    <div class="brok-sjekk-svar">Et utsagn om alle $n$ må gjelde uendelig mange tall. Noen eksempler sjekker bare noen få.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv et vilkårlig oddetall med bokstaver.</span></summary>
+    <div class="brok-sjekk-svar">$2k+1$, der $k$ er et heltall.</div>
+  </details>
+</section>
+
 <section class="brok-section" id="lgb-ov">
   <div class="brok-section-head">
     <div class="brok-num">9</div>
@@ -238,7 +283,7 @@ for n in range(1, 50):
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1F har 11 spørsmål. Delkapitlet har én video: Implikasjon og ekvivalens. Neste delkapittel er <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</p>
+  <p>Quizen i 1F har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</p>
 </section>
 
 <section class="brok-section" id="lgb-oppsummering">
