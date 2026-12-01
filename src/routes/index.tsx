@@ -1,8 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CoverImage } from "../components/CoverImage";
-import { ArrowRight, BookOpen, Compass, Trophy } from "lucide-react";
+import { ArrowRight, BookOpen, Compass, Layers, Trophy } from "lucide-react";
 import { CHAPTER_META, fagsok } from "@/data/content";
 import { EXAMS } from "@/data/exams";
+import { TEMAER } from "@/data/temaer";
 import { countAll, countChapter, BADGE_META } from "@/lib/progress";
 import { useProgressStore } from "@/lib/progress-store";
 import { MathFloats, WeekBanner } from "@/components/AppShell";
@@ -79,6 +80,26 @@ function Home() {
               </div>
             </div>
           </div>
+        </div>
+
+        <div className="home-temaer" id="temaer">
+          <h2 className="section-title">
+            <Layers size={18} aria-hidden="true" /> Øv på et tema
+          </h2>
+          <p className="muted-lead">
+            Trenger du mer øving på brøk, potenser eller polynomdivisjon? Velg et tema og få oppgaver, videoer og forklaringer
+            samlet på tvers av kapitlene.
+          </p>
+          <div className="tema-chips">
+            {TEMAER.map((t) => (
+              <Link key={t.id} to="/tema/$temaId" params={{ temaId: t.id }} className="tema-chip">
+                {t.navn}
+              </Link>
+            ))}
+          </div>
+          <Link to="/tema" className="hero-cta">
+            Se alle temaene <ArrowRight size={18} />
+          </Link>
         </div>
 
         <div className="home-chapters">

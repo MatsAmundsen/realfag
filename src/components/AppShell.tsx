@@ -3,6 +3,7 @@ import { Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { Compass, Menu, Moon, Search, Sun, X } from "lucide-react";
 import { fagsok, UKESPLAN } from "@/data/content";
 import { fagsok1P } from "@/data/1p";
+import { sokTemaer } from "@/data/temaer";
 import { useProgressStore } from "@/lib/progress-store";
 import { BadgeToast, CelebrationHost } from "./Celebration";
 import { VideoPlayerProvider } from "./VideoPlayer";
@@ -10,6 +11,7 @@ import { VideoPlayerProvider } from "./VideoPlayer";
 const NAV = [
   { to: "/", label: "Hjem" },
   { to: "/oppgaver", label: "Oppgaver" },
+  { to: "/tema", label: "Temaer" },
   { to: "/eksamen", label: "Eksamen" },
   { to: "/programmering", label: "Kode" },
   { to: "/ressurser", label: "Ressurser" },
@@ -134,6 +136,9 @@ export function AppShell() {
     return out.slice(0, 12);
   }, [q, is1P]);
 
+  /** Tematreff (bare 1T) vises øverst, før oppgavetreffene. */
+  const temaHits = useMemo(() => (is1P ? [] : sokTemaer(q).slice(0, 3)), [q, is1P]);
+
   return (
     <VideoPlayerProvider>
       <header className={`navbar${menu ? " menu-open" : ""}`} data-fag={is1P ? "1P" : "1T"}>
@@ -191,8 +196,19 @@ export function AppShell() {
           {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
         </button>
       </header>
-      {hits.length > 0 && (
+      {(hits.length > 0 || temaHits.length > 0) && (
         <div className="search-drop">
+          {temaHits.map(({ tema, treff }) => (
+            <Link key={`tema-${tema.id}`} to="/tema/$temaId" params={{ temaId: tema.id }} className="search-tema" onClick={() => setQ("")}>
+              <span className="search-tag">Tema</span>
+              <span className="search-tema-tekst">
+                <strong>{tema.navn}</strong>
+                <span>
+                  {treff.toLowerCase() !== tema.navn.toLowerCase() ? `Treff: ${treff} · ` : ""}Oppgaver, videoer og forklaringer samlet
+                </span>
+              </span>
+            </Link>
+          ))}
           {hits.map((h) => (
             <a key={h.href + h.title} href={h.href} onClick={() => setQ("")}>
               <strong>{h.title}</strong>

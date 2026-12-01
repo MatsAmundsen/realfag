@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
-import { BookOpen, CircleHelp } from "lucide-react";
+import { BookOpen, CircleHelp, Layers } from "lucide-react";
 import { CHAPTER_META, fagsok, findKap, findSub, videosForSub } from "@/data/content";
 import { ChapterSidebar } from "@/components/ChapterSidebar";
 import { MobilDelkapNav } from "@/components/MobilDelkapNav";
@@ -15,6 +15,7 @@ import { PREREQS } from "@/data/mindmap";
 import { countSubchapter, isOvingDelkap } from "@/lib/progress";
 import { harForklaring } from "@/data/forklaring";
 import { seoHead } from "@/lib/seo";
+import { temaForDelkapittel } from "@/data/temaer";
 
 export const Route = createFileRoute("/oppgaver/$kapId/$subId")({
   // 3H Ulikheter er flyttet til 5F–5H
@@ -56,6 +57,13 @@ function SubchapterPage() {
   }, [kapId, subId]);
 
   const oving = dk ? isOvingDelkap(dk) : false;
+  const tema = !oving ? temaForDelkapittel(subId) : undefined;
+
+  // Lenker fra temasidene kan åpne quizen direkte med #quiz.
+  useEffect(() => {
+    if (typeof window === "undefined" || window.location.hash !== "#quiz") return;
+    if (dk?.quiz?.length && hydrated) setQuizOn(true);
+  }, [kapId, subId, hydrated, dk]);
   /** Lagret innlevering leses først etter hydrering: skjul quiz-knappen til da (øveprøven skjuler resten selv). */
   const venter = oving && !hydrated;
   const topicVideos = !oving ? videosForSub(subId) : [];
@@ -172,6 +180,17 @@ function SubchapterPage() {
             ) : null}
 
             {topicVideos.length > 0 ? <TopicVideoInvite videos={topicVideos} /> : null}
+
+            {tema ? (
+              <div className="tema-invite">
+                <p>
+                  Dette delkapittelet hører til temaet <strong>{tema.navn}</strong>.
+                </p>
+                <Link to="/tema/$temaId" params={{ temaId: tema.id }} className="hint-btn">
+                  <Layers size={15} aria-hidden="true" /> Flere oppgaver og videoer om dette temaet
+                </Link>
+              </div>
+            ) : null}
 
             {hasPrereq && (
               <details className="prereq-details">

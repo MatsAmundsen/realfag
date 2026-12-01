@@ -13,6 +13,7 @@ import { KAP5 } from "./kap5";
 import { KAP6 } from "./kap6";
 import { KAP6_EXTRA } from "./kap6-extra";
 import { KAP7 } from "./kap7";
+import { lagVideoBySub } from "./videoer";
 import tallmengderHtml from "./fagstoff/tallmengder.html?raw";
 import brokregningHtml from "./fagstoff/brokregning.html?raw";
 import kvadratrotterHtml from "./fagstoff/kvadratrotter.html?raw";
@@ -175,94 +176,11 @@ export const CHAPTER_META: Record<
 
 export type TemaVideo = { tittel: string; url: string };
 
-/** Én anbefalt forklaringsvideo per delkapittel. Første oppføring er den eleven får. */
-export const VIDEO_BY_SUB: Record<string, TemaVideo[]> = {
-  "1A": [{ tittel: "Regnerekkefølge og parenteser", url: "https://www.youtube.com/watch?v=HCvi7QZBoGE" }],
-  "1B": [{ tittel: "Kvadratrøtter", url: "https://www.youtube.com/watch?v=NRx60-H6ZY0" }],
-  "1C": [{ tittel: "Brøkregning", url: "https://www.youtube.com/watch?v=2foqFiSTRPc" }],
-  "1D": [{ tittel: "Potenser", url: "https://www.youtube.com/watch?v=daQqN2aB7is" }],
-  "1E": [{ tittel: "Standardform", url: "https://www.youtube.com/watch?v=SSb_IddmrdE" }],
-  "1F": [{ tittel: "Implikasjon og ekvivalens", url: "https://www.youtube.com/watch?v=lnB4y3IyCRQ" }],
-  "2A": [{ tittel: "Regning med bokstavuttrykk", url: "https://www.youtube.com/watch?v=PA7Q18hLK0E" }],
-  "2B": [{ tittel: "Første kvadratsetning", url: "https://www.youtube.com/watch?v=LgDQ29AAfEM" }, { tittel: "Andre kvadratsetning", url: "https://www.youtube.com/watch?v=vKmPyzXwm_A" }, { tittel: "Konjugatsetningen", url: "https://www.youtube.com/watch?v=isqqIJYcnB0" }],
-  "2C": [{ tittel: "Felles faktor og faktorisering", url: "https://www.youtube.com/watch?v=7L7mYWpMY9U" }],
-  "2D": [{ tittel: "Faktorisering med kvadratsetninger", url: "https://www.youtube.com/watch?v=OmjOo1a4pLA" }, { tittel: "Gjenkjenne fullstendige kvadrater", url: "https://www.youtube.com/watch?v=B9vsG1QMy1o" }, { tittel: "Fullstendige kvadraters metode", url: "https://www.youtube.com/watch?v=7nri1E0v_xE" }],
-  "2E": [{ tittel: "Brøkregning med bokstaver", url: "https://www.youtube.com/watch?v=p2SeSghAyEE" }, { tittel: "Brudden brøk", url: "https://www.youtube.com/watch?v=Im0BPFxDwp8" }],
-  "2F": [{ tittel: "Formler for figurtall", url: "https://www.youtube.com/watch?v=f4v7perY_0o" }, { tittel: "Å lage formler og uttrykk", url: "https://www.youtube.com/watch?v=scwkoWmWDBY" }, { tittel: "Omgjøring av formler", url: "https://www.youtube.com/watch?v=bDZ7JL4ZUzY" }],
-  "3A": [{ tittel: "3A Lineære likninger", url: "https://www.youtube.com/watch?v=T1a1-mbv4KQ" }],
-  "3B": [{ tittel: "Omskriving av formler", url: "https://www.youtube.com/watch?v=n5k-x-05X00" }],
-  "3C": [{ tittel: "Andregradslikninger", url: "https://www.youtube.com/watch?v=0eyN7vknTW4" }],
-  "3D": [{ tittel: "ABC-formelen og diskriminanten", url: "https://www.youtube.com/watch?v=zHQ2eauLwr4" }],
-  "3E": [
-    { tittel: "Rasjonale likninger", url: "https://www.youtube.com/watch?v=x3QZyL0KDME" },
-    { tittel: "Forhold og proporsjoner", url: "https://www.youtube.com/watch?v=JDi2jAJaFkw" },
-  ],
-  "3F": [
-    { tittel: "Nullpunktfaktorisering", url: "https://www.youtube.com/watch?v=zR6ZtTSXXbk" },
-    { tittel: "Nullpunkter og faktorisering", url: "https://www.youtube.com/watch?v=iSXe8YreMMY" },
-    { tittel: "Nullpunkter og faktorisering", url: "https://www.youtube.com/watch?v=eQYkvZlI7ms" },
-    { tittel: "Nullpunktfaktorisering", url: "https://www.youtube.com/watch?v=U95jMFd-7ko" },
-  ],
-  "3G": [{ tittel: "Polynomdivisjon", url: "https://www.youtube.com/watch?v=_w-hcv1buIU" }],
-  "4A": [{ tittel: "Hva er en funksjon?", url: "https://www.youtube.com/watch?v=BCCZxWe57Eo" }],
-  "4B": [{ tittel: "Lineære funksjoner", url: "https://www.youtube.com/watch?v=0qoEA0Kgobo" }],
-  "4C": [{ tittel: "Introduksjon til polynomfunksjoner", url: "https://www.youtube.com/watch?v=3oWCt9o6F4Q" }],
-  "4D": [{ tittel: "Rasjonale funksjoner og asymptoter", url: "https://www.youtube.com/watch?v=YsrLKyUBbxA" }],
-  "4E": [{ tittel: "Potensfunksjoner", url: "https://www.youtube.com/watch?v=Nb2EPO4UmRA" }],
-  "4F": [{ tittel: "Eksponentialfunksjoner", url: "https://www.youtube.com/watch?v=QWsCuGz-38A" }],
-  "4G": [{ tittel: "Gjennomsnittlig vekstfart", url: "https://www.youtube.com/watch?v=qdEO-jfua-4" }],
-  "4H": [{ tittel: "Den deriverte", url: "https://www.youtube.com/watch?v=CRvOOOw80vQ" }],
-  "5A": [{ tittel: "Lineære likningssystemer", url: "https://www.youtube.com/watch?v=0w-kZMkIalc" }],
-  "5B": [{ tittel: "Likningssett, del 1", url: "https://www.youtube.com/watch?v=5tRVlUkNdOA" }],
-  "5C": [{ tittel: "Likningssystemer med flere enn to ukjente", url: "https://www.youtube.com/watch?v=eSkmwkUAIh4" }],
-  "5D": [{ tittel: "Praktisk bruk av andregradslikninger", url: "https://www.youtube.com/watch?v=rYpEIRjYwOI" }],
-  "5E": [{ tittel: "Ikke-lineære likningssystemer", url: "https://www.youtube.com/watch?v=bHooi9jFf2A" }],
-  "5F": [{ tittel: "Førstegradsulikheter", url: "https://www.youtube.com/watch?v=WvqUOhfhVSY" }, { tittel: "Ulikheter", url: "https://www.youtube.com/watch?v=xVUzi3WE65s" }],
-  "5G": [{ tittel: "Fortegnsskjema og andregradsulikheter", url: "https://www.youtube.com/watch?v=7eSS4QaFAJ8" }],
-  "5H": [{ tittel: "Rasjonale ulikheter", url: "https://www.youtube.com/watch?v=ZsbZLaN3aOc" }],
-  "6A": [
-    { tittel: "6A Matematiske modeller", url: "https://www.youtube.com/watch?v=BRm1_7hEsyw" },
-    { tittel: "1T matte 6A Modellering", url: "https://www.youtube.com/watch?v=BMWi_42D8rc" },
-  ],
-  "6B": [
-    { tittel: "6B Regresjon", url: "https://www.youtube.com/watch?v=KdSx6wcP_rk" },
-    { tittel: "Regresjon med GeoGebra", url: "https://www.youtube.com/watch?v=UwVtJPeqGO8" },
-    { tittel: "Lineær regresjon i GeoGebra", url: "https://www.youtube.com/watch?v=8eTDmTwr_iE" },
-  ],
-  "6C": [
-    { tittel: "6C Modellering i praksis", url: "https://www.youtube.com/watch?v=Vt8GdJ1rrv0" },
-    { tittel: "Matte 1T 6C modellering i praksis", url: "https://www.youtube.com/watch?v=go8M0cD9HIA" },
-  ],
-  "7A": [
-    { tittel: "7A Pytagorassetningen", url: "https://www.youtube.com/watch?v=7w2Kg7Cv-Hk" },
-    { tittel: "Pytagoras' setning", url: "https://www.youtube.com/watch?v=d0qvxsfvpmU" },
-  ],
-  "7B": [
-    { tittel: "7B Formlikhet", url: "https://www.youtube.com/watch?v=YCNP_806dfY" },
-    { tittel: "Formlikhet", url: "https://www.youtube.com/watch?v=1_J1BgQDRO4" },
-    { tittel: "Formlikhet | Matematikk 1T", url: "https://www.youtube.com/watch?v=lwIAVOLt1nM" },
-  ],
-  "7C": [
-    { tittel: "7C Tangens, sinus og cosinus", url: "https://www.youtube.com/watch?v=AupBrBChCkQ" },
-    { tittel: "Matematikk 1T Trigonometri: Sinus, cosinus og tangens Del 1", url: "https://www.youtube.com/watch?v=AM35qPuGUu4" },
-  ],
-  "7D": [
-    { tittel: "7D Generell definisjon av sin v og cos v", url: "https://www.youtube.com/watch?v=0zULwO82b-U" },
-    { tittel: "Enhetssirkelen – alt du trenger å vite", url: "https://www.youtube.com/watch?v=ln6uZjGPiM4" },
-  ],
-  "7E": [
-    { tittel: "7E Arealsetningen", url: "https://www.youtube.com/watch?v=7XsCRohbrAk" },
-    { tittel: "Arealsetningen (1T)", url: "https://www.youtube.com/watch?v=g4388Bg_UNw" },
-  ],
-  "7F": [
-    { tittel: "7F Sinussetningen", url: "https://www.youtube.com/watch?v=kMYufFWcYAU" },
-    { tittel: "Matematikk 1T Sinussetningen Del 2", url: "https://www.youtube.com/watch?v=_S0OCNgZrQw" },
-  ],
-  "7G": [
-    { tittel: "7G Cosinussetningen", url: "https://www.youtube.com/watch?v=-cs5U12nK3I" },
-    { tittel: "Matematikk 1T Cosinussetningen", url: "https://www.youtube.com/watch?v=Fpi_mIrpWWk" },
-  ],
-};
+/**
+ * Temavideoer per delkapittel (videoknappen på oppgavesidene). Første oppføring er den eleven får.
+ * Lages fra det felles videoregisteret i videoer.ts (bruk.sted = "oppgaveside"). Rediger videoene der.
+ */
+export const VIDEO_BY_SUB: Record<string, TemaVideo[]> = lagVideoBySub();
 
 /** Alle temavideoer for et delkapittel (tom liste hvis ingen). */
 export function videosForSub(subId: string | null | undefined): TemaVideo[] {

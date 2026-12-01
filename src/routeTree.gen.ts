@@ -23,6 +23,8 @@ import { Route as EksamenIndexRouteImport } from './routes/eksamen.index'
 import { Route as EksamenExamIdRouteImport } from './routes/eksamen.$examId'
 import { Route as OppgaverIndexRouteImport } from './routes/oppgaver.index'
 import { Route as OppgaverKapIdRouteImport } from './routes/oppgaver.$kapId'
+import { Route as TemaIndexRouteImport } from './routes/tema.index'
+import { Route as TemaTemaIdRouteImport } from './routes/tema.$temaId'
 import { Route as R1pEksamenIndexRouteImport } from './routes/1p.eksamen.index'
 import { Route as R1pEksamenExamIdRouteImport } from './routes/1p.eksamen.$examId'
 import { Route as R1pEksamenerIndexRouteImport } from './routes/1p.eksamener.index'
@@ -105,6 +107,16 @@ const OppgaverKapIdRoute = OppgaverKapIdRouteImport.update({
   path: '/$kapId',
   getParentRoute: () => OppgaverRoute,
 } as any)
+const TemaIndexRoute = TemaIndexRouteImport.update({
+  id: '/tema/',
+  path: '/tema/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TemaTemaIdRoute = TemaTemaIdRouteImport.update({
+  id: '/tema/$temaId',
+  path: '/tema/$temaId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const R1pEksamenIndexRoute = R1pEksamenIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -174,9 +186,11 @@ export interface FileRoutesByFullPath {
   '/1p/oppgaver': typeof R1pOppgaverRouteWithChildren
   '/eksamen/$examId': typeof EksamenExamIdRoute
   '/oppgaver/$kapId': typeof OppgaverKapIdRouteWithChildren
+  '/tema/$temaId': typeof TemaTemaIdRoute
   '/1p/': typeof R1pIndexRoute
   '/eksamen/': typeof EksamenIndexRoute
   '/oppgaver/': typeof OppgaverIndexRoute
+  '/tema/': typeof TemaIndexRoute
   '/1p/eksamen/$examId': typeof R1pEksamenExamIdRoute
   '/1p/eksamener/$examId': typeof R1pEksamenerExamIdRoute
   '/1p/oppgaver/$kapId': typeof R1pOppgaverKapIdRouteWithChildren
@@ -195,9 +209,11 @@ export interface FileRoutesByTo {
   '/programmering': typeof ProgrammeringRoute
   '/ressurser': typeof RessurserRoute
   '/eksamen/$examId': typeof EksamenExamIdRoute
+  '/tema/$temaId': typeof TemaTemaIdRoute
   '/1p': typeof R1pIndexRoute
   '/eksamen': typeof EksamenIndexRoute
   '/oppgaver': typeof OppgaverIndexRoute
+  '/tema': typeof TemaIndexRoute
   '/1p/eksamen/$examId': typeof R1pEksamenExamIdRoute
   '/1p/eksamener/$examId': typeof R1pEksamenerExamIdRoute
   '/oppgaver/$kapId/$subId': typeof OppgaverKapIdSubIdRoute
@@ -222,9 +238,11 @@ export interface FileRoutesById {
   '/1p/oppgaver': typeof R1pOppgaverRouteWithChildren
   '/eksamen/$examId': typeof EksamenExamIdRoute
   '/oppgaver/$kapId': typeof OppgaverKapIdRouteWithChildren
+  '/tema/$temaId': typeof TemaTemaIdRoute
   '/1p/': typeof R1pIndexRoute
   '/eksamen/': typeof EksamenIndexRoute
   '/oppgaver/': typeof OppgaverIndexRoute
+  '/tema/': typeof TemaIndexRoute
   '/1p/eksamen/$examId': typeof R1pEksamenExamIdRoute
   '/1p/eksamener/$examId': typeof R1pEksamenerExamIdRoute
   '/1p/oppgaver/$kapId': typeof R1pOppgaverKapIdRouteWithChildren
@@ -251,9 +269,11 @@ export interface FileRouteTypes {
     | '/1p/oppgaver'
     | '/eksamen/$examId'
     | '/oppgaver/$kapId'
+    | '/tema/$temaId'
     | '/1p/'
     | '/eksamen/'
     | '/oppgaver/'
+    | '/tema/'
     | '/1p/eksamen/$examId'
     | '/1p/eksamener/$examId'
     | '/1p/oppgaver/$kapId'
@@ -272,9 +292,11 @@ export interface FileRouteTypes {
     | '/programmering'
     | '/ressurser'
     | '/eksamen/$examId'
+    | '/tema/$temaId'
     | '/1p'
     | '/eksamen'
     | '/oppgaver'
+    | '/tema'
     | '/1p/eksamen/$examId'
     | '/1p/eksamener/$examId'
     | '/oppgaver/$kapId/$subId'
@@ -298,9 +320,11 @@ export interface FileRouteTypes {
     | '/1p/oppgaver'
     | '/eksamen/$examId'
     | '/oppgaver/$kapId'
+    | '/tema/$temaId'
     | '/1p/'
     | '/eksamen/'
     | '/oppgaver/'
+    | '/tema/'
     | '/1p/eksamen/$examId'
     | '/1p/eksamener/$examId'
     | '/1p/oppgaver/$kapId'
@@ -324,7 +348,9 @@ export interface RootRouteChildren {
   R1pEksamenRoute: typeof R1pEksamenRouteWithChildren
   R1pEksamenerRoute: typeof R1pEksamenerRouteWithChildren
   R1pOppgaverRoute: typeof R1pOppgaverRouteWithChildren
+  TemaTemaIdRoute: typeof TemaTemaIdRoute
   R1pIndexRoute: typeof R1pIndexRoute
+  TemaIndexRoute: typeof TemaIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -426,6 +452,20 @@ declare module '@tanstack/react-router' {
       fullPath: '/oppgaver/$kapId'
       preLoaderRoute: typeof OppgaverKapIdRouteImport
       parentRoute: typeof OppgaverRoute
+    }
+    '/tema/': {
+      id: '/tema/'
+      path: '/tema'
+      fullPath: '/tema/'
+      preLoaderRoute: typeof TemaIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tema/$temaId': {
+      id: '/tema/$temaId'
+      path: '/tema/$temaId'
+      fullPath: '/tema/$temaId'
+      preLoaderRoute: typeof TemaTemaIdRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/1p/eksamen/': {
       id: '/1p/eksamen/'
@@ -615,7 +655,9 @@ const rootRouteChildren: RootRouteChildren = {
   R1pEksamenRoute: R1pEksamenRouteWithChildren,
   R1pEksamenerRoute: R1pEksamenerRouteWithChildren,
   R1pOppgaverRoute: R1pOppgaverRouteWithChildren,
+  TemaTemaIdRoute: TemaTemaIdRoute,
   R1pIndexRoute: R1pIndexRoute,
+  TemaIndexRoute: TemaIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
