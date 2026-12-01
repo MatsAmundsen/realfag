@@ -19,6 +19,7 @@ export const Route = createFileRoute("/ressurser")({
       "/ressurser/",
       "Ressurser 1T – fagstoff og temavideoer",
       "Fagbibliotek for matematikk 1T: tallmengder, brøkregning, kvadratrøtter, programmering og temavideoer.",
+      { crumbs: [{ name: "Ressurser", path: "/ressurser/" }] },
     ),
   validateSearch: (search: Record<string, unknown>): RessursSearch => ({
     t: typeof search.t === "string" ? search.t : undefined,

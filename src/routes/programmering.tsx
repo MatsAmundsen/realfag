@@ -9,6 +9,7 @@ export const Route = createFileRoute("/programmering")({
       "/programmering/",
       "Programmering i 1T – Python-oppgaver",
       "Programmeringsoppgaver i Python for matematikk 1T, med kode du kan kjøre direkte i nettleseren.",
+      { crumbs: [{ name: "Programmering", path: "/programmering/" }] },
     ),
   component: ProgrammeringPage,
 });

@@ -14,7 +14,7 @@ import { PrereqMini } from "@/components/PrereqMini";
 import { PREREQS } from "@/data/mindmap";
 import { countSubchapter, isOvingDelkap } from "@/lib/progress";
 import { harForklaring } from "@/data/forklaring";
-import { seoHead } from "@/lib/seo";
+import { learningResource, seoHead } from "@/lib/seo";
 import { temaForDelkapittel } from "@/data/temaer";
 
 export const Route = createFileRoute("/oppgaver/$kapId/$subId")({
@@ -29,11 +29,19 @@ export const Route = createFileRoute("/oppgaver/$kapId/$subId")({
     const dk = findSub(params.kapId, params.subId);
     const kapNavn = CHAPTER_META[params.kapId]?.short ?? kap?.tittel ?? "Matematikk 1T";
     const navn = dk?.tittel ?? params.subId;
-    return seoHead(
-      `/oppgaver/${params.kapId}/${params.subId}`,
-      `${navn} – ${kapNavn} | Oppgaver 1T`,
-      `Oppgaver med hint og løsning i ${navn} (${kapNavn}), matematikk 1T. Øv, ta quiz og følg fremgangen din.`,
-    );
+    const path = `/oppgaver/${params.kapId}/${params.subId}/`;
+    const title = `${navn} – ${kapNavn} | Oppgaver 1T`;
+    const description = `Oppgaver med hint og løsning i ${navn} (${kapNavn}), matematikk 1T. Øv, ta quiz og følg fremgangen din.`;
+    return seoHead(path, title, description, {
+      fag: "1T",
+      crumbs: [
+        { name: "Oppgaver", path: "/oppgaver/" },
+        { name: navn, path },
+      ],
+      jsonLd: dk
+        ? [learningResource({ path, name: `${navn} – oppgaver i matematikk 1T`, description, type: "Oppgavesamling", teaches: navn, fag: "1T" })]
+        : [],
+    });
   },
   component: SubchapterPage,
 });
@@ -145,9 +153,9 @@ function SubchapterPage() {
         <MobilDelkapNav kapId={kapId} subId={subId} />
         <div className="sub-progress-strip">
           <div>
-            <p className="crumb">
+            <h1 className="crumb sub-h1">
               {kap.tittel} · {oving ? "Øveprøve" : dk.tittel}
-            </p>
+            </h1>
             <div className="sub-progress-copy">
               {sub.done} av {sub.total} merket ferdig
             </div>

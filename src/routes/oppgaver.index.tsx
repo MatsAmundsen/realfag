@@ -11,6 +11,7 @@ export const Route = createFileRoute("/oppgaver/")({
       "/oppgaver/",
       "Oppgaver 1T – alle kapitler med løsning",
       "Oppgaver i matematikk 1T sortert etter kapittel og delkapittel, med hint, fasit og quiz.",
+      { crumbs: [{ name: "Oppgaver", path: "/oppgaver/" }] },
     ),
   component: OppgaverIndex,
 });

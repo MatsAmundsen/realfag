@@ -8,6 +8,7 @@ export const Route = createFileRoute("/kunnskapskart")({
       "/kunnskapskart/",
       "Kunnskapskart 1T – sammenhenger mellom temaene",
       "Interaktivt kunnskapskart for matematikk 1T som viser hvordan temaene og delkapitlene henger sammen.",
+      { crumbs: [{ name: "Kunnskapskart", path: "/kunnskapskart/" }] },
     ),
   component: KartPage,
 });

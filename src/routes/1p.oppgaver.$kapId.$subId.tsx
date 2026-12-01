@@ -11,7 +11,7 @@ import { useProgressStore } from "@/lib/progress-store";
 import { SummaryView } from "@/components/SummaryView";
 import { QuizOverlay } from "@/components/QuizOverlay";
 import { countSubchapter, isOvingDelkap } from "@/lib/progress";
-import { seoHead } from "@/lib/seo";
+import { learningResource, seoHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/1p/oppgaver/$kapId/$subId")({
   head: ({ params }) => {
@@ -19,11 +19,19 @@ export const Route = createFileRoute("/1p/oppgaver/$kapId/$subId")({
     const dk = findSub(params.kapId, params.subId);
     const kapNavn = CHAPTER_META[params.kapId]?.short ?? kap?.tittel ?? "Matematikk 1P";
     const navn = dk?.tittel ?? params.subId;
-    return seoHead(
-      `/1p/oppgaver/${params.kapId}/${params.subId}`,
-      `${navn} – ${kapNavn} | Oppgaver 1P`,
-      `Oppgaver med hint og løsning i ${navn} (${kapNavn}), matematikk 1P. Øv, ta quiz og følg fremgangen din.`,
-    );
+    const path = `/1p/oppgaver/${params.kapId}/${params.subId}/`;
+    const title = `${navn} – ${kapNavn} | Oppgaver 1P`;
+    const description = `Oppgaver med hint og løsning i ${navn} (${kapNavn}), matematikk 1P. Øv, ta quiz og følg fremgangen din.`;
+    return seoHead(path, title, description, {
+      fag: "1P",
+      crumbs: [
+        { name: "Oppgaver", path: "/1p/oppgaver/" },
+        { name: navn, path },
+      ],
+      jsonLd: dk
+        ? [learningResource({ path, name: `${navn} – oppgaver i matematikk 1P`, description, type: "Oppgavesamling", teaches: navn, fag: "1P" })]
+        : [],
+    });
   },
   component: SubchapterPage1P,
 });
@@ -129,9 +137,9 @@ function SubchapterPage1P() {
         <MobilDelkapNav kapId={kapId} subId={subId} fag="1P" />
         <div className="sub-progress-strip">
           <div>
-            <p className="crumb">
+            <h1 className="crumb sub-h1">
               {kap.tittel} · {oving ? "Øveprøve" : dk.tittel}
-            </p>
+            </h1>
             <div className="sub-progress-copy">
               {sub.done} av {sub.total} merket ferdig
             </div>

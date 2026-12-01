@@ -10,6 +10,7 @@ export const Route = createFileRoute("/eksamen/")({
       "/eksamen/",
       "Eksamensarkiv 1T – tidligere eksamener med løsning",
       "Tidligere eksamener i matematikk 1T (vår og høst) med oppgaver, hint og løsningsforslag. Øv i prøvemodus med tid.",
+      { crumbs: [{ name: "Eksamen", path: "/eksamen/" }] },
     ),
   component: EksamenIndex,
 });

@@ -1,18 +1,23 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { findExam } from "@/data/exams";
 import { ExamRunner } from "@/components/ExamRunner";
-import { seoHead } from "@/lib/seo";
+import { learningResource, seoHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/eksamen/$examId")({
   head: ({ params }) => {
     const e = findExam(params.examId);
-    return seoHead(
-      `/eksamen/${params.examId}`,
-      e ? `${e.title} – eksamen 1T med løsning` : "Eksamen 1T",
-      e
-        ? `Øv på 1T-eksamen ${e.title.toLowerCase()} i matematikk 1T: oppgaver i del 1 og del 2 med hint og løsningsforslag.`
-        : "Tidligere eksamensoppgaver i matematikk 1T med hint og løsningsforslag.",
-    );
+    const path = `/eksamen/${params.examId}/`;
+    const title = e ? `${e.title} – eksamen 1T med løsning` : "Eksamen 1T";
+    const description = e
+      ? `Øv på 1T-eksamen ${e.title.toLowerCase()} i matematikk 1T: oppgaver i del 1 og del 2 med hint og løsningsforslag.`
+      : "Tidligere eksamensoppgaver i matematikk 1T med hint og løsningsforslag.";
+    return seoHead(path, title, description, {
+      crumbs: [
+        { name: "Eksamen", path: "/eksamen/" },
+        { name: e?.title ?? params.examId, path },
+      ],
+      jsonLd: e ? [learningResource({ path, name: `Eksamen 1T ${e.title.toLowerCase()} med løsning`, description, type: "Eksamen" })] : [],
+    });
   },
   component: ExamPage,
 });
