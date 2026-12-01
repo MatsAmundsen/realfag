@@ -5889,6 +5889,20 @@ h5.brok-flere { margin-top: 1.6rem; }
 }
 .tema-chip:hover { border-color: var(--border-hover); background: var(--primary-subtle); color: var(--primary-light); }
 .home-temaer .hero-cta { text-decoration: none; }
+.home-temaer-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 340px) 1fr;
+    gap: 1.5rem 2rem;
+    align-items: start;
+}
+.home-temaer-snarveier .section-title { margin-top: 0; }
+.tema-feature { text-decoration: none; color: inherit; }
+.tema-feature img { height: 190px; }
+.tema-feature-cta { margin-top: 0.15rem; color: var(--primary-light); font-weight: 700; }
+.tema-feature-cta span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tema-feature:hover .tema-feature-cta svg { transform: translateX(3px); }
+.tema-feature-cta svg { transition: transform 0.2s; }
+[data-theme="light"] .tema-feature-cta { color: #4338ca; }
 
 /* Delkapittelsiden: lenke til temaet */
 .tema-invite {
@@ -5952,6 +5966,11 @@ h5.brok-flere { margin-top: 1.6rem; }
 [data-theme="light"] .tema-filter-btn.active { color: #fff; }
 [data-theme="light"] .tema-kicker,
 [data-theme="light"] .tema-lenke { color: #4338ca; }
+
+@media (max-width: 760px) {
+    .home-temaer-grid { grid-template-columns: 1fr; }
+    .tema-feature img { height: 170px; }
+}
 
 @media (max-width: 640px) {
     .tema-grid-wrap, .tema-body { padding: 0 1rem 2.5rem; }

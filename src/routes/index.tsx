@@ -4,10 +4,14 @@ import { ArrowRight, BookOpen, Compass, Layers, Trophy } from "lucide-react";
 import { CHAPTER_META, fagsok } from "@/data/content";
 import { EXAMS } from "@/data/exams";
 import { TEMAER } from "@/data/temaer";
+import { temaOppgaver } from "@/lib/tema-innhold";
 import { countAll, countChapter, BADGE_META } from "@/lib/progress";
 import { useProgressStore } from "@/lib/progress-store";
 import { MathFloats, WeekBanner } from "@/components/AppShell";
 import { seoHead } from "@/lib/seo";
+
+/** Hovedoppgaver som er knyttet til et tema (hvert delkapittel hører til ett hovedtema). */
+const TEMA_OPPGAVER = TEMAER.reduce((n, t) => n + temaOppgaver(t).filter((o) => o.rolle === "hoved").length, 0);
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -83,23 +87,43 @@ function Home() {
         </div>
 
         <div className="home-temaer" id="temaer">
-          <h2 className="section-title">
-            <Layers size={18} aria-hidden="true" /> Øv på et tema
-          </h2>
-          <p className="muted-lead">
-            Trenger du mer øving på brøk, potenser eller polynomdivisjon? Velg et tema og få oppgaver, videoer og forklaringer
-            samlet på tvers av kapitlene.
-          </p>
-          <div className="tema-chips">
-            {TEMAER.map((t) => (
-              <Link key={t.id} to="/tema/$temaId" params={{ temaId: t.id }} className="tema-chip">
-                {t.navn}
+          <div className="home-temaer-grid">
+            <Link to="/tema" className="chapter-card photo-card tema-feature" aria-label="Øv på et tema: se alle temaene">
+              <CoverImage src="/images/tema.jpg" sizes="(max-width: 760px) 100vw, 360px" />
+              <div className="chapter-card-title">Øv på et tema</div>
+              <div className="chapter-card-sub">Samler oppgaver, videoer og forklaringer på tvers av kapitlene.</div>
+              <div className="chapter-card-meta">
+                <span>
+                  <Layers size={14} aria-hidden="true" /> {TEMAER.length} temaer
+                </span>
+                <span>{TEMA_OPPGAVER} oppgaver</span>
+              </div>
+              <div className="chapter-card-meta tema-feature-cta">
+                <span>
+                  Se alle temaene <ArrowRight size={14} aria-hidden="true" />
+                </span>
+              </div>
+            </Link>
+            <div className="home-temaer-snarveier">
+              <h2 className="section-title">
+                <Layers size={18} aria-hidden="true" /> Velg et tema
+              </h2>
+              <p className="muted-lead">
+                Trenger du mer øving på brøk, potenser eller polynomdivisjon? Velg et tema og få oppgaver, videoer og
+                forklaringer samlet på tvers av kapitlene.
+              </p>
+              <div className="tema-chips">
+                {TEMAER.map((t) => (
+                  <Link key={t.id} to="/tema/$temaId" params={{ temaId: t.id }} className="tema-chip">
+                    {t.navn}
+                  </Link>
+                ))}
+              </div>
+              <Link to="/tema" className="hero-cta">
+                Se alle temaene <ArrowRight size={18} />
               </Link>
-            ))}
+            </div>
           </div>
-          <Link to="/tema" className="hero-cta">
-            Se alle temaene <ArrowRight size={18} />
-          </Link>
         </div>
 
         <div className="home-chapters">
