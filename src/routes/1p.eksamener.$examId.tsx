@@ -1,18 +1,24 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ExamRunner } from "@/components/ExamRunner";
 import { findEksamen1P, kildelinje } from "@/data/1p/eksamener";
-import { seoHead } from "@/lib/seo";
+import { learningResource, seoHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/1p/eksamener/$examId")({
   head: ({ params }) => {
     const e = findEksamen1P(params.examId);
-    return seoHead(
-      `/1p/eksamener/${params.examId}`,
-      e ? `${e.title} 1P (MAT1019) med løsningsforslag` : "Eksamen 1P",
-      e
-        ? `${e.title} i matematikk 1P (MAT1019): oppgavene fra Utdanningsdirektoratet med trinnvise løsningsforslag. Del 1 uten hjelpemidler og Del 2 med hjelpemidler.`
-        : "Tidligere eksamener i matematikk 1P med løsningsforslag.",
-    );
+    const path = `/1p/eksamener/${params.examId}/`;
+    const title = e ? `${e.title} 1P (MAT1019) med løsningsforslag` : "Eksamen 1P";
+    const description = e
+      ? `${e.title} i matematikk 1P (MAT1019): oppgavene fra Utdanningsdirektoratet med trinnvise løsningsforslag. Del 1 uten hjelpemidler og Del 2 med hjelpemidler.`
+      : "Tidligere eksamener i matematikk 1P med løsningsforslag.";
+    return seoHead(path, title, description, {
+      fag: "1P",
+      crumbs: [
+        { name: "Tidligere eksamener", path: "/1p/eksamener/" },
+        { name: e?.title ?? params.examId, path },
+      ],
+      jsonLd: e ? [learningResource({ path, name: `Eksamen 1P ${e.title} med løsningsforslag`, description, type: "Eksamen", fag: "1P" })] : [],
+    });
   },
   component: ExamPage,
 });

@@ -8,7 +8,7 @@ import { ForklaringVideoer } from "@/components/ForklaringVideoer";
 import { ChapterSidebar } from "@/components/ChapterSidebar";
 import { MobilDelkapNav } from "@/components/MobilDelkapNav";
 import { KatexHtml } from "@/components/KatexHtml";
-import { seoHead } from "@/lib/seo";
+import { learningResource, seoHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/oppgaver/$kapId/$subId_/forklaring")({
   beforeLoad: ({ params }) => {
@@ -24,11 +24,19 @@ export const Route = createFileRoute("/oppgaver/$kapId/$subId_/forklaring")({
     const dk = findSub(params.kapId, params.subId);
     const kapNavn = CHAPTER_META[params.kapId]?.short ?? kap?.tittel ?? "Matematikk 1T";
     const navn = dk?.tittel ?? params.subId;
-    return seoHead(
-      `/oppgaver/${params.kapId}/${params.subId}/forklaring`,
-      `Forklaring: ${navn} – ${kapNavn} | Matematikk 1T`,
-      `Forklaring med eksempler, typiske feil og digitale verktøy i ${navn} (${kapNavn}), matematikk 1T.`,
-    );
+    const subPath = `/oppgaver/${params.kapId}/${params.subId}/`;
+    const path = `${subPath}forklaring/`;
+    const title = `Forklaring: ${navn} – ${kapNavn} | Matematikk 1T`;
+    const description = `Forklaring med eksempler, typiske feil og digitale verktøy i ${navn} (${kapNavn}), matematikk 1T.`;
+    return seoHead(path, title, description, {
+      ogType: "article",
+      crumbs: [
+        { name: "Oppgaver", path: "/oppgaver/" },
+        { name: navn, path: subPath },
+        { name: "Forklaring", path },
+      ],
+      jsonLd: dk ? [learningResource({ path, name: `Forklaring: ${navn}`, description, type: "Forklaring", teaches: navn })] : [],
+    });
   },
   component: ForklaringPage,
 });

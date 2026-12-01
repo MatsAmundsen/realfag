@@ -12,6 +12,7 @@ export const Route = createFileRoute("/tema/")({
       "/tema/",
       "Temaer i 1T – øv på ett tema om gangen",
       "Velg et tema i matematikk 1T, for eksempel brøk, potenser eller polynomdivisjon, og få samlet oppgaver, videoer og forklaringer på ett sted.",
+      { crumbs: [{ name: "Temaer", path: "/tema/" }] },
     ),
   component: TemaOversikt,
 });

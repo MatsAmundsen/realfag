@@ -10,6 +10,7 @@ export const Route = createFileRoute("/1p/eksamen/")({
       "/1p/eksamen/",
       "Eksamensøving 1P – øvingseksamen med løsning",
       "Øvingseksamen i matematikk 1P med del 1 uten hjelpemidler og del 2 med hjelpemidler. Hint og løsningsforslag til alle oppgaver.",
+      { crumbs: [{ name: "Eksamensøving", path: "/1p/eksamen/" }], fag: "1P" },
     ),
   component: EksamenIndex,
 });

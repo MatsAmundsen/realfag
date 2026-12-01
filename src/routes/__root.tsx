@@ -5,6 +5,7 @@ import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import { KillLegacyPwa } from "@/components/KillLegacyPwa";
 import { AppShell } from "@/components/AppShell";
 import appCss from "../styles.css?url";
+import { ldJsonMeta, OG_IMAGE, SITE_JSON_LD, SITE_NAME } from "@/lib/seo";
 
 const APP_NAME = "Matteguiden 1T";
 const MG_BUILD = "2026-09-01-temavideo-alle";
@@ -135,6 +136,16 @@ export const Route = createRootRoute({
         name: "description",
         content: "Læringsressurs for vg1 matematikk 1T: oppgaver, quiz, øveprøver og eksamensarkiv.",
       },
+      { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1" },
+      { property: "og:site_name", content: SITE_NAME },
+      { property: "og:locale", content: "nb_NO" },
+      { property: "og:image", content: OG_IMAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Matteguiden – oppgaver, forklaringer og eksamen i matematikk" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: OG_IMAGE },
+      ldJsonMeta(SITE_JSON_LD),
       { name: "theme-color", content: "#0a0f1e" },
       { name: "mg-build", content: MG_BUILD },
     ],

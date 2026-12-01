@@ -21,7 +21,7 @@ import {
   temaVideoer,
   type TemaOppgave,
 } from "@/lib/tema-innhold";
-import { seoHead } from "@/lib/seo";
+import { learningResource, seoHead } from "@/lib/seo";
 
 type Filter = "alle" | "hoved" | "relatert";
 
@@ -45,13 +45,18 @@ export const Route = createFileRoute("/tema/$temaId")({
   head: ({ params }) => {
     const tema = finnTema(params.temaId);
     const navn = tema?.navn ?? "Tema";
-    return seoHead(
-      `/tema/${params.temaId}`,
-      `${navn} – tema i matematikk 1T | Matteguiden`,
-      tema
-        ? `${tema.kortBeskrivelse} Oppgaver med løsning, videoer og forklaringer samlet på ett sted.`
-        : "Temaer i matematikk 1T.",
-    );
+    const path = `/tema/${params.temaId}/`;
+    const title = `${navn} – tema i matematikk 1T | Matteguiden`;
+    const description = tema
+      ? `${tema.kortBeskrivelse} Oppgaver med løsning, videoer og forklaringer samlet på ett sted.`
+      : "Temaer i matematikk 1T.";
+    return seoHead(path, title, description, {
+      crumbs: [
+        { name: "Temaer", path: "/tema/" },
+        { name: navn, path },
+      ],
+      jsonLd: tema ? [learningResource({ path, name: `${navn} – oppgaver, videoer og forklaringer (1T)`, description, type: "Temaside", teaches: navn })] : [],
+    });
   },
   component: TemaSide,
 });

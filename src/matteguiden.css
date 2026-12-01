@@ -2851,6 +2851,8 @@ a.btn-primary { color: #fff; }
 }
 .crumb { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.4rem; }
 .crumb a { color: var(--primary-light); text-decoration: none; }
+/* Delkapittel-overskriften er <h1> (SEO), men skal se ut som brødsmulelinjen. */
+h1.crumb.sub-h1 { font-family: inherit; font-weight: 400; line-height: inherit; letter-spacing: normal; }
 
 .search-drop {
     position: absolute;

@@ -10,6 +10,7 @@ export const Route = createFileRoute("/1p/eksamener/")({
       "/1p/eksamener/",
       "Tidligere eksamener 1P (MAT1019) med løsningsforslag",
       "Eksamensoppgavene i matematikk 1P fra Utdanningsdirektoratet, LK20, med Del 1 uten hjelpemidler og Del 2 med hjelpemidler. Trinnvise løsningsforslag og prøvemodus.",
+      { crumbs: [{ name: "Tidligere eksamener", path: "/1p/eksamener/" }], fag: "1P" },
     ),
   component: EksamenerIndex,
 });
