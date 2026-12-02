@@ -1,10 +1,10 @@
-<p class="brok-lead">Et likningssett består av to likninger med to ukjente, for eksempel $x$ og $y$. Løsningen er tallparet som passer i begge samtidig. Her lærer du å finne det grafisk, med innsetting og med addisjon, og å se når det ikke finnes ett slikt par. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I kapittel 4 tegnet vi rette linjer og fant hvor to linjer skjærer hverandre. Et likningssett med to ukjente er det samme spørsmålet skrevet med likninger: Hvilket tallpar $(x,y)$ passer i begge likningene samtidig? Her lærer du å finne paret grafisk, med innsettingsmetoden og med addisjonsmetoden, og å forklare hvorfor svaret noen ganger er ingen eller uendelig mange løsninger.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#tu-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#tu-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#tu-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#tu-regler" class="brok-nav-card"><span>4</span>Metodene</a>
+  <a href="#tu-setninger" class="brok-nav-card"><span>4</span>Metodene</a>
   <a href="#tu-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#tu-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#tu-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å forklare hva som er en løsning av et likningssett med to ukjente</li>
+    <li>å forklare hva en løsning av et likningssett med to ukjente er, både med tall og med grafer</li>
     <li>å løse et likningssett grafisk ved å finne skjæringspunktet mellom to linjer</li>
-    <li>å løse med innsettingsmetoden og med addisjonsmetoden</li>
-    <li>å rydde likninger med brøker før du løser</li>
-    <li>å avgjøre om settet har én, ingen eller uendelig mange løsninger</li>
-    <li>å kontrollere svaret i begge likningene og å bruke CAS</li>
+    <li>å løse med innsettingsmetoden og med addisjonsmetoden, og å velge den metoden som passer best</li>
+    <li>å rydde bort parenteser, brøker og desimaltall før du løser</li>
+    <li>å avgjøre om et sett har én, ingen eller uendelig mange løsninger, også når det inneholder en ukjent konstant</li>
+    <li>å begrunne hvorfor metodene gir riktig svar, og å kontrollere svaret for hånd og med CAS</li>
   </ul>
 </section>
 
@@ -35,9 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Førstegradslikninger og å gange med fellesnevner. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
-    <li>Lineære funksjoner, stigningstall og skjæringspunkt mellom linjer. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
-    <li>Å løse en formel med hensyn på én bokstav. Se <a href="/oppgaver/kap3/3B">3B Formler</a>.</li>
+    <li>Å løse førstegradslikninger, også med parenteser og brøker. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Å løse en formel med hensyn på én bokstav, for eksempel $2x+y=11$ med hensyn på $y$. Se <a href="/oppgaver/kap3/3B">3B Formler</a>.</li>
+    <li>Lineære funksjoner $y=ax+b$, stigningstall, konstantledd og skjæringspunkt mellom to linjer. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
   </ul>
 </section>
 
@@ -46,16 +46,18 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: hva er en løsning?</h5>
-  <p>En likning som $x+y=5$ har mange løsninger: $(1,4)$, $(2,3)$, $(0,5)$ og så videre. Alle disse parene ligger på en rett linje. Hvis vi får en likning til, for eksempel $x-y=1$, er det bare ett par som passer i begge: $(3,2)$. En <strong>løsning av likningssettet</strong> er et par $(x,y)$ som gjør begge likningene sanne samtidig.</p>
-  <h5>Steg 2: grafisk</h5>
-  <p>Skriv begge likningene på formen $y=ax+b$ og tegn linjene. Skjæringspunktet er løsningen, fordi punktet ligger på begge linjene. Avlesning gir ofte bare et omtrentlig svar. Sjekk derfor ved regning.</p>
-  <h5>Steg 3: innsettingsmetoden</h5>
-  <p>Løs den ene likningen med hensyn på én ukjent, for eksempel $y$. Sett uttrykket inn i den andre likningen. Da får du én likning med én ukjent. Løs den, og regn så ut den andre ukjente. Metoden passer godt når en ukjent står alene, uten tall foran.</p>
-  <h5>Steg 4: addisjonsmetoden</h5>
-  <p>Gang den ene eller begge likningene med tall, slik at tallene foran én ukjent blir motsatte, for eksempel $2y$ og $-2y$. Legg så likningene sammen. Da faller den ukjente bort. Metoden passer godt når tallene foran $x$ eller $y$ allerede er like eller motsatte.</p>
-  <h5>Steg 5: tre mulige utfall</h5>
-  <p>To rette linjer kan skjære hverandre i ett punkt, være parallelle eller være den samme linja. Det gir én løsning, ingen løsning eller uendelig mange løsninger. I regningen ser du det slik. Hvis du får en påstand som $0=2$, er det ingen løsning. Hvis du får $0=0$, er det uendelig mange.</p>
+  <h5>Hva er en løsning?</h5>
+  <p>Likningen $x+y=5$ har svært mange løsninger: $(1,4)$, $(2,3)$, $(0,5)$, $(2{,}5;\ 2{,}5)$ og så videre. Tegner vi alle disse punktene, får vi linja $y=-x+5$. Likningen $x-y=1$ har også en hel linje med løsninger, nemlig $y=x-1$. Spør vi etter et par som passer i <em>begge</em> likningene, står vi igjen med bare ett: $(3,2)$. Det er nettopp punktet der de to linjene skjærer hverandre.</p>
+  <p>To likninger som skal gjelde samtidig, kaller vi et <strong>likningssett</strong>. En <strong>løsning</strong> av settet er et tallpar $(x,y)$ som gjør begge likningene sanne. Svaret er altså alltid et par, aldri bare ett tall.</p>
+  <h5>Grafisk løsning</h5>
+  <p>Hver lineær likning med to ukjente beskriver en rett linje. Løser vi begge for $y$, kan vi tegne dem som i kapittel 4. Skjæringspunktet ligger på begge linjene og er derfor løsningen. Metoden gir god oversikt, men avlesning på papir er unøyaktig når koordinatene ikke er hele tall. Derfor kontrollerer vi alltid ved å sette paret inn i begge likningene.</p>
+  <h5>Innsettingsmetoden</h5>
+  <p>Står en av de ukjente alene, eller med tallet $1$ foran seg, løser vi den likningen for denne ukjente. I settet $2x+y=11$ og $3x-2y=6$ gir den første $y=11-2x$. Uttrykket $11-2x$ er det samme tallet som $y$, så vi kan sette det inn for $y$ i den andre likningen. Da står vi igjen med én likning med én ukjent, $3x-2(11-2x)=6$, som vi kan løse som i kapittel 3. Til slutt finner vi $y$ ved å sette $x$ inn i uttrykket vi startet med.</p>
+  <h5>Addisjonsmetoden</h5>
+  <p>Har samme ukjent like eller motsatte tall foran seg i de to likningene, er det ofte raskere å legge sammen eller trekke fra hele likninger. I settet $3x+2y=16$ og $5x-2y=0$ står $2y$ og $-2y$ mot hverandre. Legger vi venstresidene sammen og høyresidene sammen, forsvinner $y$, og vi får $8x=16$. Når tallene ikke passer med en gang, ganger vi én eller begge likningene med et tall først, slik at én ukjent får motsatte tall foran seg. Hele likningen må ganges, begge sider og alle ledd.</p>
+  <p>Begge metodene gjør det samme i bunn og grunn: De fjerner én ukjent, slik at vi kan løse for den andre. Valget handler om hva som gir minst regning. Innsetting passer når en ukjent allerede står alene. Addisjon passer når tallene foran en ukjent er like, motsatte eller lette å gjøre like. Står det brøker eller desimaltall i likningene, lønner det seg å gange dem bort før vi velger metode.</p>
+  <h5>Tre mulige utfall</h5>
+  <p>To rette linjer i samme koordinatsystem kan ligge på tre måter. De kan skjære hverandre i ett punkt, de kan være parallelle og aldri møtes, eller de kan være den samme linja. Det gir henholdsvis én løsning, ingen løsning eller uendelig mange løsninger.</p>
   <figure class="fm-figur" id="fig-5A-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 318" role="img" aria-labelledby="t-5A-1-tre-utfall d-5A-1-tre-utfall" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-5A-1-tre-utfall">To rette linjer: ett skjæringspunkt, parallelle eller samme linje</title>
@@ -143,37 +145,126 @@
 </svg>
     <figcaption>Tre mulige utfall for to rette linjer: ett skjæringspunkt, parallelle eller sammenfallende.</figcaption>
   </figure>
-  <div class="brok-utdyp">
-  <h5>Utdyping: velg metode etter hvordan likningene ser ut</h5>
-  <ul class="brok-list">
-    <li><strong>Innsetting</strong> passer når en ukjent allerede står alene eller har tallet $1$ foran seg, som $y=3x-2$ eller $x+2y=7$.</li>
-    <li><strong>Addisjon</strong> passer når samme ukjent har like eller motsatte tall foran seg, eller når du lett kan få det til ved å gange en likning med et tall.</li>
-    <li><strong>Grafisk</strong> løsning gir oversikt og passer med digitale verktøy, men gir bare tilnærmede svar når skjæringspunktet ikke har hele koordinater.</li>
-  </ul>
-  <p>Du kan se antall løsninger før du regner. Skriv begge likningene på formen $y=ax+b$. Ulikt stigningstall gir én løsning. Likt stigningstall og ulikt konstantledd gir parallelle linjer og ingen løsning. Er alt likt, er det samme linje og uendelig mange løsninger.</p>
-  </div>
+  <p>Vi kan se utfallet før vi regner. Skriver vi begge likningene på formen $y=ax+b$, gir ulike stigningstall alltid ett skjæringspunkt. Likt stigningstall og ulike konstantledd gir parallelle linjer. Er både stigningstall og konstantledd like, er det samme linje. I regningen viser det seg ved at begge ukjente forsvinner samtidig. Står det igjen en usann påstand som $0=2$, finnes ingen løsning. Står det $0=0$, er alle punktene på linja løsninger.</p>
+  <figure class="fm-figur" id="fig-5A-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 408" role="img" aria-labelledby="t-5A-2 d-5A-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5A-2">Tre tilfeller for to lineære likninger: hva regningen og stigningstallene viser</title>
+<desc id="d-5A-2">Tre rader, hver med et lite koordinatsystem til venstre og regningen til høyre. Øverst: x + y = 5 og x − y = 1. Linjene har ulike stigningstall, −1 og 1, og skjærer hverandre i (3, 2). Likning (1) pluss likning (2) gir 2x = 6, så x = 3 og y = 2. Det er én løsning. I midten: x + 2y = 4 og x + 2y = 6. Begge linjene har stigningstall −0,5, men ulike konstantledd, 2 og 3, så de er parallelle. Likning (2) minus likning (1) gir 0 = 2, som er usant. Det er ingen løsning. Nederst: x + 2y = 4 og 2x + 4y = 8. Begge kan skrives y = −0,5x + 2, så de er samme linje. Likning (2) minus 2 ganger likning (1) gir 0 = 0, som alltid er sant. Det er uendelig mange løsninger.</desc>
+<line x1="54" y1="126" x2="54" y2="22" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="75.33" y1="126" x2="75.33" y2="22" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="96.67" y1="126" x2="96.67" y2="22" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="118" y1="126" x2="118" y2="22" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="139.33" y1="126" x2="139.33" y2="22" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="88.86" x2="150" y2="88.86" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="74" x2="150" y2="74" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="59.14" x2="150" y2="59.14" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="44.29" x2="150" y2="44.29" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="29.43" x2="150" y2="29.43" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="18" y1="103.71" x2="149" y2="103.71" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M158 103.71 L148 99.21 L148 108.21 Z" fill="var(--fig-ink,#222)"/>
+<line x1="32.67" y1="130" x2="32.67" y2="23" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M32.67 14 L28.17 24 L37.17 24 Z" fill="var(--fig-ink,#222)"/>
+<text x="160" y="97.71" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="40.67" y="22" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="22" y1="22" x2="150" y2="111.14" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="22" y1="126" x2="150" y2="36.86" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<circle cx="96.67" cy="74" r="5" fill="#CC79A7"/>
+<text x="178" y="30" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Én løsning</text>
+<line x1="178" y1="50" x2="200" y2="50" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<text x="208" y="56" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1)  <tspan font-style="italic">x</tspan> + <tspan font-style="italic">y</tspan> = 5</text>
+<line x1="178" y1="74" x2="200" y2="74" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="208" y="80" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2)  <tspan font-style="italic">x</tspan> − <tspan font-style="italic">y</tspan> = 1</text>
+<text x="178" y="106" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1) + (2): 2<tspan font-style="italic">x</tspan> = 6, så <tspan font-style="italic">x</tspan> = 3 og <tspan font-style="italic">y</tspan> = 2</text>
+<text x="178" y="129" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Ulike stigningstall: −1 og 1</text>
+<line x1="10" y1="134" x2="470" y2="134" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="54" y1="258" x2="54" y2="154" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="75.33" y1="258" x2="75.33" y2="154" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="96.67" y1="258" x2="96.67" y2="154" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="118" y1="258" x2="118" y2="154" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="139.33" y1="258" x2="139.33" y2="154" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="220.86" x2="150" y2="220.86" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="206" x2="150" y2="206" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="191.14" x2="150" y2="191.14" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="176.29" x2="150" y2="176.29" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="161.43" x2="150" y2="161.43" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="18" y1="235.71" x2="149" y2="235.71" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M158 235.71 L148 231.21 L148 240.21 Z" fill="var(--fig-ink,#222)"/>
+<line x1="32.67" y1="262" x2="32.67" y2="155" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M32.67 146 L28.17 156 L37.17 156 Z" fill="var(--fig-ink,#222)"/>
+<text x="160" y="229.71" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="40.67" y="154" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="22" y1="202.29" x2="150" y2="246.86" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="22" y1="187.43" x2="150" y2="232" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<text x="178" y="162" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Ingen løsning</text>
+<line x1="178" y1="182" x2="200" y2="182" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<text x="208" y="188" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1)  <tspan font-style="italic">x</tspan> + 2<tspan font-style="italic">y</tspan> = 4</text>
+<line x1="178" y1="206" x2="200" y2="206" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="208" y="212" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2)  <tspan font-style="italic">x</tspan> + 2<tspan font-style="italic">y</tspan> = 6</text>
+<text x="178" y="238" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2) − (1): 0 = 2, usann påstand</text>
+<text x="178" y="261" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Like stigningstall, ulike konstantledd</text>
+<line x1="10" y1="266" x2="470" y2="266" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="54" y1="390" x2="54" y2="286" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="75.33" y1="390" x2="75.33" y2="286" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="96.67" y1="390" x2="96.67" y2="286" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="118" y1="390" x2="118" y2="286" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="139.33" y1="390" x2="139.33" y2="286" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="352.86" x2="150" y2="352.86" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="338" x2="150" y2="338" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="323.14" x2="150" y2="323.14" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="308.29" x2="150" y2="308.29" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="293.43" x2="150" y2="293.43" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="18" y1="367.71" x2="149" y2="367.71" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M158 367.71 L148 363.21 L148 372.21 Z" fill="var(--fig-ink,#222)"/>
+<line x1="32.67" y1="394" x2="32.67" y2="287" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M32.67 278 L28.17 288 L37.17 288 Z" fill="var(--fig-ink,#222)"/>
+<text x="160" y="361.71" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="40.67" y="286" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="22" y1="334.29" x2="150" y2="378.86" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="22" y1="334.29" x2="150" y2="378.86" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round" stroke-dasharray="7 6"/>
+<text x="178" y="294" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Uendelig mange løsninger</text>
+<line x1="178" y1="314" x2="200" y2="314" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<text x="208" y="320" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(1)  <tspan font-style="italic">x</tspan> + 2<tspan font-style="italic">y</tspan> = 4</text>
+<line x1="178" y1="338" x2="200" y2="338" stroke="#D55E00" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="208" y="344" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2)  2<tspan font-style="italic">x</tspan> + 4<tspan font-style="italic">y</tspan> = 8</text>
+<text x="178" y="370" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(2) − 2 · (1): 0 = 0, alltid sant</text>
+<text x="178" y="393" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Samme linje: <tspan font-style="italic">y</tspan> = −0,5<tspan font-style="italic">x</tspan> + 2</text>
+</svg>
+    <figcaption>Regningen avslører tilfellet: ett svar gir én løsning, en usann påstand som 0 = 2 gir ingen, og 0 = 0 gir uendelig mange.</figcaption>
+  </figure>
 </section>
 
-<section class="brok-section" id="tu-regler">
+<section class="brok-section" id="tu-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Tre metoder og tre mulige utfall</h4>
+    <h4>Metodene og de tre utfallene</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Løsning av et likningssett</strong>
-    <p>Et par $(x,y)$ som passer i begge likningene. Grafisk: skjæringspunktet mellom de to linjene.</p>
+    <p>Et tallpar $(x,y)$ er en løsning av settet $ax+by=c$ og $dx+ey=f$ når paret gjør begge likningene sanne. Grafisk er løsningen skjæringspunktet mellom de to linjene.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Innsettingsmetoden</strong>
+    <p>Løs én likning for én ukjent. Sett uttrykket, i parentes, inn i den andre likningen. Løs den nye likningen, og finn den andre ukjente ved innsetting.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Addisjonsmetoden</strong>
+    <p>Gang likningene med tall som ikke er $0$, slik at én ukjent får motsatte tall foran seg. Legg sammen likningene, løs for den ukjente som er igjen, og sett inn i en av de opprinnelige likningene.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Linjene</th><th>Stigningstall</th><th>Regningen gir</th><th>Løsninger</th></tr>
+        <tr><th>Linjene</th><th>Stigningstall og konstantledd</th><th>Regningen ender med</th><th>Løsninger</th></tr>
       </thead>
       <tbody>
-        <tr><td>Skjærer hverandre</td><td>Ulike</td><td>Ett par</td><td>Nøyaktig én</td></tr>
-        <tr><td>Parallelle</td><td>Like, ulike konstantledd</td><td>Usann påstand, som $0=2$</td><td>Ingen</td></tr>
-        <tr><td>Samme linje</td><td>Like, like konstantledd</td><td>$0=0$</td><td>Uendelig mange</td></tr>
+        <tr><td>Skjærer hverandre</td><td>Ulike stigningstall</td><td>Ett tallpar</td><td>Nøyaktig én</td></tr>
+        <tr><td>Parallelle</td><td>Like stigningstall, ulike konstantledd</td><td>Usann påstand, som $0=2$</td><td>Ingen</td></tr>
+        <tr><td>Samme linje</td><td>Like stigningstall, like konstantledd</td><td>$0=0$</td><td>Uendelig mange</td></tr>
       </tbody>
     </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Kontroll uten å løse</strong>
+    <p>Settet $ax+by=c$ og $dx+ey=f$ har nøyaktig én løsning når $a\cdot e-b\cdot d\neq 0$. Når $a\cdot e-b\cdot d=0$, er linjene parallelle eller sammenfallende.</p>
   </div>
 </section>
 
@@ -182,12 +273,26 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor kan vi legge sammen likninger?</h5>
-  <p>Hvis $A=B$ og $C=D$ for et bestemt par $(x,y)$, er også $A+C=B+D$ for det paret. Du legger like mye til på begge sider. Den nye likningen er derfor sann for løsningen. Hvis du i tillegg beholder én av de opprinnelige likningene, har det nye settet nøyaktig de samme løsningene som det gamle.</p>
+  <h5>Hvorfor er løsningen skjæringspunktet?</h5>
+  <p>Et punkt ligger på linja $x+y=5$ hvis og bare hvis koordinatene oppfyller likningen. Det samme gjelder for den andre linja. Et punkt ligger derfor på begge linjene nøyaktig når koordinatene oppfyller begge likningene. Det er definisjonen på en løsning av settet. Grafisk løsning og regning svarer altså på det samme spørsmålet.</p>
+  <h5>Hvorfor finnes bare tre utfall?</h5>
+  <p>La de to linjene være $y=a_1x+b_1$ og $y=a_2x+b_2$. Et felles punkt må ha samme $y$-verdi på begge linjene, så</p>
+  <div class="brok-math">$a_1x+b_1=a_2x+b_2 \;\Rightarrow\; (a_1-a_2)\cdot x=b_2-b_1$</div>
+  <p>Nå er det tre muligheter. Er $a_1\neq a_2$, kan vi dele på $a_1-a_2$ og får nøyaktig én $x$-verdi, altså ett skjæringspunkt. Er $a_1=a_2$, står det $0\cdot x=b_2-b_1$. Er i tillegg $b_1\neq b_2$, er høyresiden ulik $0$, og ingen $x$ passer. Linjene er parallelle. Er $b_1=b_2$, står det $0=0$, som er sant for alle $x$. Da er det samme linje.</p>
+  <p>Det betyr også at et lineært likningssett aldri kan ha nøyaktig to løsninger. Gjennom to ulike punkter går det bare én rett linje. Har to linjer to felles punkter, er de derfor den samme linja, og da har de uendelig mange felles punkter.</p>
   <h5>Hvorfor gir innsetting riktig svar?</h5>
-  <p>I løsningen er $y$ et bestemt tall. Hvis det står $y=11-2x$ i den ene likningen, er $y$ og $11-2x$ det samme tallet. Da kan du bytte det ene med det andre i den andre likningen uten å endre noe.</p>
-  <h5>Hvorfor betyr $0=0$ uendelig mange løsninger?</h5>
-  <p>Når begge ukjente faller bort og det står $0=0$, var den ene likningen bare et multiplum av den andre. Da beskriver de den samme linja, og alle punktene på linja passer.</p>
+  <p>Vi ser på settet $2x+y=11$ og $3x-2y=6$. Vi må vise to ting: at vi ikke mister løsninger, og at vi ikke får med falske løsninger.</p>
+  <p>Anta først at $(x,y)$ er en løsning. Den første likningen sier at $y=11-2x$. Da er $y$ og $11-2x$ det samme tallet, og vi kan bytte det ene med det andre i den andre likningen uten å endre sannheten. Altså oppfyller $x$ likningen $3x-2(11-2x)=6$.</p>
+  <p>Anta så at $x$ oppfyller $3x-2(11-2x)=6$, og at vi lager $y$ ved $y=11-2x$. Da er den første likningen oppfylt fordi vi laget $y$ slik. Den andre er oppfylt fordi $11-2x$ og $y$ er samme tall. Innsettingsmetoden gir derfor nøyaktig de samme løsningene som det opprinnelige settet.</p>
+  <h5>Hvorfor gir addisjon riktig svar?</h5>
+  <p>Skriv de to likningene kort som $A=B$ og $C=D$, der $A$ og $C$ er venstresidene og $B$ og $D$ høyresidene. Anta at et par $(x,y)$ gjør begge sanne. Ganger vi den andre med et tall $k$ og legger til den første, legger vi like store tall til på begge sider. Da er også</p>
+  <div class="brok-math">$A+k\cdot C=B+k\cdot D$</div>
+  <p>sann for det samme paret. Ingen løsninger går tapt. Omvendt: Gjelder $A=B$ og $A+k\cdot C=B+k\cdot D$, kan vi trekke den første fra den andre og få $k\cdot C=k\cdot D$. Når $k\neq 0$, kan vi dele på $k$ og få tilbake $C=D$. Det nye settet har derfor nøyaktig de samme løsningene som det gamle, så lenge vi beholder én av de opprinnelige likningene og ikke ganger med $0$.</p>
+  <p>Geometrisk er den nye likningen en ny linje gjennom det samme skjæringspunktet. Når vi velger $k$ slik at $y$ forsvinner, blir den nye linja loddrett, og da kan vi lese av $x$ direkte.</p>
+  <h5>Hvorfor avgjør $a\cdot e-b\cdot d$ antall løsninger?</h5>
+  <p>Vi kan bruke addisjonsmetoden med bokstaver på settet $ax+by=c$ og $dx+ey=f$. Gang den første med $e$ og den andre med $b$, og trekk den andre fra den første. Da forsvinner $y$:</p>
+  <div class="brok-math">$(a\cdot e-b\cdot d)\cdot x=c\cdot e-b\cdot f$</div>
+  <p>På samme måte, når vi ganger med $d$ og $a$ og trekker fra, forsvinner $x$, og vi får $(a\cdot e-b\cdot d)\cdot y=a\cdot f-c\cdot d$. Er tallet $a\cdot e-b\cdot d$ ulikt $0$, kan vi dele på det, og vi får nøyaktig ett par. Er tallet $0$, forsvinner begge ukjente samtidig, og vi er i situasjonen med $0=0$ eller en usann påstand. Det er de samme tre utfallene som over, bare skrevet med bokstaver.</p>
 </section>
 
 <section class="brok-section" id="tu-eksempler">
@@ -196,62 +301,85 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Løs grafisk og kontroller: $y=x+1$ og $y=-2x+7$.</p>
-    <p><em>Tenk slik:</em> Tegn begge linjene og finn skjæringspunktet. Regn så ut for å være sikker.</p>
-    <div class="brok-math">$x+1=-2x+7\ \Rightarrow\ 3x=6\ \Rightarrow\ x=2$</div>
-    <p>Da er $y=2+1=3$. Sjekk i den andre: $-2\cdot 2+7=3$. Linjene skjærer hverandre i $(2,3)$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 2 · med hjelpemidler.</em> Tegn linjene $y=x+1$ og $y=-2x+7$ i GeoGebra, finn skjæringspunktet, og kontroller ved regning.</p>
+    <p><em>Tenk slik:</em> Skjæringspunktet er paret som passer i begge likningene. Begge er allerede løst for $y$, så vi kan sette høyresidene like.</p>
+    <div class="brok-math">$x+1=-2x+7 \;\Rightarrow\; 3x=6 \;\Rightarrow\; x=2$</div>
+    <div class="brok-math">$y=2+1=3$</div>
+    <p>Kontroll i den andre likningen: $-2\cdot 2+7=3$. GeoGebra viser det samme punktet.</p>
+    <p><strong>Svar:</strong> Linjene skjærer hverandre i $(2,3)$, så løsningen er $x=2$ og $y=3$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs med innsettingsmetoden: $2x+y=11$ og $3x-2y=6$.</p>
-    <p><em>Tenk slik:</em> $y$ står uten tall foran i den første likningen. Løs den for $y$.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Løs med innsettingsmetoden: $2x+y=11$ og $3x-2y=6$.</p>
+    <p><em>Tenk slik:</em> $y$ står uten tall foran i den første likningen. Løs den for $y$, og sett uttrykket inn i parentes.</p>
     <div class="brok-math">$y=11-2x$</div>
-    <div class="brok-math">$3x-2(11-2x)=6\ \Rightarrow\ 7x-22=6\ \Rightarrow\ x=4$</div>
-    <p>Da er $y=11-8=3$. Sjekk: $2\cdot 4+3=11$ og $3\cdot 4-2\cdot 3=6$. Løsningen er $(4,3)$.</p>
+    <div class="brok-math">$3x-2(11-2x)=6 \;\Rightarrow\; 3x-22+4x=6 \;\Rightarrow\; 7x=28 \;\Rightarrow\; x=4$</div>
+    <div class="brok-math">$y=11-2\cdot 4=3$</div>
+    <p>Kontroll: $2\cdot 4+3=11$ og $3\cdot 4-2\cdot 3=12-6=6$.</p>
+    <p><strong>Svar:</strong> $x=4$ og $y=3$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Løs med addisjonsmetoden: $3x+2y=16$ og $5x-2y=0$.</p>
-    <p><em>Tenk slik:</em> $2y$ og $-2y$ er allerede motsatte. Legg likningene sammen.</p>
-    <div class="brok-math">$(3x+2y)+(5x-2y)=16+0\ \Rightarrow\ 8x=16\ \Rightarrow\ x=2$</div>
-    <p>Innsetting i den første gir $6+2y=16$, altså $y=5$. Sjekk i den andre: $10-10=0$. Løsningen er $(2,5)$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs med addisjonsmetoden: $3x+2y=16$ og $5x-2y=0$.</p>
+    <p><em>Tenk slik:</em> $2y$ og $-2y$ er allerede motsatte. Legg sammen likningene direkte.</p>
+    <div class="brok-math">$(3x+2y)+(5x-2y)=16+0 \;\Rightarrow\; 8x=16 \;\Rightarrow\; x=2$</div>
+    <div class="brok-math">$3\cdot 2+2y=16 \;\Rightarrow\; 2y=10 \;\Rightarrow\; y=5$</div>
+    <p>Kontroll i den andre likningen: $5\cdot 2-2\cdot 5=10-10=0$.</p>
+    <p><strong>Svar:</strong> $x=2$ og $y=5$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Løs $2x+3y=12$ og $3x+4y=17$.</p>
-    <p><em>Tenk slik:</em> Ingen ukjente har like tall foran. Gang den første med $3$ og den andre med $2$, slik at begge får $6x$.</p>
-    <div class="brok-math">$6x+9y=36\qquad 6x+8y=34$</div>
-    <p>Trekk den andre fra den første: $y=2$. Da er $2x+6=12$, altså $x=3$. Sjekk: $3\cdot 3+4\cdot 2=17$. Løsningen er $(3,2)$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs $2x+3y=12$ og $3x+4y=17$.</p>
+    <p><em>Tenk slik:</em> Ingen ukjent står alene, og ingen tall passer med en gang. Gang den første med $3$ og den andre med $2$, så får begge $6x$. Da kan vi trekke den ene fra den andre.</p>
+    <div class="brok-math">$6x+9y=36 \qquad 6x+8y=34$</div>
+    <div class="brok-math">$(6x+9y)-(6x+8y)=36-34 \;\Rightarrow\; y=2$</div>
+    <div class="brok-math">$2x+3\cdot 2=12 \;\Rightarrow\; 2x=6 \;\Rightarrow\; x=3$</div>
+    <p>Kontroll i den andre opprinnelige likningen: $3\cdot 3+4\cdot 2=9+8=17$.</p>
+    <p><strong>Svar:</strong> $x=3$ og $y=2$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Løs $\dfrac{x}{2}+\dfrac{y}{3}=4$ og $x-y=3$.</p>
-    <p><em>Tenk slik:</em> Fjern brøkene først. Fellesnevneren er $6$.</p>
-    <div class="brok-math">$6\cdot\dfrac{x}{2}+6\cdot\dfrac{y}{3}=6\cdot 4\ \Rightarrow\ 3x+2y=24$</div>
-    <p>Fra den andre er $x=y+3$. Innsetting gir $3(y+3)+2y=24$, altså $5y=15$ og $y=3$. Da er $x=6$. Sjekk: $\dfrac{6}{2}+\dfrac{3}{3}=3+1=4$. Løsningen er $(6,3)$.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{x}{2}+\dfrac{y}{3}=4$ og $x-y=3$.</p>
+    <p><em>Tenk slik:</em> Fjern brøkene først. Fellesnevneren i den første likningen er $6$. Den andre gir $x$ alene, så innsetting passer.</p>
+    <div class="brok-math">$6\cdot\dfrac{x}{2}+6\cdot\dfrac{y}{3}=6\cdot 4 \;\Rightarrow\; 3x+2y=24$</div>
+    <div class="brok-math">$x=y+3 \;\Rightarrow\; 3(y+3)+2y=24 \;\Rightarrow\; 5y+9=24 \;\Rightarrow\; y=3$</div>
+    <div class="brok-math">$x=3+3=6$</div>
+    <p>Kontroll i de opprinnelige likningene: $\dfrac{6}{2}+\dfrac{3}{3}=3+1=4$ og $6-3=3$.</p>
+    <p><strong>Svar:</strong> $x=6$ og $y=3$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Hvor mange løsninger har settene (a) $x+2y=4$ og $x+2y=6$, og (b) $x+2y=4$ og $2x+4y=8$?</p>
-    <p><em>Tenk slik:</em> Trekk den ene likningen fra den andre, eventuelt etter å ha ganget med $2$.</p>
-    <p>(a) Hvis vi trekker den første fra den andre, får vi $0=2$, som er usant. Linjene er parallelle, og settet har ingen løsning.</p>
-    <p>(b) Den andre er den første ganget med $2$. Hvis vi ganger den første med $2$ og trekker fra, får vi $0=0$. Det er samme linje, og settet har uendelig mange løsninger, for eksempel $(0,2)$ og $(4,0)$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $y=2x-1$ og $3x+y=14$.</p>
-    <p><em>Tenk slik:</em> $y$ står alene i den første likningen. Sett inn i den andre.</p>
-    <div class="brok-math">$3x+(2x-1)=14 \ \Rightarrow\ 5x=15 \ \Rightarrow\ x=3,\qquad y=2\cdot 3-1=5$</div>
-    <p>Kontroll i begge: $5=6-1$ og $9+5=14$.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $3(x-1)+2y=11$ og $2(x+y)=x+10$.</p>
+    <p><em>Tenk slik:</em> Rydd først. Løs opp parentesene og samle de ukjente på venstre side. Etterpå ser vi hvilken metode som passer.</p>
+    <div class="brok-math">$3x-3+2y=11 \;\Rightarrow\; 3x+2y=14$</div>
+    <div class="brok-math">$2x+2y=x+10 \;\Rightarrow\; x+2y=10$</div>
+    <p>Begge har $2y$. Vi trekker den andre fra den første.</p>
+    <div class="brok-math">$(3x+2y)-(x+2y)=14-10 \;\Rightarrow\; 2x=4 \;\Rightarrow\; x=2$</div>
+    <div class="brok-math">$2+2y=10 \;\Rightarrow\; y=4$</div>
+    <p>Kontroll i de opprinnelige likningene: $3\cdot(2-1)+2\cdot 4=3+8=11$ og $2\cdot(2+4)=12=2+10$.</p>
+    <p><strong>Svar:</strong> $x=2$ og $y=4$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Avgjør uten å løse hvor mange løsninger settet $2x-y=3$ og $-4x+2y=5$ har.</p>
-    <p><em>Tenk slik:</em> Skriv begge på formen $y=ax+b$ og sammenlign.</p>
-    <div class="brok-math">$y=2x-3 \qquad\text{og}\qquad y=2x+2{,}5$</div>
-    <p>Samme stigningstall, ulikt konstantledd. Linjene er parallelle, så settet har ingen løsning.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Avgjør uten å løse hvor mange løsninger hvert sett har. (a) $2x-y=3$ og $-4x+2y=5$. (b) $6x-9y=3$ og $2x-3y=1$.</p>
+    <p><em>Tenk slik:</em> Skriv begge likningene på formen $y=ax+b$ og sammenlign stigningstall og konstantledd.</p>
+    <div class="brok-math">$\text{(a)}\quad y=2x-3 \qquad\text{og}\qquad y=2x+2{,}5$</div>
+    <p>Stigningstallene er like, men konstantleddene er ulike. Linjene er parallelle.</p>
+    <div class="brok-math">$\text{(b)}\quad y=\dfrac{2}{3}x-\dfrac{1}{3} \qquad\text{og}\qquad y=\dfrac{2}{3}x-\dfrac{1}{3}$</div>
+    <p>Her er alt likt. Den første likningen er den andre ganget med $3$. Alle punkter på linja er løsninger, for eksempel $(2,1)$ og $(5,3)$.</p>
+    <p><strong>Svar:</strong> (a) har ingen løsning, og (b) har uendelig mange løsninger.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $0{,}3x+0{,}2y=1{,}9$ og $0{,}5x-0{,}4y=0{,}3$.</p>
-    <p><em>Tenk slik:</em> Gang begge likningene med $10$. Gang så den første med $2$, så får $y$ motsatte tall foran seg.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Settet $ax+2y=6$ og $3x+y=b$ inneholder to konstanter $a$ og $b$. For hvilke verdier av $a$ og $b$ har settet nøyaktig én løsning, ingen løsning og uendelig mange løsninger?</p>
+    <p><em>Tenk slik:</em> Antall løsninger avhenger av om linjene har ulike stigningstall. Skriv likningene på formen $y=\ldots$. Når stigningstallene er like, må vi sammenligne konstantleddene.</p>
+    <div class="brok-math">$y=-\dfrac{a}{2}x+3 \qquad\text{og}\qquad y=-3x+b$</div>
+    <p>Stigningstallene er like når $-\dfrac{a}{2}=-3$, altså når $a=6$. For alle andre $a$ har settet nøyaktig én løsning, uansett hva $b$ er.</p>
+    <p>Når $a=6$, har begge linjene stigningstall $-3$. Den første linja har konstantledd $3$, den andre har konstantledd $b$. Er $b=3$, er det samme linje. Er $b\neq 3$, er linjene parallelle.</p>
+    <p>Kontroll med regelen i seksjon 4: Tallene foran $x$ og $y$ er $a$ og $2$ i den første likningen og $3$ og $1$ i den andre. Da er $a\cdot 1-2\cdot 3=a-6$, som er $0$ nøyaktig når $a=6$.</p>
+    <p><strong>Svar:</strong> Nøyaktig én løsning når $a\neq 6$. Ingen løsning når $a=6$ og $b\neq 3$. Uendelig mange løsninger når $a=6$ og $b=3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Løs $0{,}3x+0{,}2y=1{,}9$ og $0{,}5x-0{,}4y=0{,}3$. Gi eksakt svar, og kontroller med CAS.</p>
+    <p><em>Tenk slik:</em> Gang begge likningene med $10$ for å bli kvitt desimaltallene. Gang deretter den første med $2$, så får $y$ motsatte tall foran seg.</p>
     <div class="brok-math">$3x+2y=19 \qquad 5x-4y=3$</div>
-    <div class="brok-math">$6x+4y=38 \ \text{pluss}\ 5x-4y=3 \ \Rightarrow\ 11x=41 \ \Rightarrow\ x=\dfrac{41}{11}$</div>
-    <div class="brok-math">$y=\dfrac{19-3x}{2}=\dfrac{19-\frac{123}{11}}{2}=\dfrac{43}{11}$</div>
-    <p>Løsningen er $x=\dfrac{41}{11}\approx 3{,}73$ og $y=\dfrac{43}{11}\approx 3{,}91$. Her ville en grafisk løsning bare gitt tilnærmede verdier.</p>
+    <div class="brok-math">$(6x+4y)+(5x-4y)=38+3 \;\Rightarrow\; 11x=41 \;\Rightarrow\; x=\dfrac{41}{11}$</div>
+    <div class="brok-math">$y=\dfrac{19-3x}{2}=\dfrac{19-\frac{123}{11}}{2}=\dfrac{\frac{86}{11}}{2}=\dfrac{43}{11}$</div>
+    <p>Kontroll: $5\cdot\dfrac{41}{11}-4\cdot\dfrac{43}{11}=\dfrac{205-172}{11}=\dfrac{33}{11}=3$. CAS-kommandoen i seksjon 8 gir det samme. En grafisk løsning ville bare gitt tilnærmede verdier her.</p>
+    <p><strong>Svar:</strong> $x=\dfrac{41}{11}\approx 3{,}73$ og $y=\dfrac{43}{11}\approx 3{,}91$.</p>
   </div>
 </section>
 
@@ -263,27 +391,29 @@
   <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å kontrollere bare i én likning.</strong></p>
-    <p>Paret $(1,4)$ passer i $x+y=5$, men ikke i $x-y=1$. Et par er bare en løsning hvis det passer i begge.</p>
+    <p>Paret $(1,9)$ passer i $2x+y=11$, men i $3x-2y=6$ gir det $3-18=-15$. Et par er bare en løsning når det passer i begge likningene. Sett alltid inn i de opprinnelige likningene, ikke i de omskrevne.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: fortegnsfeil når du trekker fra.</strong></p>
+    <p><strong>Feil 2: å glemme parentesen ved innsetting.</strong></p>
+    <div class="brok-math">$3x-2(11-2x) \neq 3x-2\cdot 11-2x$</div>
+    <p>Hele uttrykket for $y$ skal ganges med $-2$. Uten parentes gir eksempel 2 svaret $x=28$ og $y=-45$, og kontrollen avslører feilen: $3\cdot 28-2\cdot(-45)=174$, ikke $6$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: fortegnsfeil når du trekker fra en likning.</strong></p>
     <div class="brok-math">$(3x+2y)-(x-2y) \neq 2x$</div>
-    <p>Minus foran parentesen snur begge fortegnene: $(3x+2y)-(x-2y)=2x+4y$. Prøv med $x=0$ og $y=1$. Venstre side er $4$, og høyre side er $0$.</p>
+    <p>Minus foran parentesen snur begge fortegnene, så $(3x+2y)-(x-2y)=2x+4y$. Prøv med $x=0$ og $y=1$. Venstre side blir $4$, mens $2x$ blir $0$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å gange bare den ene siden.</strong></p>
-    <p>Hvis du ganger $x+y=5$ med $2$, må du gange begge sider: $2x+2y=10$, ikke $2x+2y=5$.</p>
+    <p><strong>Feil 4: å gange bare ett ledd eller én side.</strong></p>
+    <p>Ganger vi $x+y=5$ med $2$, blir det $2x+2y=10$, ikke $2x+y=10$ og heller ikke $2x+2y=5$. Når en likning ganges med et tall, må alle ledd på begge sider ganges. Ellers endrer vi linja, og løsningen blir feil.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å lese $0=0$ som $x=0$.</strong></p>
-    <p>$0=0$ sier ingenting om $x$. Det betyr at likningene beskriver samme linje.</p>
+    <p><strong>Feil 5: å lese $0=0$ som $x=0$.</strong></p>
+    <p>$0=0$ sier ingenting om $x$ eller $y$. Det betyr at de to likningene beskriver samme linje, og at settet har uendelig mange løsninger. På samme måte betyr $0=2$ ingen løsning, ikke at $x=2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å stoppe etter én ukjent.</strong></p>
-    <p>Svaret er et par. Når du har funnet $x$, må du også regne ut $y$.</p>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett paret inn i begge de opprinnelige likningene, ikke i de omskrevne.
+    <p><strong>Feil 6: å stoppe etter én ukjent.</strong></p>
+    <p>Svaret på et likningssett er et par. Når du har funnet $x=4$ i eksempel 2, er du ikke ferdig før du også har regnet ut $y=3$ og kontrollert paret.</p>
   </div>
 </section>
 
@@ -292,20 +422,37 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Både grafisk og i CAS.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> På eksamen må du kunne løse lineære likningssett for hånd med innsetting og addisjon, som i eksempel 2, 4 og 8. Tallene er da valgt slik at regningen går opp. Kontroller alltid paret i begge de opprinnelige likningene.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Her kan du bruke GeoGebra. Skriv opp kommandoen du brukte og svaret du fikk, slik at sensor ser framgangsmåten.</p>
   <ul class="brok-list">
-    <li>Skriv <code>2x+y=11</code> og <code>3x-2y=6</code> i algebrafeltet. Bruk <code>Skjæring</code> og klikk på begge linjene. Da får du punktet $(4,3)$.</li>
-    <li>I CAS gir <code>Løs({2x+y=11, 3x-2y=6},{x,y})</code> svaret $x=4$ og $y=3$.</li>
-    <li>Skriv alltid opp kommandoen du brukte, og kontroller svaret ved innsetting.</li>
+    <li>Skriv <code>2x+y=11</code> og <code>3x-2y=6</code> i algebrafeltet. Linjene får navnene <code>f</code> og <code>g</code>. Kommandoen <code>Skjæring(f, g)</code> gir punktet $(4,3)$.</li>
+    <li>I CAS gir <code>Løs({2x+y=11, 3x-2y=6}, {x, y})</code> svaret $x=4$ og $y=3$.</li>
+    <li>I CAS gir <code>Løs({0.3x+0.2y=1.9, 0.5x-0.4y=0.3}, {x, y})</code> svaret $x=\dfrac{41}{11}$ og $y=\dfrac{43}{11}$, som i eksempel 9.</li>
+    <li>Har settet ingen løsning, for eksempel <code>Løs({x+2y=4, x+2y=6}, {x, y})</code>, svarer CAS med en tom liste. Har det uendelig mange, uttrykker CAS den ene ukjente ved hjelp av den andre.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet løser $ax+by=c$ og $dx+ey=f$ med formler som kommer fra addisjonsmetoden regnet med bokstaver. Hvis $ae-bd=0$, har linjene samme stigningstall. Da finnes ikke nøyaktig én løsning.</p>
-  <pre><code>a, b, c = 2, 1, 11
-d, e, f = 3, -2, 6
-D = a*e - b*d
-if D == 0:
-    print("ingen eller uendelig mange")
-else:
-    print((c*e - b*f) / D, (a*f - c*d) / D)   # 4.0 3.0</code></pre>
+  <p>Husk at GeoGebra bruker desimalpunktum i inntastingen. Skriv svaret med desimalkomma.</p>
+  <p><strong>Python.</strong> Programmet bruker formlene fra «Hvorfor stemmer det?» til å løse $ax+by=c$ og $dx+ey=f$. Brøkmodulen gir eksakte svar. Er $a\cdot e-b\cdot d=0$, finnes ikke nøyaktig én løsning.</p>
+  <pre><code>from fractions import Fraction
+
+def los(a, b, c, d, e, f):
+    D = a*e - b*d
+    if D == 0:
+        print("ingen eller uendelig mange løsninger")
+    else:
+        print(Fraction(c*e - b*f, D), Fraction(a*f - c*d, D))
+
+los(2, 1, 11, 3, -2, 6)
+los(3, 2, 19, 5, -4, 3)
+los(1, 2, 4, 1, 2, 6)
+# 4 3
+# 41/11 43/11
+# ingen eller uendelig mange løsninger</code></pre>
+  <p>Det andre programmet kontrollerer et par i begge likningene. Paret $(1,9)$ fra feil 1 blir avslørt.</p>
+  <pre><code>def er_losning(x, y):
+    return 2*x + y == 11 and 3*x - 2*y == 6
+
+print(er_losning(4, 3), er_losning(1, 9))
+# True False</code></pre>
 </section>
 
 <section class="brok-section" id="tu-sjekk">
@@ -315,20 +462,28 @@ else:
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $(2,1)$ en løsning av $x+y=3$ og $x-y=1$?</span></summary>
-    <div class="brok-sjekk-svar">Ja. $2+1=3$ og $2-1=1$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $(1,4)$ en løsning av settet $x+y=5$ og $2x-y=-1$?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Paret passer i den første, $1+4=5$, men i den andre får du $2-4=-2$, ikke $-1$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva betyr det når utregningen ender med $0=5$?</span></summary>
-    <div class="brok-sjekk-svar">Settet har ingen løsning. Linjene er parallelle.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Regningen din ender med $0=5$. Hva betyr det, og hvordan ser grafene ut?</span></summary>
+    <div class="brok-sjekk-svar">Settet har ingen løsning. Linjene har samme stigningstall og ulike konstantledd, så de er parallelle og møtes aldri.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvilken ukjent er lettest å eliminere i $4x+3y=10$ og $2x-3y=8$?</span></summary>
-    <div class="brok-sjekk-svar">$y$. Legg sammen likningene direkte.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvilken metode passer best for $4x+3y=10$ og $2x-3y=8$? Løs settet.</span></summary>
+    <div class="brok-sjekk-svar">Addisjon, fordi $3y$ og $-3y$ er motsatte. Summen gir $6x=18$, så $x=3$. Da er $12+3y=10$, så $y=-\dfrac{2}{3}$. Kontroll: $6-3\cdot\left(-\dfrac{2}{3}\right)=6+2=8$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvor mange løsninger har $y=x+1$ og $2y=2x+2$?</span></summary>
-    <div class="brok-sjekk-svar">Uendelig mange. Det er samme linje.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: Ida løser $y=2x-1$ og $4x-3y=7$ ved å skrive $4x-3\cdot 2x-1=7$ og får $x=-4$.</span></summary>
+    <div class="brok-sjekk-svar">Hun har glemt parentesen. Riktig er $4x-3(2x-1)=7$, altså $-2x+3=7$ og $x=-2$. Da er $y=2\cdot(-2)-1=-5$. Kontroll: $4\cdot(-2)-3\cdot(-5)=-8+15=7$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">For hvilken verdi av $k$ har settet $3x-ky=2$ og $6x+4y=5$ ingen løsning?</span></summary>
+    <div class="brok-sjekk-svar">$a\cdot e-b\cdot d=3\cdot 4-(-k)\cdot 6=12+6k$, som er $0$ når $k=-2$. Da blir den første $3x+2y=2$, altså $6x+4y=4$. Den andre er $6x+4y=5$. Linjene er parallelle, så $k=-2$ gir ingen løsning.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Kan et likningssett med to lineære likninger ha nøyaktig to løsninger?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Gjennom to punkter går det bare én rett linje. Har to linjer to felles punkter, er de samme linje, og da er det uendelig mange løsninger.</div>
   </details>
 </section>
 
@@ -346,18 +501,18 @@ else:
       <tbody>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.1">Oppgave 5.1</a></td><td>Les av skjæringspunktet og kontroller i begge likningene</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.2">Oppgave 5.2</a></td><td>Innsettingsmetoden</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.3">Oppgave 5.3</a></td><td>Addisjonsmetoden</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.4">Oppgave 5.4</a></td><td>Gang med fellesnevner først</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.5">Oppgave 5.5</a></td><td>Rydd likningene før du løser</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.3">Oppgave 5.3</a></td><td>Addisjonsmetoden når tallene allerede er motsatte</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.4">Oppgave 5.4</a></td><td>Gang bort brøkene først</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.5">Oppgave 5.5</a></td><td>Rydd likningene før du velger metode</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.6">Oppgave 5.6</a></td><td>Parallelle linjer og ingen løsning</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.7">Oppgave 5.7</a></td><td>Hvor mange løsninger, avhengig av et tall $m$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.7">Oppgave 5.7</a></td><td>Antall løsninger avhengig av et tall $m$</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.8">Oppgave 5.8</a></td><td>Løs på to måter og kontroller</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.9">Oppgave 5A.9</a></td><td>Løs med CAS og kontroller</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.9">Oppgave 5A.9</a></td><td>Løs med CAS og kontroller for hånd</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.10">Oppgave 5A.10</a></td><td>Addisjonsmetoden steg for steg</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5A har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</p>
+  <p>Til øveprøven: <a href="/oppgaver/kap5/5OP#oppgave-5.OP2">Oppgave 2</a> (Del 1) og <a href="/oppgaver/kap5/5OP#oppgave-5.OP8">Oppgave 8</a> (Del 2) i øveprøven handler om nettopp dette. Neste tema er <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</p>
 </section>
 
 <section class="brok-section" id="tu-oppsummering">
@@ -371,16 +526,17 @@ else:
         <tr><th>Metode</th><th>Passer når</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>Grafisk</td><td>Du vil se løsningen</td><td>Avlesning er omtrentlig, kontroller</td></tr>
-        <tr><td>Innsetting</td><td>En ukjent står alene</td><td>Parentes rundt uttrykket du setter inn</td></tr>
-        <tr><td>Addisjon</td><td>Tallene foran en ukjent er like eller motsatte</td><td>Gang hele likningen</td></tr>
-        <tr><td>CAS</td><td>Tallene er stygge</td><td>Skriv kommandoen og kontroller</td></tr>
+        <tr><td>Grafisk</td><td>Du vil se løsningen, eller har GeoGebra</td><td>Avlesning er omtrentlig, så kontroller ved regning</td></tr>
+        <tr><td>Innsetting</td><td>En ukjent står alene</td><td>Sett uttrykket inn i parentes</td></tr>
+        <tr><td>Addisjon</td><td>Tallene foran en ukjent er like eller motsatte</td><td>Gang alle ledd på begge sider</td></tr>
+        <tr><td>CAS</td><td>Tallene er stygge, Del 2</td><td>Skriv opp kommandoen og kontroller svaret</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Løsningen er et par $(x,y)$ som passer i begge likningene.</li>
-    <li>$0=2$ betyr ingen løsning, $0=0$ betyr uendelig mange.</li>
-    <li>Sjekk alltid i begge de opprinnelige likningene.</li>
+    <li>En løsning er et par $(x,y)$ som passer i begge likningene, grafisk skjæringspunktet mellom linjene.</li>
+    <li>Ulike stigningstall gir én løsning. Regning som ender med $0=2$ betyr ingen løsning, og $0=0$ betyr uendelig mange.</li>
+    <li>Innsetting og addisjon endrer ikke løsningene, så lenge du beholder én opprinnelig likning og ikke ganger med $0$.</li>
   </ul>
+  <p>Til nå har likningene vært gitt. I praksis må vi ofte lage dem selv ut fra en tekst om priser, blandinger eller fart. Det lærer du i <a href="/oppgaver/kap5/5B">5B Modellering med likningssett</a>.</p>
 </section>

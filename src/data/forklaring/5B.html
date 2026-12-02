@@ -1,10 +1,10 @@
-<p class="brok-lead">Mange praktiske problemer har to ukjente størrelser og to opplysninger om dem: for eksempel to billettpriser og en samlet inntekt, eller to blandinger og en totalmengde. Her lærer du å oversette teksten til et likningssett, løse det og svare på spørsmålet som blir stilt. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I 5A var likningene gitt på forhånd. I praksis starter vi ofte med en tekst: to billettpriser og en samlet inntekt, to saftblandinger og en ønsket styrke, eller to målinger som skal passe med en lineær modell. Her lærer du å oversette slike opplysninger til et likningssett, løse det og vurdere om svaret gir mening i situasjonen.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#mls-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#mls-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#mls-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#mls-regler" class="brok-nav-card"><span>4</span>Fra tekst til likning</a>
+  <a href="#mls-setninger" class="brok-nav-card"><span>4</span>Fra tekst til likning</a>
   <a href="#mls-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#mls-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#mls-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -21,11 +21,11 @@
   </div>
   <ul class="brok-list">
     <li>å velge ukjente og skrive hva de betyr, med enhet</li>
-    <li>å oversette opplysninger i en tekst til likninger</li>
-    <li>å skrive prosent og rabatt som desimaltall i likningene</li>
-    <li>å finne en lineær modell $y=ax+b$ fra to opplysninger</li>
-    <li>å løse settet og svare med enhet på spørsmålet i teksten</li>
-    <li>å se når opplysningene ikke er nok til å finne svaret</li>
+    <li>å oversette opplysninger om antall, pris, prosent, blanding og fart til likninger</li>
+    <li>å finne en lineær modell $y=ax+b$ fra to opplysninger og tolke $a$ og $b$</li>
+    <li>å løse settet og svare med enhet på spørsmålet som faktisk blir stilt</li>
+    <li>å avgjøre om opplysningene er for få, akkurat nok eller motstridende</li>
+    <li>å vurdere om en matematisk løsning er gyldig i situasjonen</li>
   </ul>
 </section>
 
@@ -35,9 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Likningssett med innsetting og addisjon. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
-    <li>Lineære funksjoner og hva stigningstall og konstantledd betyr. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
-    <li>Prosent som desimaltall og vekstfaktor. Se <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
+    <li>Likningssett med innsetting og addisjon, og de tre mulige utfallene. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+    <li>Lineære funksjoner, og hva stigningstall og konstantledd betyr i en situasjon. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Prosent som desimaltall og vekstfaktor, for eksempel at $15\,\%$ rabatt gir faktoren $0{,}85$. Se <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
   </ul>
 </section>
 
@@ -46,31 +46,132 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: velg ukjente</h5>
-  <p>Skriv opp hva hver bokstav står for, og med hvilken enhet. For eksempel: «$v$ er antall voksenbilletter» eller «$e$ er prisen i kroner per liter eplemost». Velg gjerne bokstaver som minner om størrelsen.</p>
-  <h5>Steg 2: én opplysning gir én likning</h5>
-  <p>Let etter to opplysninger som hver sier noe om begge de ukjente. Ofte er den ene en sum av antall (hvor mange til sammen) og den andre en sum av verdier (hva det kostet til sammen). Sjekk at begge sider av hver likning har samme enhet.</p>
-  <h5>Steg 3: prosent og rabatt</h5>
-  <p>$25\,\%$ av $g$ skrives $0{,}25g$. En rabatt på $15\,\%$ betyr at du betaler $85\,\%$, så beløpet blir $0{,}85$ ganger ordinær pris. Rabatten gjelder hele summen, så sett parentes: $0{,}85(3v+4b)$.</p>
-  <h5>Steg 4: løs og svar</h5>
-  <p>Løs settet med en metode fra 5A eller med CAS. Svar så på spørsmålet i teksten, som ikke alltid er $x$ og $y$ direkte. Sjekk at tallene passer med opplysningene i teksten, og at svaret er rimelig. Et negativt antall eller et halvt menneske er et varsel om feil.</p>
-  <h5>Steg 5: modell fra to punkter</h5>
-  <p>En lineær modell $y=ax+b$ har to ukjente, $a$ og $b$. To opplysninger av typen «når $x$ er … er $y$ …» gir to likninger. Trekk den ene fra den andre, så forsvinner $b$.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: skriv en tabell før du skriver likninger</h5>
-  <p>Når teksten har mange tall, hjelper det å sette opp en tabell med én rad for hver ukjent og én kolonne for hver størrelse: antall, pris, sum, prosent. Hver kolonne som har en kjent total, gir én likning. Det gjør det lettere å se at du har to opplysninger som sier noe nytt hver.</p>
-  <p>Kontroller svaret i teksten, ikke bare i likningene. Det fanger opp feil i oppsettet. Spør også om svaret er rimelig: antall personer skal være hele tall, og en blanding med $15\ \%$ må ligge mellom de to blandingene du startet med.</p>
+  <h5>Bestem hva du ikke vet</h5>
+  <p>Det første vi gjør, er å skrive opp hva hver bokstav står for, med enhet. «$v$ er antall voksenbilletter» er presist. «$v$ er voksne» er det ikke, for er det antall, pris eller inntekt? Velg gjerne bokstaver som minner om størrelsen. Ofte spør teksten etter noe annet enn de ukjente vi velger, så vi noterer også hva svaret skal være.</p>
+  <h5>Én opplysning gir én likning</h5>
+  <p>Deretter leter vi etter opplysninger som sier noe om begge de ukjente. En tabell hjelper når teksten har mange tall. Vi lar hver rad være en ukjent og hver kolonne en størrelse. For en konsert der det ble solgt $300$ billetter for til sammen $37\,800$ kr, kan den se slik ut:</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th></th><th>Antall</th><th>Pris per billett</th><th>Inntekt i kroner</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Voksen</td><td>$v$</td><td>$150$</td><td>$150v$</td></tr>
+        <tr><td>Barn</td><td>$b$</td><td>$90$</td><td>$90b$</td></tr>
+        <tr><td>Til sammen</td><td>$300$</td><td></td><td>$37\,800$</td></tr>
+      </tbody>
+    </table>
   </div>
+  <p>Hver kolonne med en kjent sum gir én likning: $v+b=300$ for antall og $150v+90b=37800$ for kroner. Legg merke til at begge sidene i en likning har samme enhet. Vi legger aldri sammen billetter og kroner.</p>
+  <h5>Lineær modell fra to opplysninger</h5>
+  <p>En lineær modell $y=ax+b$ har to ukjente, $a$ og $b$. To opplysninger av typen «når $x$ er $5$, er $y$ lik $175$» gir to likninger. Trekker vi den ene fra den andre, forsvinner $b$, og vi finner $a$. Tolkningen er den samme som i kapittel 4: $a$ er endringen per enhet, og $b$ er startverdien.</p>
+  <p>Ofte kommer opplysningene i en tabell. Leiebil A koster $500$ kr pluss $2$ kr per km, og leiebil B koster $200$ kr pluss $4$ kr per km. Tabellen viser at A øker med $100$ kr og B med $200$ kr for hver $50$ km, så modellene blir $A(x)=500+2x$ og $B(x)=200+4x$. Settet $y=500+2x$ og $y=200+4x$ gir $2x=300$, altså $x=150$. Ved $150$ km koster begge bilene $800$ kr. Kjører du kortere, er B billigst. Kjører du lenger, er A billigst.</p>
+  <figure class="fm-figur" id="fig-5B-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-labelledby="t-5B-2 d-5B-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5B-2">Fra tabell til modell og graf: to leiebiler</title>
+<desc id="d-5B-2">Leiebil A koster 500 kr pluss 2 kr per km. Leiebil B koster 200 kr pluss 4 kr per km. Øverst en tabell for 0, 50, 100, 150, 200 og 250 km. A: 500, 600, 700, 800, 900, 1000 kr. B: 200, 400, 600, 800, 1000, 1200 kr. Kolonnen for 150 km er markert, der begge koster 800 kr. Fra tabellen leser vi modellene A(x) = 500 + 2x og B(x) = 200 + 4x, der x er antall km. Under er begge linjene tegnet. De skjærer hverandre i (150, 800). For færre enn 150 km er B billigst, og for flere enn 150 km er A billigst.</desc>
+<rect x="290" y="6" width="60" height="82" rx="4" fill="#CC79A7" fill-opacity="0.15"/>
+<text x="12" y="26" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">km</text>
+<text x="12" y="52" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">A (kr)</text>
+<text x="12" y="78" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">B (kr)</text>
+<line x1="66" y1="46" x2="88" y2="46" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<line x1="66" y1="72" x2="88" y2="72" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="128" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="128" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">500</text>
+<text x="128" y="78" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">200</text>
+<text x="192" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">50</text>
+<text x="192" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">600</text>
+<text x="192" y="78" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">400</text>
+<text x="256" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">100</text>
+<text x="256" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">700</text>
+<text x="256" y="78" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">600</text>
+<text x="320" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">150</text>
+<text x="320" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">800</text>
+<text x="320" y="78" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">800</text>
+<text x="384" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">200</text>
+<text x="384" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">900</text>
+<text x="384" y="78" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1000</text>
+<text x="448" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">250</text>
+<text x="448" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1000</text>
+<text x="448" y="78" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1200</text>
+<line x1="10" y1="34" x2="470" y2="34" stroke="var(--fig-guide,#888)" stroke-width="1" stroke-linecap="butt"/>
+<text x="12" y="116" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan>(<tspan font-style="italic">x</tspan>) = 500 + 2<tspan font-style="italic">x</tspan></text>
+<text x="12" y="140" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan>(<tspan font-style="italic">x</tspan>) = 200 + 4<tspan font-style="italic">x</tspan></text>
+<text x="468" y="116" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">500 + 2<tspan font-style="italic">x</tspan> = 200 + 4<tspan font-style="italic">x</tspan></text>
+<text x="468" y="140" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = 150 og 800 kr</text>
+<line x1="134.43" y1="372" x2="134.43" y2="172" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="200.86" y1="372" x2="200.86" y2="172" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="267.29" y1="372" x2="267.29" y2="172" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="333.71" y1="372" x2="333.71" y2="172" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="400.14" y1="372" x2="400.14" y2="172" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="68" y1="341.23" x2="440" y2="341.23" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="68" y1="310.46" x2="440" y2="310.46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="68" y1="279.69" x2="440" y2="279.69" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="68" y1="248.92" x2="440" y2="248.92" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="68" y1="218.15" x2="440" y2="218.15" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="68" y1="187.38" x2="440" y2="187.38" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<rect x="68" y="360" width="199.29" height="12" fill="#D55E00" fill-opacity="0.15"/>
+<rect x="267.29" y="360" width="172.71" height="12" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15"/>
+<line x1="64" y1="372" x2="445" y2="372" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M454 372 L444 367.5 L444 376.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="68" y1="376" x2="68" y2="167" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M68 158 L63.5 168 L72.5 168 Z" fill="var(--fig-ink,#222)"/>
+<line x1="134.43" y1="368" x2="134.43" y2="376" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="134.43" y="394" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">50</text>
+<line x1="200.86" y1="368" x2="200.86" y2="376" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="200.86" y="394" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">100</text>
+<line x1="267.29" y1="368" x2="267.29" y2="376" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="267.29" y="394" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">150</text>
+<line x1="333.71" y1="368" x2="333.71" y2="376" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="333.71" y="394" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">200</text>
+<line x1="400.14" y1="368" x2="400.14" y2="376" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="400.14" y="394" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">250</text>
+<line x1="64" y1="341.23" x2="72" y2="341.23" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="60" y="346.73" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">200</text>
+<line x1="64" y1="310.46" x2="72" y2="310.46" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="60" y="315.96" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">400</text>
+<line x1="64" y1="279.69" x2="72" y2="279.69" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="60" y="285.19" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">600</text>
+<line x1="64" y1="248.92" x2="72" y2="248.92" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="60" y="254.42" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">800</text>
+<line x1="64" y1="218.15" x2="72" y2="218.15" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="60" y="223.65" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1000</text>
+<line x1="64" y1="187.38" x2="72" y2="187.38" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="60" y="192.88" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1200</text>
+<text x="456" y="414" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)">km</text>
+<text x="78" y="166" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">kr</text>
+<line x1="68" y1="295.08" x2="440" y2="208.92" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="68" y1="341.23" x2="433.36" y2="172" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="267.29" y1="372" x2="267.29" y2="248.92" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="68" y1="248.92" x2="267.29" y2="248.92" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<circle cx="267.29" cy="248.92" r="5.5" fill="#CC79A7"/>
+<text x="279.29" y="270.92" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(150, 800)</text>
+<text x="398.79" y="180.31" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan></text>
+<text x="446" y="214.92" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="167.64" y="352" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan> billigst</text>
+<text x="353.64" y="352" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan> billigst</text>
+</svg>
+    <figcaption>Fra tabell til modell: der linjene skjærer hverandre, ved 150 km, koster leiebilene like mye.</figcaption>
+  </figure>
+  <h5>Prosent, rabatt og blanding</h5>
+  <p>Prosent blir desimaltall foran den ukjente: $20\,\%$ av $g$ gutter er $0{,}2g$ gutter. En rabatt på $15\,\%$ betyr at vi betaler $85\,\%$, så beløpet blir $0{,}85$ ganger ordinær pris. Gjelder rabatten hele kjøpet, må hele summen stå i parentes.</p>
+  <p>I blandingsoppgaver lager vi én likning for den totale mengden og én for mengden av stoffet vi er interessert i, for eksempel sukker eller salt. Blander vi saft med $10\,\%$ og $25\,\%$ sukker, må blandingen få en styrke mellom $10\,\%$ og $25\,\%$. Ligger ønsket styrke nærmest den ene saften, trenger vi mest av den.</p>
+  <h5>Svar på spørsmålet, og sjekk at svaret gir mening</h5>
+  <p>Når settet er løst, svarer vi med ord og enhet på det teksten spør om. Vi kontrollerer svaret mot opplysningene i teksten, ikke bare mot likningene. Det avslører feil i selve oppsettet. Til slutt spør vi om svaret er rimelig. Et negativt antall, et halvt menneske eller en blanding som er sterkere enn begge ingrediensene er tegn på at noe er galt.</p>
 </section>
 
-<section class="brok-section" id="mls-regler">
+<section class="brok-section" id="mls-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Fra tekst til likningssett</h4>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Oppskrift</strong>
-    <p>1. Definer de ukjente med enhet. 2. Skriv én likning per opplysning. 3. Løs. 4. Svar på spørsmålet med enhet. 5. Sjekk mot teksten.</p>
+    <strong>Modellering med likningssett</strong>
+    <p>Definer de ukjente med enhet. Skriv én likning for hver opplysning, med samme enhet på begge sider. Løs settet, svar på spørsmålet med enhet, og kontroller svaret mot teksten.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Hvor mange opplysninger trengs?</strong>
+    <p>To ukjente krever to opplysninger som ikke sier det samme. Færre gir uendelig mange løsninger. Flere kan enten bekrefte svaret eller være i strid med hverandre.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -82,6 +183,8 @@
         <tr><td>$15\,\%$ rabatt på det hele</td><td>$0{,}85\cdot(\text{hele beløpet})$</td></tr>
         <tr><td>$x$ liter med $10\,\%$ salt</td><td>$0{,}10x$ liter salt</td></tr>
         <tr><td>Dobbelt så mange $A$ som $B$</td><td>$A=2B$</td></tr>
+        <tr><td>Fart $b$ med strømmen $s$</td><td>$b+s$, og $b-s$ mot strømmen</td></tr>
+        <tr><td>$y$ er $175$ når $x$ er $5$</td><td>$5a+b=175$</td></tr>
       </tbody>
     </table>
   </div>
@@ -92,10 +195,21 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor trenger vi to opplysninger?</h5>
-  <p>Én likning med to ukjente, som $v+b=300$, har uendelig mange løsninger. Alle parene ligger på en linje. En opplysning til gir en linje til, og skjæringspunktet er det eneste paret som passer med begge. Hvis den andre opplysningen bare sier det samme på en ny måte, for eksempel $2v+2b=600$, får du samme linje og ikke noe nytt.</p>
+  <h5>Hvorfor gir to opplysninger ett svar?</h5>
+  <p>Hver lineær opplysning om to ukjente er en rett linje i et koordinatsystem der aksene er de ukjente. Opplysningen $v+b=300$ er linja med alle par av antall som gir $300$ billetter til sammen. Opplysningen $150v+90b=37800$ er en annen linje. Fra 5A vet vi at to linjer med ulike stigningstall har nøyaktig ett felles punkt. Det punktet er det eneste paret som passer med begge opplysningene.</p>
+  <p>Regelen fra 5A sier det samme med tall: Settet har nøyaktig én løsning når $a\cdot e-b\cdot d\neq 0$. For billettene blir det $1\cdot 90-1\cdot 150=-60$, som ikke er $0$. Opplysningene er altså uavhengige, og svaret er entydig.</p>
+  <h5>For få opplysninger: underbestemt</h5>
+  <p>Kjenner vi bare $v+b=300$, passer alle punktene på linja. Selv om antall billetter må være hele tall fra $0$ og oppover, finnes $301$ mulige par. Problemet er <strong>underbestemt</strong>. Det samme skjer hvis den andre opplysningen bare gjentar den første med andre tall, som $2v+2b=600$. Da er $a\cdot e-b\cdot d=1\cdot 2-1\cdot 2=0$, og linjene er sammenfallende.</p>
+  <h5>For mange opplysninger: overbestemt</h5>
+  <p>Har vi tre opplysninger om to ukjente, får vi tre linjer. To av dem bestemmer et punkt. Går den tredje linja gjennom det samme punktet, er opplysningene i samsvar, og den tredje er en gratis kontroll. Går den ikke gjennom punktet, er opplysningene i strid med hverandre, og settet har ingen løsning. Da er det feil i tallene, eller så passer ikke modellen, for eksempel fordi en pris er endret. Eksempel 9 viser en slik situasjon.</p>
+  <h5>Matematisk løsning er ikke alltid gyldig</h5>
+  <p>Anta at billettinntekten i stedet var $37\,850$ kr. Innsetting av $b=300-v$ gir</p>
+  <div class="brok-math">$150v+90(300-v)=37850 \;\Rightarrow\; 60v=10850 \;\Rightarrow\; v=\dfrac{10850}{60}\approx 180{,}83$</div>
+  <p>Likningssettet har en løsning, men den er ikke et helt antall billetter. I situasjonen finnes det altså ingen løsning, og opplysningene kan ikke stemme. Derfor må vi alltid tolke løsningen før vi svarer.</p>
   <h5>Hvorfor forsvinner $b$ i en lineær modell?</h5>
-  <p>Fra $5a+b=175$ og $12a+b=322$ gir subtraksjon $7a=147$. Konstantleddet $b$ er det samme i begge likningene, så det faller bort. Det er samme idé som topunktsformelen fra 4B: $a=\dfrac{322-175}{12-5}$.</p>
+  <p>Gitt to punkter $(x_1,y_1)$ og $(x_2,y_2)$ på linja $y=ax+b$, får vi likningene $ax_1+b=y_1$ og $ax_2+b=y_2$. Konstantleddet $b$ står med tallet $1$ foran seg i begge. Trekker vi den første fra den andre, forsvinner det:</p>
+  <div class="brok-math">$a\cdot(x_2-x_1)=y_2-y_1 \;\Rightarrow\; a=\dfrac{y_2-y_1}{x_2-x_1}$</div>
+  <p>Det er topunktsformelen fra 4B. Vi ser også når metoden svikter: Er $x_1=x_2$, kan vi ikke dele. Da er de to opplysningene målt ved samme $x$, og de bestemmer ikke en linje. Regelen fra 5A gir det samme, fordi $x_1\cdot 1-1\cdot x_2=x_1-x_2$ blir $0$.</p>
 </section>
 
 <section class="brok-section" id="mls-eksempler">
@@ -104,34 +218,50 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> En taxitur på $5$ km koster $175$ kr, og en tur på $12$ km koster $322$ kr. Prisen er $P=ax+b$, der $x$ er antall km. Finn modellen og prisen for $20$ km.</p>
-    <p><em>Tenk slik:</em> Hver tur gir én likning.</p>
-    <div class="brok-math">$5a+b=175\qquad 12a+b=322$</div>
-    <p>Subtraksjon gir $7a=147$, altså $a=21$. Da er $b=175-105=70$, og $P=21x+70$. En tur på $20$ km koster $21\cdot 20+70=490$ kr. Tolkning: $21$ kr per km og $70$ kr i startpris.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> En taxitur på $5$ km koster $175$ kr, og en tur på $12$ km koster $322$ kr. Prisen er $P=ax+b$, der $x$ er antall km. Finn modellen, tolk tallene og finn prisen for en tur på $20$ km.</p>
+    <p><em>Tenk slik:</em> Hver tur gir én likning. Trekk den ene fra den andre, så forsvinner $b$.</p>
+    <div class="brok-math">$5a+b=175 \qquad 12a+b=322$</div>
+    <div class="brok-math">$7a=147 \;\Rightarrow\; a=21$</div>
+    <div class="brok-math">$b=175-5\cdot 21=175-105=70$</div>
+    <div class="brok-math">$P(20)=21\cdot 20+70=490$</div>
+    <p>Kontroll: $21\cdot 12+70=252+70=322$. Taxien tar $70$ kr i startpris og $21$ kr per km.</p>
+    <p><strong>Svar:</strong> $P=21x+70$, og en tur på $20$ km koster $490$ kr.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Til en konsert ble det solgt $300$ billetter. Voksenbilletten kostet $150$ kr og barnebilletten $90$ kr. Inntekten var $37\,800$ kr. Hvor mange av hver ble solgt?</p>
-    <p><em>Tenk slik:</em> La $v$ være antall voksenbilletter og $b$ antall barnebilletter. Én likning for antall, én for kroner.</p>
-    <div class="brok-math">$v+b=300\qquad 150v+90b=37800$</div>
-    <p>Fra den første er $b=300-v$. Innsetting gir $150v+27000-90v=37800$, altså $60v=10800$ og $v=180$. Da er $b=120$. Sjekk: $150\cdot 180+90\cdot 120=27000+10800=37800$.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Til en konsert ble det solgt $300$ billetter. Voksenbilletten kostet $150$ kr og barnebilletten $90$ kr. Inntekten var $37\,800$ kr. Hvor mange billetter av hver type ble solgt?</p>
+    <p><em>Tenk slik:</em> La $v$ være antall voksenbilletter og $b$ antall barnebilletter. Én likning teller billetter, den andre teller kroner, som i tabellen i forklaringen.</p>
+    <div class="brok-math">$v+b=300 \qquad 150v+90b=37800$</div>
+    <div class="brok-math">$b=300-v \;\Rightarrow\; 150v+27000-90v=37800 \;\Rightarrow\; 60v=10800 \;\Rightarrow\; v=180$</div>
+    <div class="brok-math">$b=300-180=120$</div>
+    <p>Kontroll mot teksten: $180+120=300$ billetter og $150\cdot 180+90\cdot 120=27000+10800=37800$ kr.</p>
+    <p><strong>Svar:</strong> Det ble solgt $180$ voksenbilletter og $120$ barnebilletter.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> En klasse har $30$ elever. $20\,\%$ av guttene og $50\,\%$ av jentene spiller håndball, til sammen $12$ elever. Hvor mange gutter og jenter er det?</p>
-    <p><em>Tenk slik:</em> Prosent blir desimaltall foran den ukjente.</p>
-    <div class="brok-math">$g+j=30\qquad 0{,}2g+0{,}5j=12$</div>
-    <p>Innsetting av $g=30-j$ gir $6+0{,}3j=12$, altså $j=20$ og $g=10$. Sjekk: $0{,}2\cdot 10+0{,}5\cdot 20=2+10=12$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> En klasse har $30$ elever. $20\,\%$ av guttene og $50\,\%$ av jentene spiller håndball, til sammen $12$ elever. Hvor mange gutter og jenter er det i klassen?</p>
+    <p><em>Tenk slik:</em> La $g$ og $j$ være antall gutter og jenter. Én likning teller elever, den andre teller håndballspillere. Prosent blir desimaltall foran den ukjente.</p>
+    <div class="brok-math">$g+j=30 \qquad 0{,}2g+0{,}5j=12$</div>
+    <div class="brok-math">$g=30-j \;\Rightarrow\; 0{,}2(30-j)+0{,}5j=12 \;\Rightarrow\; 6+0{,}3j=12 \;\Rightarrow\; j=20$</div>
+    <div class="brok-math">$g=30-20=10$</div>
+    <p>Kontroll: $0{,}2\cdot 10+0{,}5\cdot 20=2+10=12$ håndballspillere.</p>
+    <p><strong>Svar:</strong> Klassen har $10$ gutter og $20$ jenter.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Du skal blande saftkonsentrat med $10\,\%$ sukker og $25\,\%$ sukker til $6$ liter med $15\,\%$ sukker. Hvor mye av hver trenger du?</p>
-    <p><em>Tenk slik:</em> Én likning for liter blanding, én for liter sukker. $15\,\%$ av $6$ liter er $0{,}9$ liter sukker.</p>
-    <div class="brok-math">$x+y=6\qquad 0{,}10x+0{,}25y=0{,}9$</div>
-    <p>Med $x=6-y$ får vi $0{,}6+0{,}15y=0{,}9$, altså $y=2$ og $x=4$. Du trenger $4$ liter med $10\,\%$ og $2$ liter med $25\,\%$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Du skal blande saftkonsentrat med $10\,\%$ sukker og saftkonsentrat med $25\,\%$ sukker til $6$ liter med $15\,\%$ sukker. Hvor mye trenger du av hver?</p>
+    <p><em>Tenk slik:</em> La $x$ og $y$ være antall liter av saften med $10\,\%$ og $25\,\%$. Én likning for liter blanding, én for liter sukker. Blandingen skal inneholde $0{,}15\cdot 6=0{,}9$ liter sukker.</p>
+    <div class="brok-math">$x+y=6 \qquad 0{,}10x+0{,}25y=0{,}9$</div>
+    <div class="brok-math">$x=6-y \;\Rightarrow\; 0{,}6-0{,}10y+0{,}25y=0{,}9 \;\Rightarrow\; 0{,}15y=0{,}3 \;\Rightarrow\; y=2$</div>
+    <div class="brok-math">$x=6-2=4$</div>
+    <p>Kontroll: $0{,}10\cdot 4+0{,}25\cdot 2=0{,}4+0{,}5=0{,}9$ liter sukker. Svaret er rimelig: $15\,\%$ ligger nærmest $10\,\%$, og vi trenger mest av den svakeste saften.</p>
+    <p><strong>Svar:</strong> Du trenger $4$ liter med $10\,\%$ sukker og $2$ liter med $25\,\%$ sukker.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Treningssenter A koster $150$ kr i måneden pluss $30$ kr per time i sal. Senter B koster $60$ kr pluss $50$ kr per time. Når koster de like mye, og når er A billigst?</p>
-    <p><em>Tenk slik:</em> Sett kostnadene like.</p>
-    <div class="brok-math">$150+30x=60+50x\ \Rightarrow\ 90=20x\ \Rightarrow\ x=4{,}5$</div>
-    <p>Ved $4{,}5$ timer i måneden koster begge $285$ kr. A har lavest timepris, så A er billigst når du trener mer enn $4{,}5$ timer.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Treningssenter A koster $150$ kr i måneden pluss $30$ kr per time i salen. Senter B koster $60$ kr i måneden pluss $50$ kr per time. Når koster de like mye, og når er A billigst?</p>
+    <p><em>Tenk slik:</em> La $x$ være antall timer per måned og $K$ kostnaden i kroner. Hvert senter gir én likning. Der linjene skjærer hverandre, er kostnaden lik.</p>
+    <div class="brok-math">$K=150+30x \qquad K=60+50x$</div>
+    <div class="brok-math">$150+30x=60+50x \;\Rightarrow\; 90=20x \;\Rightarrow\; x=4{,}5$</div>
+    <div class="brok-math">$K=150+30\cdot 4{,}5=150+135=285$</div>
+    <p>A har lavest timepris, så A blir billigst når du trener mer enn $4{,}5$ timer. Kontroll med $5$ timer: A koster $300$ kr og B koster $310$ kr.</p>
+    <p><strong>Svar:</strong> Ved $4{,}5$ timer i måneden koster begge $285$ kr. Trener du mer enn $4{,}5$ timer, er A billigst.</p>
   </div>
   <figure class="fm-figur" id="fig-5B-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 392" role="img" aria-labelledby="t-5B-1-abonnement d-5B-1-abonnement" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
@@ -181,21 +311,42 @@
 </svg>
     <figcaption>To abonnement: kostnaden som funksjon av antall timer.</figcaption>
   </figure>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> En båt bruker $2$ timer på $36$ km med strømmen og $3$ timer på den samme strekningen mot strømmen. Hva er farten til båten i stille vann, og hva er farten til strømmen?</p>
-    <p><em>Tenk slik:</em> La $b$ være båtens fart og $s$ strømmens fart. Med strømmen er farten $b+s$, mot strømmen $b-s$.</p>
-    <div class="brok-math">$2(b+s)=36 \ \Rightarrow\ b+s=18 \qquad 3(b-s)=36 \ \Rightarrow\ b-s=12$</div>
-    <div class="brok-math">$2b=30 \ \Rightarrow\ b=15,\qquad s=3$</div>
-    <p>Båten har farten $15$ km/t i stille vann, og strømmen går med $3$ km/t.</p>
+    <p><em>Tenk slik:</em> La $b$ være farten til båten i stille vann og $s$ farten til strømmen, begge i km/t. Med strømmen er farten $b+s$, og mot strømmen er den $b-s$. Strekning er fart ganger tid.</p>
+    <div class="brok-math">$2(b+s)=36 \;\Rightarrow\; b+s=18 \qquad 3(b-s)=36 \;\Rightarrow\; b-s=12$</div>
+    <div class="brok-math">$2b=30 \;\Rightarrow\; b=15 \qquad s=18-15=3$</div>
+    <p>Kontroll: $2\cdot(15+3)=36$ og $3\cdot(15-3)=36$.</p>
+    <p><strong>Svar:</strong> Båten har farten $15$ km/t i stille vann, og strømmen går med $3$ km/t.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Om $5$ år er mor tre ganger så gammel som datteren. For $5$ år siden var hun sju ganger så gammel. Hvor gamle er de nå?</p>
-    <p><em>Tenk slik:</em> La $m$ og $d$ være alderen nå. Legg til eller trekk fra $5$ for begge.</p>
-    <div class="brok-math">$m+5=3(d+5) \ \Rightarrow\ m=3d+10$</div>
-    <div class="brok-math">$m-5=7(d-5) \ \Rightarrow\ m=7d-30$</div>
-    <div class="brok-math">$3d+10=7d-30 \ \Rightarrow\ d=10,\qquad m=40$</div>
-    <p>Kontroll i teksten: om $5$ år er de $45$ og $15$, og $45=3\cdot 15$. For $5$ år siden var de $35$ og $5$, og $35=7\cdot 5$.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En svømmehall selger voksenbillett og barnebillett. Familien Berg betaler $520$ kr for to voksne og tre barn. Familien Moe er medlemmer og får $20\,\%$ rabatt på hele beløpet. De betaler $592$ kr for tre voksne og fire barn. Finn billettprisene før rabatt.</p>
+    <p><em>Tenk slik:</em> La $v$ og $b$ være voksenpris og barnepris i kroner før rabatt. Rabatten gjelder bare Moe og hele beløpet deres, så hele summen må i parentes. Moe betaler $80\,\%$.</p>
+    <div class="brok-math">$2v+3b=520 \qquad 0{,}8(3v+4b)=592$</div>
+    <div class="brok-math">$3v+4b=\dfrac{592}{0{,}8}=740$</div>
+    <div class="brok-math">$6v+9b=1560 \qquad 6v+8b=1480 \;\Rightarrow\; b=80$</div>
+    <div class="brok-math">$2v+3\cdot 80=520 \;\Rightarrow\; 2v=280 \;\Rightarrow\; v=140$</div>
+    <p>Kontroll mot teksten: $2\cdot 140+3\cdot 80=280+240=520$ og $0{,}8\cdot(3\cdot 140+4\cdot 80)=0{,}8\cdot 740=592$. CAS gir det samme, se seksjon 8.</p>
+    <p><strong>Svar:</strong> Voksenbilletten koster $140$ kr og barnebilletten $80$ kr før rabatt.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Om $5$ år er mor tre ganger så gammel som datteren. For $5$ år siden var hun sju ganger så gammel. Hvor gamle er de nå?</p>
+    <p><em>Tenk slik:</em> La $m$ og $d$ være alderen til mor og datter i dag, i år. Begge blir like mye eldre, så vi legger til eller trekker fra $5$ for begge før vi sammenligner.</p>
+    <div class="brok-math">$m+5=3(d+5) \;\Rightarrow\; m=3d+10$</div>
+    <div class="brok-math">$m-5=7(d-5) \;\Rightarrow\; m=7d-30$</div>
+    <div class="brok-math">$3d+10=7d-30 \;\Rightarrow\; 40=4d \;\Rightarrow\; d=10 \qquad m=3\cdot 10+10=40$</div>
+    <p>Kontroll i teksten: Om $5$ år er de $45$ og $15$ år, og $45=3\cdot 15$. For $5$ år siden var de $35$ og $5$ år, og $35=7\cdot 5$.</p>
+    <p><strong>Svar:</strong> Mor er $40$ år, og datteren er $10$ år.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En kafé har tre kvitteringer fra samme dag. To kaffe og tre boller kostet $155$ kr. Én kaffe og to boller kostet $95$ kr. Fire kaffe og én bolle kostet $165$ kr. Kan prisene ha vært de samme på alle kvitteringene?</p>
+    <p><em>Tenk slik:</em> Tre opplysninger om to ukjente gir et overbestemt sett. Vi løser settet med de to første og kontrollerer om den tredje passer. La $k$ og $b$ være prisen i kroner for en kaffe og en bolle.</p>
+    <div class="brok-math">$2k+3b=155 \qquad k+2b=95$</div>
+    <div class="brok-math">$k=95-2b \;\Rightarrow\; 2(95-2b)+3b=155 \;\Rightarrow\; 190-b=155 \;\Rightarrow\; b=35$</div>
+    <div class="brok-math">$k=95-2\cdot 35=25$</div>
+    <div class="brok-math">$4k+b=4\cdot 25+35=135 \neq 165$</div>
+    <p>Den tredje linja går ikke gjennom punktet $(25,35)$. CAS-kommandoen med alle tre likningene gir en tom liste. Opplysningene er i strid med hverandre, så minst én pris eller én kvittering må være annerledes.</p>
+    <p><strong>Svar:</strong> Nei. De to første kvitteringene gir kaffe til $25$ kr og bolle til $35$ kr, men da skulle den tredje ha vært $135$ kr, ikke $165$ kr.</p>
   </div>
 </section>
 
@@ -208,11 +359,11 @@
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å skrive prosenten som et helt tall.</strong></p>
     <div class="brok-math">$20\cdot g \neq 0{,}2\cdot g$</div>
-    <p>$20\,\%$ av $10$ gutter er $2$, ikke $200$. Prosent betyr hundredeler.</p>
+    <p>$20\,\%$ av $10$ gutter er $2$ gutter, ikke $200$. Prosent betyr hundredeler, så prosenten skal stå som desimaltall foran den ukjente.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å blande størrelser i samme likning.</strong></p>
-    <p>I eksempel 4 er $x+y=6$ liter blanding og $0{,}10x+0{,}25y=0{,}9$ liter sukker. Å skrive $0{,}10x+0{,}25y=6$ blander sukker og blanding.</p>
+    <p>I eksempel 4 er $x+y=6$ liter blanding og $0{,}10x+0{,}25y=0{,}9$ liter sukker. Skriver du $0{,}10x+0{,}25y=6$, har du liter sukker på venstre side og liter blanding på høyre side. Sjekk enheten på begge sider.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: rabatt bare på ett ledd.</strong></p>
@@ -221,14 +372,15 @@
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 4: to likninger som sier det samme.</strong></p>
-    <p>$v+b=300$ og $2v+2b=600$ er samme opplysning. Settet har da uendelig mange løsninger. Du trenger en ny opplysning.</p>
+    <p>$v+b=300$ og $2v+2b=600$ er samme opplysning skrevet på to måter. Regningen ender med $0=0$, og settet har uendelig mange løsninger. Du trenger en opplysning som sier noe nytt, for eksempel om prisen.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 5: å svare på feil spørsmål.</strong></p>
-    <p>Hvis teksten spør hvor mange jenter som spiller håndball, er svaret $0{,}5\cdot 20=10$, ikke $j=20$.</p>
+    <p>Spør teksten i eksempel 3 hvor mange jenter som spiller håndball, er svaret $0{,}5\cdot 20=10$, ikke $j=20$. Les spørsmålet en gang til før du skriver svaret.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Les teksten på nytt med svaret ditt. Stemmer hver eneste opplysning?
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å godta en løsning som ikke gir mening.</strong></p>
+    <p>Får du $180{,}83$ billetter eller en negativ mengde saft, har settet en matematisk løsning som ikke er gyldig i situasjonen. Kontroller oppsettet. Er det riktig, er svaret at ingen løsning passer med opplysningene.</p>
   </div>
 </section>
 
@@ -237,17 +389,28 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> CAS løser settet når tallene er stygge.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Du må kunne sette opp settet, løse det for hånd og tolke svaret, som i eksempel 1 og 3. Tallene er valgt slik at regningen går opp. En tabell over ukjente og størrelser gjør oppsettet tryggere.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Oppsettet er like viktig, men CAS kan løse settet. Skriv opp likningene og kommandoen, og tolk svaret med enhet.</p>
   <ul class="brok-list">
-    <li><code>Løs({v+b=300, 150v+90b=37800},{v,b})</code> gir $v=180$ og $b=120$.</li>
-    <li>Prosent skriver du som desimaltall med punktum: <code>Løs({g+j=30, 0.2g+0.5j=12},{g,j})</code>.</li>
-    <li>For eksempel 5 kan du tegne <code>f(x)=150+30x</code> og <code>g(x)=60+50x</code> og bruke <code>Skjæring</code>.</li>
+    <li><code>Løs({v+b=300, 150v+90b=37800}, {v, b})</code> gir $v=180$ og $b=120$.</li>
+    <li>Prosent og rabatt skriver du med desimalpunktum: <code>Løs({2v+3b=520, 0.8(3v+4b)=592}, {v, b})</code> gir $v=140$ og $b=80$, som i eksempel 7.</li>
+    <li>For eksempel 5 kan du skrive <code>f(x)=150+30x</code> og <code>g(x)=60+50x</code> i algebrafeltet. <code>Skjæring(f, g)</code> gir punktet $(4{,}5;\ 285)$.</li>
+    <li>Et overbestemt sett kan du også gi til CAS: <code>Løs({2k+3b=155, k+2b=95, 4k+b=165}, {k, b})</code> gir en tom liste fordi opplysningene er i strid med hverandre.</li>
   </ul>
-  <p><strong>Python.</strong> Når de ukjente er hele antall, kan du prøve alle muligheter. Programmet finner billettfordelingen i eksempel 2.</p>
+  <p><strong>Python.</strong> Når de ukjente er hele antall, kan vi prøve alle muligheter. Programmet finner billettfordelingen i eksempel 2.</p>
   <pre><code>for v in range(301):
     b = 300 - v
     if 150*v + 90*b == 37800:
-        print(v, b)   # 180 120</code></pre>
+        print(v, b)
+# 180 120</code></pre>
+  <p>Det andre programmet kontrollerer kvitteringene i eksempel 9 med prisene fra de to første. Den siste linja viser motstriden.</p>
+  <pre><code>kvitteringer = [(2, 3, 155), (1, 2, 95), (4, 1, 165)]
+k, b = 25, 35
+for kaffe, boller, sum_kr in kvitteringer:
+    print(kaffe*k + boller*b, sum_kr)
+# 155 155
+# 95 95
+# 135 165</code></pre>
 </section>
 
 <section class="brok-section" id="mls-sjekk">
@@ -257,20 +420,28 @@
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor trenger du to likninger for å finne to ukjente?</span></summary>
-    <div class="brok-sjekk-svar">Én likning har uendelig mange løsningspar. Den andre opplysningen plukker ut ett av dem.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor er det ikke nok å vite at $v+b=300$ for å finne antall voksen- og barnebilletter?</span></summary>
+    <div class="brok-sjekk-svar">Én likning med to ukjente har uendelig mange løsningspar, alle på samme linje. Du trenger en opplysning til som sier noe nytt, for eksempel om inntekten.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">$15\ \%$ av $x$ og $40\ \%$ av $y$ er til sammen $27$. Skriv likningen.</span></summary>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">$15\,\%$ av $x$ og $40\,\%$ av $y$ er til sammen $27$. Skriv likningen.</span></summary>
     <div class="brok-sjekk-svar">$0{,}15x+0{,}40y=27$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Du får $x=12{,}5$ personer. Hva gjør du?</span></summary>
-    <div class="brok-sjekk-svar">Antall personer må være et helt tall. Kontroller oppsettet og regningen.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Du løser et sett og får $12{,}5$ personer. Hva gjør du?</span></summary>
+    <div class="brok-sjekk-svar">Antall personer må være et helt tall. Kontroller oppsettet og regningen. Er begge riktige, passer ingen løsning med opplysningene i teksten.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">En linje går gjennom $(0,b)$ og $(4,b+8)$. Hva er stigningstallet?</span></summary>
-    <div class="brok-sjekk-svar">$\dfrac{8}{4}=2$. $b$ forsvinner i differansen.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: Du skal blande $10\,\%$ og $40\,\%$ saft til $9$ liter med $20\,\%$. Jonas skriver $x+y=9$ og $0{,}1x+0{,}4y=0{,}2$.</span></summary>
+    <div class="brok-sjekk-svar">Høyresiden i den andre likningen skal være liter sukker, altså $0{,}2\cdot 9=1{,}8$. Riktig sett gir $0{,}1x+0{,}4(9-x)=1{,}8$, så $3{,}6-0{,}3x=1{,}8$, $x=6$ og $y=3$. Settet til Jonas gir en negativ $y$, som avslører feilen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">En lineær modell $P=ax+b$ gir $P=30$ når $x=2$ og $P=50$ når $x=6$. Finn $a$ og $b$.</span></summary>
+    <div class="brok-sjekk-svar">$2a+b=30$ og $6a+b=50$. Subtraksjon gir $4a=20$, så $a=5$ og $b=30-10=20$. Modellen er $P=5x+20$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du har tre opplysninger om to ukjente. Hva kan skje når du løser settet?</span></summary>
+    <div class="brok-sjekk-svar">Passer den tredje opplysningen med løsningen fra de to andre, har settet én løsning, og den tredje er en kontroll. Passer den ikke, er opplysningene i strid med hverandre, og settet har ingen løsning.</div>
   </details>
 </section>
 
@@ -293,11 +464,11 @@
         <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.13">Oppgave 5.13</a></td><td>Bland to saltløsninger</td></tr>
         <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.14">Oppgave 5.14</a></td><td>Antall kaker av to typer</td></tr>
         <tr><td><a href="/oppgaver/kap5/5B#oppgave-5.15">Oppgave 5.15</a></td><td>Inntekt og kostnad som parallelle linjer</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5B.7">Oppgave 5B.7</a></td><td>Billettpriser med rabatt på det hele</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5B#oppgave-5B.7">Oppgave 5B.7</a></td><td>Billettpriser med rabatt på hele beløpet</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5B har 5 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
+  <p>Til øveprøven: <a href="/oppgaver/kap5/5OP#oppgave-5.OP6">Oppgave 6</a> i øveprøven er en Del 2-oppgave om billettpriser med rabatt. Neste tema er <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
 </section>
 
 <section class="brok-section" id="mls-oppsummering">
@@ -314,13 +485,15 @@
         <tr><td>Antall og total pris</td><td>$v+b=300$ og $150v+90b=37800$</td></tr>
         <tr><td>Prosent av to grupper</td><td>$g+j=30$ og $0{,}2g+0{,}5j=12$</td></tr>
         <tr><td>Blanding</td><td>$x+y=6$ og $0{,}10x+0{,}25y=0{,}9$</td></tr>
-        <tr><td>Lineær modell</td><td>$5a+b=175$ og $12a+b=322$</td></tr>
+        <tr><td>Lineær modell fra to punkter</td><td>$5a+b=175$ og $12a+b=322$</td></tr>
+        <tr><td>Fart med og mot strømmen</td><td>$2(b+s)=36$ og $3(b-s)=36$</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Skriv hva hver ukjent betyr, med enhet.</li>
-    <li>Én opplysning gir én likning, og begge sider skal ha samme enhet.</li>
-    <li>Svar på spørsmålet i teksten, og sjekk mot alle opplysningene.</li>
+    <li>Skriv hva hver ukjent betyr, med enhet, og lag én likning per opplysning med samme enhet på begge sider.</li>
+    <li>To uavhengige opplysninger gir ett svar. Færre gir uendelig mange, og flere kan bekrefte eller motsi hverandre.</li>
+    <li>Svar på spørsmålet i teksten, og sjekk at svaret er gyldig: hele tall, ikke negative mengder, rimelige verdier.</li>
   </ul>
+  <p>Mange situasjoner har tre ukjente, for eksempel tre billettyper eller tre varer på en kvittering. Da trenger vi tre uavhengige opplysninger, og addisjonsmetoden fra 5A må brukes i flere runder. Det lærer du i <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</p>
 </section>
