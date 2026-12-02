@@ -1,10 +1,10 @@
-<p class="brok-lead">Polynomfunksjoner er summer av ledd som $3x^2$ og $-x^3$. Andregradsfunksjonen, med parabelen som graf, er den viktigste. Her lærer du å finne nullpunkter, topp- og bunnpunkt og å bestemme et polynom ut fra opplysninger om grafen. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">Polynomfunksjoner er summer av potenser av $x$, og de er de funksjonene du oftest møter i 1T. I 3C og 3D løste du andregradslikninger. Nå ser du på grafene: hvorfor parabelen har en symmetrilinje, hvor topp- og bunnpunktet ligger, og hvordan graden og fortegnet foran den høyeste potensen bestemmer formen.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#pol-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#pol-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#pol-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#pol-regler" class="brok-nav-card"><span>4</span>Egenskaper</a>
+  <a href="#pol-setninger" class="brok-nav-card"><span>4</span>Regler og former</a>
   <a href="#pol-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#pol-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#pol-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å kjenne igjen en polynomfunksjon og finne graden og tallet foran høyeste potens</li>
-    <li>å finne nullpunkter, skjæring med $y$-aksen, symmetrilinje og ekstremalpunkt for en parabel</li>
-    <li>å avgjøre om en parabel har toppunkt eller bunnpunkt</li>
-    <li>å bestemme en andregradsfunksjon fra ekstremalpunktet og ett punkt til</li>
-    <li>å skrive en tredjegradsfunksjon ut fra nullpunktene og ett punkt</li>
-    <li>å bruke nullpunktfaktorisering og polynomdivisjon på polynomfunksjoner</li>
+    <li>å kjenne igjen en polynomfunksjon og finne graden og den ledende koeffisienten</li>
+    <li>å finne symmetrilinja $x=-\dfrac{b}{2a}$, topp- eller bunnpunkt, nullpunkter og skjæring med $y$-aksen for en parabel</li>
+    <li>å bruke diskriminanten $D=b^2-4ac$ til å avgjøre antall nullpunkter</li>
+    <li>å skrive en andregradsfunksjon på generell form, toppunktform og faktorisert form, og velge den formen som passer</li>
+    <li>å finne et polynom fra nullpunkter eller fra topp- og bunnpunkt og ett punkt til</li>
+    <li>å forklare endeoppførsel og største antall nullpunkter og ekstremalpunkter ut fra graden</li>
   </ul>
 </section>
 
@@ -35,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Funksjonsbegrepet, nullpunkter og verdimengde. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
-    <li>ABC-formelen og nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
-    <li>Å fullføre kvadratet. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
-    <li>Polynomdivisjon og nullpunktsetningen. Se <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>.</li>
+    <li>Funksjonsbegrepet, nullpunkt og verdimengde. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>Kvadratsetningene og fullstendige kvadrater. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a> og <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Andregradslikninger og abc-formelen. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Nullpunktfaktorisering og polynomdivisjon. Se <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a> og <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>.</li>
   </ul>
 </section>
 
@@ -47,10 +47,12 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: hva er en polynomfunksjon?</h5>
-  <p>En <strong>polynomfunksjon</strong> er en sum av ledd der hvert ledd er et tall ganget med $x^n$, og $n$ er $0$, $1$, $2$, $3$ og så videre. Den høyeste eksponenten med et tall ulik $0$ foran kalles <strong>graden</strong>. Vi ordner gjerne leddene med høyeste potens først. Grad $1$ gir en rett linje (4B), grad $2$ en andregradsfunksjon og grad $3$ en tredjegradsfunksjon. Definisjonsmengden er alle reelle tall, med mindre situasjonen sier noe annet.</p>
-  <h5>Steg 2: andregradsfunksjonen og parabelen</h5>
-  <p>En andregradsfunksjon kan skrives $f(x)=ax^2+bx+c$ med $a\neq 0$. Grafen kalles en <strong>parabel</strong>. Hvis $a>0$, vender den opp og har et <strong>bunnpunkt</strong>. Hvis $a<0$, vender den ned og har et <strong>toppunkt</strong>. Topp- og bunnpunkt kalles med ett ord <strong>ekstremalpunkt</strong>.</p>
+  <h5>Hva er en polynomfunksjon?</h5>
+  <p>En <strong>polynomfunksjon</strong> er en sum av ledd på formen $a_k x^k$, der eksponentene $k$ er hele tall fra og med $0$. Den høyeste eksponenten med koeffisient ulik $0$ er <strong>graden</strong>, og koeffisienten foran den kalles den <strong>ledende koeffisienten</strong>. Funksjonen $p(x)=4-x^3+2x$ har grad $3$, ledende koeffisient $-1$ og konstantledd $4$. En lineær funksjon fra 4B er et polynom av grad $1$. Uttrykk som $\dfrac{1}{x}$, $\sqrt{x}$ og $2^x$ er ikke polynomer.</p>
+  <h5>Andregradsfunksjonen og parabelen</h5>
+  <p>En andregradsfunksjon $f(x)=ax^2+bx+c$ med $a\neq 0$ har en <strong>parabel</strong> som graf. Er $a\gt 0$, vender parabelen opp og har et <strong>bunnpunkt</strong>. Er $a\lt 0$, vender den ned og har et <strong>toppunkt</strong>. Parabelen er speilsymmetrisk om den loddrette <strong>symmetrilinja</strong></p>
+  <div class="brok-math">$x=-\dfrac{b}{2a}$</div>
+  <p>Topp- eller bunnpunktet ligger på symmetrilinja. Du finner $y$-koordinaten ved å sette $x$-verdien inn i $f$. For $f(x)=x^2+2x-8$ er symmetrilinja $x=-\dfrac{2}{2\cdot 1}=-1$, og $f(-1)=1-2-8=-9$. For $g(x)=-2x^2+8x-6$ er den $x=-\dfrac{8}{2\cdot(-2)}=2$, og $g(2)=-8+16-6=2$.</p>
   <figure class="fm-figur" id="fig-4C-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" role="img" aria-labelledby="t-4C-1-parabler-topp-bunn d-4C-1-parabler-topp-bunn" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4C-1-parabler-topp-bunn">To parabler: en med bunnpunkt og en med toppunkt</title>
@@ -105,55 +107,122 @@
 <line x1="250" y1="414.6" x2="274" y2="414.6" stroke="#D55E00" stroke-width="3" stroke-linecap="butt"/>
 <text x="281" y="419.6" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">g</tspan>(<tspan font-style="italic">x</tspan>) = −2<tspan font-style="italic">x</tspan><tspan font-size="16" dy="-6.48">2</tspan><tspan dy="6.48"> + 8</tspan><tspan font-style="italic">x</tspan> − 6</text>
 </svg>
-    <figcaption>Parabler med toppunkt og bunnpunkt.</figcaption>
+    <figcaption>f har a &gt; 0, vender opp og har bunnpunkt (−1, −9). g har a &lt; 0, vender ned og har toppunkt (2, 2). Begge er symmetriske om den stiplede symmetrilinja.</figcaption>
   </figure>
-  <h5>Steg 3: fire ting du kan regne ut</h5>
-  <ul class="brok-list">
-    <li><strong>Skjæring med $y$-aksen</strong> (andreaksen): $f(0)=c$.</li>
-    <li><strong>Nullpunkter:</strong> løs $ax^2+bx+c=0$, for eksempel med abc-formelen.</li>
-    <li><strong>Symmetrilinja:</strong> $x=-\dfrac{b}{2a}$. Parabelen er speilsymmetrisk om denne linja, og to nullpunkter ligger like langt fra den.</li>
-    <li><strong>Ekstremalpunktet:</strong> sett $x=-\dfrac{b}{2a}$ inn i $f$.</li>
-  </ul>
-  <h5>Steg 4: polynom av høyere grad</h5>
-  <p>Et polynom av grad $n$ har høyst $n$ nullpunkter. Hvis $x_1$ er et nullpunkt, er $x-x_1$ en faktor (nullpunktsetningen fra 3G). Har en tredjegradsfunksjon tre ulike nullpunkter $x_1$, $x_2$ og $x_3$, kan den derfor skrives $a(x-x_1)(x-x_2)(x-x_3)$. Tallet $a$ finner du med ett punkt til. Topp- og bunnpunktene til en tredjegradsfunksjon er lokale, og grafen er ikke symmetrisk om en loddrett linje.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: tre former av samme andregradsfunksjon</h5>
-  <p>En andregradsfunksjon kan skrives på tre måter, og hver form viser noe forskjellig:</p>
-  <ul class="brok-list">
-    <li><strong>Vanlig form</strong> $f(x)=ax^2+bx+c$: $c$ er skjæringen med $y$-aksen.</li>
-    <li><strong>Faktorform</strong> $f(x)=a(x-x_1)(x-x_2)$: nullpunktene $x_1$ og $x_2$ står rett i uttrykket.</li>
-    <li><strong>Toppunktform</strong> $f(x)=a(x-p)^2+q$: ekstremalpunktet er $(p,q)$. Symmetrilinja er $x=p$.</li>
-  </ul>
-  <p>Tallet $a$ er det samme i alle tre. $a>0$ gir en parabel som vender opp (bunnpunkt), $a\lt 0$ en som vender ned (toppunkt). Jo større $|a|$, jo smalere parabel.</p>
-  <p>For polynomer av høyere grad bestemmer leddet med høyest grad hvordan grafen oppfører seg langt ute til venstre og høyre. En tredjegradsfunksjon med positivt tall foran $x^3$ går mot $-\infty$ til venstre og mot $+\infty$ til høyre.</p>
-  </div>
+  <h5>Nullpunkter og diskriminanten</h5>
+  <p>Nullpunktene er løsningene av $ax^2+bx+c=0$. Du finner dem ved faktorisering eller med abc-formelen fra 3D. Tallet under rottegnet i abc-formelen kalles <strong>diskriminanten</strong>, $D=b^2-4ac$. Den avgjør hvor mange nullpunkter parabelen har. Er $D\gt 0$, har den to. Er $D=0$, berører parabelen så vidt $x$-aksen i ett punkt. Er $D\lt 0$, har den ingen. Figuren under viser alle seks kombinasjonene av fortegnet til $a$ og fortegnet til $D$. I den øverste raden er $a\gt 0$. Til venstre har $x^2-2x-3$ diskriminant $4+12=16$ og nullpunktene $-1$ og $3$. I midten er $x^2-2x+1=(x-1)^2$ med $D=0$ og nullpunkt $1$. Til høyre har $x^2-2x+2$ diskriminant $4-8=-4$ og ingen nullpunkter. Den nederste raden viser de samme uttrykkene ganget med $-1$. Da snur parabelen, men diskriminanten og nullpunktene er de samme.</p>
+  <figure class="fm-figur" id="fig-4C-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 414" role="img" aria-labelledby="t-4C-2 d-4C-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4C-2">Fortegnet til a og diskriminanten avgjør formen og antall nullpunkter</title>
+<desc id="d-4C-2">Seks små grafer i to rader og tre kolonner. Øverste rad har a &gt; 0, og parablene vender opp. Nederste rad har a &lt; 0, og parablene vender ned. Venstre kolonne har diskriminant D &gt; 0 og to nullpunkter: x² − 2x − 3 og −x² + 2x + 3, begge med D = 16 og nullpunkter i x = −1 og x = 3. Midtre kolonne har D = 0 og ett nullpunkt: x² − 2x + 1 og −x² + 2x − 1, med nullpunkt i x = 1, der parabelen så vidt berører x-aksen. Høyre kolonne har D &lt; 0 og ingen nullpunkter: x² − 2x + 2 og −x² + 2x − 2, begge med D = −4. Diskriminanten er D = b² − 4ac.</desc>
+<text x="131" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">D</tspan> &gt; 0</text>
+<text x="131" y="44" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2 nullpunkter</text>
+<text x="273" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">D</tspan> = 0</text>
+<text x="273" y="44" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1 nullpunkt</text>
+<text x="415" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">D</tspan> &lt; 0</text>
+<text x="415" y="44" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">ingen nullpunkter</text>
+<text x="6" y="112" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">a</tspan> &gt; 0</text>
+<text x="6" y="134" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">opp</text>
+<rect x="64" y="60" width="134" height="106" rx="4" fill="var(--fig-grid,#e5e5e5)" fill-opacity="0.35"/>
+<line x1="66" y1="113" x2="192" y2="113" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M197 113 L189 109.5 L189 116.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="106.67" y1="162" x2="106.67" y2="64" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M67.72 64 L68.02 64.93 L68.31 65.85 L68.61 66.77 L68.91 67.68 L69.21 68.59 L69.5 69.49 L69.8 70.39 L70.1 71.28 L70.39 72.17 L70.69 73.05 L70.99 73.93 L71.29 74.8 L71.58 75.67 L71.88 76.54 L72.18 77.4 L72.47 78.25 L72.77 79.11 L73.07 79.95 L73.37 80.79 L73.66 81.63 L73.96 82.46 L74.26 83.29 L74.55 84.11 L74.85 84.93 L75.15 85.75 L75.45 86.56 L75.74 87.36 L76.04 88.16 L76.34 88.96 L76.63 89.75 L76.93 90.53 L77.23 91.31 L77.53 92.09 L77.82 92.86 L78.12 93.63 L78.42 94.39 L78.71 95.15 L79.01 95.9 L79.31 96.65 L79.61 97.4 L79.9 98.14 L80.2 98.87 L80.5 99.6 L80.79 100.33 L81.09 101.05 L81.39 101.76 L81.69 102.48 L81.98 103.18 L82.28 103.89 L82.58 104.58 L82.87 105.28 L83.17 105.96 L83.47 106.65 L83.77 107.33 L84.06 108 L84.36 108.67 L84.66 109.34 L84.95 110 L85.25 110.65 L85.55 111.3 L85.85 111.95 L86.14 112.59 L86.44 113.23 L86.74 113.86 L87.03 114.49 L87.33 115.11 L87.63 115.73 L87.93 116.34 L88.22 116.95 L88.52 117.56 L88.82 118.16 L89.11 118.75 L89.41 119.34 L89.71 119.93 L90.01 120.51 L90.3 121.09 L90.6 121.66 L90.9 122.23 L91.19 122.79 L91.49 123.35 L91.79 123.9 L92.09 124.45 L92.38 124.99 L92.68 125.53 L92.98 126.07 L93.27 126.6 L93.57 127.12 L93.87 127.65 L94.17 128.16 L94.46 128.67 L94.76 129.18 L95.06 129.68 L95.35 130.18 L95.65 130.67 L95.95 131.16 L96.25 131.65 L96.54 132.12 L96.84 132.6 L97.14 133.07 L97.43 133.53 L97.73 133.99 L98.03 134.45 L98.33 134.9 L98.62 135.35 L98.92 135.79 L99.22 136.23 L99.51 136.66 L99.81 137.09 L100.11 137.51 L100.41 137.93 L100.7 138.34 L101 138.75 L101.3 139.16 L101.59 139.56 L101.89 139.95 L102.19 140.34 L102.49 140.73 L102.78 141.11 L103.08 141.49 L103.38 141.86 L103.67 142.23 L103.97 142.59 L104.27 142.95 L104.57 143.3 L104.86 143.65 L105.16 143.99 L105.46 144.33 L105.75 144.67 L106.05 145 L106.35 145.32 L106.65 145.64 L106.94 145.96 L107.24 146.27 L107.54 146.58 L107.83 146.88 L108.13 147.18 L108.43 147.47 L108.73 147.76 L109.02 148.04 L109.32 148.32 L109.62 148.6 L109.91 148.87 L110.21 149.13 L110.51 149.39 L110.81 149.65 L111.1 149.9 L111.4 150.15 L111.7 150.39 L111.99 150.63 L112.29 150.86 L112.59 151.09 L112.89 151.31 L113.18 151.53 L113.48 151.74 L113.78 151.95 L114.07 152.16 L114.37 152.36 L114.67 152.55 L114.97 152.74 L115.26 152.93 L115.56 153.11 L115.86 153.29 L116.15 153.46 L116.45 153.62 L116.75 153.79 L117.05 153.95 L117.34 154.1 L117.64 154.25 L117.94 154.39 L118.23 154.53 L118.53 154.67 L118.83 154.8 L119.13 154.92 L119.42 155.04 L119.72 155.16 L120.02 155.27 L120.31 155.38 L120.61 155.48 L120.91 155.58 L121.21 155.67 L121.5 155.76 L121.8 155.84 L122.1 155.92 L122.39 156 L122.69 156.07 L122.99 156.13 L123.29 156.19 L123.58 156.25 L123.88 156.3 L124.18 156.35 L124.47 156.39 L124.77 156.42 L125.07 156.46 L125.37 156.49 L125.66 156.51 L125.96 156.53 L126.26 156.54 L126.55 156.55 L126.85 156.55 L127.15 156.55 L127.45 156.55 L127.74 156.54 L128.04 156.53 L128.34 156.51 L128.63 156.49 L128.93 156.46 L129.23 156.42 L129.53 156.39 L129.82 156.35 L130.12 156.3 L130.42 156.25 L130.71 156.19 L131.01 156.13 L131.31 156.07 L131.61 156 L131.9 155.92 L132.2 155.84 L132.5 155.76 L132.79 155.67 L133.09 155.58 L133.39 155.48 L133.69 155.38 L133.98 155.27 L134.28 155.16 L134.58 155.04 L134.87 154.92 L135.17 154.8 L135.47 154.67 L135.77 154.53 L136.06 154.39 L136.36 154.25 L136.66 154.1 L136.95 153.95 L137.25 153.79 L137.55 153.62 L137.85 153.46 L138.14 153.29 L138.44 153.11 L138.74 152.93 L139.03 152.74 L139.33 152.55 L139.63 152.36 L139.93 152.16 L140.22 151.95 L140.52 151.74 L140.82 151.53 L141.11 151.31 L141.41 151.09 L141.71 150.86 L142.01 150.63 L142.3 150.39 L142.6 150.15 L142.9 149.9 L143.19 149.65 L143.49 149.39 L143.79 149.13 L144.09 148.87 L144.38 148.6 L144.68 148.32 L144.98 148.04 L145.27 147.76 L145.57 147.47 L145.87 147.18 L146.17 146.88 L146.46 146.58 L146.76 146.27 L147.06 145.96 L147.35 145.64 L147.65 145.32 L147.95 145 L148.25 144.67 L148.54 144.33 L148.84 143.99 L149.14 143.65 L149.43 143.3 L149.73 142.95 L150.03 142.59 L150.33 142.23 L150.62 141.86 L150.92 141.49 L151.22 141.11 L151.51 140.73 L151.81 140.34 L152.11 139.95 L152.41 139.56 L152.7 139.16 L153 138.75 L153.3 138.34 L153.59 137.93 L153.89 137.51 L154.19 137.09 L154.49 136.66 L154.78 136.23 L155.08 135.79 L155.38 135.35 L155.67 134.9 L155.97 134.45 L156.27 133.99 L156.57 133.53 L156.86 133.07 L157.16 132.6 L157.46 132.12 L157.75 131.65 L158.05 131.16 L158.35 130.67 L158.65 130.18 L158.94 129.68 L159.24 129.18 L159.54 128.67 L159.83 128.16 L160.13 127.65 L160.43 127.12 L160.73 126.6 L161.02 126.07 L161.32 125.53 L161.62 124.99 L161.91 124.45 L162.21 123.9 L162.51 123.35 L162.81 122.79 L163.1 122.23 L163.4 121.66 L163.7 121.09 L163.99 120.51 L164.29 119.93 L164.59 119.34 L164.89 118.75 L165.18 118.16 L165.48 117.56 L165.78 116.95 L166.07 116.34 L166.37 115.73 L166.67 115.11 L166.97 114.49 L167.26 113.86 L167.56 113.23 L167.86 112.59 L168.15 111.95 L168.45 111.3 L168.75 110.65 L169.05 110 L169.34 109.34 L169.64 108.67 L169.94 108 L170.23 107.33 L170.53 106.65 L170.83 105.96 L171.13 105.28 L171.42 104.58 L171.72 103.89 L172.02 103.18 L172.31 102.48 L172.61 101.76 L172.91 101.05 L173.21 100.33 L173.5 99.6 L173.8 98.87 L174.1 98.14 L174.39 97.4 L174.69 96.65 L174.99 95.9 L175.29 95.15 L175.58 94.39 L175.88 93.63 L176.18 92.86 L176.47 92.09 L176.77 91.31 L177.07 90.53 L177.37 89.75 L177.66 88.96 L177.96 88.16 L178.26 87.36 L178.55 86.56 L178.85 85.75 L179.15 84.93 L179.45 84.11 L179.74 83.29 L180.04 82.46 L180.34 81.63 L180.63 80.79 L180.93 79.95 L181.23 79.11 L181.53 78.25 L181.82 77.4 L182.12 76.54 L182.42 75.67 L182.71 74.8 L183.01 73.93 L183.31 73.05 L183.61 72.17 L183.9 71.28 L184.2 70.39 L184.5 69.49 L184.79 68.59 L185.09 67.68 L185.39 66.77 L185.69 65.85 L185.98 64.93 L186.28 64" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.33" cy="113" r="5" fill="#D55E00"/>
+<circle cx="167.67" cy="113" r="5" fill="#D55E00"/>
+<text x="131" y="186" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> − 2<tspan font-style="italic">x</tspan> − 3</text>
+<text x="131" y="206" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan> = 16</text>
+<rect x="206" y="60" width="134" height="106" rx="4" fill="var(--fig-grid,#e5e5e5)" fill-opacity="0.35"/>
+<line x1="208" y1="113" x2="334" y2="113" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M339 113 L331 109.5 L331 116.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="248.67" y1="162" x2="248.67" y2="64" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M225.87 64 L226.08 64.49 L226.3 64.98 L226.52 65.46 L226.73 65.95 L226.95 66.43 L227.16 66.9 L227.38 67.38 L227.6 67.85 L227.81 68.32 L228.03 68.79 L228.25 69.26 L228.46 69.72 L228.68 70.18 L228.89 70.64 L229.11 71.09 L229.33 71.55 L229.54 72 L229.76 72.44 L229.97 72.89 L230.19 73.33 L230.41 73.77 L230.62 74.21 L230.84 74.65 L231.06 75.08 L231.27 75.51 L231.49 75.94 L231.7 76.37 L231.92 76.79 L232.14 77.21 L232.35 77.63 L232.57 78.05 L232.79 78.46 L233 78.87 L233.22 79.28 L233.43 79.69 L233.65 80.09 L233.87 80.49 L234.08 80.89 L234.3 81.29 L234.52 81.68 L234.73 82.07 L234.95 82.46 L235.16 82.85 L235.38 83.23 L235.6 83.61 L235.81 83.99 L236.03 84.37 L236.24 84.74 L236.46 85.11 L236.68 85.48 L236.89 85.85 L237.11 86.22 L237.33 86.58 L237.54 86.94 L237.76 87.29 L237.97 87.65 L238.19 88 L238.41 88.35 L238.62 88.7 L238.84 89.04 L239.06 89.38 L239.27 89.72 L239.49 90.06 L239.7 90.4 L239.92 90.73 L240.14 91.06 L240.35 91.39 L240.57 91.71 L240.79 92.03 L241 92.35 L241.22 92.67 L241.43 92.99 L241.65 93.3 L241.87 93.61 L242.08 93.92 L242.3 94.22 L242.51 94.53 L242.73 94.83 L242.95 95.12 L243.16 95.42 L243.38 95.71 L243.6 96 L243.81 96.29 L244.03 96.58 L244.24 96.86 L244.46 97.14 L244.68 97.42 L244.89 97.69 L245.11 97.97 L245.33 98.24 L245.54 98.51 L245.76 98.77 L245.97 99.04 L246.19 99.3 L246.41 99.56 L246.62 99.81 L246.84 100.07 L247.06 100.32 L247.27 100.57 L247.49 100.81 L247.7 101.06 L247.92 101.3 L248.14 101.54 L248.35 101.77 L248.57 102.01 L248.78 102.24 L249 102.47 L249.22 102.69 L249.43 102.92 L249.65 103.14 L249.87 103.36 L250.08 103.57 L250.3 103.79 L250.51 104 L250.73 104.21 L250.95 104.42 L251.16 104.62 L251.38 104.82 L251.6 105.02 L251.81 105.22 L252.03 105.41 L252.24 105.61 L252.46 105.8 L252.68 105.98 L252.89 106.17 L253.11 106.35 L253.33 106.53 L253.54 106.71 L253.76 106.88 L253.97 107.05 L254.19 107.22 L254.41 107.39 L254.62 107.56 L254.84 107.72 L255.05 107.88 L255.27 108.04 L255.49 108.19 L255.7 108.34 L255.92 108.49 L256.14 108.64 L256.35 108.79 L256.57 108.93 L256.78 109.07 L257 109.21 L257.22 109.34 L257.43 109.48 L257.65 109.61 L257.87 109.73 L258.08 109.86 L258.3 109.98 L258.51 110.1 L258.73 110.22 L258.95 110.34 L259.16 110.45 L259.38 110.56 L259.6 110.67 L259.81 110.78 L260.03 110.88 L260.24 110.98 L260.46 111.08 L260.68 111.18 L260.89 111.27 L261.11 111.36 L261.32 111.45 L261.54 111.53 L261.76 111.62 L261.97 111.7 L262.19 111.78 L262.41 111.85 L262.62 111.93 L262.84 112 L263.05 112.07 L263.27 112.14 L263.49 112.2 L263.7 112.26 L263.92 112.32 L264.14 112.38 L264.35 112.43 L264.57 112.48 L264.78 112.53 L265 112.58 L265.22 112.62 L265.43 112.66 L265.65 112.7 L265.87 112.74 L266.08 112.78 L266.3 112.81 L266.51 112.84 L266.73 112.86 L266.95 112.89 L267.16 112.91 L267.38 112.93 L267.59 112.95 L267.81 112.96 L268.03 112.98 L268.24 112.98 L268.46 112.99 L268.68 113 L268.89 113 L269.11 113 L269.32 113 L269.54 112.99 L269.76 112.98 L269.97 112.98 L270.19 112.96 L270.41 112.95 L270.62 112.93 L270.84 112.91 L271.05 112.89 L271.27 112.86 L271.49 112.84 L271.7 112.81 L271.92 112.78 L272.13 112.74 L272.35 112.7 L272.57 112.66 L272.78 112.62 L273 112.58 L273.22 112.53 L273.43 112.48 L273.65 112.43 L273.86 112.38 L274.08 112.32 L274.3 112.26 L274.51 112.2 L274.73 112.14 L274.95 112.07 L275.16 112 L275.38 111.93 L275.59 111.85 L275.81 111.78 L276.03 111.7 L276.24 111.62 L276.46 111.53 L276.68 111.45 L276.89 111.36 L277.11 111.27 L277.32 111.18 L277.54 111.08 L277.76 110.98 L277.97 110.88 L278.19 110.78 L278.4 110.67 L278.62 110.56 L278.84 110.45 L279.05 110.34 L279.27 110.22 L279.49 110.1 L279.7 109.98 L279.92 109.86 L280.13 109.73 L280.35 109.61 L280.57 109.48 L280.78 109.34 L281 109.21 L281.22 109.07 L281.43 108.93 L281.65 108.79 L281.86 108.64 L282.08 108.49 L282.3 108.34 L282.51 108.19 L282.73 108.04 L282.95 107.88 L283.16 107.72 L283.38 107.56 L283.59 107.39 L283.81 107.22 L284.03 107.05 L284.24 106.88 L284.46 106.71 L284.67 106.53 L284.89 106.35 L285.11 106.17 L285.32 105.98 L285.54 105.8 L285.76 105.61 L285.97 105.41 L286.19 105.22 L286.4 105.02 L286.62 104.82 L286.84 104.62 L287.05 104.42 L287.27 104.21 L287.49 104 L287.7 103.79 L287.92 103.57 L288.13 103.36 L288.35 103.14 L288.57 102.92 L288.78 102.69 L289 102.47 L289.22 102.24 L289.43 102.01 L289.65 101.77 L289.86 101.54 L290.08 101.3 L290.3 101.06 L290.51 100.81 L290.73 100.57 L290.94 100.32 L291.16 100.07 L291.38 99.81 L291.59 99.56 L291.81 99.3 L292.03 99.04 L292.24 98.77 L292.46 98.51 L292.67 98.24 L292.89 97.97 L293.11 97.69 L293.32 97.42 L293.54 97.14 L293.76 96.86 L293.97 96.58 L294.19 96.29 L294.4 96 L294.62 95.71 L294.84 95.42 L295.05 95.12 L295.27 94.83 L295.49 94.53 L295.7 94.22 L295.92 93.92 L296.13 93.61 L296.35 93.3 L296.57 92.99 L296.78 92.67 L297 92.35 L297.21 92.03 L297.43 91.71 L297.65 91.39 L297.86 91.06 L298.08 90.73 L298.3 90.4 L298.51 90.06 L298.73 89.72 L298.94 89.38 L299.16 89.04 L299.38 88.7 L299.59 88.35 L299.81 88 L300.03 87.65 L300.24 87.29 L300.46 86.94 L300.67 86.58 L300.89 86.22 L301.11 85.85 L301.32 85.48 L301.54 85.11 L301.76 84.74 L301.97 84.37 L302.19 83.99 L302.4 83.61 L302.62 83.23 L302.84 82.85 L303.05 82.46 L303.27 82.07 L303.48 81.68 L303.7 81.29 L303.92 80.89 L304.13 80.49 L304.35 80.09 L304.57 79.69 L304.78 79.28 L305 78.87 L305.21 78.46 L305.43 78.05 L305.65 77.63 L305.86 77.21 L306.08 76.79 L306.3 76.37 L306.51 75.94 L306.73 75.51 L306.94 75.08 L307.16 74.65 L307.38 74.21 L307.59 73.77 L307.81 73.33 L308.03 72.89 L308.24 72.44 L308.46 72 L308.67 71.55 L308.89 71.09 L309.11 70.64 L309.32 70.18 L309.54 69.72 L309.75 69.26 L309.97 68.79 L310.19 68.32 L310.4 67.85 L310.62 67.38 L310.84 66.9 L311.05 66.43 L311.27 65.95 L311.48 65.46 L311.7 64.98 L311.92 64.49 L312.13 64" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="269" cy="113" r="5" fill="#D55E00"/>
+<text x="273" y="186" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> − 2<tspan font-style="italic">x</tspan> + 1</text>
+<text x="273" y="206" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan> = 0</text>
+<rect x="348" y="60" width="134" height="106" rx="4" fill="var(--fig-grid,#e5e5e5)" fill-opacity="0.35"/>
+<line x1="350" y1="113" x2="476" y2="113" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M481 113 L473 109.5 L473 116.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="390.67" y1="162" x2="390.67" y2="64" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M372.96 64 L373.15 64.38 L373.34 64.76 L373.53 65.14 L373.72 65.51 L373.91 65.89 L374.1 66.26 L374.3 66.63 L374.49 67 L374.68 67.36 L374.87 67.73 L375.06 68.09 L375.25 68.45 L375.44 68.81 L375.63 69.16 L375.82 69.52 L376.01 69.87 L376.2 70.22 L376.39 70.57 L376.58 70.91 L376.77 71.26 L376.96 71.6 L377.16 71.94 L377.35 72.28 L377.54 72.62 L377.73 72.95 L377.92 73.29 L378.11 73.62 L378.3 73.95 L378.49 74.28 L378.68 74.6 L378.87 74.92 L379.06 75.25 L379.25 75.57 L379.44 75.88 L379.63 76.2 L379.82 76.51 L380.02 76.83 L380.21 77.14 L380.4 77.44 L380.59 77.75 L380.78 78.06 L380.97 78.36 L381.16 78.66 L381.35 78.96 L381.54 79.25 L381.73 79.55 L381.92 79.84 L382.11 80.13 L382.3 80.42 L382.49 80.71 L382.68 81 L382.88 81.28 L383.07 81.56 L383.26 81.84 L383.45 82.12 L383.64 82.39 L383.83 82.67 L384.02 82.94 L384.21 83.21 L384.4 83.48 L384.59 83.74 L384.78 84.01 L384.97 84.27 L385.16 84.53 L385.35 84.79 L385.54 85.05 L385.74 85.3 L385.93 85.55 L386.12 85.8 L386.31 86.05 L386.5 86.3 L386.69 86.55 L386.88 86.79 L387.07 87.03 L387.26 87.27 L387.45 87.51 L387.64 87.74 L387.83 87.98 L388.02 88.21 L388.21 88.44 L388.41 88.67 L388.6 88.89 L388.79 89.12 L388.98 89.34 L389.17 89.56 L389.36 89.78 L389.55 89.99 L389.74 90.21 L389.93 90.42 L390.12 90.63 L390.31 90.84 L390.5 91.05 L390.69 91.25 L390.88 91.45 L391.07 91.65 L391.27 91.85 L391.46 92.05 L391.65 92.25 L391.84 92.44 L392.03 92.63 L392.22 92.82 L392.41 93.01 L392.6 93.19 L392.79 93.38 L392.98 93.56 L393.17 93.74 L393.36 93.92 L393.55 94.09 L393.74 94.27 L393.93 94.44 L394.13 94.61 L394.32 94.78 L394.51 94.95 L394.7 95.11 L394.89 95.27 L395.08 95.43 L395.27 95.59 L395.46 95.75 L395.65 95.91 L395.84 96.06 L396.03 96.21 L396.22 96.36 L396.41 96.51 L396.6 96.65 L396.79 96.8 L396.99 96.94 L397.18 97.08 L397.37 97.22 L397.56 97.35 L397.75 97.49 L397.94 97.62 L398.13 97.75 L398.32 97.88 L398.51 98 L398.7 98.13 L398.89 98.25 L399.08 98.37 L399.27 98.49 L399.46 98.61 L399.65 98.72 L399.85 98.83 L400.04 98.95 L400.23 99.05 L400.42 99.16 L400.61 99.27 L400.8 99.37 L400.99 99.47 L401.18 99.57 L401.37 99.67 L401.56 99.76 L401.75 99.86 L401.94 99.95 L402.13 100.04 L402.32 100.13 L402.51 100.21 L402.71 100.3 L402.9 100.38 L403.09 100.46 L403.28 100.54 L403.47 100.62 L403.66 100.69 L403.85 100.76 L404.04 100.84 L404.23 100.9 L404.42 100.97 L404.61 101.04 L404.8 101.1 L404.99 101.16 L405.18 101.22 L405.38 101.28 L405.57 101.33 L405.76 101.39 L405.95 101.44 L406.14 101.49 L406.33 101.54 L406.52 101.58 L406.71 101.63 L406.9 101.67 L407.09 101.71 L407.28 101.75 L407.47 101.78 L407.66 101.82 L407.85 101.85 L408.04 101.88 L408.24 101.91 L408.43 101.94 L408.62 101.96 L408.81 101.98 L409 102.01 L409.19 102.02 L409.38 102.04 L409.57 102.06 L409.76 102.07 L409.95 102.08 L410.14 102.09 L410.33 102.1 L410.52 102.11 L410.71 102.11 L410.9 102.11 L411.1 102.11 L411.29 102.11 L411.48 102.11 L411.67 102.1 L411.86 102.09 L412.05 102.08 L412.24 102.07 L412.43 102.06 L412.62 102.04 L412.81 102.02 L413 102.01 L413.19 101.98 L413.38 101.96 L413.57 101.94 L413.76 101.91 L413.96 101.88 L414.15 101.85 L414.34 101.82 L414.53 101.78 L414.72 101.75 L414.91 101.71 L415.1 101.67 L415.29 101.63 L415.48 101.58 L415.67 101.54 L415.86 101.49 L416.05 101.44 L416.24 101.39 L416.43 101.33 L416.62 101.28 L416.82 101.22 L417.01 101.16 L417.2 101.1 L417.39 101.04 L417.58 100.97 L417.77 100.9 L417.96 100.84 L418.15 100.76 L418.34 100.69 L418.53 100.62 L418.72 100.54 L418.91 100.46 L419.1 100.38 L419.29 100.3 L419.49 100.21 L419.68 100.13 L419.87 100.04 L420.06 99.95 L420.25 99.86 L420.44 99.76 L420.63 99.67 L420.82 99.57 L421.01 99.47 L421.2 99.37 L421.39 99.27 L421.58 99.16 L421.77 99.05 L421.96 98.95 L422.15 98.83 L422.35 98.72 L422.54 98.61 L422.73 98.49 L422.92 98.37 L423.11 98.25 L423.3 98.13 L423.49 98 L423.68 97.88 L423.87 97.75 L424.06 97.62 L424.25 97.49 L424.44 97.35 L424.63 97.22 L424.82 97.08 L425.01 96.94 L425.21 96.8 L425.4 96.65 L425.59 96.51 L425.78 96.36 L425.97 96.21 L426.16 96.06 L426.35 95.91 L426.54 95.75 L426.73 95.59 L426.92 95.43 L427.11 95.27 L427.3 95.11 L427.49 94.95 L427.68 94.78 L427.87 94.61 L428.07 94.44 L428.26 94.27 L428.45 94.09 L428.64 93.92 L428.83 93.74 L429.02 93.56 L429.21 93.38 L429.4 93.19 L429.59 93.01 L429.78 92.82 L429.97 92.63 L430.16 92.44 L430.35 92.25 L430.54 92.05 L430.73 91.85 L430.93 91.65 L431.12 91.45 L431.31 91.25 L431.5 91.05 L431.69 90.84 L431.88 90.63 L432.07 90.42 L432.26 90.21 L432.45 89.99 L432.64 89.78 L432.83 89.56 L433.02 89.34 L433.21 89.12 L433.4 88.89 L433.59 88.67 L433.79 88.44 L433.98 88.21 L434.17 87.98 L434.36 87.74 L434.55 87.51 L434.74 87.27 L434.93 87.03 L435.12 86.79 L435.31 86.55 L435.5 86.3 L435.69 86.05 L435.88 85.8 L436.07 85.55 L436.26 85.3 L436.46 85.05 L436.65 84.79 L436.84 84.53 L437.03 84.27 L437.22 84.01 L437.41 83.74 L437.6 83.48 L437.79 83.21 L437.98 82.94 L438.17 82.67 L438.36 82.39 L438.55 82.12 L438.74 81.84 L438.93 81.56 L439.12 81.28 L439.32 81 L439.51 80.71 L439.7 80.42 L439.89 80.13 L440.08 79.84 L440.27 79.55 L440.46 79.25 L440.65 78.96 L440.84 78.66 L441.03 78.36 L441.22 78.06 L441.41 77.75 L441.6 77.44 L441.79 77.14 L441.98 76.83 L442.18 76.51 L442.37 76.2 L442.56 75.88 L442.75 75.57 L442.94 75.25 L443.13 74.92 L443.32 74.6 L443.51 74.28 L443.7 73.95 L443.89 73.62 L444.08 73.29 L444.27 72.95 L444.46 72.62 L444.65 72.28 L444.84 71.94 L445.04 71.6 L445.23 71.26 L445.42 70.91 L445.61 70.57 L445.8 70.22 L445.99 69.87 L446.18 69.52 L446.37 69.16 L446.56 68.81 L446.75 68.45 L446.94 68.09 L447.13 67.73 L447.32 67.36 L447.51 67 L447.7 66.63 L447.9 66.26 L448.09 65.89 L448.28 65.51 L448.47 65.14 L448.66 64.76 L448.85 64.38 L449.04 64" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="186" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> − 2<tspan font-style="italic">x</tspan> + 2</text>
+<text x="415" y="206" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan> = −4</text>
+<text x="6" y="262" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">a</tspan> &lt; 0</text>
+<text x="6" y="284" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">ned</text>
+<rect x="64" y="210" width="134" height="106" rx="4" fill="var(--fig-grid,#e5e5e5)" fill-opacity="0.35"/>
+<line x1="66" y1="263" x2="192" y2="263" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M197 263 L189 259.5 L189 266.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="106.67" y1="312" x2="106.67" y2="214" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M67.72 312 L68.02 311.07 L68.31 310.15 L68.61 309.23 L68.91 308.32 L69.21 307.41 L69.5 306.51 L69.8 305.61 L70.1 304.72 L70.39 303.83 L70.69 302.95 L70.99 302.07 L71.29 301.2 L71.58 300.33 L71.88 299.46 L72.18 298.6 L72.47 297.75 L72.77 296.89 L73.07 296.05 L73.37 295.21 L73.66 294.37 L73.96 293.54 L74.26 292.71 L74.55 291.89 L74.85 291.07 L75.15 290.25 L75.45 289.44 L75.74 288.64 L76.04 287.84 L76.34 287.04 L76.63 286.25 L76.93 285.47 L77.23 284.69 L77.53 283.91 L77.82 283.14 L78.12 282.37 L78.42 281.61 L78.71 280.85 L79.01 280.1 L79.31 279.35 L79.61 278.6 L79.9 277.86 L80.2 277.13 L80.5 276.4 L80.79 275.67 L81.09 274.95 L81.39 274.24 L81.69 273.52 L81.98 272.82 L82.28 272.11 L82.58 271.42 L82.87 270.72 L83.17 270.04 L83.47 269.35 L83.77 268.67 L84.06 268 L84.36 267.33 L84.66 266.66 L84.95 266 L85.25 265.35 L85.55 264.7 L85.85 264.05 L86.14 263.41 L86.44 262.77 L86.74 262.14 L87.03 261.51 L87.33 260.89 L87.63 260.27 L87.93 259.66 L88.22 259.05 L88.52 258.44 L88.82 257.84 L89.11 257.25 L89.41 256.66 L89.71 256.07 L90.01 255.49 L90.3 254.91 L90.6 254.34 L90.9 253.77 L91.19 253.21 L91.49 252.65 L91.79 252.1 L92.09 251.55 L92.38 251.01 L92.68 250.47 L92.98 249.93 L93.27 249.4 L93.57 248.88 L93.87 248.35 L94.17 247.84 L94.46 247.33 L94.76 246.82 L95.06 246.32 L95.35 245.82 L95.65 245.33 L95.95 244.84 L96.25 244.35 L96.54 243.88 L96.84 243.4 L97.14 242.93 L97.43 242.47 L97.73 242.01 L98.03 241.55 L98.33 241.1 L98.62 240.65 L98.92 240.21 L99.22 239.77 L99.51 239.34 L99.81 238.91 L100.11 238.49 L100.41 238.07 L100.7 237.66 L101 237.25 L101.3 236.84 L101.59 236.44 L101.89 236.05 L102.19 235.66 L102.49 235.27 L102.78 234.89 L103.08 234.51 L103.38 234.14 L103.67 233.77 L103.97 233.41 L104.27 233.05 L104.57 232.7 L104.86 232.35 L105.16 232.01 L105.46 231.67 L105.75 231.33 L106.05 231 L106.35 230.68 L106.65 230.36 L106.94 230.04 L107.24 229.73 L107.54 229.42 L107.83 229.12 L108.13 228.82 L108.43 228.53 L108.73 228.24 L109.02 227.96 L109.32 227.68 L109.62 227.4 L109.91 227.13 L110.21 226.87 L110.51 226.61 L110.81 226.35 L111.1 226.1 L111.4 225.85 L111.7 225.61 L111.99 225.37 L112.29 225.14 L112.59 224.91 L112.89 224.69 L113.18 224.47 L113.48 224.26 L113.78 224.05 L114.07 223.84 L114.37 223.64 L114.67 223.45 L114.97 223.26 L115.26 223.07 L115.56 222.89 L115.86 222.71 L116.15 222.54 L116.45 222.38 L116.75 222.21 L117.05 222.05 L117.34 221.9 L117.64 221.75 L117.94 221.61 L118.23 221.47 L118.53 221.33 L118.83 221.2 L119.13 221.08 L119.42 220.96 L119.72 220.84 L120.02 220.73 L120.31 220.62 L120.61 220.52 L120.91 220.42 L121.21 220.33 L121.5 220.24 L121.8 220.16 L122.1 220.08 L122.39 220 L122.69 219.93 L122.99 219.87 L123.29 219.81 L123.58 219.75 L123.88 219.7 L124.18 219.65 L124.47 219.61 L124.77 219.58 L125.07 219.54 L125.37 219.51 L125.66 219.49 L125.96 219.47 L126.26 219.46 L126.55 219.45 L126.85 219.45 L127.15 219.45 L127.45 219.45 L127.74 219.46 L128.04 219.47 L128.34 219.49 L128.63 219.51 L128.93 219.54 L129.23 219.58 L129.53 219.61 L129.82 219.65 L130.12 219.7 L130.42 219.75 L130.71 219.81 L131.01 219.87 L131.31 219.93 L131.61 220 L131.9 220.08 L132.2 220.16 L132.5 220.24 L132.79 220.33 L133.09 220.42 L133.39 220.52 L133.69 220.62 L133.98 220.73 L134.28 220.84 L134.58 220.96 L134.87 221.08 L135.17 221.2 L135.47 221.33 L135.77 221.47 L136.06 221.61 L136.36 221.75 L136.66 221.9 L136.95 222.05 L137.25 222.21 L137.55 222.38 L137.85 222.54 L138.14 222.71 L138.44 222.89 L138.74 223.07 L139.03 223.26 L139.33 223.45 L139.63 223.64 L139.93 223.84 L140.22 224.05 L140.52 224.26 L140.82 224.47 L141.11 224.69 L141.41 224.91 L141.71 225.14 L142.01 225.37 L142.3 225.61 L142.6 225.85 L142.9 226.1 L143.19 226.35 L143.49 226.61 L143.79 226.87 L144.09 227.13 L144.38 227.4 L144.68 227.68 L144.98 227.96 L145.27 228.24 L145.57 228.53 L145.87 228.82 L146.17 229.12 L146.46 229.42 L146.76 229.73 L147.06 230.04 L147.35 230.36 L147.65 230.68 L147.95 231 L148.25 231.33 L148.54 231.67 L148.84 232.01 L149.14 232.35 L149.43 232.7 L149.73 233.05 L150.03 233.41 L150.33 233.77 L150.62 234.14 L150.92 234.51 L151.22 234.89 L151.51 235.27 L151.81 235.66 L152.11 236.05 L152.41 236.44 L152.7 236.84 L153 237.25 L153.3 237.66 L153.59 238.07 L153.89 238.49 L154.19 238.91 L154.49 239.34 L154.78 239.77 L155.08 240.21 L155.38 240.65 L155.67 241.1 L155.97 241.55 L156.27 242.01 L156.57 242.47 L156.86 242.93 L157.16 243.4 L157.46 243.88 L157.75 244.35 L158.05 244.84 L158.35 245.33 L158.65 245.82 L158.94 246.32 L159.24 246.82 L159.54 247.33 L159.83 247.84 L160.13 248.35 L160.43 248.88 L160.73 249.4 L161.02 249.93 L161.32 250.47 L161.62 251.01 L161.91 251.55 L162.21 252.1 L162.51 252.65 L162.81 253.21 L163.1 253.77 L163.4 254.34 L163.7 254.91 L163.99 255.49 L164.29 256.07 L164.59 256.66 L164.89 257.25 L165.18 257.84 L165.48 258.44 L165.78 259.05 L166.07 259.66 L166.37 260.27 L166.67 260.89 L166.97 261.51 L167.26 262.14 L167.56 262.77 L167.86 263.41 L168.15 264.05 L168.45 264.7 L168.75 265.35 L169.05 266 L169.34 266.66 L169.64 267.33 L169.94 268 L170.23 268.67 L170.53 269.35 L170.83 270.04 L171.13 270.72 L171.42 271.42 L171.72 272.11 L172.02 272.82 L172.31 273.52 L172.61 274.24 L172.91 274.95 L173.21 275.67 L173.5 276.4 L173.8 277.13 L174.1 277.86 L174.39 278.6 L174.69 279.35 L174.99 280.1 L175.29 280.85 L175.58 281.61 L175.88 282.37 L176.18 283.14 L176.47 283.91 L176.77 284.69 L177.07 285.47 L177.37 286.25 L177.66 287.04 L177.96 287.84 L178.26 288.64 L178.55 289.44 L178.85 290.25 L179.15 291.07 L179.45 291.89 L179.74 292.71 L180.04 293.54 L180.34 294.37 L180.63 295.21 L180.93 296.05 L181.23 296.89 L181.53 297.75 L181.82 298.6 L182.12 299.46 L182.42 300.33 L182.71 301.2 L183.01 302.07 L183.31 302.95 L183.61 303.83 L183.9 304.72 L184.2 305.61 L184.5 306.51 L184.79 307.41 L185.09 308.32 L185.39 309.23 L185.69 310.15 L185.98 311.07 L186.28 312" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.33" cy="263" r="5" fill="#D55E00"/>
+<circle cx="167.67" cy="263" r="5" fill="#D55E00"/>
+<text x="131" y="336" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−<tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> + 2<tspan font-style="italic">x</tspan> + 3</text>
+<text x="131" y="356" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan> = 16</text>
+<rect x="206" y="210" width="134" height="106" rx="4" fill="var(--fig-grid,#e5e5e5)" fill-opacity="0.35"/>
+<line x1="208" y1="263" x2="334" y2="263" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M339 263 L331 259.5 L331 266.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="248.67" y1="312" x2="248.67" y2="214" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M225.87 312 L226.08 311.51 L226.3 311.02 L226.52 310.54 L226.73 310.05 L226.95 309.57 L227.16 309.1 L227.38 308.62 L227.6 308.15 L227.81 307.68 L228.03 307.21 L228.25 306.74 L228.46 306.28 L228.68 305.82 L228.89 305.36 L229.11 304.91 L229.33 304.45 L229.54 304 L229.76 303.56 L229.97 303.11 L230.19 302.67 L230.41 302.23 L230.62 301.79 L230.84 301.35 L231.06 300.92 L231.27 300.49 L231.49 300.06 L231.7 299.63 L231.92 299.21 L232.14 298.79 L232.35 298.37 L232.57 297.95 L232.79 297.54 L233 297.13 L233.22 296.72 L233.43 296.31 L233.65 295.91 L233.87 295.51 L234.08 295.11 L234.3 294.71 L234.52 294.32 L234.73 293.93 L234.95 293.54 L235.16 293.15 L235.38 292.77 L235.6 292.39 L235.81 292.01 L236.03 291.63 L236.24 291.26 L236.46 290.89 L236.68 290.52 L236.89 290.15 L237.11 289.78 L237.33 289.42 L237.54 289.06 L237.76 288.71 L237.97 288.35 L238.19 288 L238.41 287.65 L238.62 287.3 L238.84 286.96 L239.06 286.62 L239.27 286.28 L239.49 285.94 L239.7 285.6 L239.92 285.27 L240.14 284.94 L240.35 284.61 L240.57 284.29 L240.79 283.97 L241 283.65 L241.22 283.33 L241.43 283.01 L241.65 282.7 L241.87 282.39 L242.08 282.08 L242.3 281.78 L242.51 281.47 L242.73 281.17 L242.95 280.88 L243.16 280.58 L243.38 280.29 L243.6 280 L243.81 279.71 L244.03 279.42 L244.24 279.14 L244.46 278.86 L244.68 278.58 L244.89 278.31 L245.11 278.03 L245.33 277.76 L245.54 277.49 L245.76 277.23 L245.97 276.96 L246.19 276.7 L246.41 276.44 L246.62 276.19 L246.84 275.93 L247.06 275.68 L247.27 275.43 L247.49 275.19 L247.7 274.94 L247.92 274.7 L248.14 274.46 L248.35 274.23 L248.57 273.99 L248.78 273.76 L249 273.53 L249.22 273.31 L249.43 273.08 L249.65 272.86 L249.87 272.64 L250.08 272.43 L250.3 272.21 L250.51 272 L250.73 271.79 L250.95 271.58 L251.16 271.38 L251.38 271.18 L251.6 270.98 L251.81 270.78 L252.03 270.59 L252.24 270.39 L252.46 270.2 L252.68 270.02 L252.89 269.83 L253.11 269.65 L253.33 269.47 L253.54 269.29 L253.76 269.12 L253.97 268.95 L254.19 268.78 L254.41 268.61 L254.62 268.44 L254.84 268.28 L255.05 268.12 L255.27 267.96 L255.49 267.81 L255.7 267.66 L255.92 267.51 L256.14 267.36 L256.35 267.21 L256.57 267.07 L256.78 266.93 L257 266.79 L257.22 266.66 L257.43 266.52 L257.65 266.39 L257.87 266.27 L258.08 266.14 L258.3 266.02 L258.51 265.9 L258.73 265.78 L258.95 265.66 L259.16 265.55 L259.38 265.44 L259.6 265.33 L259.81 265.22 L260.03 265.12 L260.24 265.02 L260.46 264.92 L260.68 264.82 L260.89 264.73 L261.11 264.64 L261.32 264.55 L261.54 264.47 L261.76 264.38 L261.97 264.3 L262.19 264.22 L262.41 264.15 L262.62 264.07 L262.84 264 L263.05 263.93 L263.27 263.86 L263.49 263.8 L263.7 263.74 L263.92 263.68 L264.14 263.62 L264.35 263.57 L264.57 263.52 L264.78 263.47 L265 263.42 L265.22 263.38 L265.43 263.34 L265.65 263.3 L265.87 263.26 L266.08 263.22 L266.3 263.19 L266.51 263.16 L266.73 263.14 L266.95 263.11 L267.16 263.09 L267.38 263.07 L267.59 263.05 L267.81 263.04 L268.03 263.02 L268.24 263.02 L268.46 263.01 L268.68 263 L268.89 263 L269.11 263 L269.32 263 L269.54 263.01 L269.76 263.02 L269.97 263.02 L270.19 263.04 L270.41 263.05 L270.62 263.07 L270.84 263.09 L271.05 263.11 L271.27 263.14 L271.49 263.16 L271.7 263.19 L271.92 263.22 L272.13 263.26 L272.35 263.3 L272.57 263.34 L272.78 263.38 L273 263.42 L273.22 263.47 L273.43 263.52 L273.65 263.57 L273.86 263.62 L274.08 263.68 L274.3 263.74 L274.51 263.8 L274.73 263.86 L274.95 263.93 L275.16 264 L275.38 264.07 L275.59 264.15 L275.81 264.22 L276.03 264.3 L276.24 264.38 L276.46 264.47 L276.68 264.55 L276.89 264.64 L277.11 264.73 L277.32 264.82 L277.54 264.92 L277.76 265.02 L277.97 265.12 L278.19 265.22 L278.4 265.33 L278.62 265.44 L278.84 265.55 L279.05 265.66 L279.27 265.78 L279.49 265.9 L279.7 266.02 L279.92 266.14 L280.13 266.27 L280.35 266.39 L280.57 266.52 L280.78 266.66 L281 266.79 L281.22 266.93 L281.43 267.07 L281.65 267.21 L281.86 267.36 L282.08 267.51 L282.3 267.66 L282.51 267.81 L282.73 267.96 L282.95 268.12 L283.16 268.28 L283.38 268.44 L283.59 268.61 L283.81 268.78 L284.03 268.95 L284.24 269.12 L284.46 269.29 L284.67 269.47 L284.89 269.65 L285.11 269.83 L285.32 270.02 L285.54 270.2 L285.76 270.39 L285.97 270.59 L286.19 270.78 L286.4 270.98 L286.62 271.18 L286.84 271.38 L287.05 271.58 L287.27 271.79 L287.49 272 L287.7 272.21 L287.92 272.43 L288.13 272.64 L288.35 272.86 L288.57 273.08 L288.78 273.31 L289 273.53 L289.22 273.76 L289.43 273.99 L289.65 274.23 L289.86 274.46 L290.08 274.7 L290.3 274.94 L290.51 275.19 L290.73 275.43 L290.94 275.68 L291.16 275.93 L291.38 276.19 L291.59 276.44 L291.81 276.7 L292.03 276.96 L292.24 277.23 L292.46 277.49 L292.67 277.76 L292.89 278.03 L293.11 278.31 L293.32 278.58 L293.54 278.86 L293.76 279.14 L293.97 279.42 L294.19 279.71 L294.4 280 L294.62 280.29 L294.84 280.58 L295.05 280.88 L295.27 281.17 L295.49 281.47 L295.7 281.78 L295.92 282.08 L296.13 282.39 L296.35 282.7 L296.57 283.01 L296.78 283.33 L297 283.65 L297.21 283.97 L297.43 284.29 L297.65 284.61 L297.86 284.94 L298.08 285.27 L298.3 285.6 L298.51 285.94 L298.73 286.28 L298.94 286.62 L299.16 286.96 L299.38 287.3 L299.59 287.65 L299.81 288 L300.03 288.35 L300.24 288.71 L300.46 289.06 L300.67 289.42 L300.89 289.78 L301.11 290.15 L301.32 290.52 L301.54 290.89 L301.76 291.26 L301.97 291.63 L302.19 292.01 L302.4 292.39 L302.62 292.77 L302.84 293.15 L303.05 293.54 L303.27 293.93 L303.48 294.32 L303.7 294.71 L303.92 295.11 L304.13 295.51 L304.35 295.91 L304.57 296.31 L304.78 296.72 L305 297.13 L305.21 297.54 L305.43 297.95 L305.65 298.37 L305.86 298.79 L306.08 299.21 L306.3 299.63 L306.51 300.06 L306.73 300.49 L306.94 300.92 L307.16 301.35 L307.38 301.79 L307.59 302.23 L307.81 302.67 L308.03 303.11 L308.24 303.56 L308.46 304 L308.67 304.45 L308.89 304.91 L309.11 305.36 L309.32 305.82 L309.54 306.28 L309.75 306.74 L309.97 307.21 L310.19 307.68 L310.4 308.15 L310.62 308.62 L310.84 309.1 L311.05 309.57 L311.27 310.05 L311.48 310.54 L311.7 311.02 L311.92 311.51 L312.13 312" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="269" cy="263" r="5" fill="#D55E00"/>
+<text x="273" y="336" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−<tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> + 2<tspan font-style="italic">x</tspan> − 1</text>
+<text x="273" y="356" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan> = 0</text>
+<rect x="348" y="210" width="134" height="106" rx="4" fill="var(--fig-grid,#e5e5e5)" fill-opacity="0.35"/>
+<line x1="350" y1="263" x2="476" y2="263" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M481 263 L473 259.5 L473 266.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="390.67" y1="312" x2="390.67" y2="214" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M372.96 312 L373.15 311.62 L373.34 311.24 L373.53 310.86 L373.72 310.49 L373.91 310.11 L374.1 309.74 L374.3 309.37 L374.49 309 L374.68 308.64 L374.87 308.27 L375.06 307.91 L375.25 307.55 L375.44 307.19 L375.63 306.84 L375.82 306.48 L376.01 306.13 L376.2 305.78 L376.39 305.43 L376.58 305.09 L376.77 304.74 L376.96 304.4 L377.16 304.06 L377.35 303.72 L377.54 303.38 L377.73 303.05 L377.92 302.71 L378.11 302.38 L378.3 302.05 L378.49 301.72 L378.68 301.4 L378.87 301.08 L379.06 300.75 L379.25 300.43 L379.44 300.12 L379.63 299.8 L379.82 299.49 L380.02 299.17 L380.21 298.86 L380.4 298.56 L380.59 298.25 L380.78 297.94 L380.97 297.64 L381.16 297.34 L381.35 297.04 L381.54 296.75 L381.73 296.45 L381.92 296.16 L382.11 295.87 L382.3 295.58 L382.49 295.29 L382.68 295 L382.88 294.72 L383.07 294.44 L383.26 294.16 L383.45 293.88 L383.64 293.61 L383.83 293.33 L384.02 293.06 L384.21 292.79 L384.4 292.52 L384.59 292.26 L384.78 291.99 L384.97 291.73 L385.16 291.47 L385.35 291.21 L385.54 290.95 L385.74 290.7 L385.93 290.45 L386.12 290.2 L386.31 289.95 L386.5 289.7 L386.69 289.45 L386.88 289.21 L387.07 288.97 L387.26 288.73 L387.45 288.49 L387.64 288.26 L387.83 288.02 L388.02 287.79 L388.21 287.56 L388.41 287.33 L388.6 287.11 L388.79 286.88 L388.98 286.66 L389.17 286.44 L389.36 286.22 L389.55 286.01 L389.74 285.79 L389.93 285.58 L390.12 285.37 L390.31 285.16 L390.5 284.95 L390.69 284.75 L390.88 284.55 L391.07 284.35 L391.27 284.15 L391.46 283.95 L391.65 283.75 L391.84 283.56 L392.03 283.37 L392.22 283.18 L392.41 282.99 L392.6 282.81 L392.79 282.62 L392.98 282.44 L393.17 282.26 L393.36 282.08 L393.55 281.91 L393.74 281.73 L393.93 281.56 L394.13 281.39 L394.32 281.22 L394.51 281.05 L394.7 280.89 L394.89 280.73 L395.08 280.57 L395.27 280.41 L395.46 280.25 L395.65 280.09 L395.84 279.94 L396.03 279.79 L396.22 279.64 L396.41 279.49 L396.6 279.35 L396.79 279.2 L396.99 279.06 L397.18 278.92 L397.37 278.78 L397.56 278.65 L397.75 278.51 L397.94 278.38 L398.13 278.25 L398.32 278.12 L398.51 278 L398.7 277.87 L398.89 277.75 L399.08 277.63 L399.27 277.51 L399.46 277.39 L399.65 277.28 L399.85 277.17 L400.04 277.05 L400.23 276.95 L400.42 276.84 L400.61 276.73 L400.8 276.63 L400.99 276.53 L401.18 276.43 L401.37 276.33 L401.56 276.24 L401.75 276.14 L401.94 276.05 L402.13 275.96 L402.32 275.87 L402.51 275.79 L402.71 275.7 L402.9 275.62 L403.09 275.54 L403.28 275.46 L403.47 275.38 L403.66 275.31 L403.85 275.24 L404.04 275.16 L404.23 275.1 L404.42 275.03 L404.61 274.96 L404.8 274.9 L404.99 274.84 L405.18 274.78 L405.38 274.72 L405.57 274.67 L405.76 274.61 L405.95 274.56 L406.14 274.51 L406.33 274.46 L406.52 274.42 L406.71 274.37 L406.9 274.33 L407.09 274.29 L407.28 274.25 L407.47 274.22 L407.66 274.18 L407.85 274.15 L408.04 274.12 L408.24 274.09 L408.43 274.06 L408.62 274.04 L408.81 274.02 L409 273.99 L409.19 273.98 L409.38 273.96 L409.57 273.94 L409.76 273.93 L409.95 273.92 L410.14 273.91 L410.33 273.9 L410.52 273.89 L410.71 273.89 L410.9 273.89 L411.1 273.89 L411.29 273.89 L411.48 273.89 L411.67 273.9 L411.86 273.91 L412.05 273.92 L412.24 273.93 L412.43 273.94 L412.62 273.96 L412.81 273.98 L413 273.99 L413.19 274.02 L413.38 274.04 L413.57 274.06 L413.76 274.09 L413.96 274.12 L414.15 274.15 L414.34 274.18 L414.53 274.22 L414.72 274.25 L414.91 274.29 L415.1 274.33 L415.29 274.37 L415.48 274.42 L415.67 274.46 L415.86 274.51 L416.05 274.56 L416.24 274.61 L416.43 274.67 L416.62 274.72 L416.82 274.78 L417.01 274.84 L417.2 274.9 L417.39 274.96 L417.58 275.03 L417.77 275.1 L417.96 275.16 L418.15 275.24 L418.34 275.31 L418.53 275.38 L418.72 275.46 L418.91 275.54 L419.1 275.62 L419.29 275.7 L419.49 275.79 L419.68 275.87 L419.87 275.96 L420.06 276.05 L420.25 276.14 L420.44 276.24 L420.63 276.33 L420.82 276.43 L421.01 276.53 L421.2 276.63 L421.39 276.73 L421.58 276.84 L421.77 276.95 L421.96 277.05 L422.15 277.17 L422.35 277.28 L422.54 277.39 L422.73 277.51 L422.92 277.63 L423.11 277.75 L423.3 277.87 L423.49 278 L423.68 278.12 L423.87 278.25 L424.06 278.38 L424.25 278.51 L424.44 278.65 L424.63 278.78 L424.82 278.92 L425.01 279.06 L425.21 279.2 L425.4 279.35 L425.59 279.49 L425.78 279.64 L425.97 279.79 L426.16 279.94 L426.35 280.09 L426.54 280.25 L426.73 280.41 L426.92 280.57 L427.11 280.73 L427.3 280.89 L427.49 281.05 L427.68 281.22 L427.87 281.39 L428.07 281.56 L428.26 281.73 L428.45 281.91 L428.64 282.08 L428.83 282.26 L429.02 282.44 L429.21 282.62 L429.4 282.81 L429.59 282.99 L429.78 283.18 L429.97 283.37 L430.16 283.56 L430.35 283.75 L430.54 283.95 L430.73 284.15 L430.93 284.35 L431.12 284.55 L431.31 284.75 L431.5 284.95 L431.69 285.16 L431.88 285.37 L432.07 285.58 L432.26 285.79 L432.45 286.01 L432.64 286.22 L432.83 286.44 L433.02 286.66 L433.21 286.88 L433.4 287.11 L433.59 287.33 L433.79 287.56 L433.98 287.79 L434.17 288.02 L434.36 288.26 L434.55 288.49 L434.74 288.73 L434.93 288.97 L435.12 289.21 L435.31 289.45 L435.5 289.7 L435.69 289.95 L435.88 290.2 L436.07 290.45 L436.26 290.7 L436.46 290.95 L436.65 291.21 L436.84 291.47 L437.03 291.73 L437.22 291.99 L437.41 292.26 L437.6 292.52 L437.79 292.79 L437.98 293.06 L438.17 293.33 L438.36 293.61 L438.55 293.88 L438.74 294.16 L438.93 294.44 L439.12 294.72 L439.32 295 L439.51 295.29 L439.7 295.58 L439.89 295.87 L440.08 296.16 L440.27 296.45 L440.46 296.75 L440.65 297.04 L440.84 297.34 L441.03 297.64 L441.22 297.94 L441.41 298.25 L441.6 298.56 L441.79 298.86 L441.98 299.17 L442.18 299.49 L442.37 299.8 L442.56 300.12 L442.75 300.43 L442.94 300.75 L443.13 301.08 L443.32 301.4 L443.51 301.72 L443.7 302.05 L443.89 302.38 L444.08 302.71 L444.27 303.05 L444.46 303.38 L444.65 303.72 L444.84 304.06 L445.04 304.4 L445.23 304.74 L445.42 305.09 L445.61 305.43 L445.8 305.78 L445.99 306.13 L446.18 306.48 L446.37 306.84 L446.56 307.19 L446.75 307.55 L446.94 307.91 L447.13 308.27 L447.32 308.64 L447.51 309 L447.7 309.37 L447.9 309.74 L448.09 310.11 L448.28 310.49 L448.47 310.86 L448.66 311.24 L448.85 311.62 L449.04 312" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="336" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−<tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> + 2<tspan font-style="italic">x</tspan> − 2</text>
+<text x="415" y="356" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan> = −4</text>
+<text x="6" y="386" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Diskriminanten <tspan font-style="italic">D</tspan> = <tspan font-style="italic">b</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> − 4<tspan font-style="italic">ac</tspan> gir antall nullpunkter.</text>
+<text x="6" y="407" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Fortegnet til <tspan font-style="italic">a</tspan> gir om parabelen vender opp eller ned.</text>
+</svg>
+    <figcaption>Fortegnet til a avgjør om parabelen vender opp eller ned. Diskriminanten D = b² − 4ac avgjør om den har to, ett eller ingen nullpunkter.</figcaption>
+  </figure>
+  <h5>Tre former av den samme funksjonen</h5>
+  <p>Funksjonen $f(x)=x^2+2x-8$ kan skrives på tre måter:</p>
+  <div class="brok-math">$x^2+2x-8=(x+1)^2-9=(x+4)(x-2)$</div>
+  <p>Den <strong>generelle formen</strong> viser skjæringen med $y$-aksen, $(0, -8)$. <strong>Toppunktformen</strong> $a(x-p)^2+q$ viser bunnpunktet $(p, q)=(-1, -9)$. Den <strong>faktoriserte formen</strong> $a(x-x_1)(x-x_2)$ viser nullpunktene $-4$ og $2$. Velg formen etter hva oppgaven spør om. Kjenner du toppunktet, starter du med toppunktformen. Kjenner du nullpunktene, starter du med den faktoriserte formen.</p>
+  <h5>Polynomer av høyere grad</h5>
+  <p>Et polynom av grad $n$ har høyst $n$ nullpunkter og høyst $n-1$ topp- og bunnpunkter til sammen. Kjenner du nullpunktene, kan du skrive polynomet som et produkt av faktorer, for eksempel $a(x-x_1)(x-x_2)(x-x_3)$ for grad $3$. Langt ute til venstre og høyre er det leddet med høyest grad som bestemmer grafen. Det kaller vi <strong>endeoppførselen</strong>. Har polynomet partall grad og $a\gt 0$, går grafen opp i begge ender. Har det oddetall grad og $a\gt 0$, kommer grafen nedenfra til venstre og går opp til høyre. Er $a\lt 0$, snus alt.</p>
 </section>
 
-<section class="brok-section" id="pol-regler">
+<section class="brok-section" id="pol-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Polynomfunksjoner og parabler</h4>
+    <h4>Regler og former</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Andregradsfunksjon $f(x)=ax^2+bx+c$, $a\neq 0$</strong>
+    <div class="brok-math">$\text{Symmetrilinje: } x=-\dfrac{b}{2a} \qquad \text{Ekstremalpunkt: } \left(-\dfrac{b}{2a},\ f\left(-\dfrac{b}{2a}\right)\right)$</div>
+    <div class="brok-math">$D=b^2-4ac \qquad x=\dfrac{-b\pm\sqrt{D}}{2a}$</div>
+    <p>$a\gt 0$ gir bunnpunkt, og $a\lt 0$ gir toppunkt. $D\gt 0$ gir to nullpunkter, $D=0$ gir ett, og $D\lt 0$ gir ingen.</p>
+    <strong>Polynom av grad $n$</strong>
+    <p>Høyst $n$ nullpunkter og høyst $n-1$ ekstremalpunkter. Er $x_1$ et nullpunkt, er $x-x_1$ en faktor.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Skrivemåte</th><th>Du leser av</th><th>Brukes når</th></tr>
+        <tr><th>Form</th><th>Uttrykk</th><th>Viser direkte</th></tr>
       </thead>
       <tbody>
-        <tr><td>$f(x)=ax^2+bx+c$</td><td>$f(0)=c$, og om grafen vender opp eller ned</td><td>Uttrykket er gitt slik</td></tr>
-        <tr><td>$f(x)=a(x-x_1)(x-x_2)$</td><td>Nullpunktene $x_1$ og $x_2$</td><td>Nullpunktene er kjent</td></tr>
-        <tr><td>$f(x)=a(x-p)^2+q$</td><td>Ekstremalpunktet $(p,q)$</td><td>Topp- eller bunnpunktet er kjent</td></tr>
-        <tr><td>$P(x)=a(x-x_1)(x-x_2)(x-x_3)$</td><td>Tre nullpunkter</td><td>Tredjegrad med kjente nullpunkter</td></tr>
+        <tr><td>Generell</td><td>$ax^2+bx+c$</td><td>Skjæring med $y$-aksen, $(0, c)$</td></tr>
+        <tr><td>Toppunktform</td><td>$a(x-p)^2+q$</td><td>Topp- eller bunnpunkt $(p, q)$</td></tr>
+        <tr><td>Faktorisert</td><td>$a(x-x_1)(x-x_2)$</td><td>Nullpunktene $x_1$ og $x_2$</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Symmetrilinje og ekstremalpunkt</strong>
-    <p>For $f(x)=ax^2+bx+c$ med $a\neq 0$ ligger ekstremalpunktet på symmetrilinja $x=-\dfrac{b}{2a}$. Hvis $a>0$, er det et bunnpunkt, og $V_f=\left[f\left(-\dfrac{b}{2a}\right),\rightarrow\right\rangle$. Hvis $a<0$, er det et toppunkt.</p>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <strong>Tallet foran høyeste potens</strong>
-    <p>For store positive og negative $x$ bestemmer leddet med høyest grad hvordan grafen oppfører seg. Partallsgrad og positivt tall foran: grafen går mot $+\infty$ begge veier, altså verdiene vokser uten grense. Med negativt tall foran går den mot $-\infty$ begge veier. Oddetallsgrad: grafen går mot $+\infty$ den ene veien og $-\infty$ den andre.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Grad og ledende koeffisient</th><th>Til venstre</th><th>Til høyre</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Partall, $a\gt 0$</td><td>Opp</td><td>Opp</td></tr>
+        <tr><td>Partall, $a\lt 0$</td><td>Ned</td><td>Ned</td></tr>
+        <tr><td>Oddetall, $a\gt 0$</td><td>Ned</td><td>Opp</td></tr>
+        <tr><td>Oddetall, $a\lt 0$</td><td>Opp</td><td>Ned</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
@@ -162,12 +231,24 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor ligger ekstremalpunktet på $x=-\dfrac{b}{2a}$?</h5>
-  <p>Fullfør kvadratet, som i 2D. Sett $a$ utenfor og legg til og trekk fra samme tall:</p>
-  <div class="brok-math">$ax^2+bx+c=a\left(x+\dfrac{b}{2a}\right)^2+c-\dfrac{b^2}{4a}$</div>
-  <p>Et kvadrat er aldri negativt. Det er $0$ bare når $x=-\dfrac{b}{2a}$. Hvis $a>0$, er $f(x)$ derfor minst nettopp der. Det er bunnpunktet. Hvis $a<0$, er $f(x)$ størst der. Det er toppunktet. Samme regning viser hvorfor skrivemåten $a(x-p)^2+q$ gir ekstremalpunktet $(p,q)$.</p>
-  <h5>Hvorfor ligger nullpunktene symmetrisk?</h5>
-  <p>Med abc-formelen er nullpunktene $-\dfrac{b}{2a}\pm\dfrac{\sqrt{D}}{2a}$. De ligger like langt på hver side av $-\dfrac{b}{2a}$. Derfor kan du også finne symmetrilinja som gjennomsnittet av nullpunktene.</p>
+  <h5>Symmetrilinja og ekstremalpunktet med fullstendig kvadrat</h5>
+  <p>Vi skriver $f(x)=ax^2+bx+c$ om ved å fullføre kvadratet, som i 2D. Først setter vi $a$ utenfor de to første leddene. Så legger vi til og trekker fra kvadratet av halve koeffisienten foran $x$:</p>
+  <div class="brok-math">$ax^2+bx+c=a\left(x^2+\dfrac{b}{a}x\right)+c=a\left(x^2+\dfrac{b}{a}x+\dfrac{b^2}{4a^2}\right)-a\cdot\dfrac{b^2}{4a^2}+c$</div>
+  <div class="brok-math">$=a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{b^2}{4a}+c=a\left(x+\dfrac{b}{2a}\right)^2-\dfrac{b^2-4ac}{4a}$</div>
+  <p>Kontroll: første kvadratsetning gir $\left(x+\dfrac{b}{2a}\right)^2=x^2+\dfrac{b}{a}x+\dfrac{b^2}{4a^2}$. Nå kan vi lese av alt.</p>
+  <ul class="brok-list">
+    <li><strong>Ekstremalpunktet.</strong> Kvadratet $\left(x+\dfrac{b}{2a}\right)^2$ er aldri negativt, og det er $0$ bare for $x=-\dfrac{b}{2a}$. Er $a\gt 0$, er $f(x)\geq -\dfrac{D}{4a}$ med likhet bare i $x=-\dfrac{b}{2a}$. Det er et bunnpunkt. Er $a\lt 0$, er $a$ ganget med kvadratet aldri positivt, så $f(x)\leq -\dfrac{D}{4a}$. Det er et toppunkt.</li>
+    <li><strong>Symmetrien.</strong> Kall $s=-\dfrac{b}{2a}$ og gå et stykke $h$ til hver side. Da er $f(s+h)=ah^2-\dfrac{D}{4a}$ og $f(s-h)=a(-h)^2-\dfrac{D}{4a}=ah^2-\dfrac{D}{4a}$. Funksjonsverdiene er like, så grafen er speilsymmetrisk om $x=s$. Derfor ligger nullpunktene også symmetrisk, og symmetrilinja går midt mellom dem.</li>
+    <li><strong>Antall nullpunkter.</strong> $f(x)=0$ betyr $\left(x+\dfrac{b}{2a}\right)^2=\dfrac{D}{4a^2}$. Nevneren $4a^2$ er positiv. Er $D\gt 0$, har et positivt tall to kvadratrøtter, og vi får to nullpunkter. Er $D=0$, får vi ett. Er $D\lt 0$, skal et kvadrat være negativt, og det finnes ingen løsning. Tar vi kvadratroten og løser for $x$, får vi abc-formelen.</li>
+  </ul>
+  <p>Med $f(x)=x^2+2x-8$ er $a=1$ og $D=4+32=36$. Formelen gir $f(x)=(x+1)^2-9$, og bunnpunktet er $(-1, -9)$, slik figur 4C-1 viser.</p>
+  <h5>Endeoppførsel: det ledende leddet vinner</h5>
+  <p>Et polynom av grad $n$ kan skrives $p(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0$. Vi setter $x^n$ utenfor for $x\neq 0$:</p>
+  <div class="brok-math">$p(x)=x^n\left(a_n+\dfrac{a_{n-1}}{x}+\dots+\dfrac{a_0}{x^n}\right)$</div>
+  <p>Når $|x|$ blir stor, blir hver brøk i parentesen så liten vi vil, og parentesen nærmer seg $a_n$. Langt ute har $p(x)$ derfor samme fortegn som $a_nx^n$. Er $n$ et partall, er $x^n$ positiv på begge sider, og grafen går samme vei i begge ender. Er $n$ et oddetall, har $x^n$ motsatt fortegn til venstre og til høyre, og grafen går motsatte veier. Fortegnet til $a_n$ bestemmer om det er opp eller ned.</p>
+  <h5>Høyst $n$ nullpunkter</h5>
+  <p>Del $p(x)$ på $x-x_1$ med polynomdivisjon fra 3G. Da får vi en kvotient $q(x)$ av grad $n-1$ og en rest $r$ som er et tall: $p(x)=(x-x_1)\,q(x)+r$. Setter vi inn $x=x_1$, blir $p(x_1)=0\cdot q(x_1)+r=r$. Er $x_1$ et nullpunkt, er altså resten $0$, og $p(x)=(x-x_1)\,q(x)$. Hvert nullpunkt gir en faktor og senker graden med $1$. Etter $n$ faktorer står det bare en konstant ulik $0$ igjen, og den har ingen nullpunkter. Et polynom av grad $n$ kan derfor ikke ha mer enn $n$ nullpunkter.</p>
+  <p>At det er høyst $n-1$ ekstremalpunkter, viser vi i <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>. Den deriverte av et polynom av grad $n$ er et polynom av grad $n-1$, og den har høyst $n-1$ nullpunkter. Grafen kan bare snu der den deriverte er $0$.</p>
 </section>
 
 <section class="brok-section" id="pol-eksempler">
@@ -176,67 +257,76 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Finn graden og tallet foran høyeste potens i $p(x)=4x-x^3+2x^2-1$.</p>
-    <p><em>Tenk slik:</em> Ordne leddene etter synkende potens.</p>
-    <div class="brok-math">$p(x)=-x^3+2x^2+4x-1$</div>
-    <p>Graden er $3$, og tallet foran $x^3$ er $-1$. Graden er ikke $1$ selv om $4x$ står først.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn graden og den ledende koeffisienten til $p(x)=4-x^3+2x$, $q(x)=(2x-1)(x+3)$ og $r(x)=x^2(x^2-1)$.</p>
+    <p><em>Tenk slik:</em> Ordne leddene etter synkende grad. Er polynomet et produkt, ganger du ut først.</p>
+    <div class="brok-math">$p(x)=-x^3+2x+4 \qquad q(x)=2x^2+6x-x-3=2x^2+5x-3 \qquad r(x)=x^4-x^2$</div>
+    <p><strong>Svar:</strong> $p$ har grad $3$ og ledende koeffisient $-1$. $q$ har grad $2$ og ledende koeffisient $2$. $r$ har grad $4$ og ledende koeffisient $1$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Gitt $f(x)=x^2+2x-8$. Finn skjæringen med $y$-aksen, nullpunktene, symmetrilinja og ekstremalpunktet.</p>
-    <p><em>Tenk slik:</em> $a=1>0$, så grafen vender opp og har et bunnpunkt.</p>
-    <div class="brok-math">$f(0)=-8\qquad x^2+2x-8=(x+4)(x-2)$</div>
-    <p>Nullpunktene er $x=-4$ og $x=2$. Symmetrilinja er $x=-\dfrac{2}{2\cdot 1}=-1$, midt mellom nullpunktene.</p>
-    <div class="brok-math">$f(-1)=1-2-8=-9$</div>
-    <p>Bunnpunktet er $(-1,-9)$, og $V_f=[-9,\rightarrow\rangle$.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $f(x)=x^2+2x-8$. Finn symmetrilinja, bunnpunktet, nullpunktene og skjæringen med $y$-aksen.</p>
+    <p><em>Tenk slik:</em> Bruk $x=-\dfrac{b}{2a}$ og sett inn. Nullpunktene finner du ved å faktorisere. To tall med produkt $-8$ og sum $2$ er $4$ og $-2$.</p>
+    <div class="brok-math">$x=-\dfrac{2}{2\cdot 1}=-1 \qquad f(-1)=(-1)^2+2\cdot(-1)-8=-9$</div>
+    <div class="brok-math">$x^2+2x-8=(x+4)(x-2)=0 \quad\Rightarrow\quad x=-4 \ \text{eller}\ x=2 \qquad f(0)=-8$</div>
+    <p>Kontroll: midt mellom nullpunktene er $\dfrac{-4+2}{2}=-1$, som er symmetrilinja.</p>
+    <p><strong>Svar:</strong> Symmetrilinja er $x=-1$, bunnpunktet er $(-1, -9)$, nullpunktene er $x=-4$ og $x=2$, og grafen skjærer $y$-aksen i $(0, -8)$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Gitt $g(x)=-2x^2+8x-6$. Finn ekstremalpunktet og nullpunktene.</p>
-    <p><em>Tenk slik:</em> $a=-2<0$, så grafen vender ned og har et toppunkt.</p>
-    <div class="brok-math">$x=-\dfrac{8}{2\cdot(-2)}=2\qquad g(2)=-8+16-6=2$</div>
-    <p>Toppunktet er $(2,2)$. Nullpunktene finner du med abc-formelen: $D=64-48=16$, så $x=\dfrac{-8\pm 4}{-4}$, altså $x=1$ og $x=3$. Med nullpunktfaktorisering er $g(x)=-2(x-1)(x-3)$.</p>
-    <p><strong>Alternativ måte (ac-metoden).</strong> Produktet av $-2$ og $-6$ er $12$. To tall med produkt $12$ og sum $8$ er $2$ og $6$. Del midtleddet og grupper: $-2x^2+2x+6x-6=-2x(x-1)+6(x-1)=(x-1)(6-2x)$, som er det samme som $-2(x-1)(x-3)$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Gitt $g(x)=-2x^2+8x-6$. Finn toppunktet og nullpunktene, og skriv $g$ på faktorisert form.</p>
+    <p><em>Tenk slik:</em> $a=-2\lt 0$, så parabelen har toppunkt. Sett $-2$ utenfor før du faktoriserer, og husk å ta den med i svaret.</p>
+    <div class="brok-math">$x=-\dfrac{8}{2\cdot(-2)}=2 \qquad g(2)=-2\cdot 4+16-6=2$</div>
+    <div class="brok-math">$-2x^2+8x-6=-2(x^2-4x+3)=-2(x-1)(x-3)$</div>
+    <p><strong>Svar:</strong> Toppunktet er $(2, 2)$, nullpunktene er $x=1$ og $x=3$, og $g(x)=-2(x-1)(x-3)$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> En parabel har toppunkt i $(-1,3)$ og går gjennom $(1,-5)$. Finn funksjonsuttrykket.</p>
-    <p><em>Tenk slik:</em> Bruk skrivemåten med ekstremalpunktet, og finn $a$ med det andre punktet.</p>
-    <div class="brok-math">$f(x)=a(x+1)^2+3\qquad f(1)=4a+3=-5\ \Rightarrow\ a=-2$</div>
-    <div class="brok-math">$f(x)=-2(x+1)^2+3=-2x^2-4x+1$</div>
-    <p>$a$ er negativ, slik den må være når parabelen har et toppunkt.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Avgjør hvor mange nullpunkter funksjonene har, og finn dem: $f_1(x)=2x^2-3x+4$, $f_2(x)=-x^2+6x-9$ og $f_3(x)=3x^2+x-2$.</p>
+    <p><em>Tenk slik:</em> Regn ut $D=b^2-4ac$ først. Fortegnet forteller hvor mange nullpunkter du skal lete etter.</p>
+    <div class="brok-math">$D_1=(-3)^2-4\cdot 2\cdot 4=9-32=-23$</div>
+    <div class="brok-math">$D_2=6^2-4\cdot(-1)\cdot(-9)=36-36=0 \qquad x=-\dfrac{6}{2\cdot(-1)}=3$</div>
+    <div class="brok-math">$D_3=1^2-4\cdot 3\cdot(-2)=1+24=25 \qquad x=\dfrac{-1\pm 5}{6}$</div>
+    <p><strong>Svar:</strong> $f_1$ har ingen nullpunkter. $f_2$ har ett nullpunkt, $x=3$, der grafen berører $x$-aksen. $f_3$ har to nullpunkter, $x=-1$ og $x=\dfrac{2}{3}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> En tredjegradsfunksjon har nullpunktene $-1$, $2$ og $4$, og $p(0)=16$. Finn $p(x)$.</p>
-    <p><em>Tenk slik:</em> Hvert nullpunkt gir en faktor. Tallet $a$ finner du med $p(0)$.</p>
-    <div class="brok-math">$p(x)=a(x+1)(x-2)(x-4)\qquad p(0)=a\cdot 1\cdot(-2)\cdot(-4)=8a$</div>
-    <p>$8a=16$ gir $a=2$. Ganget ut er $p(x)=2(x+1)(x-2)(x-4)=2x^3-10x^2+4x+16$.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> En parabel har bunnpunkt i $(-1, -4)$ og går gjennom $(1, 4)$. Finn $f(x)$ på generell form og finn nullpunktene eksakt.</p>
+    <p><em>Tenk slik:</em> Bunnpunktet gir toppunktformen $f(x)=a(x+1)^2-4$. Punktet $(1, 4)$ gir en likning for $a$.</p>
+    <div class="brok-math">$4=a(1+1)^2-4 \quad\Rightarrow\quad 4a=8 \quad\Rightarrow\quad a=2$</div>
+    <div class="brok-math">$f(x)=2(x+1)^2-4=2(x^2+2x+1)-4=2x^2+4x-2$</div>
+    <div class="brok-math">$2(x+1)^2-4=0 \quad\Rightarrow\quad (x+1)^2=2 \quad\Rightarrow\quad x=-1\pm\sqrt{2}$</div>
+    <p><strong>Svar:</strong> $f(x)=2x^2+4x-2$, og nullpunktene er $x=-1-\sqrt{2}$ og $x=-1+\sqrt{2}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Finn alle nullpunktene til $P(x)=x^3-3x^2-4x+12$.</p>
-    <p><em>Tenk slik:</em> Prøv små heltall som deler $12$. Hvis et tall gir $0$, er $x$ minus tallet en faktor (nullpunktsetningen). Divider, og faktoriser kvotienten.</p>
-    <div class="brok-math">$P(2)=8-12-8+12=0$</div>
-    <div class="brok-math">$P(x)=(x-2)(x^2-x-6)=(x-2)(x-3)(x+2)$</div>
-    <p>Nullpunktene er $x=-2$, $x=2$ og $x=3$.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et tredjegradspolynom har nullpunktene $-3$, $1$ og $2$, og $f(0)=-12$. Finn $f(x)$ og beskriv endeoppførselen.</p>
+    <p><em>Tenk slik:</em> Hvert nullpunkt gir en faktor. Konstanten $a$ foran finner du med opplysningen $f(0)=-12$.</p>
+    <div class="brok-math">$f(x)=a(x+3)(x-1)(x-2) \qquad f(0)=a\cdot 3\cdot(-1)\cdot(-2)=6a=-12 \quad\Rightarrow\quad a=-2$</div>
+    <div class="brok-math">$(x-1)(x-2)=x^2-3x+2 \qquad (x+3)(x^2-3x+2)=x^3-7x+6$</div>
+    <div class="brok-math">$f(x)=-2(x^3-7x+6)=-2x^3+14x-12$</div>
+    <p>Graden er $3$, et oddetall, og den ledende koeffisienten er $-2\lt 0$. Grafen kommer ovenfra til venstre og går nedover til høyre.</p>
+    <p><strong>Svar:</strong> $f(x)=-2x^3+14x-12$. Til venstre går grafen opp, og til høyre går den ned.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> En brobue har høyden $h(x)=-0{,}02x^2+2x$ meter, der $x$ er avstanden i meter fra den ene foten. Hvor bred er buen ved bakken, og hvor høy er den på det høyeste?</p>
-    <p><em>Tenk slik:</em> Bredden er avstanden mellom nullpunktene. Det høyeste punktet er toppunktet.</p>
-    <div class="brok-math">$-0{,}02x^2+2x=0\ \Rightarrow\ x(-0{,}02x+2)=0\ \Rightarrow\ x=0\ \text{eller}\ x=100$</div>
-    <div class="brok-math">$x=-\dfrac{2}{2\cdot(-0{,}02)}=50\qquad h(50)=-50+100=50$</div>
-    <p>Buen er $100$ meter bred og $50$ meter høy. Her er $D_h=[0,100]$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Skriv $f(x)=x^2-6x+5$ på toppunktform og faktorform. Hva viser hver form?</p>
-    <p><em>Tenk slik:</em> Fullfør kvadratet for toppunktformen. Finn nullpunktene for faktorformen.</p>
-    <div class="brok-math">$x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4$</div>
-    <div class="brok-math">$x^2-6x+5=(x-1)(x-5)$</div>
-    <p>Toppunktformen viser bunnpunktet $(3,-4)$. Faktorformen viser nullpunktene $1$ og $5$. Den vanlige formen viser skjæringen $(0,5)$ med $y$-aksen. Bunnpunktet ligger midt mellom nullpunktene, som det skal.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $P(x)=x^3+x^2-10x+8$. Vis at $x=1$ er et nullpunkt, og faktoriser $P(x)$ fullstendig.</p>
+    <p><em>Tenk slik:</em> $P(1)=0$ betyr at $x-1$ er en faktor. Polynomdivisjonen fra 3G gir den andre faktoren, og den kan du faktorisere videre.</p>
+    <div class="brok-math">$P(1)=1+1-10+8=0$</div>
+    <p>Divisjonen $P(x):(x-1)$ tar vi ledd for ledd. $x^3:x=x^2$, og $x^2(x-1)=x^3-x^2$ gir resten $2x^2-10x+8$. Så er $2x^2:x=2x$, og $2x(x-1)=2x^2-2x$ gir resten $-8x+8$. Til slutt er $-8x:x=-8$, og $-8(x-1)=-8x+8$ gir resten $0$.</p>
+    <div class="brok-math">$P(x)=(x-1)(x^2+2x-8)=(x-1)(x+4)(x-2)$</div>
+    <p>Kontroll: $P(0)=8$ og $(-1)\cdot 4\cdot(-2)=8$.</p>
+    <p><strong>Svar:</strong> $P(x)=(x-1)(x+4)(x-2)$, med nullpunktene $x=-4$, $x=1$ og $x=2$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En ball sparkes, og høyden er $h(x)=-0{,}05x^2+x$ meter når ballen er $x$ meter fra startpunktet. Hvor høyt kommer ballen, og hvor langt går den før den lander?</p>
-    <p><em>Tenk slik:</em> Toppunktet ligger på $x=-\dfrac{b}{2a}$. Ballen lander i nullpunktet som ikke er $0$.</p>
-    <div class="brok-math">$x=-\dfrac{1}{2\cdot(-0{,}05)}=10,\qquad h(10)=-5+10=5$</div>
-    <div class="brok-math">$-0{,}05x^2+x=x(1-0{,}05x)=0 \ \Rightarrow\ x=0 \ \text{eller}\ x=20$</div>
-    <p>Ballen kommer $5$ m opp og lander $20$ m unna. Toppunktet ligger midt mellom nullpunktene.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En ball kastes opp fra en balkong. Høyden over bakken etter $t$ sekunder er $h(t)=-4{,}9t^2+14{,}7t+1{,}6$ meter.</p>
+    <p>a) Når er ballen høyest, og hvor høyt er den da? b) Når treffer den bakken? c) Finn $D_h$ og $V_h$ i denne situasjonen.</p>
+    <p><em>Tenk slik:</em> Toppunktet ligger på symmetrilinja. Ballen treffer bakken i det positive nullpunktet. Modellen gjelder bare mens ballen er i lufta.</p>
+    <div class="brok-math">$t=-\dfrac{14{,}7}{2\cdot(-4{,}9)}=1{,}5 \qquad h(1{,}5)=-4{,}9\cdot 2{,}25+14{,}7\cdot 1{,}5+1{,}6=12{,}625$</div>
+    <p>I GeoGebra: <code>h(x) = -4.9x^2 + 14.7x + 1.6</code>, <code>Ekstremalpunkt(h)</code> gir $(1{,}5,\ 12{,}63)$, og <code>Nullpunkt(h)</code> gir $(-0{,}11,\ 0)$ og $(3{,}11,\ 0)$. I CAS gir <code>NLøs(-4.9t^2 + 14.7t + 1.6 = 0, t)</code> resultatet $t\approx -0{,}105$ og $t\approx 3{,}105$.</p>
+    <p>Det negative nullpunktet er før kastet og passer ikke i situasjonen.</p>
+    <p><strong>Svar:</strong> Ballen er høyest etter $1{,}5$ s, $12{,}6$ m over bakken. Den treffer bakken etter omtrent $3{,}11$ s. $D_h=[0,\ 3{,}11]$ og $V_h=[0,\ 12{,}6]$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $f(x)=x^4-5x^2+4$. Faktoriser $f(x)$, finn nullpunktene og skisser grafen ut fra grad, fortegn og symmetri.</p>
+    <p><em>Tenk slik:</em> Uttrykket har bare partallspotenser. Sett $u=x^2$, så får du en andregradslikning i $u$.</p>
+    <div class="brok-math">$u^2-5u+4=(u-1)(u-4) \quad\Rightarrow\quad f(x)=(x^2-1)(x^2-4)=(x-1)(x+1)(x-2)(x+2)$</div>
+    <p>Nullpunktene er $-2$, $-1$, $1$ og $2$. Graden er $4$ og den ledende koeffisienten er $1\gt 0$, så grafen går opp i begge ender. Skjæringen med $y$-aksen er $f(0)=4$. Fordi $f(-x)=(-x)^4-5(-x)^2+4=f(x)$, er grafen symmetrisk om $y$-aksen. Mellom $-1$ og $1$ er $f(0)=4\gt 0$, mens $f(1{,}5)=5{,}0625-11{,}25+4=-2{,}1875\lt 0$.</p>
+    <p>Grafen kommer derfor ovenfra til venstre, går ned gjennom $-2$ til et bunnpunkt, opp gjennom $-1$ til toppunktet $(0, 4)$, ned gjennom $1$ til et nytt bunnpunkt og opp igjen gjennom $2$. Det gir tre ekstremalpunkter, som er det største mulige for grad $4$.</p>
+    <p><strong>Svar:</strong> $f(x)=(x-2)(x-1)(x+1)(x+2)$, med nullpunktene $\pm 1$ og $\pm 2$. Grafen er W-formet og symmetrisk om $y$-aksen, med toppunkt $(0, 4)$ og to bunnpunkter.</p>
   </div>
 </section>
 
@@ -245,30 +335,33 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: feil fortegn i symmetrilinja.</strong></p>
-    <p>For $f(x)=x^2+2x-8$ er symmetrilinja $x=-\dfrac{2}{2}=-1$, ikke $x=1$. Prøv med tall. Da er $f(1)=-5$, men $f(-1)=-9$ er lavere. Punktet med $x=1$ kan derfor ikke være bunnpunktet.</p>
+    <p><strong>Feil 1: å glemme minustegnet i symmetrilinja.</strong></p>
+    <div class="brok-math">$x\neq\dfrac{b}{2a}=\dfrac{2}{2}=1 \quad\text{for}\quad x^2+2x-8$</div>
+    <p>Riktig er $x=-\dfrac{b}{2a}=-1$. Kontroller med nullpunktene $-4$ og $2$: midtpunktet er $-1$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å glemme $a$ i nullpunktfaktoriseringen.</strong></p>
-    <div class="brok-math">$-2x^2+8x-6 \neq (x-1)(x-3)$</div>
-    <p>Nullpunktene er riktige, men faktoren $-2$ mangler. Prøv med $x=0$. Venstre side er $-6$, og høyre side er $3$.</p>
+    <p><strong>Feil 2: feil fortegn når du leser av toppunktformen.</strong></p>
+    <div class="brok-math">$2(x+1)^2-4 \quad\text{har bunnpunkt}\quad (-1, -4), \ \text{ikke}\ (1, -4)$</div>
+    <p>Formen er $a(x-p)^2+q$. Står det $x+1$, er $p=-1$, fordi $x+1=x-(-1)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: feil fortegn i ekstremalpunktet.</strong></p>
-    <p>$f(x)=a(x+1)^2+3$ har ekstremalpunktet $(-1,3)$, ikke $(1,3)$. Parentesen er $0$ når $x=-1$.</p>
+    <p><strong>Feil 3: å miste den ledende koeffisienten ved faktorisering.</strong></p>
+    <div class="brok-math">$-2x^2+8x-6\neq(x-1)(x-3)$</div>
+    <p>Nullpunktene er riktige, men uttrykket er feil. $(x-1)(x-3)$ har $y$-skjæring $3$, mens $g(0)=-6$. Riktig er $-2(x-1)(x-3)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å lese graden av første ledd.</strong></p>
-    <p>$4x-x^3+2x^2-1$ har grad $3$. Graden er den høyeste eksponenten, uansett hvor leddet står.</p>
+    <p><strong>Feil 4: fortegnsfeil i diskriminanten når $a$ eller $c$ er negativ.</strong></p>
+    <div class="brok-math">$D\neq 36+36=72 \quad\text{for}\quad -x^2+6x-9$</div>
+    <p>Her er $-4ac=-4\cdot(-1)\cdot(-9)=-36$. Sett negative tall i parentes. Riktig er $D=0$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å tro at toppunktet til en tredjegradsfunksjon er det høyeste punktet.</strong></p>
-    <p>For $P(x)=x^3-3x^2-4x+12$ har grafen et lokalt toppunkt mellom $x=-2$ og $x=2$, men $P(5)=42$ er større enn alle verdier der. En tredjegradsfunksjon har verken største eller minste verdi på hele $\mathbb{R}$.</p>
+    <p><strong>Feil 5: å bestemme endeoppførselen bare ut fra fortegnet.</strong></p>
+    <p>«$a\lt 0$ betyr at grafen går ned i begge ender» gjelder bare for partall grad. For $-2x^3+14x-12$ i eksempel 6 går grafen opp til venstre og ned til høyre, fordi graden er et oddetall.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett nullpunktene inn og se at du får $0$. Sjekk at $a$ har riktig fortegn: positiv for bunnpunkt, negativ for toppunkt.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å tro at et polynom av grad $n$ alltid har $n$ nullpunkter.</strong></p>
+    <p>Grad $n$ gir <em>høyst</em> $n$ nullpunkter. $x^3+x=x(x^2+1)$ har bare nullpunktet $0$, fordi $x^2+1$ aldri er $0$. Og $x^2+2$ har ingen nullpunkter i det hele tatt.</p>
   </div>
 </section>
 
@@ -277,17 +370,25 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Skriv <code>f(x)=x^2+2x-8</code> i algebrafeltet.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Symmetrilinje, ekstremalpunkt, diskriminant, faktorisering og polynomdivisjon skal du kunne regne for hånd, som i eksempel 2, 4, 7 og 9. Kontroller faktoriseringen ved å sette inn $x=0$ på begge sider.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
-    <li><code>Nullpunkt(f)</code> skal gi $(-4,0)$ og $(2,0)$.</li>
-    <li><code>Ekstremalpunkt(f)</code> skal gi $(-1,-9)$.</li>
-    <li>I CAS skal <code>Faktoriser(x^3-3x^2-4x+12)</code> gi et uttrykk lik $(x-2)(x-3)(x+2)$.</li>
-    <li>For en tredjegradsfunksjon gir <code>Ekstremalpunkt</code> de lokale topp- og bunnpunktene.</li>
+    <li><code>f(x) = x^2 + 2x - 8</code>, deretter <code>Ekstremalpunkt(f)</code> gir $(-1, -9)$ og <code>Nullpunkt(f)</code> gir $(-4, 0)$ og $(2, 0)$.</li>
+    <li><code>p(x) = x^4 - 5x^2 + 4</code> og <code>Ekstremalpunkt(p)</code> gir $(-1{,}58,\ -2{,}25)$, $(0, 4)$ og $(1{,}58,\ -2{,}25)$, de tre ekstremalpunktene i eksempel 9.</li>
+    <li>I CAS gir <code>Faktoriser(x^3 + x^2 - 10x + 8)</code> resultatet $(x-2)(x-1)(x+4)$, og <code>Faktoriser(-2x^2 + 8x - 6)</code> gir $-2(x-1)(x-3)$. Rekkefølgen på faktorene kan bli en annen.</li>
+    <li>I CAS gir <code>RegnUt(-2(x + 3)(x - 1)(x - 2))</code> resultatet $-2x^3+14x-12$, som i eksempel 6.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet finner bunnpunktet i eksempel 2.</p>
-  <pre><code>a, b, c = 1, 2, -8
-xs = -b / (2*a)
-print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
+  <p>GeoGebra runder av til to desimaler. Skriv hvilken kommando du brukte, og oppgi svaret med fornuftig nøyaktighet.</p>
+  <p><strong>Del 2: Python.</strong> SymPy kan sette inn, dele polynomer, faktorisere og løse likninger eksakt. Programmet kontrollerer eksempel 7. Funksjonen <code>div</code> gir kvotient og rest.</p>
+  <pre><code>from sympy import symbols, factor, solve, div
+
+x = symbols('x')
+P = x**3 + x**2 - 10*x + 8
+print(P.subs(x, 1))     # 0
+print(div(P, x - 1))    # (x**2 + 2*x - 8, 0)
+print(factor(P))        # (x - 2)*(x - 1)*(x + 4)
+print(solve(P, x))      # [-4, 1, 2]</code></pre>
+  <p>Resten $0$ bekrefter at $x-1$ er en faktor. SymPy skriver potenser med <code>**</code> og ganging med <code>*</code>.</p>
 </section>
 
 <section class="brok-section" id="pol-sjekk">
@@ -297,20 +398,28 @@ print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er ekstremalpunktet til $f(x)=2(x+1)^2-3$?</span></summary>
-    <div class="brok-sjekk-svar">Bunnpunktet $(-1,-3)$, fordi $a=2>0$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er graden til $p(x)=3x^5-x+2$? Hvor mange nullpunkter og ekstremalpunkter kan den høyst ha?</span></summary>
+    <div class="brok-sjekk-svar">Graden er $5$. Den har høyst $5$ nullpunkter og høyst $4$ ekstremalpunkter.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Har $f(x)=-x^2+4$ toppunkt eller bunnpunkt?</span></summary>
-    <div class="brok-sjekk-svar">Toppunkt i $(0,4)$, fordi $a\lt 0$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn toppunktet til $f(x)=-x^2+4x+1$.</span></summary>
+    <div class="brok-sjekk-svar">$x=-\dfrac{4}{2\cdot(-1)}=2$ og $f(2)=-4+8+1=5$. Toppunktet er $(2, 5)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er graden til $p(x)=3x^2-x^4+1$?</span></summary>
-    <div class="brok-sjekk-svar">$4$. Det er den høyeste potensen, uansett rekkefølge.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev sier at $f(x)=(x-3)^2+2$ har bunnpunkt i $(-3, 2)$.</span></summary>
+    <div class="brok-sjekk-svar">Kvadratet er $0$ når $x=3$, ikke når $x=-3$. Bunnpunktet er $(3, 2)$. Kontroll: $f(3)=2$, mens $f(-3)=38$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er symmetrilinja til $f(x)=x^2-8x+1$?</span></summary>
-    <div class="brok-sjekk-svar">$x=-\dfrac{-8}{2}=4$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">For hvilken verdi av $c$ har $x^2+4x+c$ nøyaktig ett nullpunkt?</span></summary>
+    <div class="brok-sjekk-svar">Vi trenger $D=4^2-4\cdot 1\cdot c=16-4c=0$, altså $c=4$. Da er $x^2+4x+4=(x+2)^2$, med nullpunkt $x=-2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hvilken metode er best for å finne nullpunktene til $x^3-4x$?</span></summary>
+    <div class="brok-sjekk-svar">Sett felles faktor $x$ utenfor og bruk konjugatsetningen: $x(x^2-4)=x(x-2)(x+2)$. Nullpunktene er $-2$, $0$ og $2$. Du trenger verken abc-formel eller polynomdivisjon.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvordan ser grafen til $f(x)=-2x^4+x$ ut langt til venstre og langt til høyre?</span></summary>
+    <div class="brok-sjekk-svar">Graden er $4$, et partall, og den ledende koeffisienten er $-2\lt 0$. Grafen går ned i begge ender.</div>
   </details>
 </section>
 
@@ -319,25 +428,26 @@ print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.17">Oppgave 4.17</a></td><td>Generell form, og egne eksempler på grad 2, 3 og 4</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.18">Oppgave 4.18</a></td><td>Temperaturmodell: når var det varmest?</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.19">Oppgave 4.19</a></td><td>Skjæring med andreaksen, nullpunkter og bunnpunkt</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.20">Oppgave 4.20</a></td><td>Tredjegrad fra tre nullpunkter og $h(0)$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.21">Oppgave 4.21</a></td><td>Faktoriser fullstendig når ett nullpunkt er kjent</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.22">Oppgave 4.22</a></td><td>Parabel fra toppunkt og ett nullpunkt</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4C.7">Ekstraøving 1 (4C.7)</a></td><td>Bestem graden ut fra uttrykket</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4C.8">Ekstraøving 2 (4C.8)</a></td><td>Hvor mange opplysninger trenger du for å finne et polynom?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.17">Oppgave 4.17</a></td><td>Formen til polynomfunksjoner og egne eksempler av grad 2, 3 og 4</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.18">Oppgave 4.18</a></td><td>Temperaturmodell med toppunkt, som eksempel 8</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.19">Oppgave 4.19</a></td><td>Andreaksen, nullpunkter og ekstremalpunkt, som eksempel 2</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.20">Oppgave 4.20</a></td><td>Tredjegradspolynom fra nullpunkter, som eksempel 6</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.21">Oppgave 4.21</a></td><td>Polynomdivisjon og fullstendig faktorisering, som eksempel 7</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4.22">Oppgave 4.22</a></td><td>Parabel fra toppunkt og nullpunkt, som eksempel 5</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4C.7">Ekstraøving 1 (4C.7)</a></td><td>Bestemme graden og den ledende koeffisienten</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4C#oppgave-4C.8">Ekstraøving 2 (4C.8)</a></td><td>Hvor mange opplysninger bestemmer et polynom?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4OP#oppgave-4.OP3">Øveprøve 4.OP3</a></td><td>Andregradsfunksjon fra bunnpunkt, uten hjelpemidler</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4OP#oppgave-4.OP4">Øveprøve 4.OP4</a></td><td>Polynomdivisjon og alle nullpunkter, uten hjelpemidler</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4C har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="pol-oppsummering">
@@ -348,20 +458,21 @@ print(xs, a*xs**2 + b*xs + c)   # -1.0 -9.0</code></pre>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+        <tr><th>Spørsmål</th><th>Verktøy</th><th>Eksempel</th></tr>
       </thead>
       <tbody>
-        <tr><td>Grad</td><td>$4x-x^3+2x^2-1$ har grad $3$</td><td>Høyeste eksponent</td></tr>
-        <tr><td>Topp eller bunn?</td><td>$a>0$ bunnpunkt, $a<0$ toppunkt</td><td>Gjelder parabler</td></tr>
-        <tr><td>Ekstremalpunkt</td><td>$x=-\dfrac{b}{2a}$, så $f$ av den</td><td>Midt mellom nullpunktene</td></tr>
-        <tr><td>Fra ekstremalpunkt</td><td>$a(x-p)^2+q$</td><td>Finn $a$ med ett punkt</td></tr>
-        <tr><td>Fra nullpunkter</td><td>$a(x-x_1)(x-x_2)(x-x_3)$</td><td>Glem ikke $a$</td></tr>
+        <tr><td>Topp- eller bunnpunkt</td><td>$x=-\dfrac{b}{2a}$, sett inn</td><td>$x^2+2x-8$ gir $(-1, -9)$</td></tr>
+        <tr><td>Antall nullpunkter</td><td>$D=b^2-4ac$</td><td>$D=-23$ gir ingen</td></tr>
+        <tr><td>Kjent toppunkt</td><td>$a(x-p)^2+q$</td><td>$2(x+1)^2-4$</td></tr>
+        <tr><td>Kjente nullpunkter</td><td>$a(x-x_1)(x-x_2)\cdots$</td><td>$-2(x+3)(x-1)(x-2)$</td></tr>
+        <tr><td>Endeoppførsel</td><td>Grad og fortegnet til $a_n$</td><td>Oddetall og $a\lt 0$: opp, så ned</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Et polynom av grad $n$ har høyst $n$ nullpunkter.</li>
-    <li>Nullpunktfaktorisering er hovedmetoden. ac-metoden fra 2D er et alternativ for andregradsuttrykk.</li>
-    <li>For tredjegrad er topp- og bunnpunkt lokale.</li>
+    <li>Fullstendig kvadrat forklarer både symmetrilinja, ekstremalpunktet og abc-formelen.</li>
+    <li>Hvert nullpunkt $x_1$ gir en faktor $x-x_1$. Derfor har et polynom av grad $n$ høyst $n$ nullpunkter.</li>
+    <li>Ta med den ledende koeffisienten når du skriver et polynom på faktorisert form.</li>
   </ul>
+  <p>I <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a> deler vi ett polynom på et annet. Da kan grafen få brudd og asymptoter.</p>
 </section>

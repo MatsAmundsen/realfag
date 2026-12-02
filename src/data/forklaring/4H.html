@@ -1,10 +1,10 @@
-<p class="brok-lead">Den deriverte gir den momentane vekstfarten som en formel, slik at du slipper å tegne tangenter. Med den kan du finne ut hvor en graf stiger og synker, og hvor den har toppunkt og bunnpunkt. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I 4G fant du den momentane vekstfarten som en grenseverdi, ett punkt om gangen. Her samler vi alle disse tallene i en ny funksjon, den deriverte $f'(x)$. Med noen få regler kan du derivere alle polynomfunksjoner direkte. Fortegnet til $f'(x)$ forteller hvor grafen stiger og synker, og det gir deg toppunkt og bunnpunkt uten å tegne.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#der-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#der-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#der-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#der-regler" class="brok-nav-card"><span>4</span>Regler</a>
+  <a href="#der-setninger" class="brok-nav-card"><span>4</span>Regler</a>
   <a href="#der-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#der-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#der-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -21,11 +21,11 @@
   </div>
   <ul class="brok-list">
     <li>å forklare at $f'(x)$ er den momentane vekstfarten og stigningstallet til tangenten</li>
+    <li>å utlede den deriverte av $x^2$ og $x^3$ fra definisjonen</li>
     <li>å derivere polynomfunksjoner ledd for ledd</li>
     <li>å bruke fortegnet til $f'(x)$ til å avgjøre hvor grafen stiger og synker</li>
-    <li>å finne toppunkt og bunnpunkt med $f'(x)=0$ og en fortegnslinje</li>
-    <li>å finne likningen for en tangent</li>
-    <li>å bruke den deriverte i praktiske oppgaver om størst og minst</li>
+    <li>å finne toppunkt, bunnpunkt og terrassepunkt med $f'(x)=0$ og en fortegnslinje</li>
+    <li>å finne likningen for en tangent og løse praktiske oppgaver om størst og minst</li>
   </ul>
 </section>
 
@@ -35,9 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Momentan vekstfart og tangent. Se <a href="/oppgaver/kap4/4G">4G Vekstfart</a>.</li>
+    <li>Momentan vekstfart, tangent og differansekvotient. Se <a href="/oppgaver/kap4/4G">4G Vekstfart</a>.</li>
     <li>Faktorisering, både felles faktor og nullpunktfaktorisering. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
-    <li>Andregradsfunksjoner og topunktsformelen. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> og <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Ettpunktsformelen for en rett linje. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Grafen til polynomfunksjoner. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
   </ul>
 </section>
 
@@ -46,115 +47,16 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: hva er den deriverte?</h5>
-  <p>Den <strong>deriverte</strong> $f'(x)$, som leses «$f$ derivert av $x$», er den momentane vekstfarten til $f$ i $x$. Det er det samme som stigningstallet til tangenten i punktet $(x,f(x))$. Tallet $f'(2)$ er stigningstallet til tangenten der $x=2$.</p>
-  <h5>Steg 2: reglene</h5>
-  <ul class="brok-list">
-    <li>En konstant har derivert $0$. Grafen er vannrett.</li>
-    <li>$(a\cdot x)'=a$. En rett linje har samme stigningstall overalt.</li>
-    <li>$(a\cdot x^n)'=n\cdot a\cdot x^{n-1}$. Gang eksponenten med tallet foran, og trekk $1$ fra eksponenten.</li>
-    <li>En sum deriveres ledd for ledd.</li>
-  </ul>
-  <p>Hvis funksjonen står som et produkt, som $(x+2)(x-3)$, multipliserer du ut før du deriverer.</p>
-  <h5>Steg 3: fortegnet forteller retningen</h5>
-  <p>Hvis $f'(x)>0$ i et intervall, stiger grafen der. Hvis $f'(x)\lt 0$, synker den. Fortegnet til $f'$ sier ingenting om fortegnet til $f$ selv.</p>
-  <h5>Steg 4: toppunkt og bunnpunkt</h5>
-  <p>I et toppunkt eller bunnpunkt er tangenten vannrett, så $f'(x)=0$. Løs derfor $f'(x)=0$ og lag en <strong>fortegnslinje</strong> for $f'$. Hvis $f'$ skifter fra positiv til negativ, er det et toppunkt. Hvis $f'$ skifter fra negativ til positiv, er det et bunnpunkt. I fortegnslinjer på Matteguiden tegnes positive verdier med heltrukken linje og negative med stiplet linje. Her bruker vi $+$ og $-$ i tabellen i stedet. Regn til slutt ut $f(x)$ for å få $y$-koordinaten.</p>
-  <h5>Steg 5: tangenten</h5>
-  <p>Tangenten i $x=a$ går gjennom $(a,f(a))$ og har stigningstall $f'(a)$. Tangenten er en rett linje. Ettpunktsformelen $y-y_1=a_1(x-x_1)$ med stigningstall $f'(a)$ og punktet $(a,f(a))$ gir $y-f(a)=f'(a)\cdot(x-a)$, altså $y=f'(a)\cdot(x-a)+f(a)$.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: hva $f'(a)$ betyr, og tangenten i tre trinn</h5>
-  <p>$f'(a)$ er den momentane vekstfarten i $x=a$, og stigningstallet til tangenten der. I en praktisk modell har $f'(a)$ enheten «$y$-enhet per $x$-enhet». Er $h(t)$ høyden i meter etter $t$ sekunder, betyr $h'(2)=-4$ at høyden avtar med $4$ meter per sekund akkurat når $t=2$.</p>
-  <p><strong>Tangenten i $x=a$:</strong></p>
-  <ol class="brok-list">
-    <li>Finn punktet: $(a,f(a))$.</li>
-    <li>Finn stigningstallet: $f'(a)$.</li>
-    <li>Bruk ettpunktsformelen: $y-f(a)=f'(a)(x-a)$.</li>
-  </ol>
-  <p><strong>Ekstremalpunkter</strong> finner du der $f'(x)=0$. Fortegnslinja til $f'$ avgjør om det er et toppunkt (fra $+$ til $-$), et bunnpunkt (fra $-$ til $+$) eller ingen av delene (samme fortegn på begge sider). Oppgi alltid både $x$- og $y$-verdien.</p>
-  </div>
-</section>
-
-<section class="brok-section" id="der-regler">
-  <div class="brok-section-head">
-    <div class="brok-num">4</div>
-    <h4>Derivasjonsregler og ekstremalpunkt</h4>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Derivasjonsregler i 1T</strong>
-    <p>$(k)'=0\qquad (a\cdot x)'=a\qquad (a\cdot x^n)'=n\cdot a\cdot x^{n-1}$, og en sum deriveres ledd for ledd.</p>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Ekstremalpunkt</strong>
-    <p>Løs $f'(x)=0$. Fra $+$ til $-$ gir toppunkt, fra $-$ til $+$ gir bunnpunkt. Uten fortegnsskifte er det verken toppunkt eller bunnpunkt.</p>
-  </div>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>$f(x)$</th><th>$f'(x)$</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>$7$</td><td>$0$</td></tr>
-        <tr><td>$5x$</td><td>$5$</td></tr>
-        <tr><td>$x^2$</td><td>$2x$</td></tr>
-        <tr><td>$4x^3$</td><td>$12x^2$</td></tr>
-        <tr><td>$-2x^5$</td><td>$-10x^4$</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="brok-section" id="der-hvorfor">
-  <div class="brok-section-head">
-    <div class="brok-num">5</div>
-    <h4>Hvorfor stemmer det?</h4>
-  </div>
-  <h5>Hvorfor er $(x^3)'=3x^2$?</h5>
-  <p>Vi gjør som i 4G og ser på gjennomsnittlig vekstfart fra $x$ til $x+h$. Med $(x+h)^3=x^3+3x^2h+3xh^2+h^3$ får vi</p>
-  <div class="brok-math">$\dfrac{(x+h)^3-x^3}{h}=\dfrac{3x^2h+3xh^2+h^3}{h}=3x^2+3xh+h^2$</div>
-  <p>for $h\neq 0$. Når $h$ blir mindre og mindre, forsvinner de to siste leddene. Da står vi igjen med $3x^2$. Samme idé gir $(x^2)'=2x$ og den generelle regelen. Tallet foran, $a$, blir bare med som en faktor. En konstant forsvinner fordi den ikke endrer seg.</p>
-  <h5>Hvorfor er ikke $f'(x)=0$ alltid et toppunkt eller bunnpunkt?</h5>
-  <p>Se på $f(x)=x^3$. Da er $f'(x)=3x^2$ og $f'(0)=0$. Men $3x^2$ er positiv på begge sider av $0$, så grafen stiger både før og etter. Tangenten er vannrett i origo, men punktet er verken toppunkt eller bunnpunkt. Derfor trenger vi fortegnslinja.</p>
-</section>
-
-<section class="brok-section" id="der-eksempler">
-  <div class="brok-section-head">
-    <div class="brok-num">6</div>
-    <h4>Gjennomgåtte eksempler</h4>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Deriver $f(x)=2x^4-3x^2+5x-1$.</p>
-    <p><em>Tenk slik:</em> Ett ledd om gangen.</p>
-    <div class="brok-math">$f'(x)=4\cdot 2x^3-2\cdot 3x+5-0=8x^3-6x+5$</div>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Gitt $f(x)=x^2-4x+1$. Stiger eller synker grafen i $x=3$? Finn tangenten der.</p>
-    <p><em>Tenk slik:</em> Fortegnet til $f'(3)$ gir retningen. Tangenten trenger både $f(3)$ og $f'(3)$.</p>
-    <div class="brok-math">$f'(x)=2x-4\qquad f'(3)=2\qquad f(3)=9-12+1=-2$</div>
-    <div class="brok-math">$y=2(x-3)+(-2)=2x-8$</div>
-    <p>Grafen stiger i $x=3$, og tangenten er $y=2x-8$.</p>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Finn toppunkt og bunnpunkt til $f(x)=2x^3+3x^2-12x$.</p>
-    <p><em>Tenk slik:</em> Deriver, sett $f'(x)=0$ og faktoriser.</p>
-    <div class="brok-math">$f'(x)=6x^2+6x-12=6(x^2+x-2)$</div>
-    <p>Finn nullpunktene til $x^2+x-2$ med abc-formelen: $x=\dfrac{-1\pm\sqrt{1+8}}{2}$, altså $x=1$ og $x=-2$. Da er $x^2+x-2=(x-1)(x+2)$ (nullpunktfaktorisering), så $f'(x)=6(x-1)(x+2)$.</p>
-    <p><em>Alternativ (ac-metoden):</em> Finn to tall med produkt $-2$ og sum $1$. Det er $2$ og $-1$, som gir samme faktorisering.</p>
-    <div class="brok-table-wrap">
-      <table class="brok-table">
-        <thead>
-          <tr><th>$x$</th><th>$x\lt -2$</th><th>$-2$</th><th>$-2\lt x\lt 1$</th><th>$1$</th><th>$x>1$</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>$x+2$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
-          <tr><td>$x-1$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
-          <tr><td>$f'(x)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="brok-math">$f(-2)=-16+12+24=20\qquad f(1)=2+3-12=-7$</div>
-    <p>Toppunkt i $(-2,20)$ og bunnpunkt i $(1,-7)$.</p>
-  </div>
+  <h5>Den deriverte er en funksjon</h5>
+  <p>I 4G fant du at den momentane vekstfarten til $x^2$ er $2a$ i punktet $x=a$. Svaret er en formel som gjelder i alle punkter. Den kaller vi den <strong>deriverte</strong> og skriver $f'(x)$, som leses «$f$ derivert av $x$»:</p>
+  <div class="brok-math">$f'(x)=\displaystyle\lim_{\Delta x\to 0}\dfrac{f(x+\Delta x)-f(x)}{\Delta x}$</div>
+  <p>For $f(x)=x^2$ er $f'(x)=2x$. Tallet $f'(3)=6$ er stigningstallet til tangenten der $x=3$. Å finne den deriverte kalles å <strong>derivere</strong>.</p>
+  <h5>Reglene</h5>
+  <p>Du trenger ikke regne ut grenseverdien hver gang. Fire regler holder for alle polynomer. En konstant har derivert $0$, fordi grafen er vannrett. En rett linje $a\cdot x$ har derivert $a$. En potens med tall foran deriveres slik: $(a\cdot x^n)'=n\cdot a\cdot x^{n-1}$. Du ganger eksponenten med tallet foran og trekker $1$ fra eksponenten. En sum deriverer du ledd for ledd. Står funksjonen som et produkt, som $(x+2)(x-3)$, ganger du ut før du deriverer.</p>
+  <h5>Fortegnet forteller retningen</h5>
+  <p>Er $f'(x)>0$ i et intervall, stiger grafen der. Er $f'(x)\lt 0$, synker den. Fortegnet til $f'$ sier ingenting om fortegnet til $f$ selv. En graf kan ligge under $x$-aksen og likevel stige.</p>
+  <h5>Toppunkt og bunnpunkt</h5>
+  <p>I et toppunkt eller bunnpunkt er tangenten vannrett, så $f'(x)=0$. Løs derfor $f'(x)=0$, faktoriser $f'(x)$ og lag en <strong>fortegnslinje</strong>. Skifter $f'$ fra positiv til negativ, har grafen et <strong>toppunkt</strong>. Skifter $f'$ fra negativ til positiv, har grafen et <strong>bunnpunkt</strong>. Regn til slutt ut $f(x)$ for å få $y$-koordinaten. Fellesnavnet er <strong>ekstremalpunkt</strong>. I fortegnslinjer tegner vi positive verdier med heltrukken linje og negative med stiplet linje. I tabellene her bruker vi $+$ og $-$.</p>
   <figure class="fm-figur" id="fig-4H-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 398" role="img" aria-labelledby="t-4H-1-graf-fortegnslinje d-4H-1-graf-fortegnslinje" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4H-1-graf-fortegnslinje">Graf med toppunkt og bunnpunkt og fortegnslinje for den deriverte</title>
@@ -201,39 +103,246 @@
 <text x="288" y="372.4" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
 <text x="8" y="330.4" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">f</tspan>′(<tspan font-style="italic">x</tspan>)</text>
 </svg>
-    <figcaption>Grafen med toppunkt og bunnpunkt, og fortegnslinja for f′.</figcaption>
+    <figcaption>Grafen til f(x) = 2x³ + 3x² − 12x med toppunkt (−2, 20) og bunnpunkt (1, −7). Under: fortegnslinja for f′(x) = 6(x − 1)(x + 2).</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Deriver $h(x)=(x+2)(x-3)$.</p>
-    <p><em>Tenk slik:</em> Multipliser ut først.</p>
-    <div class="brok-math">$h(x)=x^2-x-6\qquad h'(x)=2x-1$</div>
+  <h5>Terrassepunkt</h5>
+  <p>Ikke alle punkter med $f'(x)=0$ er ekstremalpunkter. Har $f'$ samme fortegn på begge sider, flater grafen bare ut et øyeblikk og fortsetter i samme retning. Et slikt punkt kalles et <strong>terrassepunkt</strong>. Funksjonen $f(x)=3x^5-20x^3$ har alle tre typene. Den deriverte er $f'(x)=15x^4-60x^2=15x^2(x+2)(x-2)$. Faktoren $15x^2$ er aldri negativ, så den skifter ikke fortegn i $x=0$.</p>
+  <figure class="fm-figur" id="fig-4H-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 416" role="img" aria-labelledby="t-4H-2 d-4H-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4H-2">Graf og fortegnslinje: toppunkt, terrassepunkt og bunnpunkt</title>
+<desc id="d-4H-2">Øverst grafen til f(x) = 3x⁵ − 20x³ med toppunkt (−2, 64), terrassepunkt (0, 0) og bunnpunkt (2, −64). Akseskalaene er ikke like. Under står fortegnslinjene med samme x-akse, og stiplede loddrette linjer går fra punktene på grafen ned gjennom fortegnslinjene i x = −2, 0 og 2. f′(x) = 15x²(x + 2)(x − 2). Heltrukket linje betyr positiv og stiplet betyr negativ. 15x² er positiv unntatt i 0. x + 2 er negativ før −2 og positiv etter. x − 2 er negativ før 2 og positiv etter. f′(x) er positiv før −2, negativ mellom −2 og 0, negativ mellom 0 og 2 og positiv etter 2. Nederst viser piler at f stiger, synker, synker og stiger. I −2 er det toppunkt, i 0 terrassepunkt fordi f′ ikke skifter fortegn, og i 2 bunnpunkt.</desc>
+<line x1="126.67" y1="226" x2="126.67" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="189.33" y1="226" x2="189.33" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="314.67" y1="226" x2="314.67" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="377.33" y1="226" x2="377.33" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="192.67" x2="440" y2="192.67" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="159.33" x2="440" y2="159.33" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="92.67" x2="440" y2="92.67" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="59.33" x2="440" y2="59.33" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="126.67" y1="40.67" x2="126.67" y2="226" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="377.33" y1="211.33" x2="377.33" y2="226" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="60" y1="126" x2="443" y2="126" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M452 126 L442 121.5 L442 130.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="252" y1="230" x2="252" y2="23" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M252 14 L247.5 24 L256.5 24 Z" fill="var(--fig-ink,#222)"/>
+<line x1="248" y1="192.67" x2="256" y2="192.67" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="244" y="198.17" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−50</text>
+<line x1="248" y1="59.33" x2="256" y2="59.33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="244" y="64.83" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">50</text>
+<text x="454" y="148" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="262" y="22" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M76.86 225.91 L77.74 217.7 L78.61 209.74 L79.49 202.02 L80.37 194.54 L81.25 187.3 L82.13 180.3 L83 173.52 L83.88 166.96 L84.76 160.62 L85.64 154.5 L86.52 148.59 L87.39 142.88 L88.27 137.37 L89.15 132.07 L90.03 126.95 L90.91 122.03 L91.78 117.3 L92.66 112.74 L93.54 108.36 L94.42 104.16 L95.3 100.13 L96.17 96.27 L97.05 92.56 L97.93 89.02 L98.81 85.64 L99.68 82.41 L100.56 79.32 L101.44 76.38 L102.32 73.59 L103.2 70.93 L104.07 68.41 L104.95 66.02 L105.83 63.76 L106.71 61.63 L107.59 59.62 L108.46 57.73 L109.34 55.95 L110.22 54.29 L111.1 52.74 L111.98 51.3 L112.85 49.97 L113.73 48.73 L114.61 47.6 L115.49 46.56 L116.36 45.61 L117.24 44.76 L118.12 43.99 L119 43.32 L119.88 42.72 L120.75 42.21 L121.63 41.77 L122.51 41.41 L123.39 41.12 L124.27 40.91 L125.14 40.76 L126.02 40.68 L126.9 40.67 L127.78 40.72 L128.66 40.82 L129.53 40.99 L130.41 41.21 L131.29 41.48 L132.17 41.81 L133.04 42.19 L133.92 42.61 L134.8 43.08 L135.68 43.6 L136.56 44.15 L137.43 44.75 L138.31 45.38 L139.19 46.05 L140.07 46.76 L140.95 47.5 L141.82 48.27 L142.7 49.08 L143.58 49.91 L144.46 50.76 L145.34 51.65 L146.21 52.55 L147.09 53.48 L147.97 54.43 L148.85 55.4 L149.72 56.39 L150.6 57.4 L151.48 58.42 L152.36 59.46 L153.24 60.5 L154.11 61.57 L154.99 62.64 L155.87 63.72 L156.75 64.81 L157.63 65.91 L158.5 67.01 L159.38 68.12 L160.26 69.23 L161.14 70.35 L162.02 71.47 L162.89 72.59 L163.77 73.71 L164.65 74.83 L165.53 75.95 L166.4 77.06 L167.28 78.18 L168.16 79.29 L169.04 80.39 L169.92 81.49 L170.79 82.59 L171.67 83.68 L172.55 84.76 L173.43 85.83 L174.31 86.9 L175.18 87.95 L176.06 89 L176.94 90.04 L177.82 91.06 L178.7 92.08 L179.57 93.08 L180.45 94.07 L181.33 95.05 L182.21 96.02 L183.08 96.97 L183.96 97.91 L184.84 98.83 L185.72 99.74 L186.6 100.64 L187.47 101.52 L188.35 102.38 L189.23 103.23 L190.11 104.07 L190.99 104.89 L191.86 105.69 L192.74 106.48 L193.62 107.25 L194.5 108 L195.38 108.74 L196.25 109.46 L197.13 110.16 L198.01 110.85 L198.89 111.51 L199.77 112.17 L200.64 112.8 L201.52 113.42 L202.4 114.02 L203.28 114.6 L204.15 115.17 L205.03 115.72 L205.91 116.25 L206.79 116.77 L207.67 117.27 L208.54 117.75 L209.42 118.22 L210.3 118.66 L211.18 119.1 L212.06 119.51 L212.93 119.92 L213.81 120.3 L214.69 120.67 L215.57 121.03 L216.45 121.36 L217.32 121.69 L218.2 122 L219.08 122.29 L219.96 122.57 L220.83 122.84 L221.71 123.09 L222.59 123.33 L223.47 123.56 L224.35 123.78 L225.22 123.98 L226.1 124.17 L226.98 124.34 L227.86 124.51 L228.74 124.66 L229.61 124.81 L230.49 124.94 L231.37 125.06 L232.25 125.18 L233.13 125.28 L234 125.38 L234.88 125.46 L235.76 125.54 L236.64 125.61 L237.51 125.67 L238.39 125.73 L239.27 125.78 L240.15 125.82 L241.03 125.86 L241.9 125.89 L242.78 125.92 L243.66 125.94 L244.54 125.96 L245.42 125.97 L246.29 125.98 L247.17 125.99 L248.05 125.99 L248.93 126 L249.81 126 L250.68 126 L251.56 126 L252.44 126 L253.32 126 L254.19 126 L255.07 126 L255.95 126.01 L256.83 126.01 L257.71 126.02 L258.58 126.03 L259.46 126.04 L260.34 126.06 L261.22 126.08 L262.1 126.11 L262.97 126.14 L263.85 126.18 L264.73 126.22 L265.61 126.27 L266.49 126.33 L267.36 126.39 L268.24 126.46 L269.12 126.54 L270 126.62 L270.87 126.72 L271.75 126.82 L272.63 126.94 L273.51 127.06 L274.39 127.19 L275.26 127.34 L276.14 127.49 L277.02 127.66 L277.9 127.83 L278.78 128.02 L279.65 128.22 L280.53 128.44 L281.41 128.67 L282.29 128.91 L283.17 129.16 L284.04 129.43 L284.92 129.71 L285.8 130 L286.68 130.31 L287.55 130.64 L288.43 130.97 L289.31 131.33 L290.19 131.7 L291.07 132.08 L291.94 132.49 L292.82 132.9 L293.7 133.34 L294.58 133.78 L295.46 134.25 L296.33 134.73 L297.21 135.23 L298.09 135.75 L298.97 136.28 L299.85 136.83 L300.72 137.4 L301.6 137.98 L302.48 138.58 L303.36 139.2 L304.23 139.83 L305.11 140.49 L305.99 141.15 L306.87 141.84 L307.75 142.54 L308.62 143.26 L309.5 144 L310.38 144.75 L311.26 145.52 L312.14 146.31 L313.01 147.11 L313.89 147.93 L314.77 148.77 L315.65 149.62 L316.53 150.48 L317.4 151.36 L318.28 152.26 L319.16 153.17 L320.04 154.09 L320.92 155.03 L321.79 155.98 L322.67 156.95 L323.55 157.93 L324.43 158.92 L325.3 159.92 L326.18 160.94 L327.06 161.96 L327.94 163 L328.82 164.05 L329.69 165.1 L330.57 166.17 L331.45 167.24 L332.33 168.32 L333.21 169.41 L334.08 170.51 L334.96 171.61 L335.84 172.71 L336.72 173.82 L337.6 174.94 L338.47 176.05 L339.35 177.17 L340.23 178.29 L341.11 179.41 L341.98 180.53 L342.86 181.65 L343.74 182.77 L344.62 183.88 L345.5 184.99 L346.37 186.09 L347.25 187.19 L348.13 188.28 L349.01 189.36 L349.89 190.43 L350.76 191.5 L351.64 192.54 L352.52 193.58 L353.4 194.6 L354.28 195.61 L355.15 196.6 L356.03 197.57 L356.91 198.52 L357.79 199.45 L358.66 200.35 L359.54 201.24 L360.42 202.09 L361.3 202.92 L362.18 203.73 L363.05 204.5 L363.93 205.24 L364.81 205.95 L365.69 206.62 L366.57 207.25 L367.44 207.85 L368.32 208.4 L369.2 208.92 L370.08 209.39 L370.96 209.81 L371.83 210.19 L372.71 210.52 L373.59 210.79 L374.47 211.01 L375.34 211.18 L376.22 211.28 L377.1 211.33 L377.98 211.32 L378.86 211.24 L379.73 211.09 L380.61 210.88 L381.49 210.59 L382.37 210.23 L383.25 209.79 L384.12 209.28 L385 208.68 L385.88 208.01 L386.76 207.24 L387.64 206.39 L388.51 205.44 L389.39 204.4 L390.27 203.27 L391.15 202.03 L392.02 200.7 L392.9 199.26 L393.78 197.71 L394.66 196.05 L395.54 194.27 L396.41 192.38 L397.29 190.37 L398.17 188.24 L399.05 185.98 L399.93 183.59 L400.8 181.07 L401.68 178.41 L402.56 175.62 L403.44 172.68 L404.32 169.59 L405.19 166.36 L406.07 162.98 L406.95 159.44 L407.83 155.73 L408.7 151.87 L409.58 147.84 L410.46 143.64 L411.34 139.26 L412.22 134.7 L413.09 129.97 L413.97 125.05 L414.85 119.93 L415.73 114.63 L416.61 109.12 L417.48 103.41 L418.36 97.5 L419.24 91.38 L420.12 85.04 L421 78.48 L421.87 71.7 L422.75 64.7 L423.63 57.46 L424.51 49.98 L425.39 42.26 L426.26 34.3 L427.14 26.09" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="126.67" cy="40.67" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="252" cy="126" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="377.33" cy="211.33" r="5" fill="var(--fig-ink,#222)"/>
+<text x="138.67" y="46.67" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(−2, 64)</text>
+<text x="260" y="114" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(0, 0)</text>
+<text x="365.33" y="217.33" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">(2, −64)</text>
+<text x="126.67" y="248" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">−2</text>
+<text x="252" y="248" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="377.33" y="248" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="126.67" y1="226" x2="126.67" y2="230" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="126.67" y1="256" x2="126.67" y2="364" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="252" y1="226" x2="252" y2="230" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="252" y1="256" x2="252" y2="364" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="377.33" y1="226" x2="377.33" y2="230" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="377.33" y1="256" x2="377.33" y2="364" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<text x="4" y="278" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">15<tspan font-style="italic">x</tspan><tspan dy="-7.14" font-size="16">2</tspan><tspan dy="7.14"> </tspan></text>
+<line x1="64" y1="272" x2="245" y2="272" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<line x1="259" y1="272" x2="440" y2="272" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<circle cx="252" cy="272" r="5.5" fill="var(--fig-ink,#222)"/>
+<text x="4" y="303" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 2</text>
+<line x1="64" y1="297" x2="119.67" y2="297" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<line x1="133.67" y1="297" x2="440" y2="297" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<circle cx="126.67" cy="297" r="5.5" fill="var(--fig-ink,#222)"/>
+<text x="4" y="328" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 2</text>
+<line x1="64" y1="322" x2="370.33" y2="322" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<line x1="384.33" y1="322" x2="440" y2="322" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<circle cx="377.33" cy="322" r="5.5" fill="var(--fig-ink,#222)"/>
+<text x="4" y="354" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">f</tspan>′(<tspan font-style="italic">x</tspan>)</text>
+<line x1="64" y1="348" x2="119.67" y2="348" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<line x1="133.67" y1="348" x2="245" y2="348" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<line x1="259" y1="348" x2="370.33" y2="348" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<line x1="384.33" y1="348" x2="440" y2="348" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<circle cx="126.67" cy="348" r="5.5" fill="var(--fig-ink,#222)"/>
+<circle cx="252" cy="348" r="5.5" fill="var(--fig-ink,#222)"/>
+<circle cx="377.33" cy="348" r="5.5" fill="var(--fig-ink,#222)"/>
+<text x="4" y="382" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>)</text>
+<line x1="76.07" y1="384" x2="95.25" y2="372.19" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M102.07 368 L92.04 368.88 L96.76 376.55 Z" fill="var(--fig-ink,#222)"/>
+<line x1="176.33" y1="368" x2="195.52" y2="379.81" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M202.33 384 L197.03 375.45 L192.31 383.12 Z" fill="var(--fig-ink,#222)"/>
+<line x1="301.67" y1="368" x2="320.85" y2="379.81" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M327.67 384 L322.36 375.45 L317.64 383.12 Z" fill="var(--fig-ink,#222)"/>
+<line x1="401.93" y1="384" x2="421.12" y2="372.19" stroke="var(--fig-ink,#222)" stroke-width="1.75" stroke-linecap="butt"/>
+<path d="M427.93 368 L417.91 368.88 L422.63 376.55 Z" fill="var(--fig-ink,#222)"/>
+<text x="126.67" y="382" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">topp</text>
+<text x="252" y="382" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">terrasse</text>
+<text x="377.33" y="382" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">bunn</text>
+<text x="240" y="410" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">Heltrukket linje: positiv. Stiplet linje: negativ.</text>
+</svg>
+    <figcaption>Toppunkt og bunnpunkt får vi der f′ skifter fortegn. I terrassepunktet er f′ = 0, men fortegnet skifter ikke.</figcaption>
+  </figure>
+  <h5>Tangenten</h5>
+  <p>Tangenten i $x=a$ går gjennom $(a, f(a))$ og har stigningstall $f'(a)$. Ettpunktsformelen fra 4B gir da $y-f(a)=f'(a)\cdot(x-a)$, altså $y=f'(a)\cdot(x-a)+f(a)$. Legg merke til at du setter inn tallet $a$ i $f'$. Tangenten er en rett linje og skal ikke inneholde $x^2$.</p>
+</section>
+
+<section class="brok-section" id="der-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Derivasjonsregler og ekstremalpunkt</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Definisjonen</strong>
+    <p>$f'(x)=\displaystyle\lim_{\Delta x\to 0}\dfrac{f(x+\Delta x)-f(x)}{\Delta x}$ er den momentane vekstfarten til $f$ og stigningstallet til tangenten i $(x, f(x))$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Derivasjonsregler i 1T</strong>
+    <p>$(k)'=0\qquad (a\cdot x)'=a\qquad (a\cdot x^n)'=n\cdot a\cdot x^{n-1}\qquad (f+g)'=f'+g'$</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fortegn og ekstremalpunkt</strong>
+    <p>$f'(x)>0$: grafen stiger. $f'(x)\lt 0$: grafen synker. I et punkt med $f'(x)=0$ gir skifte fra $+$ til $-$ toppunkt, skifte fra $-$ til $+$ bunnpunkt og ikke noe skifte et terrassepunkt.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Tangenten i $x=a$</strong>
+    <p>$y=f'(a)\cdot(x-a)+f(a)$</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>$f(x)$</th><th>$f'(x)$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$7$</td><td>$0$</td></tr>
+        <tr><td>$5x$</td><td>$5$</td></tr>
+        <tr><td>$x^2$</td><td>$2x$</td></tr>
+        <tr><td>$4x^3$</td><td>$12x^2$</td></tr>
+        <tr><td>$-2x^5$</td><td>$-10x^4$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="der-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Den deriverte av $x^2$ og $x^3$</h5>
+  <p>Vi bruker definisjonen og skriver $h$ for $\Delta x$. For $f(x)=x^2$ gir første kvadratsetning $(x+h)^2=x^2+2xh+h^2$. Da er</p>
+  <div class="brok-math">$\dfrac{(x+h)^2-x^2}{h}=\dfrac{2xh+h^2}{h}=2x+h\ \to\ 2x\quad\text{når } h\to 0$</div>
+  <p>For $f(x)=x^3$ ganger vi ut $(x+h)^3=(x+h)^2(x+h)=x^3+3x^2h+3xh^2+h^3$. Da er</p>
+  <div class="brok-math">$\dfrac{(x+h)^3-x^3}{h}=\dfrac{3x^2h+3xh^2+h^3}{h}=3x^2+3xh+h^2\ \to\ 3x^2$</div>
+  <p>Forkortingen med $h$ er lov fordi $h\neq 0$. Etter forkortingen har alle leddene unntatt det første en faktor $h$, og de går mot $0$. Det samme mønsteret gjelder for alle eksponenter $n$. Når du ganger ut $(x+h)^n$, får du $x^n+n\cdot x^{n-1}h$ pluss ledd med $h^2$ eller høyere potenser av $h$. Etter subtraksjon og deling på $h$ står bare $n\cdot x^{n-1}$ igjen når $h\to 0$.</p>
+  <h5>Konstanten, tallet foran og summen</h5>
+  <p>For $f(x)=k$ er telleren $k-k=0$, så differansekvotienten er $0$ for alle $h$. For $f(x)=a\cdot x$ er telleren $a(x+h)-ax=ah$, så kvotienten er $a$. Tallet foran følger med som en felles faktor:</p>
+  <div class="brok-math">$\dfrac{a\cdot g(x+h)-a\cdot g(x)}{h}=a\cdot\dfrac{g(x+h)-g(x)}{h}\ \to\ a\cdot g'(x)$</div>
+  <p>For en sum deler vi brøken i to, fordi en brøk med felles nevner kan splittes:</p>
+  <div class="brok-math">$\dfrac{\left(f(x+h)+g(x+h)\right)-\left(f(x)+g(x)\right)}{h}=\dfrac{f(x+h)-f(x)}{h}+\dfrac{g(x+h)-g(x)}{h}\ \to\ f'(x)+g'(x)$</div>
+  <p>Til sammen gir dette $(a\cdot x^n)'=n\cdot a\cdot x^{n-1}$ og at polynomer kan deriveres ledd for ledd.</p>
+  <h5>Fortegnet til $f'$ og retningen på grafen</h5>
+  <p>Nær et punkt ligger grafen nesten oppå tangenten: $f(x+h)\approx f(x)+f'(x)\cdot h$ for små $h$. Er $f'(x)>0$, blir $f(x+h)$ større enn $f(x)$ når vi går litt til høyre. Grafen stiger altså der. Er $f'(x)\lt 0$, blir $f(x+h)$ mindre, og grafen synker. Er $f'(x)>0$ i hele intervallet, stiger grafen gjennom hele intervallet.</p>
+  <h5>Fortegnsskifte gir toppunkt eller bunnpunkt</h5>
+  <p>Anta at $f'(a)=0$, at $f'>0$ like til venstre for $a$ og at $f'\lt 0$ like til høyre. Da stiger grafen fram til $x=a$ og synker etterpå. Ingen punkter i nærheten ligger høyere enn $(a, f(a))$, og det er et toppunkt. Med motsatt skifte er det et bunnpunkt. I 4G så vi at $f'(a)=0$ må gjelde i et toppunkt. Det omvendte stemmer ikke. For $f(x)=x^3$ er $f'(x)=3x^2$ og $f'(0)=0$, men $3x^2>0$ på begge sider. Grafen stiger hele veien, og origo er et terrassepunkt. Derfor trenger vi fortegnslinja.</p>
+</section>
+
+<section class="brok-section" id="der-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Du har $40$ m gjerde og skal lage et rektangulært område. Hvilke sider gir størst areal?</p>
-    <p><em>Tenk slik:</em> Hvis den ene siden er $x$, er den andre $20-x$, fordi to sider til sammen er $20$ m.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Deriver $f(x)=2x^4-3x^2+5x-1$.</p>
+    <p><em>Tenk slik:</em> Ett ledd om gangen. Gang eksponenten med tallet foran, og trekk $1$ fra eksponenten.</p>
+    <div class="brok-math">$f'(x)=4\cdot 2x^3-2\cdot 3x+5-0=8x^3-6x+5$</div>
+    <p><strong>Svar:</strong> $f'(x)=8x^3-6x+5$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Deriver $h(x)=(x+2)(x-3)$.</p>
+    <p><em>Tenk slik:</em> Reglene gjelder for summer av potenser. Gang ut først.</p>
+    <div class="brok-math">$h(x)=x^2-3x+2x-6=x^2-x-6\qquad h'(x)=2x-1$</div>
+    <p><strong>Svar:</strong> $h'(x)=2x-1$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Bruk definisjonen til å finne $f'(x)$ når $f(x)=x^2+3x$.</p>
+    <p><em>Tenk slik:</em> Sett inn $x+h$, trekk fra $f(x)$, forkort med $h$ og la $h$ gå mot $0$.</p>
+    <div class="brok-math">$f(x+h)-f(x)=x^2+2xh+h^2+3x+3h-x^2-3x=2xh+h^2+3h$</div>
+    <div class="brok-math">$\dfrac{2xh+h^2+3h}{h}=2x+h+3\ \to\ 2x+3$</div>
+    <p>Reglene gir det samme: $(x^2)'+(3x)'=2x+3$.</p>
+    <p><strong>Svar:</strong> $f'(x)=2x+3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $f(x)=x^2-4x+1$. Stiger eller synker grafen i $x=3$? Finn tangenten der.</p>
+    <p><em>Tenk slik:</em> Fortegnet til $f'(3)$ gir retningen. Tangenten trenger både $f(3)$ og $f'(3)$.</p>
+    <div class="brok-math">$f'(x)=2x-4\qquad f'(3)=2\qquad f(3)=9-12+1=-2$</div>
+    <div class="brok-math">$y=2(x-3)+(-2)=2x-8$</div>
+    <p><strong>Svar:</strong> Grafen stiger i $x=3$, fordi $f'(3)=2>0$. Tangenten er $y=2x-8$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Finn toppunkt og bunnpunkt til $f(x)=2x^3+3x^2-12x$.</p>
+    <p><em>Tenk slik:</em> Deriver, sett $f'(x)=0$ og faktoriser. Lag fortegnslinje med én linje per faktor.</p>
+    <div class="brok-math">$f'(x)=6x^2+6x-12=6(x^2+x-2)=6(x-1)(x+2)$</div>
+    <p>Faktoriseringen kommer fra sum og produkt: $2\cdot(-1)=-2$ og $2+(-1)=1$. Nullpunktene er $x=-2$ og $x=1$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -2$</th><th>$-2$</th><th>$-2\lt x\lt 1$</th><th>$1$</th><th>$x>1$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x+2$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-1$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+          <tr><td>$f'(x)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="brok-math">$f(-2)=2\cdot(-8)+3\cdot 4+24=-16+12+24=20\qquad f(1)=2+3-12=-7$</div>
+    <p><strong>Svar:</strong> Toppunkt i $(-2, 20)$ og bunnpunkt i $(1, -7)$. Det er grafen i figuren over.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Du har $40$ m gjerde og skal lage et rektangulært område. Hvilke sider gir størst areal?</p>
+    <p><em>Tenk slik:</em> Er den ene siden $x$, er den andre $20-x$, fordi to nabosider til sammen er halve gjerdet. Da er $0\lt x\lt 20$.</p>
     <div class="brok-math">$A(x)=x(20-x)=20x-x^2\qquad A'(x)=20-2x$</div>
-    <p>$A'(x)=0$ gir $x=10$. $A'$ er positiv for $x\lt 10$ og negativ for $x>10$, så det er et toppunkt. Arealet er størst med sidene $10$ m og $10$ m. Da er $A(10)=100$ m².</p>
+    <div class="brok-math">$A'(x)=0\ \Rightarrow\ x=10\qquad A(10)=10\cdot 10=100$</div>
+    <p>$A'(x)>0$ for $x\lt 10$ og $A'(x)\lt 0$ for $x>10$, så $x=10$ gir et toppunkt.</p>
+    <p><strong>Svar:</strong> Et kvadrat med sider $10$ m gir størst areal, $100$ m².</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Har $f(x)=x^3$ et ekstremalpunkt i $x=0$?</p>
-    <p><em>Tenk slik:</em> Se på fortegnet til $f'$ på hver side.</p>
-    <div class="brok-math">$f'(x)=3x^2\qquad f'(-1)=3\qquad f'(1)=3$</div>
-    <p>$f'$ er positiv på begge sider. Grafen stiger hele tiden, så det er ikke noe ekstremalpunkt, selv om $f'(0)=0$.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Finn alle punkter med vannrett tangent på grafen til $f(x)=3x^5-20x^3$, og avgjør hva slags punkter det er.</p>
+    <p><em>Tenk slik:</em> Ta ut felles faktor $15x^2$. Den er aldri negativ, så den skifter ikke fortegn.</p>
+    <div class="brok-math">$f'(x)=15x^4-60x^2=15x^2(x^2-4)=15x^2(x+2)(x-2)$</div>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -2$</th><th>$-2$</th><th>$-2\lt x\lt 0$</th><th>$0$</th><th>$0\lt x\lt 2$</th><th>$2$</th><th>$x>2$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$15x^2$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x+2$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-2$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+          <tr><td>$f'(x)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="brok-math">$f(-2)=3\cdot(-32)-20\cdot(-8)=-96+160=64\qquad f(0)=0\qquad f(2)=96-160=-64$</div>
+    <p><strong>Svar:</strong> Toppunkt i $(-2, 64)$, terrassepunkt i $(0, 0)$ og bunnpunkt i $(2, -64)$. I $x=0$ er $f'$ negativ på begge sider.</p>
   </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Finn tangenten til $f(x)=x^3-2x$ i punktet der $x=1$.</p>
-    <p><em>Tenk slik:</em> Følg de tre trinnene.</p>
-    <div class="brok-math">$f(1)=1-2=-1,\qquad f'(x)=3x^2-2,\qquad f'(1)=1$</div>
-    <div class="brok-math">$y-(-1)=1\cdot(x-1) \ \Rightarrow\ y=x-2$</div>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En stein kastes rett opp, og høyden er $h(t)=-5t^2+20t+1$ meter. Finn $h'(1)$ og $h'(3)$, og tolk svarene. Når er steinen høyest, og hvor høyt kommer den?</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En stein kastes rett opp, og høyden er $h(t)=-5t^2+20t+1$ meter etter $t$ sekunder. Finn $h'(1)$ og $h'(3)$, og tolk svarene. Når er steinen høyest, og hvor høyt kommer den?</p>
     <p><em>Tenk slik:</em> $h'(t)$ er farten oppover i meter per sekund. Steinen er høyest når $h'(t)=0$.</p>
-    <div class="brok-math">$h'(t)=-10t+20,\qquad h'(1)=10,\qquad h'(3)=-10$</div>
-    <p>Etter $1$ s stiger steinen med $10$ m/s. Etter $3$ s faller den med $10$ m/s.</p>
-    <div class="brok-math">$-10t+20=0 \ \Rightarrow\ t=2,\qquad h(2)=-20+40+1=21$</div>
-    <p>Steinen er høyest etter $2$ s, $21$ m over bakken. $h'$ skifter fra $+$ til $-$ i $t=2$, så det er et toppunkt.</p>
+    <div class="brok-math">$h'(t)=-10t+20\qquad h'(1)=10\qquad h'(3)=-10$</div>
+    <div class="brok-math">$h'(t)=0\ \Rightarrow\ t=2\qquad h(2)=-20+40+1=21$</div>
+    <p>Etter $1$ s stiger steinen med $10$ m/s. Etter $3$ s faller den med $10$ m/s. $h'$ skifter fra $+$ til $-$ i $t=2$, så det er et toppunkt.</p>
+    <p><strong>Svar:</strong> Steinen er høyest etter $2$ s, $21$ m over bakken.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Av en kvadratisk plate på $12$ cm $\times$ $12$ cm skal du lage en eske uten lokk. Du klipper bort et kvadrat med side $x$ i hvert hjørne og bretter opp kantene. Hvilken $x$ gir størst volum?</p>
+    <p><em>Tenk slik:</em> Bunnen blir et kvadrat med side $12-2x$, og høyden er $x$. Det gir mening bare for $0\lt x\lt 6$.</p>
+    <div class="brok-math">$V(x)=x(12-2x)^2=4x^3-48x^2+144x$</div>
+    <div class="brok-math">$V'(x)=12x^2-96x+144=12(x^2-8x+12)=12(x-2)(x-6)$</div>
+    <p>I intervallet $0\lt x\lt 6$ er $x-6\lt 0$. Da er $V'(x)>0$ for $x\lt 2$ og $V'(x)\lt 0$ for $2\lt x\lt 6$. Det gir toppunkt i $x=2$.</p>
+    <div class="brok-math">$V(2)=2\cdot(12-4)^2=2\cdot 64=128$</div>
+    <p><strong>Svar:</strong> Klipp bort kvadrater med side $2$ cm. Esken får volumet $128$ cm³.</p>
   </div>
 </section>
 
@@ -242,30 +351,32 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: å glemme å trekke fra $1$ i eksponenten.</strong></p>
-    <div class="brok-math">$12x^4 \neq 12x^3$</div>
-    <p>$(3x^4)'=12x^3$. Prøv med $x=2$. Da er $12\cdot 2^4=192$, men $12\cdot 2^3=96$.</p>
+    <p><strong>Feil 1: å la konstanten stå igjen.</strong></p>
+    <div class="brok-math">$(3x^4-2x+6)' \neq 12x^3-2+6$</div>
+    <p>Konstanten $6$ endrer seg ikke og har derivert $0$. Riktig er $12x^3-2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å beholde konstantleddet.</strong></p>
-    <p>$(x^2+5)'=2x$, ikke $2x+5$. Konstanten flytter grafen opp, men gjør den ikke brattere.</p>
+    <p><strong>Feil 2: å glemme å trekke $1$ fra eksponenten.</strong></p>
+    <div class="brok-math">$(3x^4)' \neq 12x^4$</div>
+    <p>Riktig er $12x^3$. Prøv med $x=1$: tangenten til $3x^4$ i $(1, 3)$ har stigningstall $12$ etter begge formlene, men i $x=2$ gir de $96$ og $192$. Bare $12\cdot 2^3=96$ stemmer med differansekvotienten.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å oppgi bare $x$-verdien.</strong></p>
-    <p>$f'(x)=0$ gir $x$-koordinaten. Et punkt trenger også $y$-koordinaten, som du finner i $f(x)$, ikke i $f'(x)$. I eksempel 3 er $f'(-2)=0$, men toppunktet er $(-2,20)$.</p>
+    <p><strong>Feil 3: å derivere et produkt faktor for faktor.</strong></p>
+    <p>$h(x)=(x+2)(x-3)$ har ikke derivert $1\cdot 1=1$. Gang ut først: $h(x)=x^2-x-6$, så $h'(x)=2x-1$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å hoppe over fortegnslinja.</strong></p>
-    <p>$f'(x)=0$ alene sier ikke om det er toppunkt, bunnpunkt eller ingen av delene, se eksempel 6.</p>
+    <p><strong>Feil 4: å tro at $f'(x)=0$ alltid gir toppunkt eller bunnpunkt.</strong></p>
+    <p>For $f(x)=x^3$ er $f'(0)=0$, men grafen stiger på begge sider. Lag alltid fortegnslinje og se etter fortegnsskifte.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å derivere hver faktor i et produkt.</strong></p>
-    <p>$(x+1)(x-1)=x^2-1$ har derivert $2x$, ikke $1\cdot 1=1$. Prøv med $x=1$. Da er $2\cdot 1=2$, ikke $1$. Multipliser ut først.</p>
+    <p><strong>Feil 5: å bruke $f'(x)$ i stedet for $f'(a)$ i tangentlikningen.</strong></p>
+    <p>I eksempel 4 er tangenten $y=2(x-3)-2$, ikke $y=(2x-4)(x-3)-2$. Det siste er ikke en rett linje.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Regn ut $f$ i et punkt litt til venstre og litt til høyre for toppunktet. Begge verdiene skal være mindre.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å svare bare med $x$-verdien.</strong></p>
+    <p>Et toppunkt er et punkt. I eksempel 5 er svaret $(-2, 20)$, ikke bare $x=-2$. Spør oppgaven om største verdi, er svaret $20$.</p>
   </div>
 </section>
 
@@ -274,18 +385,27 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Du kan kontrollere både den deriverte og ekstremalpunktene.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Deriver ledd for ledd, faktoriser $f'(x)$ og lag fortegnslinje. Vis utregningen av $y$-koordinatene. Tallene er valgt slik at $f'(x)=0$ kan løses med felles faktor, sum og produkt eller abc-formelen.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
-    <li>Skriv <code>f(x)=2x^3+3x^2-12x</code> og så <code>f'(x)</code>. Da tegnes den deriverte.</li>
-    <li>I CAS gir <code>Derivert(f)</code> uttrykket for $f'(x)$, og <code>Løs(f'(x)=0)</code> gir $x=-2$ og $x=1$.</li>
-    <li><code>Ekstremalpunkt(f)</code> markerer toppunktet og bunnpunktet. <code>Tangent(3,f)</code> tegner tangenten der $x=3$.</li>
+    <li>Skriv <code>f(x)=2x^3+3x^2-12x</code>. Da gir <code>Derivert(f)</code> funksjonen $6x^2+6x-12$.</li>
+    <li><code>Ekstremalpunkt(f)</code> gir punktene $(-2, 20)$ og $(1, -7)$ for et polynom.</li>
+    <li><code>Tangent(3,g)</code> tegner tangenten i $x=3$ når <code>g(x)=x^2-4x+1</code>. Likningen blir $y=2x-8$.</li>
+    <li>I CAS gir <code>Løs(f'(x)=0)</code> løsningene $x=-2$ og $x=1$. <code>f(-2)</code> gir $20$.</li>
+    <li>For praktiske oppgaver med begrenset definisjonsmengde, som esken i eksempel 9, bruker du <code>Funksjon(4x^3-48x^2+144x,0,6)</code> og så <code>Ekstremalpunkt</code>.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet anslår $f'(2)$ for funksjonen i eksempel 3 med et lite intervall rundt $x=2$. Eksakt er $f'(2)=24+12-12=24$.</p>
-  <pre><code>def f(x):
-    return 2*x**3 + 3*x**2 - 12*x
+  <p><strong>Del 2: Python.</strong> Med SymPy kan Python derivere, faktorisere og løse likningen $f'(x)=0$ for funksjonen i eksempel 5.</p>
+  <pre><code>from sympy import symbols, diff, solve, factor
 
-h = 0.000001
-print(round((f(2 + h) - f(2 - h)) / (2*h), 3))   # 24.0</code></pre>
+x = symbols('x')
+f = 2*x**3 + 3*x**2 - 12*x
+fd = diff(f, x)
+print(fd)                                 # 6*x**2 + 6*x - 12
+print(factor(fd))                         # 6*(x - 1)*(x + 2)
+nullpunkter = solve(fd, x)
+print(nullpunkter)                        # [-2, 1]
+print([f.subs(x, r) for r in nullpunkter])  # [20, -7]</code></pre>
+  <p>Python finner $x$-verdiene og $y$-verdiene, men ikke hva slags punkter det er. Det avgjør du med fortegnslinja.</p>
 </section>
 
 <section class="brok-section" id="der-sjekk">
@@ -295,20 +415,28 @@ print(round((f(2 + h) - f(2 - h)) / (2*h), 3))   # 24.0</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Deriver $f(x)=5x^3-x+7$.</span></summary>
-    <div class="brok-sjekk-svar">$f'(x)=15x^2-1$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva forteller $f'(2)=-3$ om grafen til $f$?</span></summary>
+    <div class="brok-sjekk-svar">Tangenten i $x=2$ har stigningstall $-3$. Grafen synker der, og den momentane vekstfarten er $-3$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">$f'(2)=-3$. Stiger eller synker grafen i $x=2$?</span></summary>
-    <div class="brok-sjekk-svar">Den synker, fordi den deriverte er negativ.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Deriver $g(x)=\dfrac{1}{2}x^4-3x+7$.</span></summary>
+    <div class="brok-sjekk-svar">$g'(x)=4\cdot\dfrac{1}{2}x^3-3=2x^3-3$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor er ikke $f'(x)=0$ nok til å si at det er et toppunkt?</span></summary>
-    <div class="brok-sjekk-svar">Den deriverte kan være $0$ uten å skifte fortegn, som for $f(x)=x^3$ i $x=0$. Du må sjekke fortegnslinja.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn bunnpunktet til $f(x)=x^2-6x+5$.</span></summary>
+    <div class="brok-sjekk-svar">$f'(x)=2x-6=0$ gir $x=3$. $f'$ skifter fra $-$ til $+$, og $f(3)=9-18+5=-4$. Bunnpunktet er $(3, -4)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er tangenten til $f(x)=x^2$ i $x=0$?</span></summary>
-    <div class="brok-sjekk-svar">$y=0$, altså $x$-aksen.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev finner tangenten til $f(x)=x^3$ i $x=1$ og skriver $y=3x^2(x-1)+1$.</span></summary>
+    <div class="brok-sjekk-svar">Eleven har brukt $f'(x)=3x^2$ i stedet for tallet $f'(1)=3$. Riktig tangent er $y=3(x-1)+1=3x-2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Om en funksjon vet du at $f'(x)=(x-1)^2$. Har $f$ et ekstremalpunkt i $x=1$?</span></summary>
+    <div class="brok-sjekk-svar">Nei. $(x-1)^2\geq 0$, så $f'$ er positiv på begge sider av $1$. Grafen stiger hele veien, og $x=1$ gir et terrassepunkt.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du skal finne den største verdien av en modell $O(x)$ for $0\leq x\leq 50$ på Del 2. Hvilken framgangsmåte velger du?</span></summary>
+    <div class="brok-sjekk-svar">Definer modellen med <code>Funksjon</code> på intervallet og bruk <code>Ekstremalpunkt</code> eller <code>Løs(O'(x)=0)</code>. Kontroller at punktet ligger i intervallet, og sammenlign med verdiene i endepunktene.</div>
   </details>
 </section>
 
@@ -317,34 +445,34 @@ print(round((f(2 + h) - f(2 - h)) / (2*h), 3))   # 24.0</code></pre>
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.50">Oppgave 4.50</a></td><td>Hva den deriverte er, og hva fortegnet forteller</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.51">Oppgave 4.51</a></td><td>Deriver lineære og konstante funksjoner</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.50">Oppgave 4.50</a></td><td>Hva den deriverte og fortegnet forteller</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.51">Oppgave 4.51</a></td><td>Deriver lineære funksjoner og konstanter</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.52">Oppgave 4.52</a></td><td>Hva en fortegnslinje viser</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.53">Oppgave 4.53</a></td><td>Nullpunkter, derivert og fortegnslinjer for en parabel</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.54">Oppgave 4.54</a></td><td>Skisser $f$ fra fortegnslinja til $f'$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D1">Oppgave 4H.D1</a></td><td>Deriver $a\cdot x^n$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.53">Oppgave 4.53</a></td><td>Fortegnslinje for $g(x)$ og $g'(x)$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.54">Oppgave 4.54</a></td><td>Skisser $f$ ut fra fortegnet til $f'$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D1">Oppgave 4H.D1</a></td><td>Deriver potenser med tall foran</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D2">Oppgave 4H.D2</a></td><td>Deriver ledd for ledd</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D3">Oppgave 4H.D3</a></td><td>Stiger eller synker grafen?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D3">Oppgave 4H.D3</a></td><td>Stiger eller synker grafen i et punkt?</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D4">Oppgave 4H.D4</a></td><td>Finn feilene i en derivasjon</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D5">Oppgave 4H.D5</a></td><td>Vannrett tangent for en tredjegradsfunksjon</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.55">Oppgave 4.55</a></td><td>Stigningstall og likninger for en tredjegradsfunksjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.D5">Oppgave 4H.D5</a></td><td>Finn punktene med vannrett tangent</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.55">Oppgave 4.55</a></td><td>Tredjegradsfunksjon: derivert og stigningstall</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.56">Oppgave 4.56</a></td><td>Kontroller en funksjon ut fra den deriverte</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4.57">Oppgave 4.57</a></td><td>Skisser en funksjon ut fra opplysninger</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.9">Ekstraøving 1 (4H.9)</a></td><td>Deriver, også et produkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.9">Ekstraøving 1 (4H.9)</a></td><td>Deriver tre funksjoner</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.10">Ekstraøving 2 (4H.10)</a></td><td>Bunnpunkt og tangent</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.11">Ekstraøving 3 (4H.11)</a></td><td>Toppunkt og bunnpunkt med fortegnslinje</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.11">Ekstraøving 3 (4H.11)</a></td><td>Topp- og bunnpunkt med fortegnslinje</td></tr>
         <tr><td><a href="/oppgaver/kap4/4H#oppgave-4H.12">Ekstraøving 4 (4H.12)</a></td><td>Størst mulig overskudd</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4H har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste kapittel starter med <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</p>
+  <p>Oppgave 4H.D1 og 4H.D2 trener reglene. Oppgave 4H.D4 er en «finn feilen»-oppgave som passer med feil 1 og 2 over. Ekstraøving 3 bruker samme metode som eksempel 5.</p>
 </section>
 
 <section class="brok-section" id="der-oppsummering">
@@ -358,16 +486,14 @@ print(round((f(2 + h) - f(2 - h)) / (2*h), 3))   # 24.0</code></pre>
         <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>Deriver</td><td>$(2x^4-3x^2+5x-1)'=8x^3-6x+5$</td><td>Ledd for ledd, konstanten blir $0$</td></tr>
+        <tr><td>Hva er $f'(x)$?</td><td>$(x^2)'=2x$</td><td>Grenseverdien av differansekvotienten</td></tr>
+        <tr><td>Derivere</td><td>$(2x^4-3x^2+5x-1)'=8x^3-6x+5$</td><td>Ledd for ledd, konstanten blir $0$</td></tr>
         <tr><td>Stiger eller synker?</td><td>$f'(3)=2>0$</td><td>Fortegnet til $f'$</td></tr>
-        <tr><td>Ekstremalpunkt</td><td>Toppunkt $(-2,20)$</td><td>$f'(x)=0$ og fortegnslinje</td></tr>
-        <tr><td>Tangent</td><td>$y=f'(a)(x-a)+f(a)$</td><td>Trenger både $f(a)$ og $f'(a)$</td></tr>
+        <tr><td>Ekstremalpunkt</td><td>$f'(x)=6(x-1)(x+2)$</td><td>Fortegnsskifte, regn ut $f(x)$</td></tr>
+        <tr><td>Terrassepunkt</td><td>$x^3$ i $x=0$</td><td>$f'=0$ uten fortegnsskifte</td></tr>
+        <tr><td>Tangent</td><td>$y=f'(a)(x-a)+f(a)$</td><td>Sett inn tallet $a$</td></tr>
       </tbody>
     </table>
   </div>
-  <ul class="brok-list">
-    <li>$f'(x)$ er stigningstallet til tangenten.</li>
-    <li>Multipliser ut produkter før du deriverer.</li>
-    <li>Fortegnsskifte i $f'$ avgjør om det er toppunkt eller bunnpunkt.</li>
-  </ul>
+  <p>Den deriverte binder sammen alt i kapittel 4: stigningstall fra 4B, grafene fra 4C og vekstfart fra 4G. I kapittel 6 bruker du de samme ideene på modeller fra virkeligheten, for eksempel når du skal finne når en størrelse vokser raskest eller er størst.</p>
 </section>

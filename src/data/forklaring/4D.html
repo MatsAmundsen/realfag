@@ -1,10 +1,10 @@
-<p class="brok-lead">En rasjonal funksjon er en brøk med polynomer i teller og nevner. Grafen har ofte to greiner og linjer den nærmer seg, kalt asymptoter. Her lærer du å finne dem og forklare hvorfor de er der. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En rasjonal funksjon er en brøk med polynomer i teller og nevner. Der nevneren blir $0$, får grafen et brudd. Langt ute kan den legge seg inntil en rett linje. I 3E løste du rasjonale likninger og i 4C tegnet du polynomer. Her lærer du å finne asymptotene og å begrunne hvorfor grafen oppfører seg slik.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#raf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#raf-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#raf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#raf-regler" class="brok-nav-card"><span>4</span>Asymptoter</a>
+  <a href="#raf-setninger" class="brok-nav-card"><span>4</span>Regler for asymptoter</a>
   <a href="#raf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#raf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#raf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å kjenne igjen en rasjonal funksjon</li>
-    <li>å finne definisjonsmengden, nullpunktene og skjæringen med $y$-aksen</li>
-    <li>å finne loddrette asymptoter og skille dem fra hull i grafen</li>
-    <li>å finne vannrett asymptote ved å sammenligne gradene i teller og nevner</li>
-    <li>å bestemme $f(x)=\dfrac{ax+b}{x-c}$ fra asymptotene og ett punkt</li>
-    <li>å bruke polynomdivisjon til å se hva grafen gjør for store $x$</li>
+    <li>å kjenne igjen en rasjonal funksjon og finne definisjonsmengden</li>
+    <li>å finne nullpunkt, skjæring med $y$-aksen og loddrett asymptote, og å skille en asymptote fra et hull i grafen</li>
+    <li>å finne den vannrette asymptoten $y=\dfrac{a}{c}$ for $f(x)=\dfrac{ax+b}{cx+d}$ og lese grenseverdier ut fra grafen</li>
+    <li>å skrive funksjonen på restform og avgjøre på hvilken side av asymptoten grafen ligger</li>
+    <li>å finne verdimengden og å bestemme ukjente tall i uttrykket ut fra asymptoter og punkter</li>
+    <li>å begrunne asymptotene ved å dele teller og nevner på $x$</li>
   </ul>
 </section>
 
@@ -35,9 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Algebraiske brøker, og at nevneren ikke kan være $0$. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
     <li>Definisjonsmengde, verdimengde og nullpunkt. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
-    <li>Polynomfunksjoner og grad. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+    <li>Algebraiske brøker og forkorting med felles faktor. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Rasjonale likninger og hvorfor nevneren ikke kan være $0$. Se <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</li>
     <li>Polynomdivisjon. Se <a href="/oppgaver/kap3/3G">3G Polynomdivisjon</a>.</li>
   </ul>
 </section>
@@ -47,84 +47,14 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: hva er en rasjonal funksjon?</h5>
-  <p>En <strong>rasjonal funksjon</strong> er en brøk der både teller og nevner er polynomer. En polynomfunksjon er et spesialtilfelle med konstant nevner. I dette delkapitlet ser vi på de rasjonale funksjonene der nevneren inneholder $x$. Eksempler er $\dfrac{1}{x}$ og $\dfrac{2x+1}{x-1}$.</p>
-  <h5>Steg 2: definisjonsmengden</h5>
-  <p>Du kan ikke dele på $0$. Finn derfor nullpunktene til nevneren, og ta dem ut. For $\dfrac{2x+1}{x-1}$ er $D_f=\mathbb{R}\setminus\{1\}$, som leses «alle reelle tall unntatt $1$».</p>
-  <h5>Steg 3: nullpunkter</h5>
-  <p>En brøk er $0$ når telleren er $0$ og nevneren ikke er $0$. Nullpunktene finner du altså i telleren.</p>
-  <h5>Steg 4: loddrett asymptote</h5>
-  <p>Nær et tall der nevneren er $0$ og telleren ikke er $0$, deler du et tall som ikke er lite på et svært lite tall. Da blir funksjonsverdien svært stor positiv eller negativ. Grafen nærmer seg en loddrett linje $x=k$ uten å nå den. Linja kalles en <strong>loddrett asymptote</strong>. Hvis telleren også er $0$ i samme punkt, må du forkorte først. Er nevneren fortsatt $0$ etter forkortingen, er det en loddrett asymptote. Er den ikke det, blir det et <strong>hull</strong> i grafen.</p>
-  <h5>Steg 5: vannrett asymptote</h5>
-  <p>For store positive og negative $x$ er det leddene med høyest grad som teller mest. Grafen kan da nærme seg en vannrett linje $y=L$, kalt en <strong>vannrett asymptote</strong>. Sammenlign graden i teller og nevner (se boksen under).</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: skisser grafen i fem trinn</h5>
-  <ol class="brok-list">
-    <li>Faktoriser teller og nevner, og stryk felles faktorer. Husk at de strøkne $x$-verdiene fortsatt er utenfor definisjonsmengden (hull i grafen).</li>
-    <li>Nullpunkter i nevneren gir loddrette asymptoter.</li>
-    <li>Nullpunkter i telleren gir nullpunkter for funksjonen.</li>
-    <li>Sammenlign gradene for å finne vannrett asymptote.</li>
-    <li>Regn ut én eller to funksjonsverdier på hver side av den loddrette asymptoten, så du vet hvilken vei greinene går.</li>
-  </ol>
-  </div>
-</section>
-
-<section class="brok-section" id="raf-regler">
-  <div class="brok-section-head">
-    <div class="brok-num">4</div>
-    <h4>Definisjonsmengde, nullpunkt og asymptoter</h4>
-  </div>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>Hva</th><th>Slik finner du det</th><th>Skrives</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Definisjonsmengde</td><td>Ta ut alle $x$ der nevneren er $0$</td><td>$D_f=\mathbb{R}\setminus\{k\}$</td></tr>
-        <tr><td>Nullpunkt</td><td>Teller $=0$ og nevner $\neq 0$</td><td>$x=\ldots$</td></tr>
-        <tr><td>Loddrett asymptote</td><td>Nevner $=0$ og teller $\neq 0$</td><td>$x=k$</td></tr>
-        <tr><td>Hull</td><td>Teller og nevner er begge $0$, og nevneren er ikke $0$ etter forkorting</td><td>Punktet er tatt ut av grafen</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Asymptoter og gradene</strong>
-    <ul class="brok-list">
-      <li>Graden i telleren er lavere enn i nevneren: $y=0$.</li>
-      <li>Gradene er like: $y=$ tallet foran høyeste potens i telleren delt på tallet foran høyeste potens i nevneren.</li>
-      <li>Telleren har høyere grad enn nevneren: ingen vannrett asymptote. Er graden bare én høyere, følger grafen etter polynomdivisjon en linje $y=ax+b$ for store $|x|$. Linja kalles en <strong>skrå asymptote</strong>.</li>
-    </ul>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <strong>Skrivemåten $a+\dfrac{r}{x-c}$</strong>
-    <p>En funksjon $\dfrac{ax+b}{x-c}$ kan alltid skrives som $a+\dfrac{r}{x-c}$, der $r=ac+b$. Hvis $r\neq 0$, ser du begge asymptotene direkte: $x=c$ og $y=a$. Funksjonen tar da aldri verdien $a$, og $V_f=\mathbb{R}\setminus\{a\}$. Hvis $r=0$, er $f(x)=a$ for $x\neq c$. Da er det et hull i $x=c$, ikke en asymptote.</p>
-  </div>
-</section>
-
-<section class="brok-section" id="raf-hvorfor">
-  <div class="brok-section-head">
-    <div class="brok-num">5</div>
-    <h4>Hvorfor stemmer det?</h4>
-  </div>
-  <h5>Hvorfor nærmer grafen seg asymptotene?</h5>
-  <p>Ta $f(x)=\dfrac{2x+1}{x-1}$. Skriv telleren som $2(x-1)+3$. Da blir</p>
-  <div class="brok-math">$\dfrac{2x+1}{x-1}=\dfrac{2(x-1)+3}{x-1}=2+\dfrac{3}{x-1}$</div>
-  <p>Når $x$ blir svært stor, positiv eller negativ, blir $\dfrac{3}{x-1}$ svært liten. Da kommer $f(x)$ nær $2$. Det er den vannrette asymptoten $y=2$. Brøken $\dfrac{3}{x-1}$ blir aldri $0$, så $f(x)$ blir aldri nøyaktig $2$.</p>
-  <p>Når $x$ kommer nær $1$, er nevneren $x-1$ svært liten. Da blir $\dfrac{3}{x-1}$ svært stor. Hvis $x$ er litt større enn $1$, er brøken stor og positiv. Hvis $x$ er litt mindre enn $1$, er den stor og negativ. Det er den loddrette asymptoten $x=1$. Du kan sjekke med tall: $f(1{,}01)=302$ og $f(0{,}99)=-298$.</p>
-</section>
-
-<section class="brok-section" id="raf-eksempler">
-  <div class="brok-section-head">
-    <div class="brok-num">6</div>
-    <h4>Gjennomgåtte eksempler</h4>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Gitt $f(x)=\dfrac{2x+1}{x-1}$. Finn $D_f$, nullpunkt, skjæring med $y$-aksen, asymptoter og $V_f$.</p>
-    <p><em>Tenk slik:</em> Nevneren gir $D_f$ og den loddrette asymptoten. Telleren gir nullpunktet.</p>
-    <p>Nevneren er $0$ for $x=1$. Telleren er da $3\neq 0$. Altså er $D_f=\mathbb{R}\setminus\{1\}$, og $x=1$ er loddrett asymptote. Telleren er $0$ for $x=-\dfrac{1}{2}$, som er nullpunktet.</p>
-    <div class="brok-math">$f(0)=\dfrac{1}{-1}=-1$</div>
-    <p>Gradene er like, så den vannrette asymptoten er $y=\dfrac{2}{1}=2$. Siden $f(x)=2+\dfrac{3}{x-1}$ aldri er $2$, er $V_f=\mathbb{R}\setminus\{2\}$.</p>
-  </div>
+  <h5>Hva er en rasjonal funksjon?</h5>
+  <p>En <strong>rasjonal funksjon</strong> er en brøk der både telleren og nevneren er polynomer, og nevneren ikke er et tall alene. Eksempler er $\dfrac{3}{x}$, $\dfrac{2x+1}{x-1}$ og $\dfrac{x+3}{x^2-9}$. Vi kan ikke dele på $0$, så alle $x$ som gjør nevneren lik $0$, må tas ut av definisjonsmengden. For $f(x)=\dfrac{2x+1}{x-1}$ er $D_f=\mathbb{R}\setminus\{1\}$.</p>
+  <h5>Nullpunkt og skjæring med $y$-aksen</h5>
+  <p>En brøk er $0$ når telleren er $0$ og nevneren ikke er det. For $f$ gir $2x+1=0$ nullpunktet $x=-\dfrac{1}{2}$. Skjæringen med $y$-aksen er $f(0)=\dfrac{1}{-1}=-1$.</p>
+  <h5>Loddrett asymptote</h5>
+  <p>Når $x$ nærmer seg $1$, går nevneren $x-1$ mot $0$, mens telleren nærmer seg $2\cdot 1+1=3$. Et tall nær $3$ delt på et tall nær $0$ blir stort i tallverdi. Grafen stuper ned eller skyter opp langs den loddrette linja $x=1$ uten å nå den. Linja kalles en <strong>loddrett asymptote</strong>.</p>
+  <h5>Vannrett asymptote</h5>
+  <p>Når $x$ blir stor i tallverdi, betyr tallene $+1$ og $-1$ lite. Telleren er omtrent $2x$, nevneren omtrent $x$, og brøken nærmer seg $\dfrac{2x}{x}=2$. Grafen legger seg inntil den vannrette linja $y=2$, som kalles en <strong>vannrett asymptote</strong>. Figuren viser begge asymptotene, nullpunktet og skjæringen med $y$-aksen.</p>
   <figure class="fm-figur" id="fig-4D-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-labelledby="t-4D-1-asymptoter d-4D-1-asymptoter" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4D-1-asymptoter">Graf med to asymptoter</title>
@@ -171,14 +101,86 @@
 <text x="206" y="379.6" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = 1</text>
 <text x="340.8" y="230" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = 2</text>
 </svg>
-    <figcaption>Grafen til f(x) med loddrett og vannrett asymptote.</figcaption>
+    <figcaption>f(x) = (2x + 1)/(x − 1) har loddrett asymptote x = 1, fordi nevneren er 0 og telleren 3. Den vannrette asymptoten er y = 2, forholdet mellom koeffisientene foran x.</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Gitt $g(x)=\dfrac{x+3}{x^2-9}$. Finn asymptotene, og avgjør om grafen har et hull.</p>
-    <p><em>Tenk slik:</em> Faktoriser nevneren med konjugatsetningen, og se etter en felles faktor.</p>
-    <div class="brok-math">$\dfrac{x+3}{x^2-9}=\dfrac{x+3}{(x-3)(x+3)}=\dfrac{1}{x-3}\quad\text{for}\ x\neq -3$</div>
-    <p>Nevneren er $0$ for $x=3$ og $x=-3$. I $x=-3$ er også telleren $0$, så der er det et hull, ikke en asymptote. Hullet ligger der $\dfrac{1}{x-3}$ ville vært $-\dfrac{1}{6}$. I $x=3$ er det en loddrett asymptote. Telleren har lavere grad enn nevneren, så $y=0$ er vannrett asymptote.</p>
-  </div>
+  <h5>Restform: hvilken side av asymptoten?</h5>
+  <p>Vi kan skrive telleren som $2(x-1)+3$. Da blir</p>
+  <div class="brok-math">$f(x)=\dfrac{2(x-1)+3}{x-1}=2+\dfrac{3}{x-1}$</div>
+  <p>Dette er <strong>restformen</strong>. Den viser asymptoten $y=2$ direkte, og den viser hvilken side grafen ligger på. For $x\gt 1$ er $\dfrac{3}{x-1}$ positiv, så grafen ligger over $y=2$. For $x\lt 1$ er brøken negativ, og grafen ligger under.</p>
+  <h5>Grenseverdier</h5>
+  <p>Vi beskriver oppførselen nær asymptotene med <strong>grenseverdier</strong>. Skrivemåten $\lim\limits_{x\to\infty} f(x)=3$ leser vi «grenseverdien av $f(x)$ når $x$ går mot uendelig, er $3$». Figuren under viser $f(x)=\dfrac{3x}{x+2}=3-\dfrac{6}{x+2}$. Her står det minus foran brøken på restform, så grafen ligger <em>under</em> $y=3$ til høyre for $x=-2$ og <em>over</em> til venstre. Nær bruddpunktet går $f(x)$ mot $\infty$ fra venstre og mot $-\infty$ fra høyre. Langt ute til begge sider går $f(x)$ mot $3$.</p>
+  <figure class="fm-figur" id="fig-4D-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" role="img" aria-labelledby="t-4D-3 d-4D-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4D-3">Rasjonal funksjon med grenseverdier mot asymptotene</title>
+<desc id="d-4D-3">Grafen til f(x) = 3x/(x + 2) = 3 − 6/(x + 2). Den loddrette asymptoten x = −2 og den vannrette asymptoten y = 3 er stiplet. Grafen har to grener, én på hver side av x = −2. Den venstre grenen ligger over y = 3. Når x går mot −2 fra venstre, går f(x) mot uendelig. Den høyre grenen ligger under y = 3 og går gjennom origo. Når x går mot −2 fra høyre, går f(x) mot minus uendelig. Når x går mot minus uendelig eller uendelig, går f(x) mot 3. Pilspisser på endene av grenene viser retningene.</desc>
+<line x1="56.25" y1="294" x2="56.25" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="108.75" y1="294" x2="108.75" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="161.25" y1="294" x2="161.25" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="213.75" y1="294" x2="213.75" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="318.75" y1="294" x2="318.75" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="371.25" y1="294" x2="371.25" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="423.75" y1="294" x2="423.75" y2="24" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="264" x2="450" y2="264" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="234" x2="450" y2="234" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="174" x2="450" y2="174" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="144" x2="450" y2="144" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="114" x2="450" y2="114" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="84" x2="450" y2="84" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="54" x2="450" y2="54" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="204" x2="453" y2="204" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M462 204 L452 199.5 L452 208.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="266.25" y1="298" x2="266.25" y2="21" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M266.25 12 L261.75 22 L270.75 22 Z" fill="var(--fig-ink,#222)"/>
+<line x1="56.25" y1="200" x2="56.25" y2="208" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="56.25" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−8</text>
+<line x1="108.75" y1="200" x2="108.75" y2="208" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="108.75" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−6</text>
+<line x1="161.25" y1="200" x2="161.25" y2="208" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="161.25" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−4</text>
+<line x1="318.75" y1="200" x2="318.75" y2="208" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="318.75" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="371.25" y1="200" x2="371.25" y2="208" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="371.25" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="423.75" y1="200" x2="423.75" y2="208" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="423.75" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="262.25" y1="144" x2="270.25" y2="144" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="258.25" y="149.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<line x1="262.25" y1="84" x2="270.25" y2="84" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="258.25" y="89.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">8</text>
+<text x="464" y="226" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="276.25" y="20" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="213.75" y1="294" x2="213.75" y2="24" stroke="var(--fig-guide,#888)" stroke-width="1.75" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<line x1="30" y1="159" x2="450" y2="159" stroke="var(--fig-guide,#888)" stroke-width="1.75" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<path d="M30 146.14 L30.42 146.11 L30.83 146.08 L31.25 146.05 L31.67 146.03 L32.08 146 L32.5 145.97 L32.92 145.94 L33.33 145.91 L33.75 145.88 L34.17 145.84 L34.58 145.81 L35 145.78 L35.42 145.75 L35.83 145.72 L36.25 145.69 L36.67 145.66 L37.08 145.63 L37.5 145.6 L37.92 145.56 L38.33 145.53 L38.75 145.5 L39.17 145.47 L39.58 145.44 L40 145.4 L40.42 145.37 L40.83 145.34 L41.25 145.3 L41.67 145.27 L42.08 145.24 L42.5 145.2 L42.92 145.17 L43.33 145.14 L43.75 145.1 L44.17 145.07 L44.58 145.03 L45 145 L45.42 144.97 L45.83 144.93 L46.25 144.9 L46.67 144.86 L47.08 144.83 L47.5 144.79 L47.92 144.75 L48.33 144.72 L48.75 144.68 L49.17 144.65 L49.58 144.61 L50 144.57 L50.42 144.54 L50.83 144.5 L51.25 144.46 L51.67 144.42 L52.08 144.39 L52.5 144.35 L52.92 144.31 L53.33 144.27 L53.75 144.23 L54.17 144.2 L54.58 144.16 L55 144.12 L55.42 144.08 L55.83 144.04 L56.25 144 L56.67 143.96 L57.08 143.92 L57.5 143.88 L57.92 143.84 L58.33 143.8 L58.75 143.76 L59.17 143.72 L59.58 143.68 L60 143.63 L60.42 143.59 L60.83 143.55 L61.25 143.51 L61.67 143.47 L62.08 143.42 L62.5 143.38 L62.92 143.34 L63.33 143.29 L63.75 143.25 L64.17 143.21 L64.58 143.16 L65 143.12 L65.42 143.07 L65.83 143.03 L66.25 142.98 L66.67 142.94 L67.08 142.89 L67.5 142.85 L67.92 142.8 L68.33 142.75 L68.75 142.71 L69.17 142.66 L69.58 142.61 L70 142.57 L70.42 142.52 L70.83 142.47 L71.25 142.42 L71.67 142.37 L72.08 142.32 L72.5 142.27 L72.92 142.22 L73.33 142.18 L73.75 142.13 L74.17 142.07 L74.58 142.02 L75 141.97 L75.42 141.92 L75.83 141.87 L76.25 141.82 L76.67 141.77 L77.08 141.71 L77.5 141.66 L77.92 141.61 L78.33 141.55 L78.75 141.5 L79.17 141.45 L79.58 141.39 L80 141.34 L80.42 141.28 L80.83 141.23 L81.25 141.17 L81.67 141.11 L82.08 141.06 L82.5 141 L82.92 140.94 L83.33 140.89 L83.75 140.83 L84.17 140.77 L84.58 140.71 L85 140.65 L85.42 140.59 L85.83 140.53 L86.25 140.47 L86.67 140.41 L87.08 140.35 L87.5 140.29 L87.92 140.23 L88.33 140.16 L88.75 140.1 L89.17 140.04 L89.58 139.97 L90 139.91 L90.42 139.84 L90.83 139.78 L91.25 139.71 L91.66 139.65 L92.08 139.58 L92.5 139.52 L92.91 139.45 L93.33 139.38 L93.75 139.31 L94.16 139.24 L94.58 139.18 L95 139.11 L95.41 139.04 L95.83 138.96 L96.25 138.89 L96.66 138.82 L97.08 138.75 L97.5 138.68 L97.91 138.6 L98.33 138.53 L98.75 138.46 L99.16 138.38 L99.58 138.31 L100 138.23 L100.41 138.15 L100.83 138.08 L101.25 138 L101.66 137.92 L102.08 137.84 L102.5 137.76 L102.91 137.68 L103.33 137.6 L103.75 137.52 L104.16 137.44 L104.58 137.36 L105 137.28 L105.41 137.19 L105.83 137.11 L106.25 137.02 L106.66 136.94 L107.08 136.85 L107.5 136.77 L107.91 136.68 L108.33 136.59 L108.75 136.5 L109.16 136.41 L109.58 136.32 L110 136.23 L110.41 136.14 L110.83 136.05 L111.25 135.95 L111.66 135.86 L112.08 135.76 L112.5 135.67 L112.91 135.57 L113.33 135.47 L113.75 135.38 L114.16 135.28 L114.58 135.18 L115 135.08 L115.41 134.98 L115.83 134.87 L116.25 134.77 L116.66 134.67 L117.08 134.56 L117.5 134.46 L117.91 134.35 L118.33 134.24 L118.75 134.13 L119.16 134.02 L119.58 133.91 L120 133.8 L120.41 133.69 L120.83 133.57 L121.25 133.46 L121.66 133.34 L122.08 133.23 L122.5 133.11 L122.91 132.99 L123.33 132.87 L123.75 132.75 L124.16 132.63 L124.58 132.51 L125 132.38 L125.41 132.26 L125.83 132.13 L126.25 132 L126.66 131.87 L127.08 131.74 L127.5 131.61 L127.91 131.48 L128.33 131.34 L128.75 131.21 L129.16 131.07 L129.58 130.93 L130 130.79 L130.41 130.65 L130.83 130.51 L131.25 130.36 L131.66 130.22 L132.08 130.07 L132.5 129.92 L132.91 129.77 L133.33 129.62 L133.75 129.47 L134.16 129.32 L134.58 129.16 L135 129 L135.41 128.84 L135.83 128.68 L136.25 128.52 L136.66 128.35 L137.08 128.19 L137.5 128.02 L137.91 127.85 L138.33 127.68 L138.75 127.5 L139.16 127.33 L139.58 127.15 L140 126.97 L140.41 126.79 L140.83 126.6 L141.25 126.42 L141.66 126.23 L142.08 126.04 L142.5 125.84 L142.91 125.65 L143.33 125.45 L143.75 125.25 L144.16 125.05 L144.58 124.84 L145 124.64 L145.41 124.43 L145.83 124.22 L146.25 124 L146.66 123.78 L147.08 123.56 L147.5 123.34 L147.91 123.12 L148.33 122.89 L148.75 122.66 L149.16 122.42 L149.58 122.18 L150 121.94 L150.41 121.7 L150.83 121.45 L151.25 121.2 L151.66 120.95 L152.08 120.69 L152.5 120.43 L152.91 120.17 L153.33 119.9 L153.75 119.63 L154.16 119.35 L154.58 119.07 L155 118.79 L155.41 118.5 L155.83 118.21 L156.25 117.92 L156.66 117.62 L157.08 117.31 L157.5 117 L157.91 116.69 L158.33 116.37 L158.75 116.05 L159.16 115.72 L159.58 115.39 L160 115.05 L160.41 114.71 L160.83 114.36 L161.25 114 L161.66 113.64 L162.08 113.28 L162.5 112.91 L162.91 112.53 L163.33 112.14 L163.75 111.75 L164.16 111.36 L164.58 110.95 L165 110.54 L165.41 110.12 L165.83 109.7 L166.25 109.27 L166.66 108.83 L167.08 108.38 L167.5 107.92 L167.91 107.46 L168.33 106.99 L168.75 106.5 L169.16 106.01 L169.58 105.51 L170 105 L170.41 104.49 L170.83 103.96 L171.25 103.42 L171.66 102.87 L172.08 102.31 L172.5 101.73 L172.91 101.15 L173.33 100.55 L173.75 99.94 L174.16 99.32 L174.58 98.69 L175 98.04 L175.41 97.38 L175.83 96.7 L176.25 96.01 L176.66 95.3 L177.08 94.58 L177.5 93.83 L177.91 93.08 L178.33 92.3 L178.75 91.51 L179.16 90.69 L179.58 89.86 L180 89.01 L180.41 88.13 L180.83 87.24 L181.25 86.32 L181.66 85.37 L182.08 84.4 L182.5 83.41 L182.91 82.39 L183.33 81.34 L183.75 80.26 L184.16 79.15 L184.58 78.01 L185 76.84 L185.41 75.63 L185.83 74.39 L186.25 73.1 L186.66 71.78 L187.08 70.42 L187.5 69.01 L187.91 67.56 L188.33 66.07 L188.75 64.52 L189.16 62.92 L189.58 61.26 L190 59.54 L190.41 57.77 L190.83 55.93 L191.25 54.02 L191.66 52.04 L192.08 49.98 L192.5 47.85 L192.91 45.62 L193.33 43.31 L193.75 40.9 L194.16 38.39 L194.58 35.77 L195 33.03 L195.41 30.17 L195.83 27.17 L196.25 24.04" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M231.26 293.93 L231.81 289.84 L232.36 285.98 L232.9 282.35 L233.45 278.92 L234 275.67 L234.55 272.59 L235.1 269.68 L235.64 266.9 L236.19 264.27 L236.74 261.76 L237.29 259.37 L237.84 257.08 L238.39 254.9 L238.93 252.81 L239.48 250.81 L240.03 248.9 L240.58 247.06 L241.13 245.3 L241.67 243.6 L242.22 241.97 L242.77 240.41 L243.32 238.9 L243.87 237.44 L244.42 236.04 L244.96 234.69 L245.51 233.38 L246.06 232.12 L246.61 230.9 L247.16 229.72 L247.71 228.58 L248.25 227.47 L248.8 226.4 L249.35 225.36 L249.9 224.36 L250.45 223.38 L250.99 222.43 L251.54 221.51 L252.09 220.62 L252.64 219.75 L253.19 218.9 L253.74 218.08 L254.28 217.28 L254.83 216.51 L255.38 215.75 L255.93 215.01 L256.48 214.29 L257.03 213.59 L257.57 212.91 L258.12 212.24 L258.67 211.59 L259.22 210.96 L259.77 210.34 L260.31 209.74 L260.86 209.15 L261.41 208.57 L261.96 208.01 L262.51 207.45 L263.06 206.92 L263.6 206.39 L264.15 205.87 L264.7 205.37 L265.25 204.88 L265.8 204.39 L266.34 203.92 L266.89 203.46 L267.44 203 L267.99 202.56 L268.54 202.12 L269.09 201.69 L269.63 201.27 L270.18 200.86 L270.73 200.46 L271.28 200.07 L271.83 199.68 L272.38 199.3 L272.92 198.92 L273.47 198.56 L274.02 198.2 L274.57 197.85 L275.12 197.5 L275.66 197.16 L276.21 196.82 L276.76 196.49 L277.31 196.17 L277.86 195.85 L278.41 195.54 L278.95 195.23 L279.5 194.93 L280.05 194.63 L280.6 194.34 L281.15 194.05 L281.7 193.77 L282.24 193.49 L282.79 193.22 L283.34 192.95 L283.89 192.68 L284.44 192.42 L284.98 192.17 L285.53 191.91 L286.08 191.66 L286.63 191.42 L287.18 191.17 L287.73 190.94 L288.27 190.7 L288.82 190.47 L289.37 190.24 L289.92 190.02 L290.47 189.8 L291.01 189.58 L291.56 189.36 L292.11 189.15 L292.66 188.94 L293.21 188.73 L293.76 188.53 L294.3 188.33 L294.85 188.13 L295.4 187.93 L295.95 187.74 L296.5 187.55 L297.05 187.36 L297.59 187.18 L298.14 186.99 L298.69 186.81 L299.24 186.64 L299.79 186.46 L300.33 186.29 L300.88 186.11 L301.43 185.94 L301.98 185.78 L302.53 185.61 L303.08 185.45 L303.62 185.29 L304.17 185.13 L304.72 184.97 L305.27 184.81 L305.82 184.66 L306.37 184.51 L306.91 184.36 L307.46 184.21 L308.01 184.06 L308.56 183.92 L309.11 183.78 L309.65 183.63 L310.2 183.49 L310.75 183.36 L311.3 183.22 L311.85 183.08 L312.4 182.95 L312.94 182.82 L313.49 182.69 L314.04 182.56 L314.59 182.43 L315.14 182.3 L315.69 182.18 L316.23 182.05 L316.78 181.93 L317.33 181.81 L317.88 181.69 L318.43 181.57 L318.97 181.45 L319.52 181.34 L320.07 181.22 L320.62 181.11 L321.17 180.99 L321.72 180.88 L322.26 180.77 L322.81 180.66 L323.36 180.55 L323.91 180.45 L324.46 180.34 L325 180.24 L325.55 180.13 L326.1 180.03 L326.65 179.93 L327.2 179.82 L327.75 179.72 L328.29 179.63 L328.84 179.53 L329.39 179.43 L329.94 179.33 L330.49 179.24 L331.04 179.14 L331.58 179.05 L332.13 178.96 L332.68 178.86 L333.23 178.77 L333.78 178.68 L334.32 178.59 L334.87 178.5 L335.42 178.42 L335.97 178.33 L336.52 178.24 L337.07 178.16 L337.61 178.07 L338.16 177.99 L338.71 177.91 L339.26 177.82 L339.81 177.74 L340.36 177.66 L340.9 177.58 L341.45 177.5 L342 177.42 L342.55 177.34 L343.1 177.26 L343.64 177.19 L344.19 177.11 L344.74 177.04 L345.29 176.96 L345.84 176.89 L346.39 176.81 L346.93 176.74 L347.48 176.67 L348.03 176.59 L348.58 176.52 L349.13 176.45 L349.67 176.38 L350.22 176.31 L350.77 176.24 L351.32 176.17 L351.87 176.1 L352.42 176.04 L352.96 175.97 L353.51 175.9 L354.06 175.84 L354.61 175.77 L355.16 175.71 L355.71 175.64 L356.25 175.58 L356.8 175.51 L357.35 175.45 L357.9 175.39 L358.45 175.33 L358.99 175.27 L359.54 175.2 L360.09 175.14 L360.64 175.08 L361.19 175.02 L361.74 174.96 L362.28 174.91 L362.83 174.85 L363.38 174.79 L363.93 174.73 L364.48 174.67 L365.03 174.62 L365.57 174.56 L366.12 174.5 L366.67 174.45 L367.22 174.39 L367.77 174.34 L368.31 174.28 L368.86 174.23 L369.41 174.18 L369.96 174.12 L370.51 174.07 L371.06 174.02 L371.6 173.97 L372.15 173.91 L372.7 173.86 L373.25 173.81 L373.8 173.76 L374.35 173.71 L374.89 173.66 L375.44 173.61 L375.99 173.56 L376.54 173.51 L377.09 173.46 L377.63 173.42 L378.18 173.37 L378.73 173.32 L379.28 173.27 L379.83 173.23 L380.38 173.18 L380.92 173.13 L381.47 173.09 L382.02 173.04 L382.57 172.99 L383.12 172.95 L383.66 172.9 L384.21 172.86 L384.76 172.81 L385.31 172.77 L385.86 172.73 L386.41 172.68 L386.95 172.64 L387.5 172.6 L388.05 172.55 L388.6 172.51 L389.15 172.47 L389.7 172.43 L390.24 172.39 L390.79 172.34 L391.34 172.3 L391.89 172.26 L392.44 172.22 L392.98 172.18 L393.53 172.14 L394.08 172.1 L394.63 172.06 L395.18 172.02 L395.73 171.98 L396.27 171.94 L396.82 171.9 L397.37 171.87 L397.92 171.83 L398.47 171.79 L399.02 171.75 L399.56 171.71 L400.11 171.68 L400.66 171.64 L401.21 171.6 L401.76 171.57 L402.3 171.53 L402.85 171.49 L403.4 171.46 L403.95 171.42 L404.5 171.39 L405.05 171.35 L405.59 171.31 L406.14 171.28 L406.69 171.24 L407.24 171.21 L407.79 171.18 L408.33 171.14 L408.88 171.11 L409.43 171.07 L409.98 171.04 L410.53 171.01 L411.08 170.97 L411.62 170.94 L412.17 170.91 L412.72 170.87 L413.27 170.84 L413.82 170.81 L414.37 170.78 L414.91 170.74 L415.46 170.71 L416.01 170.68 L416.56 170.65 L417.11 170.62 L417.65 170.59 L418.2 170.56 L418.75 170.52 L419.3 170.49 L419.85 170.46 L420.4 170.43 L420.94 170.4 L421.49 170.37 L422.04 170.34 L422.59 170.31 L423.14 170.28 L423.69 170.25 L424.23 170.22 L424.78 170.2 L425.33 170.17 L425.88 170.14 L426.43 170.11 L426.97 170.08 L427.52 170.05 L428.07 170.02 L428.62 170 L429.17 169.97 L429.72 169.94 L430.26 169.91 L430.81 169.88 L431.36 169.86 L431.91 169.83 L432.46 169.8 L433.01 169.78 L433.55 169.75 L434.1 169.72 L434.65 169.69 L435.2 169.67 L435.75 169.64 L436.29 169.62 L436.84 169.59 L437.39 169.56 L437.94 169.54 L438.49 169.51 L439.04 169.49 L439.58 169.46 L440.13 169.44 L440.68 169.41 L441.23 169.39 L441.78 169.36 L442.32 169.34 L442.87 169.31 L443.42 169.29 L443.97 169.26 L444.52 169.24 L445.07 169.21 L445.61 169.19 L446.16 169.17 L446.71 169.14 L447.26 169.12 L447.81 169.09 L448.36 169.07 L448.9 169.05 L449.45 169.02 L450 169" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 146.14 L43.39 151.21 L42.54 139.24 Z" fill="var(--fig-blue,#0072B2)"/>
+<path d="M196.25 24.04 L188.44 36.04 L200.32 37.76 Z" fill="var(--fig-blue,#0072B2)"/>
+<path d="M231.26 293.93 L239.12 281.97 L227.25 280.19 Z" fill="var(--fig-blue,#0072B2)"/>
+<path d="M450 169 L436.76 163.56 L437.27 175.55 Z" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="266.25" cy="204" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="182.25" y="44" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> → −2<tspan dy="-7.14" font-size="16">−</tspan><tspan dy="7.14"> </tspan></text>
+<text x="182.25" y="66" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) → ∞</text>
+<text x="275.44" y="268" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> → −2<tspan dy="-7.14" font-size="16">+</tspan><tspan dy="7.14"> </tspan></text>
+<text x="275.44" y="290" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) → −∞</text>
+<text x="34" y="185" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> → −∞: <tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) → 3</text>
+<text x="450" y="150" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> → ∞: <tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) → 3</text>
+<text x="205.75" y="282" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = −2</text>
+<text x="295.12" y="150" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = 3</text>
+<text x="300" y="56" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) =</text>
+<text x="392" y="43" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">3<tspan font-style="italic">x</tspan></text>
+<line x1="363" y1="50" x2="421" y2="50" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="392" y="68" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 2</text>
+<text x="316" y="106" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= 3 −</text>
+<text x="392" y="93" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="363" y1="100" x2="421" y2="100" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="392" y="118" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 2</text>
+</svg>
+    <figcaption>Nær bruddpunktet x = −2 vokser |f(x)| over alle grenser. Langt ute til venstre og høyre nærmer grafen seg y = 3.</figcaption>
+  </figure>
+  <h5>Hull i grafen</h5>
+  <p>Er både teller og nevner $0$ for samme $x$, har de en felles faktor. Se på $g(x)=\dfrac{x+3}{x^2-9}$. Nevneren er $(x-3)(x+3)$, så vi kan forkorte:</p>
+  <div class="brok-math">$g(x)=\dfrac{x+3}{(x-3)(x+3)}=\dfrac{1}{x-3}, \qquad x\neq -3$</div>
+  <p>I $x=3$ er nevneren $0$ og telleren $6$. Der er det en loddrett asymptote. I $x=-3$ er $g$ ikke definert, men den forkortede formen går mot $\dfrac{1}{-3-3}=-\dfrac{1}{6}$. Grafen har derfor bare et <strong>hull</strong> i punktet $\left(-3, -\dfrac{1}{6}\right)$, ingen asymptote.</p>
   <figure class="fm-figur" id="fig-4D-2">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" role="img" aria-labelledby="t-4D-2-hull-i-grafen d-4D-2-hull-i-grafen" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4D-2-hull-i-grafen">Graf med hull og loddrett asymptote</title>
@@ -225,38 +227,134 @@
 <text x="88" y="168" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">hull i (−3, −1/6)</text>
 <text x="313" y="185.6" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = 3</text>
 </svg>
-    <figcaption>Grafen har et hull i x = −3 og en loddrett asymptote i x = 3.</figcaption>
+    <figcaption>Teller og nevner er begge 0 i x = −3. Etter forkorting står 1/(x − 3) igjen, så grafen har et hull i (−3, −1/6) og en loddrett asymptote i x = 3.</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Har $h(x)=\dfrac{4x^2}{x^2+1}$ asymptoter?</p>
-    <p><em>Tenk slik:</em> Kan nevneren bli $0$? Sammenlign så gradene.</p>
-    <p>$x^2+1\geq 1$ for alle $x$, så nevneren blir aldri $0$. Det finnes ingen loddrett asymptote. $D_h=\mathbb{R}$. Gradene er like, så $y=\dfrac{4}{1}=4$ er vannrett asymptote. Nullpunktet er $x=0$.</p>
+  <h5>Når telleren har høyere grad</h5>
+  <p>Har telleren høyere grad enn nevneren, finnes det ingen vannrett asymptote. Er graden én høyere, gir polynomdivisjon en lineær del og en rest. Grafen nærmer seg da en <strong>skrå asymptote</strong>, som du ser i eksempel 9.</p>
+</section>
+
+<section class="brok-section" id="raf-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler for asymptoter</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Loddrett asymptote</strong>
+    <p>Linja $x=x_0$ er en loddrett asymptote når nevneren er $0$ og telleren ikke er $0$ i $x_0$. Er også telleren $0$, forkorter du først. Forsvinner nullpunktet i nevneren, har grafen et hull.</p>
+    <strong>Vannrett asymptote for $f(x)=\dfrac{ax+b}{cx+d}$, $c\neq 0$ og $ad-bc\neq 0$</strong>
+    <div class="brok-math">$y=\dfrac{a}{c} \qquad x=-\dfrac{d}{c} \qquad D_f=\mathbb{R}\setminus\left\{-\dfrac{d}{c}\right\} \qquad V_f=\mathbb{R}\setminus\left\{\dfrac{a}{c}\right\}$</div>
+    <strong>Restform</strong>
+    <div class="brok-math">$\dfrac{ax+b}{cx+d}=\dfrac{a}{c}+\dfrac{r}{cx+d}, \qquad r=b-\dfrac{ad}{c}$</div>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Grad i teller og nevner</th><th>Langt ute</th><th>Eksempel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Teller lavere enn nevner</td><td>$y=0$</td><td>$\dfrac{1}{x-3}$</td></tr>
+        <tr><td>Samme grad</td><td>$y=$ forholdet mellom de ledende koeffisientene</td><td>$\dfrac{2x+1}{x-1}$ gir $y=2$</td></tr>
+        <tr><td>Teller én grad høyere</td><td>Skrå asymptote fra polynomdivisjon</td><td>$\dfrac{x^2-3x+4}{x-1}$ gir $y=x-2$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="raf-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Loddrett asymptote: nevner mot $0$, teller ikke $0$</h5>
+  <p>Anta at nevneren er $0$ i $x_0$, mens telleren har verdien $T\neq 0$ der. Nær $x_0$ er telleren nær $T$, og nevneren er et tall nær $0$. Å dele på et lite tall er det samme som å gange med et stort tall: $\dfrac{1}{0{,}1}=10$, $\dfrac{1}{0{,}01}=100$ og $\dfrac{1}{0{,}001}=1000$. Derfor vokser $|f(x)|$ over alle grenser når $x$ nærmer seg $x_0$. For $f(x)=\dfrac{2x+1}{x-1}$ blir det slik:</p>
+  <div class="brok-math">$f(1{,}1)=\dfrac{3{,}2}{0{,}1}=32 \qquad f(1{,}01)=\dfrac{3{,}02}{0{,}01}=302 \qquad f(1{,}001)=\dfrac{3{,}002}{0{,}001}=3002$</div>
+  <div class="brok-math">$f(0{,}9)=\dfrac{2{,}8}{-0{,}1}=-28 \qquad f(0{,}99)=\dfrac{2{,}98}{-0{,}01}=-298$</div>
+  <p>Telleren er positiv nær $1$, og nevneren skifter fortegn i $x=1$. Derfor går $f(x)$ mot $\infty$ fra høyre og mot $-\infty$ fra venstre. Er derimot $T=0$, har telleren og nevneren en felles faktor $x-x_0$. Etter forkorting kan brøken ha en vanlig verdi i $x_0$, som for $g(x)=\dfrac{x+3}{x^2-9}$ i $x=-3$. Da får vi et hull. Derfor må vi sjekke telleren før vi kaller en linje for asymptote.</p>
+  <h5>Vannrett asymptote: del teller og nevner på $x$</h5>
+  <p>Vi ser på $f(x)=\dfrac{ax+b}{cx+d}$ med $c\neq 0$. For $x\neq 0$ kan vi dele både teller og nevner på $x$. Det endrer ikke verdien til brøken:</p>
+  <div class="brok-math">$f(x)=\dfrac{ax+b}{cx+d}=\dfrac{\dfrac{ax+b}{x}}{\dfrac{cx+d}{x}}=\dfrac{a+\dfrac{b}{x}}{c+\dfrac{d}{x}}$</div>
+  <p>Når $|x|\to\infty$, går $\dfrac{b}{x}$ og $\dfrac{d}{x}$ mot $0$. Telleren nærmer seg $a$ og nevneren $c$, så</p>
+  <div class="brok-math">$\lim\limits_{x\to\pm\infty} f(x)=\dfrac{a+0}{c+0}=\dfrac{a}{c}$</div>
+  <p>Med tall: $f(100)=\dfrac{201}{99}\approx 2{,}030$, $f(1000)=\dfrac{2001}{999}\approx 2{,}003$ og $f(-1000)=\dfrac{-1999}{-1001}\approx 1{,}997$. Restformen $2+\dfrac{3}{x-1}$ viser det samme. Brøken $\dfrac{3}{x-1}$ blir så liten vi vil når $|x|$ blir stor. Den er positiv for store positive $x$ og negativ for store negative $x$.</p>
+  <h5>Hvorfor er $y=\dfrac{a}{c}$ ikke med i verdimengden?</h5>
+  <p>Vi spør hvilke verdier $y$ funksjonen kan få, og løser $\dfrac{ax+b}{cx+d}=y$ for $x$. Vi ganger med nevneren og samler leddene med $x$:</p>
+  <div class="brok-math">$ax+b=y(cx+d) \quad\Rightarrow\quad ax-cxy=dy-b \quad\Rightarrow\quad x(a-cy)=dy-b$</div>
+  <p>Er $y\neq\dfrac{a}{c}$, er $a-cy\neq 0$, og vi får én løsning $x=\dfrac{dy-b}{a-cy}$. Denne $x$-verdien er aldri $-\dfrac{d}{c}$, for da ville $ad=bc$. Hver slik $y$ er derfor en funksjonsverdi. Er $y=\dfrac{a}{c}$, står det $0=\dfrac{ad}{c}-b$, altså $ad=bc$. Det er usant når $ad-bc\neq 0$. Grafen treffer derfor aldri den vannrette asymptoten, og $V_f=\mathbb{R}\setminus\left\{\dfrac{a}{c}\right\}$. Hvis $ad=bc$, er telleren et multiplum av nevneren, og funksjonen er konstant med et hull.</p>
+</section>
+
+<section class="brok-section" id="raf-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Funksjonen $f(x)=\dfrac{ax+b}{x-c}$ har loddrett asymptote $x=-1$, vannrett asymptote $y=2$ og nullpunkt $x=1$. Finn $a$, $b$ og $c$.</p>
-    <p><em>Tenk slik:</em> Den loddrette asymptoten gir $c$, den vannrette gir $a$, og nullpunktet gir $b$.</p>
-    <p>$c=-1$ og $a=2$, så $f(x)=\dfrac{2x+b}{x+1}$. Nullpunktet gir $2\cdot 1+b=0$, altså $b=-2$.</p>
-    <div class="brok-math">$f(x)=\dfrac{2x-2}{x+1}$</div>
-    <p>Sjekk: telleren er $-4\neq 0$ når $x=-1$, så $x=-1$ er virkelig en asymptote.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Gitt $f(x)=\dfrac{x-4}{2x+6}$. Finn $D_f$, nullpunktet og skjæringen med $y$-aksen.</p>
+    <p><em>Tenk slik:</em> Nevneren bestemmer $D_f$. Telleren bestemmer nullpunktet.</p>
+    <div class="brok-math">$2x+6=0 \quad\Rightarrow\quad x=-3 \qquad x-4=0 \quad\Rightarrow\quad x=4 \qquad f(0)=\dfrac{-4}{6}=-\dfrac{2}{3}$</div>
+    <p><strong>Svar:</strong> $D_f=\mathbb{R}\setminus\{-3\}$, nullpunktet er $x=4$, og grafen skjærer $y$-aksen i $\left(0, -\dfrac{2}{3}\right)$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Gitt $r(x)=\dfrac{x^2+x-4}{x-1}$. Hva gjør grafen for store $|x|$?</p>
-    <p><em>Tenk slik:</em> Telleren har én grad mer enn nevneren. Bruk polynomdivisjon.</p>
-    <div class="brok-math">$x^2+x-4=(x-1)(x+2)-2\ \text{gir}\ r(x)=x+2-\dfrac{2}{x-1}$</div>
-    <p>Brøken $\dfrac{2}{x-1}$ går mot $0$ for store $|x|$, så grafen følger linja $y=x+2$. Det finnes ingen vannrett asymptote. Loddrett asymptote er $x=1$, fordi telleren er $-2$ der.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Finn asymptotene, nullpunktet og skjæringen med $y$-aksen til $f(x)=\dfrac{2x+1}{x-1}$.</p>
+    <p><em>Tenk slik:</em> Sjekk at telleren ikke er $0$ der nevneren er $0$. Den vannrette asymptoten er forholdet mellom koeffisientene foran $x$.</p>
+    <div class="brok-math">$x-1=0 \quad\Rightarrow\quad x=1, \qquad 2\cdot 1+1=3\neq 0 \qquad y=\dfrac{2}{1}=2$</div>
+    <div class="brok-math">$2x+1=0 \quad\Rightarrow\quad x=-\dfrac{1}{2} \qquad f(0)=\dfrac{1}{-1}=-1$</div>
+    <p><strong>Svar:</strong> Loddrett asymptote $x=1$, vannrett asymptote $y=2$, nullpunkt $x=-\dfrac{1}{2}$ og skjæring med $y$-aksen i $(0, -1)$. Det er grafen i figur 4D-1.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> En bedrift har faste kostnader på $2000$ kroner og $15$ kroner i kostnad per vare. Gjennomsnittskostnaden per vare er $G(x)=\dfrac{2000+15x}{x}$ for $x>0$ varer. Hva er $G(100)$, og hva skjer når $x$ blir stor?</p>
-    <p><em>Tenk slik:</em> Del hvert ledd i telleren på $x$.</p>
-    <div class="brok-math">$G(x)=15+\dfrac{2000}{x}\qquad G(100)=15+20=35$</div>
-    <p>Når $x$ blir stor, går $\dfrac{2000}{x}$ mot $0$. Da nærmer $G(x)$ seg $15$ kroner. De faste kostnadene fordeles på flere varer. Den vannrette asymptoten er $y=15$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Gitt $f(x)=\dfrac{3x}{x+2}$. Regn ut $f(-2{,}1)$, $f(-1{,}9)$ og $f(1000)$. Hva forteller tallene om asymptotene?</p>
+    <p><em>Tenk slik:</em> Velg $x$-verdier tett inntil bruddpunktet på hver side, og én stor $x$-verdi.</p>
+    <div class="brok-math">$f(-2{,}1)=\dfrac{-6{,}3}{-0{,}1}=63 \qquad f(-1{,}9)=\dfrac{-5{,}7}{0{,}1}=-57 \qquad f(1000)=\dfrac{3000}{1002}\approx 2{,}994$</div>
+    <p>Nær $x=-2$ blir verdiene store i tallverdi, positive til venstre og negative til høyre. Langt ute er $f(x)$ nær $3$.</p>
+    <p><strong>Svar:</strong> Loddrett asymptote $x=-2$ og vannrett asymptote $y=3$, slik figur 4D-3 viser. $\lim\limits_{x\to -2^-} f(x)=\infty$, $\lim\limits_{x\to -2^+} f(x)=-\infty$ og $\lim\limits_{x\to\pm\infty} f(x)=3$.</p>
   </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Skisser $f(x)=\dfrac{x-3}{x+1}$ ved å finne asymptoter, nullpunkt og noen punkter.</p>
-    <p><em>Tenk slik:</em> Følg de fem trinnene.</p>
-    <p>Loddrett asymptote $x=-1$. Nullpunkt $x=3$. Samme grad i teller og nevner gir vannrett asymptote $y=\dfrac{1}{1}=1$.</p>
-    <p>$f(0)=-3$ og $f(-2)=\dfrac{-5}{-1}=5$. Til høyre for asymptoten ligger grafen under $y=1$ og går gjennom $(0,-3)$ og $(3,0)$. Til venstre ligger den over $y=1$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Gitt $g(x)=\dfrac{x+3}{x^2-9}$. Finn $D_g$, loddrette asymptoter og eventuelle hull.</p>
+    <p><em>Tenk slik:</em> Finn nullpunktene til nevneren. Sjekk telleren i hvert av dem, og forkort der begge er $0$.</p>
+    <div class="brok-math">$x^2-9=(x-3)(x+3)=0 \quad\Rightarrow\quad x=3 \ \text{eller}\ x=-3$</div>
+    <div class="brok-math">$x=3:\ \text{teller } 3+3=6\neq 0 \qquad x=-3:\ \text{teller } -3+3=0$</div>
+    <div class="brok-math">$g(x)=\dfrac{1}{x-3}\ \text{for}\ x\neq -3 \qquad \dfrac{1}{-3-3}=-\dfrac{1}{6}$</div>
+    <p><strong>Svar:</strong> $D_g=\mathbb{R}\setminus\{-3, 3\}$. Linja $x=3$ er loddrett asymptote, og grafen har et hull i $\left(-3, -\dfrac{1}{6}\right)$. Den vannrette asymptoten er $y=0$, som figur 4D-2 viser.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Skriv $f(x)=\dfrac{4x-2}{x+1}$ på restform. Finn asymptotene og verdimengden, og avgjør på hvilken side av den vannrette asymptoten grafen ligger.</p>
+    <p><em>Tenk slik:</em> Skriv telleren som $4(x+1)$ pluss en rest. Fortegnet til restbrøken avgjør siden.</p>
+    <div class="brok-math">$4x-2=4(x+1)-6 \quad\Rightarrow\quad f(x)=4-\dfrac{6}{x+1}$</div>
+    <p>Loddrett asymptote $x=-1$, fordi telleren er $-6\neq 0$ der. Vannrett asymptote $y=4$. For $x\gt -1$ er $\dfrac{6}{x+1}\gt 0$, så $f(x)\lt 4$. For $x\lt -1$ er $f(x)\gt 4$. Nullpunktet er $x=\dfrac{1}{2}$, og $f(0)=-2$.</p>
+    <p><strong>Svar:</strong> $f(x)=4-\dfrac{6}{x+1}$, asymptotene er $x=-1$ og $y=4$, og $V_f=\mathbb{R}\setminus\{4\}$. Grafen ligger under $y=4$ til høyre for $x=-1$ og over til venstre.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> En funksjon $f(x)=\dfrac{ax+b}{x-c}$ har loddrett asymptote $x=-1$ og vannrett asymptote $y=2$, og grafen går gjennom $(1, 0)$. Finn $f(x)$.</p>
+    <p><em>Tenk slik:</em> Den loddrette asymptoten gir $c$, den vannrette gir $a$, og punktet gir $b$.</p>
+    <div class="brok-math">$x-c=0 \ \text{for}\ x=-1 \quad\Rightarrow\quad c=-1 \qquad y=\dfrac{a}{1}=2 \quad\Rightarrow\quad a=2$</div>
+    <div class="brok-math">$f(1)=\dfrac{2\cdot 1+b}{1+1}=0 \quad\Rightarrow\quad b=-2$</div>
+    <p>Kontroll: telleren $2x-2$ er $-4\neq 0$ i $x=-1$, så $x=-1$ er en ekte asymptote.</p>
+    <p><strong>Svar:</strong> $f(x)=\dfrac{2x-2}{x+1}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En tank inneholder $100$ liter rent vann. Det renner inn $5$ liter saltvann per minutt med $30$ gram salt per liter, og ingenting renner ut. Saltkonsentrasjonen etter $t$ minutter er</p>
+    <div class="brok-math">$C(t)=\dfrac{150t}{100+5t}=\dfrac{30t}{20+t}\quad \text{gram per liter}$</div>
+    <p>a) Forklar uttrykket. b) Når er konsentrasjonen $20$ g/L? c) Hva skjer med konsentrasjonen på lang sikt?</p>
+    <p><em>Tenk slik:</em> Konsentrasjon er saltmengde delt på volum. Den vannrette asymptoten forteller hva konsentrasjonen nærmer seg.</p>
+    <p>a) Etter $t$ minutter har det kommet inn $5t\cdot 30=150t$ gram salt, og volumet er $100+5t$ liter. Vi forkorter med $5$.</p>
+    <div class="brok-math">$\dfrac{30t}{20+t}=20 \quad\Rightarrow\quad 30t=400+20t \quad\Rightarrow\quad t=40$</div>
+    <p>c) Den vannrette asymptoten er $y=\dfrac{30}{1}=30$. Konsentrasjonen nærmer seg $30$ g/L, som er konsentrasjonen i saltvannet som renner inn, men når den aldri.</p>
+    <p>I GeoGebra: <code>C(x) = 30x / (20 + x), x &gt;= 0</code>, <code>Skjæring(C, y = 20)</code> gir $(40, 20)$, og <code>Grenseverdi(C, ∞)</code> gir $30$.</p>
+    <p><strong>Svar:</strong> Konsentrasjonen er $20$ g/L etter $40$ minutter, og på lang sikt nærmer den seg $30$ g/L. $V_C=[0, 30\rangle$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Funksjonen $f(x)=\dfrac{ax+b}{cx+4}$ har loddrett asymptote $x=2$ og vannrett asymptote $y=-3$, og $f(0)=1$. Finn $a$, $b$ og $c$.</p>
+    <p><em>Tenk slik:</em> Nevneren er $0$ for $x=2$. Forholdet $\dfrac{a}{c}$ er $-3$. Setter du inn $x=0$, forsvinner $a$ og $c$.</p>
+    <div class="brok-math">$2c+4=0 \quad\Rightarrow\quad c=-2 \qquad \dfrac{a}{-2}=-3 \quad\Rightarrow\quad a=6 \qquad f(0)=\dfrac{b}{4}=1 \quad\Rightarrow\quad b=4$</div>
+    <p>Kontroll: $f(x)=\dfrac{6x+4}{-2x+4}$. Telleren er $16\neq 0$ i $x=2$, og $f(0)=\dfrac{4}{4}=1$.</p>
+    <p><strong>Svar:</strong> $a=6$, $b=4$ og $c=-2$, altså $f(x)=\dfrac{6x+4}{-2x+4}=\dfrac{3x+2}{2-x}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $r(x)=\dfrac{x^2-3x+4}{x-1}$. Finn asymptotene ved polynomdivisjon, og avgjør om grafen har nullpunkter.</p>
+    <p><em>Tenk slik:</em> Telleren har høyere grad enn nevneren. Del, og se hva som blir igjen når $|x|$ blir stor.</p>
+    <p>Divisjonen ledd for ledd: $x^2:x=x$, og $x(x-1)=x^2-x$ gir resten $-2x+4$. Så er $-2x:x=-2$, og $-2(x-1)=-2x+2$ gir resten $2$.</p>
+    <div class="brok-math">$r(x)=x-2+\dfrac{2}{x-1}$</div>
+    <p>Telleren er $1-3+4=2\neq 0$ i $x=1$, så $x=1$ er loddrett asymptote. Når $|x|$ blir stor, går $\dfrac{2}{x-1}$ mot $0$, og grafen nærmer seg linja $y=x-2$. For nullpunkter må telleren være $0$, men den har diskriminant $D=(-3)^2-4\cdot 1\cdot 4=-7\lt 0$.</p>
+    <p><strong>Svar:</strong> Loddrett asymptote $x=1$ og skrå asymptote $y=x-2$. Grafen har ingen vannrett asymptote og ingen nullpunkter.</p>
   </div>
 </section>
 
@@ -265,30 +363,31 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: å lete etter nullpunktet i nevneren.</strong></p>
-    <p>For $f(x)=\dfrac{2x+1}{x-1}$ er $x=1$ ikke et nullpunkt. Der er funksjonen ikke definert. Nullpunktet er $x=-\dfrac{1}{2}$, der telleren er $0$.</p>
+    <p><strong>Feil 1: å finne den loddrette asymptoten fra telleren.</strong></p>
+    <p>For $\dfrac{2x+1}{x-1}$ er $x=-\dfrac{1}{2}$ nullpunktet, ikke asymptoten. Asymptoten kommer fra nevneren: $x=1$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å sette asymptote ved alle nullpunkter i nevneren.</strong></p>
-    <p>I eksempel 2 er nevneren $0$ for $x=-3$, men telleren er også $0$ der. Det gir et hull, ikke en asymptote. Sjekk alltid telleren.</p>
+    <p><strong>Feil 2: å bruke konstantleddene til den vannrette asymptoten.</strong></p>
+    <div class="brok-math">$\dfrac{2x+1}{x-1} \quad\text{har ikke}\quad y=\dfrac{1}{-1}=-1$</div>
+    <p>Langt ute er det leddene med $x$ som teller. Riktig er $y=\dfrac{2}{1}=2$. Tallet $-1$ er skjæringen med $y$-aksen.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å bruke feil regel for vannrett asymptote.</strong></p>
-    <p>For $\dfrac{4x^2}{x^2+1}$ er gradene like, så asymptoten er $y=4$, ikke $y=0$. Prøv med tall: $h(100)\approx 3{,}9996$.</p>
+    <p><strong>Feil 3: å kalle hvert nullpunkt i nevneren en asymptote.</strong></p>
+    <p>For $g(x)=\dfrac{x+3}{x^2-9}$ er både $x=3$ og $x=-3$ nullpunkter i nevneren. Men i $x=-3$ er også telleren $0$, og grafen har bare et hull der. Sjekk alltid telleren.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å forkorte ledd i stedet for faktorer.</strong></p>
-    <div class="brok-math">$\dfrac{x+3}{x+5} \neq \dfrac{3}{5}$</div>
-    <p>Du kan bare forkorte en faktor som står i hele telleren og hele nevneren. Prøv med $x=1$. Venstre side er $\dfrac{4}{6}=\dfrac{2}{3}$, ikke $\dfrac{3}{5}$.</p>
+    <p><strong>Feil 4: å oppgi et nullpunkt der funksjonen ikke er definert.</strong></p>
+    <p>$h(x)=\dfrac{x^2-4}{x-2}$ har teller $0$ i både $x=2$ og $x=-2$. Men $x=2$ er ikke med i $D_h$. Etter forkorting er $h(x)=x+2$ for $x\neq 2$, så det eneste nullpunktet er $x=-2$, og grafen har et hull i $(2, 4)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å glemme $x$-verdien som ble forkortet bort.</strong></p>
-    <p>$g(x)=\dfrac{x+3}{x^2-9}$ og $\dfrac{1}{x-3}$ er like bare når $x\neq -3$. Definisjonsmengden til $g$ er $\mathbb{R}\setminus\{-3,3\}$, ikke $\mathbb{R}\setminus\{3\}$.</p>
+    <p><strong>Feil 5: å forkorte ledd i stedet for faktorer.</strong></p>
+    <div class="brok-math">$\dfrac{x+3}{x+5}\neq\dfrac{3}{5}$</div>
+    <p>Du kan bare stryke en faktor som står i både hele telleren og hele nevneren. Med $x=1$ er venstre side $\dfrac{4}{6}=\dfrac{2}{3}$, ikke $\dfrac{3}{5}$.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Regn ut funksjonsverdien for en stor $x$, for eksempel $x=1000$, og se at den er nær den vannrette asymptoten. Regn ut verdier like på hver side av den loddrette asymptoten.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å tro at en graf aldri kan krysse en vannrett asymptote.</strong></p>
+    <p>For $\dfrac{ax+b}{cx+d}$ er det riktig, som vi viste i «Hvorfor stemmer det?». Men det gjelder ikke alle rasjonale funksjoner. $f(x)=\dfrac{x}{x^2+1}$ har vannrett asymptote $y=0$ og krysser den i origo. En asymptote handler om hva som skjer langt ute.</p>
   </div>
 </section>
 
@@ -297,18 +396,28 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Skriv <code>f(x)=(2x+1)/(x-1)</code> i algebrafeltet.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Asymptoter, nullpunkt, skjæring med $y$-aksen, restform og hull skal du kunne finne for hånd, som i eksempel 2, 5, 8 og 9. Skriv alltid at telleren ikke er $0$ der nevneren er $0$.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
-    <li><code>Asymptote(f)</code> skal gi linjene $x=1$ og $y=2$. Kommandoen finnes i GeoGebra Classic.</li>
-    <li><code>Nullpunkt(f,0)</code> skal gi punktet $\left(-\dfrac{1}{2},0\right)$, vist som desimaltall. Tallet $0$ er startverdien GeoGebra leter fra.</li>
-    <li>For eksempel 5 skal <code>Asymptote((x^2+x-4)/(x-1))</code> gi $x=1$ og linja $y=x+2$.</li>
-    <li>Graftegneren viser ikke alltid hull. Se etter felles faktorer selv, som i eksempel 2.</li>
+    <li><code>f(x) = (2x + 1) / (x - 1)</code>, deretter <code>Asymptote(f)</code> gir listen med $x=1$ og $y=2$.</li>
+    <li><code>Grenseverdi(f, ∞)</code> gir $2$. Symbolet $\infty$ finner du på det virtuelle tastaturet.</li>
+    <li><code>g(x) = (x + 3) / (x^2 - 9)</code> og <code>Asymptote(g)</code> gir bare $x=3$ og $y=0$. Hullet i $x=-3$ vises ikke som asymptote, og det synes ikke på grafen. Det må du finne ved regning.</li>
+    <li>I CAS gir <code>Løs((2x + 1) / (x - 1) = 5, x)</code> resultatet $\{x=2\}$.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet regner ut funksjonsverdier nær asymptotene i eksempel 1.</p>
-  <pre><code>def f(x):
-    return (2*x + 1) / (x - 1)
+  <p><strong>Del 2: Python.</strong> Programmet regner ut funksjonsverdier tett inntil $x=1$ og langt ute, og SymPy finner grenseverdiene eksakt. Python skriver desimaltall med punktum, og <code>oo</code> betyr $\infty$ i SymPy.</p>
+  <pre><code>from sympy import symbols, limit, oo
 
-print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
+def f(x):
+    return (2*x + 1)/(x - 1)
+
+print([round(f(x)) for x in [1.1, 1.01, 1.001]])   # [32, 302, 3002]
+print(round(f(1000), 3))                            # 2.003
+
+x = symbols('x')
+print(limit((2*x + 1)/(x - 1), x, oo))          # 2
+print(limit((2*x + 1)/(x - 1), x, 1, '+'))      # oo
+print(limit((2*x + 1)/(x - 1), x, 1, '-'))      # -oo</code></pre>
+  <p>Tallene stemmer med «Hvorfor stemmer det?». Grenseverdiene bekrefter at $f(x)$ går mot $\infty$ fra høyre og mot $-\infty$ fra venstre for $x=1$.</p>
 </section>
 
 <section class="brok-section" id="raf-sjekk">
@@ -318,20 +427,28 @@ print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er den loddrette asymptoten til $f(x)=\dfrac{2}{x-4}$?</span></summary>
-    <div class="brok-sjekk-svar">$x=4$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor har $g(x)=\dfrac{x+3}{x^2-9}$ ingen loddrett asymptote i $x=-3$?</span></summary>
+    <div class="brok-sjekk-svar">Både teller og nevner er $0$ i $x=-3$. Etter forkorting er $g(x)=\dfrac{1}{x-3}$, som har verdien $-\dfrac{1}{6}$ i $x=-3$. Grafen har et hull der, ingen asymptote.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva er den vannrette asymptoten til $f(x)=\dfrac{3x+1}{x-2}$?</span></summary>
-    <div class="brok-sjekk-svar">$y=3$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn asymptotene til $f(x)=\dfrac{6-3x}{2x+4}$.</span></summary>
+    <div class="brok-sjekk-svar">$2x+4=0$ gir $x=-2$, og telleren er $12\neq 0$ der. Koeffisientene foran $x$ er $-3$ og $2$, så $y=-\dfrac{3}{2}$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Har $f(x)=\dfrac{x^2-1}{x-1}$ en loddrett asymptote?</span></summary>
-    <div class="brok-sjekk-svar">Nei. $f(x)=x+1$ for $x\neq 1$, så grafen har et hull i $(1,2)$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev sier at $\dfrac{x+4}{2x-1}$ har vannrett asymptote $y=-4$.</span></summary>
+    <div class="brok-sjekk-svar">Eleven har delt konstantleddene, $\dfrac{4}{-1}$. Den vannrette asymptoten er forholdet mellom koeffisientene foran $x$, som er $y=\dfrac{1}{2}$. Tallet $-4$ er $f(0)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er den vannrette asymptoten når nevneren har høyere grad enn telleren?</span></summary>
-    <div class="brok-sjekk-svar">$y=0$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Kan $f(x)=\dfrac{2x+1}{x-1}$ få verdien $2$? Og verdien $5$?</span></summary>
+    <div class="brok-sjekk-svar">Nei, $\dfrac{2x+1}{x-1}=2$ gir $2x+1=2x-2$, altså $1=-2$, som er umulig. Verdien $5$ gir $2x+1=5x-5$ og $x=2$. Kontroll: $f(2)=\dfrac{5}{1}=5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hva er raskeste metode for å tegne $\dfrac{x^2-1}{x+1}$?</span></summary>
+    <div class="brok-sjekk-svar">Faktoriser og forkort: $\dfrac{(x-1)(x+1)}{x+1}=x-1$ for $x\neq -1$. Grafen er linja $y=x-1$ med et hull i $(-1, -2)$. Den har ingen asymptoter.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Ligger grafen til $f(x)=\dfrac{3x}{x+2}$ over eller under $y=3$ når $x\gt -2$? Begrunn med restformen.</span></summary>
+    <div class="brok-sjekk-svar">$f(x)=3-\dfrac{6}{x+2}$. For $x\gt -2$ er $\dfrac{6}{x+2}\gt 0$, så $f(x)\lt 3$. Grafen ligger under asymptoten, som figur 4D-3 viser.</div>
   </details>
 </section>
 
@@ -340,27 +457,27 @@ print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.23">Oppgave 4.23</a></td><td>Forklar hva en rasjonal funksjon er, med eget eksempel</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.24">Oppgave 4.24</a></td><td>Hva er en asymptote, og hvilke typer finnes?</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.25">Oppgave 4.25</a></td><td>Slik finner og skriver du asymptotene</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.26">Oppgave 4.26</a></td><td>Nullpunkt, asymptoter, $D_k$ og $V_k$ for $\dfrac{3x-6}{x+2}$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.27">Oppgave 4.27</a></td><td>Velg riktig uttrykk til en graf</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.28">Oppgave 4.28</a></td><td>Teller med høyere grad og polynomdivisjon</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.29">Oppgave 4.29</a></td><td>Finn $a$, $b$ og $c$ fra asymptoter og et punkt</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.30">Oppgave 4.30</a></td><td>Polynomdivisjon og oppførsel for store $x$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.23">Oppgave 4.23</a></td><td>Hva en rasjonal funksjon er, med eget eksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.24">Oppgave 4.24</a></td><td>Hva en asymptote er, og de to hovedtypene</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.25">Oppgave 4.25</a></td><td>Finne og skrive opp vannrett og loddrett asymptote</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.26">Oppgave 4.26</a></td><td>Nullpunkt, asymptoter, $D_k$ og $V_k$, som eksempel 2 og 5</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.27">Oppgave 4.27</a></td><td>Velge riktig uttrykk ut fra en graf</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.28">Oppgave 4.28</a></td><td>Skrå asymptote med polynomdivisjon, som eksempel 9</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.29">Oppgave 4.29</a></td><td>Finne $a$, $b$ og $c$ fra asymptoter og punkt, som eksempel 8</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4.30">Oppgave 4.30</a></td><td>Polynomdivisjon, restform og oppførsel for store $x$</td></tr>
         <tr><td><a href="/oppgaver/kap4/4D#oppgave-4D.8">Ekstraøving 1 (4D.8)</a></td><td>Hvilke funksjoner er rasjonale?</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4D.9">Ekstraøving 2 (4D.9)</a></td><td>Hvor mange opplysninger trenger du for å låse $\dfrac{ax+b}{x-c}$?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4D#oppgave-4D.9">Ekstraøving 2 (4D.9)</a></td><td>Hvor mange opplysninger trengs for å låse uttrykket, som eksempel 6</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4OP#oppgave-4.OP5">Øveprøve 4.OP5</a></td><td>Nullpunkt, asymptoter, $D_r$ og $V_r$, uten hjelpemidler</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4D har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="raf-oppsummering">
@@ -371,20 +488,21 @@ print(round(f(1001), 3), round(f(1.01)))   # 2.003 302</code></pre>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Spørsmål</th><th>Eksempel: $\dfrac{2x+1}{x-1}$</th><th>Merk deg</th></tr>
+        <tr><th>Hva</th><th>Slik finner du det</th><th>For $\dfrac{2x+1}{x-1}$</th></tr>
       </thead>
       <tbody>
-        <tr><td>Definisjonsmengde</td><td>$\mathbb{R}\setminus\{1\}$</td><td>Nevner $\neq 0$</td></tr>
-        <tr><td>Nullpunkt</td><td>$x=-\dfrac{1}{2}$</td><td>Fra telleren</td></tr>
-        <tr><td>Loddrett asymptote</td><td>$x=1$</td><td>Sjekk at telleren ikke er $0$</td></tr>
-        <tr><td>Vannrett asymptote</td><td>$y=2$</td><td>Sammenlign gradene</td></tr>
-        <tr><td>Verdimengde</td><td>$\mathbb{R}\setminus\{2\}$</td><td>Skriv om til $2+\dfrac{3}{x-1}$</td></tr>
+        <tr><td>$D_f$</td><td>Ta ut nullpunktene i nevneren</td><td>$\mathbb{R}\setminus\{1\}$</td></tr>
+        <tr><td>Nullpunkt</td><td>Teller $=0$, nevner $\neq 0$</td><td>$x=-\dfrac{1}{2}$</td></tr>
+        <tr><td>Loddrett asymptote</td><td>Nevner $=0$, teller $\neq 0$</td><td>$x=1$</td></tr>
+        <tr><td>Vannrett asymptote</td><td>$y=\dfrac{a}{c}$</td><td>$y=2$</td></tr>
+        <tr><td>Side og verdimengde</td><td>Restform $\dfrac{a}{c}+\dfrac{r}{cx+d}$</td><td>$2+\dfrac{3}{x-1}$, $V_f=\mathbb{R}\setminus\{2\}$</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Felles nullpunkt i teller og nevner: forkort først. Da får du enten et hull eller en asymptote.</li>
-    <li>Telleren med én grad mer: ingen vannrett asymptote. Bruk polynomdivisjon.</li>
-    <li>Forkort bare faktorer, og husk verdiene som ble forkortet bort.</li>
+    <li>Sjekk alltid telleren der nevneren er $0$. Er begge $0$, forkort og se etter et hull.</li>
+    <li>Den vannrette asymptoten kommer fra leddene med høyest grad, fordi de andre leddene blir ubetydelige når $|x|$ blir stor.</li>
+    <li>Grafen til $\dfrac{ax+b}{cx+d}$ treffer aldri sin vannrette asymptote.</li>
   </ul>
+  <p>I <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a> møter du funksjoner som $x^{-1}=\dfrac{1}{x}$ igjen, nå som en del av en større familie av potensfunksjoner.</p>
 </section>

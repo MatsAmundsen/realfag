@@ -1,10 +1,10 @@
-<p class="brok-lead">En lineær funksjon har en rett linje som graf. Alt du trenger, står i to tall: stigningstallet og konstantleddet. Her lærer du å finne dem, tolke dem og bruke dem. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En lineær funksjon har en rett linje som graf, og alt du trenger å vite, står i to tall: stigningstallet og konstantleddet. I 4A lærte du hva en funksjon er. Her ser du hvorfor en rett linje har samme stigning overalt, og hvordan det gir ettpunktsformelen, parallelle og vinkelrette linjer og enkle modeller.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#lin-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#lin-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#lin-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#lin-regler" class="brok-nav-card"><span>4</span>Regler for linjer</a>
+  <a href="#lin-setninger" class="brok-nav-card"><span>4</span>Regler for linjer</a>
   <a href="#lin-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#lin-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#lin-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å forklare hva $a$ og $b$ betyr i $f(x)=ax+b$</li>
-    <li>å finne stigningstallet fra to punkter og konstantleddet fra ett punkt</li>
-    <li>å finne nullpunktet og skjæringen med $y$-aksen</li>
-    <li>å skrive om en linje på formen $px+qy=r$ til $y=ax+b$</li>
-    <li>å avgjøre om to linjer er parallelle eller står vinkelrett på hverandre</li>
-    <li>å finne skjæringspunktet mellom to linjer ved regning</li>
+    <li>å tolke stigningstallet $a$ og konstantleddet $b$ i $f(x)=ax+b$, også med enheter i en modell</li>
+    <li>å finne $a$ fra to punkter og å bruke ettpunktsformelen $y-y_1=a(x-x_1)$</li>
+    <li>å gjøre om en likning $px+qy=r$ til formen $y=ax+b$</li>
+    <li>å finne nullpunkt og skjæring med begge aksene</li>
+    <li>å finne skjæringspunktet mellom to linjer og avgjøre om linjer er parallelle eller vinkelrette</li>
+    <li>å begrunne regelen for parallelle linjer og utlede ettpunktsformelen</li>
   </ul>
 </section>
 
@@ -35,9 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Funksjonsbegrepet, koordinatsystemet og innsetting. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>Funksjonsbegrepet, nullpunkt og skjæring med $y$-aksen. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
     <li>Å løse førstegradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
-    <li>Å omforme formler. Se <a href="/oppgaver/kap3/3B">3B Formler</a>.</li>
+    <li>Å snu en formel og løse for en bestemt bokstav. Se <a href="/oppgaver/kap3/3B">3B Formler</a>.</li>
     <li>Brøkregning med negative tall. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
   </ul>
 </section>
@@ -47,81 +47,11 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <p>En <strong>lineær funksjon</strong> kan skrives som $f(x)=ax+b$, der $a$ og $b$ er tall. Grafen er en rett linje.</p>
-  <h5>Steg 1: konstantleddet $b$</h5>
-  <p>Sett inn $x=0$: $f(0)=a\cdot 0+b=b$. Konstantleddet er altså verdien når $x=0$. Linja skjærer $y$-aksen i $(0,b)$.</p>
-  <h5>Steg 2: stigningstallet $a$</h5>
-  <p>Når $x$ øker med $1$, øker $f(x)$ med $a$. Hvis $a>0$, stiger linja. Hvis $a<0$, synker den. Hvis $a=0$, er linja vannrett. Da er funksjonen konstant. Stigningstallet er det samme for hele linja.</p>
-  <h5>Steg 3: stigningstall fra to punkter</h5>
-  <p>Hvis linja går gjennom $(x_1,y_1)$ og $(x_2,y_2)$, deler du endringen i $y$ på endringen i $x$.</p>
-  <div class="brok-math">$a=\dfrac{y_2-y_1}{x_2-x_1}$</div>
-  <p>Denne formelen kalles ofte topunktsformelen. Når du har $a$, setter du inn ett av punktene i $y=ax+b$ og løser for $b$.</p>
-  <h5>Steg 4: nullpunkt</h5>
-  <p>Nullpunktet finner du ved å løse $ax+b=0$. Når $a\neq 0$, gir det $x=-\dfrac{b}{a}$.</p>
-  <h5>Steg 5: to linjer</h5>
-  <p>To linjer skjærer hverandre der de har samme $x$ og samme $y$. Du finner $x$ ved å løse $f(x)=g(x)$, og $y$ ved å sette $x$ inn i en av dem. Hvis linjene har samme stigningstall og ulike konstantledd, er de parallelle. Har de også samme konstantledd, er linjene sammenfallende.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: hva $a$ og $b$ betyr i praksis, og ettpunktsformelen</h5>
-  <p>I en praktisk modell har både $a$ og $b$ enhet. Er $K(x)=12x+300$ kostnaden i kroner for $x$ kilo, er $b=300$ kroner (det du betaler uansett) og $a=12$ kroner per kilo (det kostnaden øker med for hver ekstra kilo). Stigningstallet er alltid «$y$-enhet per $x$-enhet».</p>
-  <p>Kjenner du stigningstallet $a$ og ett punkt $(x_1,y_1)$, kan du skrive likningen direkte med <strong>ettpunktsformelen</strong>:</p>
-  <div class="brok-math">$y-y_1=a(x-x_1)$</div>
-  <p>Formelen sier bare at stigningstallet fra $(x_1,y_1)$ til et vilkårlig punkt $(x,y)$ på linja er $a$. Løs opp parentesen hvis du vil ha formen $y=ax+b$.</p>
-  <p>Fortegnet til $a$ gir retningen: $a>0$ betyr at linja stiger mot høyre, $a\lt 0$ at den synker, og $a=0$ at den er vannrett.</p>
-  </div>
-</section>
-
-<section class="brok-section" id="lin-regler">
-  <div class="brok-section-head">
-    <div class="brok-num">4</div>
-    <h4>Regler for rette linjer</h4>
-  </div>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>Hva</th><th>Regel</th><th>Merk deg</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Lineær funksjon</td><td>$f(x)=ax+b$</td><td>Grafen er en rett linje</td></tr>
-        <tr><td>Stigningstall</td><td>$a=\dfrac{y_2-y_1}{x_2-x_1}$</td><td>Samme rekkefølge oppe og nede</td></tr>
-        <tr><td>Konstantledd</td><td>$b=f(0)$</td><td>Skjæring med $y$-aksen i $(0,b)$</td></tr>
-        <tr><td>Nullpunkt</td><td>$x=-\dfrac{b}{a}$</td><td>Bare når $a\neq 0$</td></tr>
-        <tr><td>Formen $px+qy=r$</td><td>$y=-\dfrac{p}{q}x+\dfrac{r}{q}$</td><td>Bare når $q\neq 0$</td></tr>
-        <tr><td>Parallelle linjer</td><td>$a_1=a_2$</td><td>Ulike konstantledd, ingen skjæring</td></tr>
-        <tr><td>Vinkelrette linjer</td><td>$a_1\cdot a_2=-1$</td><td>Ingen av linjene er vannrett</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <strong>Vannrett og loddrett</strong>
-    <p>$y=3$ er en konstant funksjon med stigningstall $0$. En loddrett linje som $x=3$ er ikke grafen til en funksjon, fordi én $x$ hører til mange $y$. Den har heller ikke noe stigningstall.</p>
-  </div>
-</section>
-
-<section class="brok-section" id="lin-hvorfor">
-  <div class="brok-section-head">
-    <div class="brok-num">5</div>
-    <h4>Hvorfor stemmer det?</h4>
-  </div>
-  <h5>Hvorfor er stigningstallet det samme overalt?</h5>
-  <p>Ta to vilkårlige punkter på grafen til $f(x)=ax+b$, med $x$-verdiene $x_1$ og $x_2$. Endringen i $y$ er</p>
-  <div class="brok-math">$f(x_2)-f(x_1)=ax_2+b-(ax_1+b)=a(x_2-x_1)$</div>
-  <p>Hvis du deler på $x_2-x_1$, står bare $a$ igjen. Det spiller altså ingen rolle hvilke to punkter du velger. Derfor gir topunktsformelen samme svar uansett hvilke to punkter du velger. Det er også grunnen til at grafen er en rett linje: $f(x)$ endrer seg like mye hver gang $x$ øker med like mye.</p>
-  <h5>Hvorfor betyr samme stigningstall parallelle linjer?</h5>
-  <p>Hvis $f(x)=ax+b_1$ og $g(x)=ax+b_2$ med $b_1\neq b_2$, gir $f(x)=g(x)$ at $b_1=b_2$, som er usant. Likningen har ingen løsning. Derfor møtes linjene aldri. Hvis $b_1=b_2$, er $f$ og $g$ samme funksjon, og linjene er sammenfallende.</p>
-</section>
-
-<section class="brok-section" id="lin-eksempler">
-  <div class="brok-section-head">
-    <div class="brok-num">6</div>
-    <h4>Gjennomgåtte eksempler</h4>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> En linje går gjennom $(2,1)$ og $(6,9)$. Finn funksjonsuttrykket og nullpunktet. Ligger $(5,7)$ på linja?</p>
-    <p><em>Tenk slik:</em> Finn $a$ med topunktsformelen, og sett inn ett punkt for å finne $b$.</p>
-    <div class="brok-math">$a=\dfrac{9-1}{6-2}=\dfrac{8}{4}=2$</div>
-    <div class="brok-math">$1=2\cdot 2+b\ \Rightarrow\ b=-3$</div>
-    <p>Altså er $f(x)=2x-3$. Nullpunktet er $x=\dfrac{3}{2}$. Siden $f(5)=10-3=7$, ligger $(5,7)$ på linja.</p>
-  </div>
+  <p>En <strong>lineær funksjon</strong> kan skrives som $f(x)=ax+b$, der $a$ og $b$ er tall. Grafen er en rett linje. Setter vi inn $x=0$, får vi $f(0)=b$. <strong>Konstantleddet</strong> $b$ er derfor verdien når $x=0$, og linja skjærer $y$-aksen i $(0, b)$.</p>
+  <h5>Stigningstallet</h5>
+  <p>Når $x$ øker med $1$, endres $f(x)$ med $a$. Tallet $a$ kalles <strong>stigningstallet</strong>. Er $a\gt 0$, stiger linja mot høyre. Er $a\lt 0$, synker den. Er $a=0$, er linja vannrett og funksjonen konstant. Går linja gjennom punktene $(x_1, y_1)$ og $(x_2, y_2)$, finner du $a$ som endringen i $y$ delt på endringen i $x$:</p>
+  <div class="brok-math">$a=\dfrac{\Delta y}{\Delta x}=\dfrac{y_2-y_1}{x_2-x_1}$</div>
+  <p>Figuren viser linja gjennom $(2, 1)$ og $(6, 9)$. Fra det første punktet til det andre går vi $\Delta x=6-2=4$ bortover og $\Delta y=9-1=8$ oppover. Det gir $a=\dfrac{8}{4}=2$. Setter vi inn $(2, 1)$ i $y=2x+b$, blir $1=4+b$ og $b=-3$. Linja er $f(x)=2x-3$.</p>
   <figure class="fm-figur" id="fig-4B-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 382" role="img" aria-labelledby="t-4B-1-stigningstrekant d-4B-1-stigningstrekant" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4B-1-stigningstrekant">Linje med stigningstrekant gjennom (2, 1) og (6, 9)</title>
@@ -183,59 +113,228 @@
 <text x="260.4" y="265.4" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan> = Δ<tspan font-style="italic">y</tspan> / Δ<tspan font-style="italic">x</tspan></text>
 <text x="260.4" y="296.4" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= 8 / 4 = 2</text>
 </svg>
-    <figcaption>Stigningstrekant på linja f(x) = 2x − 3.</figcaption>
+    <figcaption>Stigningstrekanten mellom (2, 1) og (6, 9) har Δx = 4 og Δy = 8. Stigningstallet er a = 8/4 = 2, og linja er f(x) = 2x − 3.</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> En linje skjærer $y$-aksen i $(0,4)$ og $x$-aksen i $(6,0)$. Finn likningen.</p>
-    <p><em>Tenk slik:</em> Skjæringen med $y$-aksen gir $b$ direkte.</p>
-    <div class="brok-math">$b=4\qquad a=\dfrac{0-4}{6-0}=-\dfrac{2}{3}$</div>
-    <p>Likningen er $y=-\dfrac{2}{3}x+4$. Linja synker, fordi $a<0$.</p>
+  <p>I en modell har både $a$ og $b$ enhet. Er $K(x)=12x+300$ prisen i kroner for $x$ kilo, er $b=300$ kroner det du betaler uansett, og $a=12$ kroner per kilo er økningen for hver ekstra kilo. Stigningstallet har alltid enheten «$y$-enhet per $x$-enhet».</p>
+  <h5>Ettpunktsformelen</h5>
+  <p>Kjenner du stigningstallet $a$ og ett punkt $(x_1, y_1)$ på linja, kan du skrive likningen direkte:</p>
+  <div class="brok-math">$y-y_1=a(x-x_1)$</div>
+  <p>Løser du opp parentesen og flytter $y_1$ over, får du formen $y=ax+b$. Formelen sparer deg for å regne ut $b$ i et eget steg, og den passer godt når punktet ikke ligger på $y$-aksen. I «Hvorfor stemmer det?» ser du hvor den kommer fra.</p>
+  <h5>Nullpunkt og skjæring med aksene</h5>
+  <p>Skjæringen med $y$-aksen er $(0, b)$. Nullpunktet finner du ved å løse $ax+b=0$. Når $a\neq 0$, gir det $x=-\dfrac{b}{a}$. Er linja gitt på formen $px+qy=r$, er det ofte raskest å sette $x=0$ og $y=0$ hver for seg. Vil du ha stigningstallet, løser du for $y$ og deler alle ledd på $q$.</p>
+  <h5>To linjer</h5>
+  <p>To linjer skjærer hverandre i punktet der de har både samme $x$ og samme $y$. Du finner $x$ ved å løse $f(x)=g(x)$ og $y$ ved å sette $x$ inn i en av dem. Har linjene samme stigningstall og ulike konstantledd, er de <strong>parallelle</strong> og skjærer aldri hverandre. To linjer står <strong>vinkelrett</strong> på hverandre når produktet av stigningstallene er $-1$.</p>
+  <p>Figuren under viser begge deler. Linja $l$ er $y=0{,}5x+1$. Linja $p$ er parallell med $l$ og går gjennom $Q(4, 0)$. Med ettpunktsformelen blir $y-0=0{,}5(x-4)$, som gir $y=0{,}5x-2$. Linja $n$ står vinkelrett på $l$ i punktet $P(2, 2)$. Den har stigningstall $-2$, fordi $0{,}5\cdot(-2)=-1$. Ettpunktsformelen gir $y-2=-2(x-2)$, som gir $y=-2x+6$. Legg merke til stigningstrekantene. Trekanten til $l$ går $2$ bort og $1$ opp. Dreier vi den $90^\circ$, går den $1$ bort og $2$ ned, og det er trekanten til $n$.</p>
+  <figure class="fm-figur" id="fig-4B-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" role="img" aria-labelledby="t-4B-2 d-4B-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4B-2">Parallelle og vinkelrette linjer med ettpunktsformelen</title>
+<desc id="d-4B-2">Koordinatsystem med lik skala på aksene og tre linjer. Linja l: y = 0,5x + 1 har en stigningstrekant som går 2 bort og 1 opp. Linja p er parallell med l og går gjennom Q(4, 0). Med ettpunktsformelen blir y − 0 = 0,5(x − 4), altså y = 0,5x − 2. Linja n står vinkelrett på l i punktet P(2, 2), markert med et rettvinkelsymbol. Stigningstallet til n er −2, fordi 0,5 · (−2) = −1. Stigningstrekanten til n går 1 bort og 2 ned, altså er trekanten til l dreid 90 grader. Med ettpunktsformelen blir y − 2 = −2(x − 2), altså y = −2x + 6.</desc>
+<line x1="86" y1="310" x2="86" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="116" y1="310" x2="116" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="146" y1="310" x2="146" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="176" y1="310" x2="176" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="206" y1="310" x2="206" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="236" y1="310" x2="236" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="280" x2="266" y2="280" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="250" x2="266" y2="250" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="190" x2="266" y2="190" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="160" x2="266" y2="160" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="130" x2="266" y2="130" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="100" x2="266" y2="100" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="70" x2="266" y2="70" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="22" y1="220" x2="269" y2="220" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M278 220 L268 215.5 L268 224.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="56" y1="314" x2="56" y2="37" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M56 28 L51.5 38 L60.5 38 Z" fill="var(--fig-ink,#222)"/>
+<line x1="116" y1="216" x2="116" y2="224" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="116" y="242" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="176" y1="216" x2="176" y2="224" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="176" y="242" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="236" y1="216" x2="236" y2="224" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="236" y="242" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="52" y1="280" x2="60" y2="280" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="285.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−2</text>
+<line x1="52" y1="160" x2="60" y2="160" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="165.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<line x1="52" y1="100" x2="60" y2="100" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="105.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<text x="280" y="242" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="66" y="36" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="26" y1="205" x2="266" y2="85" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="26" y1="295" x2="266" y2="175" stroke="#009E73" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="56" y1="40" x2="191" y2="310" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="176" y1="130" x2="236" y2="130" stroke="var(--fig-blue,#0072B2)" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="236" y1="130" x2="236" y2="100" stroke="var(--fig-blue,#0072B2)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="206" y="149" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="242" y="121" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">1</text>
+<line x1="71" y1="70" x2="101" y2="70" stroke="#D55E00" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="101" y1="70" x2="101" y2="130" stroke="#D55E00" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="86" y="63" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="107" y="106" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">−2</text>
+<path d="M127.27 154.37 L132.9 165.63 L121.63 171.27" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="116" cy="160" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="176" cy="220" r="5" fill="var(--fig-ink,#222)"/>
+<text x="95" y="158.5" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">P</tspan></text>
+<text x="162" y="212" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">Q</tspan></text>
+<text x="257" y="79.5" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">l</tspan></text>
+<text x="257" y="203.5" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">p</tspan></text>
+<text x="200" y="308" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<text x="290" y="34" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Ettpunktsformelen</text>
+<text x="290" y="58" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> − <tspan font-style="italic">y</tspan><tspan dy="4.25" font-size="16">1</tspan><tspan dy="-4.25"> </tspan> = <tspan font-style="italic">a</tspan>(<tspan font-style="italic">x</tspan> − <tspan font-style="italic">x</tspan><tspan dy="4.25" font-size="16">1</tspan><tspan dy="-4.25"> </tspan>)</text>
+<line x1="290" y1="88" x2="312" y2="88" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<text x="320" y="94" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">l</tspan>: <tspan font-style="italic">y</tspan> = 0,5<tspan font-style="italic">x</tspan> + 1</text>
+<line x1="290" y1="124" x2="312" y2="124" stroke="#009E73" stroke-width="3" stroke-linecap="round"/>
+<text x="320" y="130" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Parallell</text>
+<text x="290" y="153" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan dy="4.25" font-size="16">1</tspan><tspan dy="-4.25"> </tspan> = <tspan font-style="italic">a</tspan><tspan dy="4.25" font-size="16">2</tspan><tspan dy="-4.25"> </tspan> = 0,5</text>
+<text x="290" y="176" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">gjennom <tspan font-style="italic">Q</tspan>(4, 0):</text>
+<text x="290" y="199" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> − 0 = 0,5(<tspan font-style="italic">x</tspan> − 4)</text>
+<text x="290" y="222" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">p</tspan>: <tspan font-style="italic">y</tspan> = 0,5<tspan font-style="italic">x</tspan> − 2</text>
+<line x1="290" y1="250" x2="312" y2="250" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="320" y="256" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Vinkelrett</text>
+<text x="290" y="279" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan dy="4.25" font-size="16">1</tspan><tspan dy="-4.25"> </tspan> · <tspan font-style="italic">a</tspan><tspan dy="4.25" font-size="16">2</tspan><tspan dy="-4.25"> </tspan> = −1</text>
+<text x="290" y="302" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">0,5 · <tspan font-style="italic">a</tspan> = −1, <tspan font-style="italic">a</tspan> = −2</text>
+<text x="290" y="325" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> − 2 = −2(<tspan font-style="italic">x</tspan> − 2)</text>
+<text x="290" y="348" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan>: <tspan font-style="italic">y</tspan> = −2<tspan font-style="italic">x</tspan> + 6</text>
+</svg>
+    <figcaption>Parallelle linjer har samme stigningstall. Vinkelrette linjer har stigningstall med produkt −1. Ettpunktsformelen gir likningen når vi kjenner ett punkt og stigningstallet.</figcaption>
+  </figure>
+</section>
+
+<section class="brok-section" id="lin-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler for rette linjer</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Lineær funksjon</strong>
+    <div class="brok-math">$f(x)=ax+b \qquad a=\dfrac{y_2-y_1}{x_2-x_1}$</div>
+    <strong>Ettpunktsformelen</strong>
+    <div class="brok-math">$y-y_1=a(x-x_1)$</div>
+    <strong>Nullpunkt og skjæring med $y$-aksen</strong>
+    <div class="brok-math">$x=-\dfrac{b}{a}\quad (a\neq 0) \qquad (0, b)$</div>
+    <strong>To linjer $y=a_1x+b_1$ og $y=a_2x+b_2$</strong>
+    <p>Parallelle: $a_1=a_2$ og $b_1\neq b_2$. Vinkelrette: $a_1\cdot a_2=-1$. Ellers skjærer de hverandre i nøyaktig ett punkt, men ikke i rett vinkel.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Gjør slik</th><th>Eksempel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>To punkter</td><td>Finn $a$, bruk så ettpunktsformelen</td><td>$(1, -2)$ og $(4, 7)$ gir $y=3x-5$</td></tr>
+        <tr><td>$a$ og ett punkt</td><td>Ettpunktsformelen</td><td>$a=-2$ og $(3, 1)$ gir $y=-2x+7$</td></tr>
+        <tr><td>$px+qy=r$</td><td>Løs for $y$ og del alle ledd på $q$</td><td>$4x-6y=12$ gir $y=\dfrac{2}{3}x-2$</td></tr>
+        <tr><td>Skjæring med aksene</td><td>Sett $x=0$ og $y=0$</td><td>$(5, 0)$ og $(0, 3)$ gir $a=-\dfrac{3}{5}$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="lin-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Stigningstallet er det samme overalt</h5>
+  <p>Ta to vilkårlige punkter på grafen til $f(x)=ax+b$, med $x$-verdier $x_1$ og $x_2$, der $x_1\neq x_2$. Da er</p>
+  <div class="brok-math">$\dfrac{f(x_2)-f(x_1)}{x_2-x_1}=\dfrac{(ax_2+b)-(ax_1+b)}{x_2-x_1}=\dfrac{a(x_2-x_1)}{x_2-x_1}=a$</div>
+  <p>Konstantleddet $b$ faller bort, og svaret avhenger ikke av hvilke punkter vi valgte. Uansett hvor du tegner stigningstrekanten, gir den samme forhold mellom høyde og bredde. Trekantene er formlike, og det er derfor grafen er en rett linje.</p>
+  <h5>Utledning av ettpunktsformelen</h5>
+  <p>En rett linje har stigningstall $a$ og går gjennom $(x_1, y_1)$. Ta et annet punkt $(x, y)$ på linja. Stigningstallet regnet mellom de to punktene må også være $a$, fordi stigningen er lik overalt:</p>
+  <div class="brok-math">$\dfrac{y-y_1}{x-x_1}=a \quad\Rightarrow\quad y-y_1=a(x-x_1)$</div>
+  <p>Vi ganget begge sider med $x-x_1$, som ikke er $0$, fordi punktene har ulik $x$. Den ferdige likningen stemmer også for selve punktet $(x_1, y_1)$, for da er begge sider $0$. Omvendt: oppfyller et punkt likningen, er stigningen fra $(x_1, y_1)$ til punktet lik $a$, og da ligger punktet på linja. Likningen beskriver derfor nøyaktig punktene på linja. Løser vi opp, får vi $y=ax+(y_1-ax_1)$, så konstantleddet er $b=y_1-ax_1$.</p>
+  <h5>Hvorfor betyr samme stigningstall parallelle linjer?</h5>
+  <p>Linjene $y=a_1x+b_1$ og $y=a_2x+b_2$ har et felles punkt nøyaktig når likningen $a_1x+b_1=a_2x+b_2$ har en løsning. Vi samler $x$ på venstre side:</p>
+  <div class="brok-math">$(a_1-a_2)\,x=b_2-b_1$</div>
+  <ul class="brok-list">
+    <li>Er $a_1\neq a_2$, kan vi dele på $a_1-a_2$ og får nøyaktig én løsning, $x=\dfrac{b_2-b_1}{a_1-a_2}$. Linjene skjærer hverandre i ett punkt.</li>
+    <li>Er $a_1=a_2$ og $b_1\neq b_2$, står det $0=b_2-b_1\neq 0$. Det er aldri sant, så linjene har ingen felles punkter. De er parallelle.</li>
+    <li>Er $a_1=a_2$ og $b_1=b_2$, står det $0=0$, som er sant for alle $x$. Da er det samme linje.</li>
+  </ul>
+  <p>To ulike linjer er derfor parallelle hvis og bare hvis de har samme stigningstall.</p>
+  <h5>Hvorfor er produktet $-1$ for vinkelrette linjer?</h5>
+  <p>Stigningstrekanten til en linje med stigningstall $a$ kan gå $1$ bort og $a$ opp. Dreier vi trekanten $90^\circ$ mot klokka, går den $a$ bort mot venstre og $1$ opp, slik at $\Delta x=-a$ og $\Delta y=1$. Den dreide linja har derfor stigningstall $\dfrac{1}{-a}=-\dfrac{1}{a}$, og produktet blir $a\cdot\left(-\dfrac{1}{a}\right)=-1$. I figur 4B-2 er $a=0{,}5$, og den vinkelrette linja har $-\dfrac{1}{0{,}5}=-2$.</p>
+  <h5>Nullpunkt og akseskjæring</h5>
+  <p>På $y$-aksen er $x=0$, og $f(0)=a\cdot 0+b=b$. På $x$-aksen er $y=0$, så vi løser $ax+b=0$ og får $x=-\dfrac{b}{a}$ når $a\neq 0$. Er $a=0$, er linja vannrett. Da har den ingen nullpunkter hvis $b\neq 0$, og hvis $b=0$, er linja selve $x$-aksen. Kjenner du begge akseskjæringene $(s, 0)$ og $(0, b)$ med $s\neq 0$, gir formelen for stigningstall $a=\dfrac{b-0}{0-s}=-\dfrac{b}{s}$.</p>
+</section>
+
+<section class="brok-section" id="lin-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Linja $3x+4y=24$ er gitt. Skriv den på formen $y=ax+b$, og finn skjæringene med aksene.</p>
-    <p><em>Tenk slik:</em> Få $y$ alene. Del hele høyre side på $4$.</p>
-    <div class="brok-math">$4y=-3x+24\ \Rightarrow\ y=-\dfrac{3}{4}x+6$</div>
-    <p>Med $x=0$ får du $y=6$, og med $y=0$ får du $3x=24$, altså $x=8$. Linja går gjennom $(0,6)$ og $(8,0)$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn stigningstall, konstantledd og nullpunkt for $f(x)=-3x+4$ og $g(x)=\dfrac{x-6}{2}$.</p>
+    <p><em>Tenk slik:</em> Skriv om til formen $ax+b$ først. I $g$ deler du hvert ledd i telleren på $2$.</p>
+    <div class="brok-math">$f(x)=-3x+4 \quad\Rightarrow\quad a=-3,\ b=4, \qquad -3x+4=0 \quad\Rightarrow\quad x=\dfrac{4}{3}$</div>
+    <div class="brok-math">$g(x)=\dfrac{x}{2}-\dfrac{6}{2}=0{,}5x-3 \quad\Rightarrow\quad a=0{,}5,\ b=-3, \qquad 0{,}5x-3=0 \quad\Rightarrow\quad x=6$</div>
+    <p><strong>Svar:</strong> $f$ har $a=-3$, $b=4$ og nullpunkt $x=\dfrac{4}{3}$. Den synker med $3$ for hver enhet. $g$ har $a=0{,}5$, $b=-3$ og nullpunkt $x=6$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Finn skjæringspunktet mellom $f(x)=3x-4$ og $g(x)=-x+8$.</p>
-    <p><em>Tenk slik:</em> Sett uttrykkene lik hverandre.</p>
-    <div class="brok-math">$3x-4=-x+8\ \Rightarrow\ 4x=12\ \Rightarrow\ x=3$</div>
-    <p>$f(3)=9-4=5$. Sjekk: $g(3)=-3+8=5$. Skjæringspunktet er $(3,5)$.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> En linje går gjennom $(1, -2)$ og $(4, 7)$. Finn likningen.</p>
+    <p><em>Tenk slik:</em> Bruk punktene i samme rekkefølge oppe og nede i brøken. Sett så inn ett punkt for å finne $b$.</p>
+    <div class="brok-math">$a=\dfrac{7-(-2)}{4-1}=\dfrac{9}{3}=3$</div>
+    <div class="brok-math">$-2=3\cdot 1+b \quad\Rightarrow\quad b=-5$</div>
+    <p>Kontroll med det andre punktet: $3\cdot 4-5=7$.</p>
+    <p><strong>Svar:</strong> $y=3x-5$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Linja $\ell$ er gitt ved $y=2x+1$. Finn linja som går gjennom $(2,3)$ og er parallell med $\ell$, og linja som går gjennom $(2,3)$ og står vinkelrett på $\ell$.</p>
-    <p><em>Tenk slik:</em> Parallell gir samme stigningstall. Vinkelrett gir $2\cdot a_2=-1$.</p>
-    <p>Parallell: $a=2$, og $3=2\cdot 2+b$ gir $b=-1$. Linja er $y=2x-1$.</p>
-    <p>Vinkelrett: $a_2=-\dfrac{1}{2}$, og $3=-\dfrac{1}{2}\cdot 2+b$ gir $b=4$. Linja er $y=-\dfrac{1}{2}x+4$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> En linje har stigningstall $-2$ og går gjennom $(3, 1)$. Finn likningen med ettpunktsformelen.</p>
+    <p><em>Tenk slik:</em> Sett $a=-2$, $x_1=3$ og $y_1=1$ inn i $y-y_1=a(x-x_1)$, og løs opp parentesen.</p>
+    <div class="brok-math">$y-1=-2(x-3) \quad\Rightarrow\quad y-1=-2x+6 \quad\Rightarrow\quad y=-2x+7$</div>
+    <p>Kontroll: $-2\cdot 3+7=1$.</p>
+    <p><strong>Svar:</strong> $y=-2x+7$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Et stearinlys er $18$ cm høyt og brenner ned $1{,}5$ cm i timen. Skriv høyden $h(t)$ som funksjon av tiden $t$ i timer. Når er lyset $6$ cm høyt, og hva er definisjonsmengden?</p>
-    <p><em>Tenk slik:</em> Startverdien er konstantleddet. Endringen per time er stigningstallet, og den er negativ.</p>
-    <div class="brok-math">$h(t)=18-1{,}5t$</div>
-    <div class="brok-math">$18-1{,}5t=6\ \Rightarrow\ 1{,}5t=12\ \Rightarrow\ t=8$</div>
-    <p>Lyset er $6$ cm høyt etter $8$ timer. Det er brent helt ned når $18-1{,}5t=0$, altså etter $12$ timer. Derfor er $D_h=[0,12]$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn likningen til linja med stigningstall $-2$ som går gjennom $(3,1)$.</p>
-    <p><em>Tenk slik:</em> Bruk ettpunktsformelen.</p>
-    <div class="brok-math">$y-1=-2(x-3) \ \Rightarrow\ y=-2x+7$</div>
-    <p>Sjekk: $-2\cdot 3+7=1$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Linja $m$ er gitt ved $4x-6y=12$. Finn skjæringspunktene med aksene og skriv likningen på formen $y=ax+b$.</p>
+    <p><em>Tenk slik:</em> Sett $x=0$ for $y$-aksen og $y=0$ for $x$-aksen. For å finne $a$ løser du for $y$ og deler alle ledd på $-6$.</p>
+    <div class="brok-math">$x=0:\ -6y=12 \quad\Rightarrow\quad y=-2 \qquad y=0:\ 4x=12 \quad\Rightarrow\quad x=3$</div>
+    <div class="brok-math">$-6y=-4x+12 \quad\Rightarrow\quad y=\dfrac{-4}{-6}x+\dfrac{12}{-6}=\dfrac{2}{3}x-2$</div>
+    <p>Kontroll med akseskjæringene: $a=-\dfrac{b}{s}=-\dfrac{-2}{3}=\dfrac{2}{3}$.</p>
+    <p><strong>Svar:</strong> Linja skjærer aksene i $(3, 0)$ og $(0, -2)$, og $y=\dfrac{2}{3}x-2$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> En taxi koster $K(x)=15x+60$ kroner for $x$ km. Tolk $15$ og $60$. Hvor langt kan du kjøre for $300$ kr?</p>
-    <p><em>Tenk slik:</em> $b$ er det du betaler før du har kjørt, $a$ er tillegget per km.</p>
-    <p>$60$ kr er startprisen. $15$ kr er prisen per kilometer.</p>
-    <div class="brok-math">$15x+60=300 \ \Rightarrow\ 15x=240 \ \Rightarrow\ x=16$</div>
-    <p>Du kan kjøre $16$ km.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Linja $l$ er $y=0{,}5x+1$. Finn linja $p$ som er parallell med $l$ og går gjennom $Q(4, 0)$, og linja $n$ som står vinkelrett på $l$ i $P(2, 2)$.</p>
+    <p><em>Tenk slik:</em> Parallell betyr samme stigningstall. Vinkelrett betyr at produktet av stigningstallene er $-1$. Begge gangene bruker du ettpunktsformelen.</p>
+    <div class="brok-math">$p:\ a=0{,}5, \qquad y-0=0{,}5(x-4) \quad\Rightarrow\quad y=0{,}5x-2$</div>
+    <div class="brok-math">$n:\ 0{,}5\cdot a=-1 \quad\Rightarrow\quad a=-2, \qquad y-2=-2(x-2) \quad\Rightarrow\quad y=-2x+6$</div>
+    <p>Kontroll: $P(2, 2)$ ligger på $l$, fordi $0{,}5\cdot 2+1=2$, og på $n$, fordi $-4+6=2$.</p>
+    <p><strong>Svar:</strong> $p:\ y=0{,}5x-2$ og $n:\ y=-2x+6$. Dette er linjene i figur 4B-2.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Linja $\ell$ går gjennom $(-1,4)$ og $(3,-4)$. Finn likningen til $\ell$ og til linja $m$ som er parallell med $\ell$ og går gjennom origo. Hvor skjærer $\ell$ $x$-aksen?</p>
-    <p><em>Tenk slik:</em> Finn stigningstallet først. Parallelle linjer har samme stigningstall.</p>
-    <div class="brok-math">$a=\dfrac{-4-4}{3-(-1)}=\dfrac{-8}{4}=-2$</div>
-    <div class="brok-math">$\ell:\ y-4=-2(x+1) \ \Rightarrow\ y=-2x+2 \qquad m:\ y=-2x$</div>
-    <p>Nullpunkt: $-2x+2=0$ gir $x=1$. Linja $\ell$ skjærer $x$-aksen i $(1,0)$.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Finn skjæringspunktet mellom $p:\ y=0{,}5x-2$ og $n:\ y=-2x+6$ fra eksempel 5.</p>
+    <p><em>Tenk slik:</em> Sett høyresidene like og løs for $x$. Sett så $x$ inn i én av linjene og kontroller i den andre.</p>
+    <div class="brok-math">$0{,}5x-2=-2x+6 \quad\Rightarrow\quad 2{,}5x=8 \quad\Rightarrow\quad x=\dfrac{8}{2{,}5}=\dfrac{16}{5}=3{,}2$</div>
+    <div class="brok-math">$y=0{,}5\cdot 3{,}2-2=-0{,}4 \qquad \text{kontroll: } -2\cdot 3{,}2+6=-0{,}4$</div>
+    <p><strong>Svar:</strong> Skjæringspunktet er $(3{,}2,\ -0{,}4)$, eksakt $\left(\dfrac{16}{5}, -\dfrac{2}{5}\right)$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Et stearinlys brenner jevnt. Etter $2$ timer er det $21$ cm høyt, og etter $5$ timer er det $13{,}5$ cm høyt.</p>
+    <p>a) Lag en lineær modell $L(t)$ for høyden etter $t$ timer, og forklar hva tallene betyr. b) Når har lyset brent ned? c) Finn $D_L$ og $V_L$.</p>
+    <p><em>Tenk slik:</em> Stigningstallet er endringen i høyde per time. Konstantleddet er høyden ved $t=0$. Lyset har brent ned når $L(t)=0$.</p>
+    <div class="brok-math">$a=\dfrac{13{,}5-21}{5-2}=\dfrac{-7{,}5}{3}=-2{,}5 \qquad L(t)-21=-2{,}5(t-2) \quad\Rightarrow\quad L(t)=-2{,}5t+26$</div>
+    <div class="brok-math">$-2{,}5t+26=0 \quad\Rightarrow\quad t=\dfrac{26}{2{,}5}=10{,}4$</div>
+    <p>a) Lyset var $26$ cm da det ble tent, og det blir $2{,}5$ cm kortere per time. b) Det brenner ned etter $10{,}4$ timer, det vil si $10$ timer og $24$ minutter. c) Modellen gjelder fra tenning til lyset er borte.</p>
+    <p>I GeoGebra: <code>A = (2, 21)</code>, <code>B = (5, 13.5)</code> og <code>Linje(A, B)</code> gir linja, som du kan vise på formen $y=-2{,}5x+26$. <code>Nullpunkt(Linje(A, B))</code> gir $(10{,}4,\ 0)$.</p>
+    <p><strong>Svar:</strong> $L(t)=-2{,}5t+26$, lyset er nedbrent etter $10{,}4$ timer, $D_L=[0,\ 10{,}4]$ og $V_L=[0, 26]$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Linjene $kx+2y=6$ og $y=3x-1$ er gitt. For hvilken verdi av $k$ er linjene parallelle, og for hvilken verdi står de vinkelrett på hverandre?</p>
+    <p><em>Tenk slik:</em> Skriv den første linja på formen $y=ax+b$. Da er stigningstallet et uttrykk i $k$, og du kan sette opp en likning.</p>
+    <div class="brok-math">$2y=-kx+6 \quad\Rightarrow\quad y=-\dfrac{k}{2}x+3$</div>
+    <div class="brok-math">$\text{Parallell: }\ -\dfrac{k}{2}=3 \quad\Rightarrow\quad k=-6$</div>
+    <div class="brok-math">$\text{Vinkelrett: }\ 3\cdot\left(-\dfrac{k}{2}\right)=-1 \quad\Rightarrow\quad -\dfrac{3k}{2}=-1 \quad\Rightarrow\quad k=\dfrac{2}{3}$</div>
+    <p>For $k=-6$ blir linjene $y=3x+3$ og $y=3x-1$. Konstantleddene er ulike, så de er parallelle og ikke sammenfallende. For $k=\dfrac{2}{3}$ har den første linja stigningstall $-\dfrac{1}{3}$, og $3\cdot\left(-\dfrac{1}{3}\right)=-1$.</p>
+    <p><strong>Svar:</strong> Parallelle for $k=-6$ og vinkelrette for $k=\dfrac{2}{3}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Linjene $l:\ y=0{,}5x+1$ og $n:\ y=-2x+6$ fra figur 4B-2 danner en trekant sammen med $x$-aksen. Finn hjørnene og arealet av trekanten.</p>
+    <p><em>Tenk slik:</em> To hjørner er nullpunktene til linjene. Det tredje er skjæringspunktet mellom linjene. Grunnlinja ligger på $x$-aksen, og høyden er $y$-verdien i det tredje hjørnet.</p>
+    <div class="brok-math">$0{,}5x+1=0 \quad\Rightarrow\quad x=-2 \qquad -2x+6=0 \quad\Rightarrow\quad x=3$</div>
+    <div class="brok-math">$0{,}5x+1=-2x+6 \quad\Rightarrow\quad 2{,}5x=5 \quad\Rightarrow\quad x=2,\ y=2$</div>
+    <div class="brok-math">$A=\dfrac{g\cdot h}{2}=\dfrac{(3-(-2))\cdot 2}{2}=5$</div>
+    <p>Kontroll: Linjene står vinkelrett på hverandre, så vinkelen i $P(2, 2)$ er rett. Katetene er $\sqrt{4^2+2^2}=\sqrt{20}$ og $\sqrt{1^2+2^2}=\sqrt{5}$, og $\dfrac{\sqrt{20}\cdot\sqrt{5}}{2}=\dfrac{10}{2}=5$.</p>
+    <p><strong>Svar:</strong> Hjørnene er $(-2, 0)$, $(3, 0)$ og $(2, 2)$, og arealet er $5$.</p>
   </div>
 </section>
 
@@ -244,30 +343,32 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: ulik rekkefølge i telleren og nevneren.</strong></p>
-    <p>For punktene $(2,1)$ og $(6,9)$ gir $\dfrac{9-1}{2-6}=-2$. Det er feil fortegn. Hvis du starter med punktet $(6,9)$ oppe, må du starte med det samme punktet nede: $\dfrac{9-1}{6-2}=2$.</p>
+    <p><strong>Feil 1: å bytte rekkefølgen på punktene bare i telleren.</strong></p>
+    <div class="brok-math">$a\neq\dfrac{7-(-2)}{1-4}=-3$</div>
+    <p>Starter du med $(4, 7)$ oppe, må du starte med $4$ nede også. Riktig er $\dfrac{7-(-2)}{4-1}=3$, eller $\dfrac{-2-7}{1-4}=3$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å bytte om $a$ og $b$.</strong></p>
-    <p>I $y=5-2x$ er stigningstallet $-2$ og konstantleddet $5$. Tallet som står først, er ikke alltid stigningstallet. Det er tallet foran $x$ som er $a$.</p>
+    <p><strong>Feil 2: å dele $\Delta x$ på $\Delta y$.</strong></p>
+    <p>Stigningstallet er endring i $y$ per endring i $x$. For linja i figur 4B-1 er $\dfrac{\Delta y}{\Delta x}=\dfrac{8}{4}=2$, ikke $\dfrac{4}{8}=0{,}5$. Kontroller med figuren: linja stiger mer enn én enhet for hver enhet bortover.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å dele bare ett ledd.</strong></p>
-    <div class="brok-math">$\dfrac{24-3x}{4} \neq 6-3x$</div>
-    <p>Hele telleren skal deles på $4$: $\dfrac{24-3x}{4}=6-\dfrac{3}{4}x$. Prøv med $x=4$. Venstre side er $3$, men $6-3x$ gir $-6$.</p>
+    <p><strong>Feil 3: å dele bare ett ledd på $q$.</strong></p>
+    <div class="brok-math">$4x-6y=12 \quad\nRightarrow\quad y=\dfrac{2}{3}x-12$</div>
+    <p>Når du deler på $-6$, gjelder det alle ledd. Riktig er $y=\dfrac{2}{3}x-2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å bruke det motsatte tallet i stedet for det omvendte tallet med motsatt fortegn.</strong></p>
-    <p>En linje som står vinkelrett på $y=2x+1$, har ikke stigningstallet $-2$, for $2\cdot(-2)=-4$, ikke $-1$. Riktig er $-\dfrac{1}{2}$, fordi $2\cdot\left(-\dfrac{1}{2}\right)=-1$.</p>
+    <p><strong>Feil 4: å oppgi bare $x$ som skjæringspunkt.</strong></p>
+    <p>Et skjæringspunkt har to koordinater. I eksempel 6 er svaret $(3{,}2,\ -0{,}4)$, ikke bare $x=3{,}2$. Regn ut $y$ i én linje og kontroller i den andre.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å kalle $x=3$ en funksjon.</strong></p>
-    <p>En loddrett linje gir mange $y$ for samme $x$. Den kan ikke skrives som $y=ax+b$. Den vannrette linja $y=3$ er derimot en funksjon med $a=0$.</p>
+    <p><strong>Feil 5: feil stigningstall for den vinkelrette linja.</strong></p>
+    <p>Vinkelrett på $y=0{,}5x+1$ er ikke $a=-0{,}5$ og heller ikke $a=\dfrac{1}{0{,}5}=2$. Begge deler mangler noe. Du må både snu brøken og bytte fortegn: $a=-\dfrac{1}{0{,}5}=-2$. Kontroller med produktet $0{,}5\cdot(-2)=-1$.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett begge punktene inn i svaret ditt. Begge skal passe. Sjekk også at fortegnet på $a$ stemmer med om linja stiger eller synker.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: fortegnsfeil i ettpunktsformelen med negativ koordinat.</strong></p>
+    <div class="brok-math">$\text{Gjennom } (-3, 2):\quad y-2\neq a(x-3)$</div>
+    <p>Med $x_1=-3$ blir $x-x_1=x-(-3)=x+3$. Riktig er $y-2=a(x+3)$.</p>
   </div>
 </section>
 
@@ -276,19 +377,30 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Tegn og kontroller linjene fra eksemplene.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Stigningstall, ettpunktsformelen, akseskjæringer og skjæring mellom to linjer skal du kunne regne for hånd, som i eksempel 2, 4, 8 og 9. Vis brøken for $a$ og kontroller svaret med det andre punktet.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
-    <li><code>Linje((2,1),(6,9))</code> skal gi linja $y=2x-3$ fra eksempel 1.</li>
-    <li><code>Stigning(a)</code> gir stigningstallet til en linje $a$, for eksempel en linje laget med <code>Linje</code>.</li>
-    <li>Skriv <code>f(x)=3x-4</code> og <code>g(x)=-x+8</code>. Da skal <code>Skjæring(f,g)</code> gi punktet $(3,5)$.</li>
-    <li>I CAS skal <code>Løs(3x+4y=24,y)</code> gi $y=-\dfrac{3}{4}x+6$, eventuelt skrevet på en annen, lik form.</li>
+    <li><code>l: y = 0.5x + 1</code>, <code>P = (2, 2)</code> og <code>Q = (4, 0)</code> legger inn linja og punktene fra figur 4B-2.</li>
+    <li><code>Linje(Q, l)</code> gir linja gjennom $Q$ parallell med $l$, altså $y=0{,}5x-2$.</li>
+    <li><code>Normal(P, l)</code> gir linja gjennom $P$ som står vinkelrett på $l$, altså $y=-2x+6$.</li>
+    <li><code>Stigning(l)</code> gir $0{,}5$, og <code>Skjæring(l, Normal(P, l))</code> gir $(2, 2)$.</li>
+    <li>I CAS gir <code>Løs({y = 0.5x - 2, y = -2x + 6}, {x, y})</code> resultatet $\left\{\left\{x=\dfrac{16}{5},\ y=-\dfrac{2}{5}\right\}\right\}$, som i eksempel 6.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet finner $a$ og $b$ fra to punkter, som i eksempel 1.</p>
-  <pre><code>x1, y1 = 2, 1
-x2, y2 = 6, 9
-a = (y2 - y1) / (x2 - x1)
-b = y1 - a*x1
-print(a, b)   # 2.0 -3.0</code></pre>
+  <p>GeoGebra kan vise en linje på formen $ax+by=c$. Høyreklikk på linja og velg formen $y=ax+b$ hvis du vil lese av stigningstallet direkte.</p>
+  <p><strong>Del 2: Python.</strong> Funksjonen under finner $a$ og $b$ fra to punkter. <code>Fraction</code> gir eksakte brøker i stedet for avrundede desimaltall. Python skriver desimaltall med punktum.</p>
+  <pre><code>from fractions import Fraction
+
+def linje(x1, y1, x2, y2):
+    a = Fraction(y2 - y1, x2 - x1)
+    b = y1 - a*x1
+    return a, b
+
+a, b = linje(1, -2, 4, 7)
+print(a, b)                          # 3 -5
+a, b = linje(2, 21, 5, Fraction(27, 2))
+print(a, b)                          # -5/2 26
+print(-b/a, float(-b/a))             # 52/5 10.4</code></pre>
+  <p>Den andre linja er stearinlyset fra eksempel 7, der $13{,}5=\dfrac{27}{2}$. Nullpunktet $-\dfrac{b}{a}=\dfrac{52}{5}=10{,}4$ timer.</p>
 </section>
 
 <section class="brok-section" id="lin-sjekk">
@@ -298,20 +410,28 @@ print(a, b)   # 2.0 -3.0</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er stigningstallet mellom $(1,2)$ og $(4,11)$?</span></summary>
-    <div class="brok-sjekk-svar">$\dfrac{11-2}{4-1}=3$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">En modell for vann i en tank er $V(t)=-2t+80$, med $V$ i liter og $t$ i minutter. Hva betyr $-2$ og $80$?</span></summary>
+    <div class="brok-sjekk-svar">$80$ liter er vannmengden ved start. $-2$ betyr at tanken mister $2$ liter per minutt.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor skjærer $y=4x-8$ $y$-aksen og $x$-aksen?</span></summary>
-    <div class="brok-sjekk-svar">$y$-aksen i $(0,-8)$ og $x$-aksen i $(2,0)$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn likningen for linja gjennom $(-1, 3)$ og $(3, -5)$.</span></summary>
+    <div class="brok-sjekk-svar">$a=\dfrac{-5-3}{3-(-1)}=\dfrac{-8}{4}=-2$. Ettpunktsformelen gir $y-3=-2(x+1)$, altså $y=-2x+1$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Er linjene $y=3x+1$ og $y=3x-5$ parallelle?</span></summary>
-    <div class="brok-sjekk-svar">Ja, de har samme stigningstall $3$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev skal finne stigningstallet gjennom $(2, 5)$ og $(6, 3)$ og skriver $a=\dfrac{5-3}{6-2}=\dfrac{1}{2}$.</span></summary>
+    <div class="brok-sjekk-svar">Eleven har tatt punktene i ulik rekkefølge oppe og nede. Riktig er $a=\dfrac{3-5}{6-2}=-\dfrac{1}{2}$. Linja synker, for $y$ blir mindre når $x$ øker.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva betyr $a=-1{,}5$ i en modell for høyden til et lys i cm etter $t$ timer?</span></summary>
-    <div class="brok-sjekk-svar">Lyset blir $1{,}5$ cm kortere hver time.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn linja gjennom $(1, 1)$ som er parallell med $y=4x-1$.</span></summary>
+    <div class="brok-sjekk-svar">Samme stigningstall, $a=4$. $y-1=4(x-1)$ gir $y=4x-3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Står linjene $y=3x+1$ og $y=-\dfrac{1}{3}x+5$ vinkelrett på hverandre?</span></summary>
+    <div class="brok-sjekk-svar">Ja. $3\cdot\left(-\dfrac{1}{3}\right)=-1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvilken metode er raskest for å finne akseskjæringene til $3x+5y=15$? Finn dem.</span></summary>
+    <div class="brok-sjekk-svar">Sett $x=0$ og $y=0$ hver for seg i stedet for å løse for $y$ først. $x=0$ gir $y=3$, og $y=0$ gir $x=5$. Skjæringspunktene er $(0, 3)$ og $(5, 0)$.</div>
   </details>
 </section>
 
@@ -320,28 +440,28 @@ print(a, b)   # 2.0 -3.0</code></pre>
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.8">Oppgave 4.8</a></td><td>Tegn en lineær funksjon og forklar formen $ax+b$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.9">Oppgave 4.9</a></td><td>Fire linjer: hvilke skjærer hverandre, og hvor?</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.10">Oppgave 4.10</a></td><td>Funksjonsuttrykk fra to punkter, og nullpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.8">Oppgave 4.8</a></td><td>Formen $ax+b$ og hva leddene betyr</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.9">Oppgave 4.9</a></td><td>Skjæringspunkter mellom fire linjer, lest av og regnet</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.10">Oppgave 4.10</a></td><td>Linje gjennom to punkter, punkt på linja og nullpunkt</td></tr>
         <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.11">Oppgave 4.11</a></td><td>Linje fra skjæringene med aksene</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.12">Oppgave 4.12</a></td><td>Skjæring med aksene for $15x+45y=900$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.13">Oppgave 4.13</a></td><td>To linjer med samme definisjonsmengde og verdimengde</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.14">Oppgave 4.14</a></td><td>Linje som står vinkelrett på en annen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.12">Oppgave 4.12</a></td><td>Akseskjæringer for $15x+45y=900$, som eksempel 4</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.13">Oppgave 4.13</a></td><td>To linjer med samme $D$ og $V$</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.14">Oppgave 4.14</a></td><td>Vinkelrett linje gjennom et punkt, som eksempel 5</td></tr>
         <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.15">Oppgave 4.15</a></td><td>To linjer og skjæringspunktet eksakt</td></tr>
         <tr><td><a href="/oppgaver/kap4/4B#oppgave-4.16">Oppgave 4.16</a></td><td>Stigningstall og konstantledd for $px+qy=r$</td></tr>
         <tr><td><a href="/oppgaver/kap4/4B#oppgave-4B.7">Ekstraøving 1 (4B.7)</a></td><td>Hvilke uttrykk er førstegradsfunksjoner?</td></tr>
         <tr><td><a href="/oppgaver/kap4/4B#oppgave-4B.8">Ekstraøving 2 (4B.8)</a></td><td>Hvor mange opplysninger trenger du for å finne en linje?</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4OP#oppgave-4.OP2">Øveprøve 4.OP2</a></td><td>Linje, vinkelrett linje og skjæringspunkt, uten hjelpemidler</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4B har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="lin-oppsummering">
@@ -352,20 +472,21 @@ print(a, b)   # 2.0 -3.0</code></pre>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Situasjon</th><th>Eksempel</th><th>Merk deg</th></tr>
+        <tr><th>Situasjon</th><th>Formel</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>To punkter</td><td>$(2,1)$ og $(6,9)$ gir $a=2$</td><td>Samme rekkefølge oppe og nede</td></tr>
-        <tr><td>Finn $b$</td><td>$1=2\cdot 2+b$ gir $b=-3$</td><td>Sett inn ett punkt</td></tr>
-        <tr><td>Formen $px+qy=r$</td><td>$3x+4y=24$ gir $y=-\dfrac{3}{4}x+6$</td><td>Del alle ledd</td></tr>
-        <tr><td>Skjæring</td><td>$3x-4=-x+8$ gir $(3,5)$</td><td>Finn også $y$</td></tr>
-        <tr><td>Parallell og vinkelrett</td><td>$a=2$ og $a=-\dfrac{1}{2}$</td><td>$a_1\cdot a_2=-1$</td></tr>
+        <tr><td>Stigningstall</td><td>$a=\dfrac{y_2-y_1}{x_2-x_1}$</td><td>Samme rekkefølge oppe og nede</td></tr>
+        <tr><td>Ett punkt og $a$</td><td>$y-y_1=a(x-x_1)$</td><td>Negativ $x_1$ gir pluss i parentesen</td></tr>
+        <tr><td>Nullpunkt</td><td>$x=-\dfrac{b}{a}$</td><td>Krever $a\neq 0$</td></tr>
+        <tr><td>Parallelle</td><td>$a_1=a_2$</td><td>Ulike konstantledd</td></tr>
+        <tr><td>Vinkelrette</td><td>$a_1\cdot a_2=-1$</td><td>Snu brøken og bytt fortegn</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>$a$ er endringen i $y$ når $x$ øker med $1$. $b$ er verdien når $x=0$.</li>
-    <li>To punkter bestemmer en rett linje.</li>
-    <li>Sett alltid inn begge punktene i svaret som sjekk.</li>
+    <li>$a$ er endringen i $y$ når $x$ øker med $1$, og $b$ er verdien når $x=0$.</li>
+    <li>Stigningstallet er det samme overalt på linja. Derfor bestemmer to punkter, eller ett punkt og $a$, hele linja.</li>
+    <li>Kontroller alltid svaret ved å sette inn punktene du fikk oppgitt.</li>
   </ul>
+  <p>I <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> er stigningen ikke lenger konstant. Grafen krummer, og vi får topp- og bunnpunkter.</p>
 </section>

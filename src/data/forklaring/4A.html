@@ -1,10 +1,10 @@
-<p class="brok-lead">En funksjon er en regel som gir nøyaktig én verdi for hver tillatt inn-verdi. Her lærer du å lese og skrive funksjoner, finne definisjonsmengde og verdimengde, og bruke koordinatsystemet. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En funksjon er en regel som gir nøyaktig én verdi for hver tillatt inn-verdi. Du har allerede regnet med uttrykk i kapittel 2 og løst likninger i kapittel 3. Nå samler vi dette i ett begrep, og det begrepet bærer resten av kapittel 4: lineære funksjoner, polynomer, rasjonale funksjoner og den deriverte.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#fbg-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#fbg-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#fbg-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#fbg-regler" class="brok-nav-card"><span>4</span>Definisjoner</a>
+  <a href="#fbg-setninger" class="brok-nav-card"><span>4</span>Definisjoner</a>
   <a href="#fbg-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#fbg-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fbg-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å forklare hva en funksjon er og hvorfor hver $x$ gir nøyaktig én verdi</li>
-    <li>å regne ut $f(3)$, $f(-1)$ og $f(2k)$ når funksjonsuttrykket er gitt</li>
-    <li>å finne definisjonsmengden $D_f$ og verdimengden $V_f$</li>
-    <li>å finne nullpunkter og skjæringen med $y$-aksen</li>
-    <li>å løse likningen $f(x)=d$ og forstå at den kan ha flere løsninger</li>
-    <li>å skille mellom et uttrykk, en likning og en funksjon</li>
+    <li>å forklare hva en funksjon er, og å avgjøre om en tabell, en likning eller en graf beskriver en funksjon</li>
+    <li>å regne ut funksjonsverdier som $f(3)$, $f(-2)$ og $f(2a)$</li>
+    <li>å finne definisjonsmengden $D_f$ ut fra situasjonen eller ut fra regningen</li>
+    <li>å finne verdimengden $V_f$ fra graf og uttrykk, også når topp- eller bunnpunktet ligger inne i intervallet</li>
+    <li>å finne nullpunkter, skjæring med $y$-aksen og skjæring mellom to grafer</li>
+    <li>å løse $f(x)=d$ og forklare hvorfor likningen kan ha null, én eller flere løsninger</li>
   </ul>
 </section>
 
@@ -35,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Tallmengder og intervaller, som $[2,5]$ og $[0,\rightarrow\rangle$. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
-    <li>Kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
-    <li>Å sette inn i og forenkle uttrykk. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a> og <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
-    <li>Å løse første- og andregradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Intervaller som $[2, 5]$ og $[0,\rightarrow\rangle$. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Kvadratrot og at $\sqrt{a}$ bare er definert for $a\geq 0$. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Å sette inn i uttrykk og bruke kvadratsetningene. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a> og <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+    <li>Å løse første- og andregradslikninger. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>, <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
   </ul>
 </section>
 
@@ -47,8 +47,8 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: koordinatsystemet</h5>
-  <p>Et koordinatsystem har en vannrett <strong>$x$-akse</strong> (førsteaksen) og en loddrett <strong>$y$-akse</strong> (andreaksen). De krysser hverandre i <strong>origo</strong>, punktet $(0,0)$. Et punkt $(a,b)$ finner du ved å gå $a$ enheter langs $x$-aksen og $b$ enheter langs $y$-aksen. Aksene deler planet i fire <strong>kvadranter</strong>. De nummereres mot klokka, med 1. kvadrant oppe til høyre, der begge koordinatene er positive.</p>
+  <h5>Koordinatsystemet</h5>
+  <p>Et koordinatsystem har en vannrett <strong>$x$-akse</strong> (førsteaksen) og en loddrett <strong>$y$-akse</strong> (andreaksen). Aksene krysser hverandre i <strong>origo</strong>, punktet $(0, 0)$. Punktet $(a, b)$ finner du ved å gå $a$ enheter langs $x$-aksen og deretter $b$ enheter parallelt med $y$-aksen. Aksene deler planet i fire <strong>kvadranter</strong>, nummerert mot klokka fra øvre høyre hjørne.</p>
   <figure class="fm-figur" id="fig-4A-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 372" role="img" aria-labelledby="t-4A-1-koordinatsystem d-4A-1-koordinatsystem" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4A-1-koordinatsystem">Koordinatsystem med fire kvadranter</title>
@@ -77,25 +77,98 @@
 <text x="20.4" y="212" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan>-akse (førsteaksen)</text>
 <text x="228" y="42.8" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan>-akse (andreaksen)</text>
 </svg>
-    <figcaption>Koordinatsystem med aksene, origo og de fire kvadrantene.</figcaption>
+    <figcaption>Punktet (a, b) finner du ved å gå a langs x-aksen og b opp. Kvadrantene nummereres mot klokka, og i 1. kvadrant er begge koordinatene positive.</figcaption>
   </figure>
-  <h5>Steg 2: en regel med inn og ut</h5>
-  <p>Tenk på en funksjon som en maskin. Du putter inn et tall $x$. Maskinen gir ut ett bestemt tall. Regelen kan for eksempel være «gang med $2$ og trekk fra $3$». Vi gir funksjonen et navn, for eksempel $f$, og skriver regelen som et <strong>funksjonsuttrykk</strong>: $f(x)=2x-3$. Vi leser $f(x)$ som «$f$ av $x$».</p>
-  <h5>Steg 3: å sette inn</h5>
-  <p>$f(4)$ betyr at du bytter ut hver $x$ med $4$. Du kan også sette inn et uttrykk, for eksempel $2k$ eller $k-1$. Sett alltid det du setter inn i parentes.</p>
-  <h5>Steg 4: hvilke $x$ er tillatt, og hvilke verdier kommer ut?</h5>
-  <p>Mengden av tillatte $x$-verdier kalles <strong>definisjonsmengden</strong> $D_f$. Mengden av verdier funksjonen faktisk gir, kalles <strong>verdimengden</strong> $V_f$. Definisjonsmengden kan være gitt av situasjonen (en tur kan ikke være kortere enn $0$ km), eller av regningen (du kan ikke ta kvadratroten av et negativt tall, og du kan ikke dele på $0$). Når oppgaven ikke oppgir noen definisjonsmengde, bruker vi den største mulige, altså alle tall regningen tillater. For $f(x)=x^2-2x-8$ er det $\mathbb{R}$.</p>
-  <h5>Steg 5: grafen</h5>
-  <p>Grafen til $f$ er alle punktene $(x,f(x))$ der $x$ ligger i $D_f$. Der grafen skjærer $x$-aksen, er $f(x)=0$. Disse $x$-verdiene kalles <strong>nullpunkter</strong>. Der grafen skjærer $y$-aksen, er $x=0$, og punktet er $(0,f(0))$.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: fire måter å vise den samme funksjonen</h5>
-  <p>En funksjon kan beskrives med et <strong>uttrykk</strong> ($f(x)=2x+1$), en <strong>verditabell</strong>, en <strong>graf</strong> eller en <strong>tekst</strong> («prisen er $1$ krone i startavgift og $2$ kroner per minutt»). Alle fire inneholder den samme sammenhengen. I oppgaver må du ofte gå fra én form til en annen: fra tekst til uttrykk, fra uttrykk til tabell og graf.</p>
-  <p><strong>Loddrett linje-testen.</strong> En kurve i et koordinatsystem er grafen til en funksjon hvis ingen loddrett linje treffer den mer enn én gang. En sirkel består ikke testen. Linja $x=1$ treffer den i to punkter, og da hører to $y$-verdier til samme $x$.</p>
-  <p>Skill mellom $f$ og $f(x)$. $f$ er selve regelen. $f(3)$ er tallet du får når du setter inn $3$.</p>
-  </div>
+  <h5>En regel med inn og ut</h5>
+  <p>Tenk på en funksjon som en maskin. Du putter inn et tall $x$, og maskinen gir ut ett bestemt tall. Regelen «gang med $2$ og trekk fra $3$» skriver vi som et <strong>funksjonsuttrykk</strong>, $f(x)=2x-3$. Vi leser $f(x)$ som «$f$ av $x$». Bokstaven $f$ er navnet på regelen, mens $f(4)$ er tallet regelen gir når $x=4$:</p>
+  <div class="brok-math">$f(4)=2\cdot 4-3=5 \qquad f(-1)=2\cdot(-1)-3=-5$</div>
+  <p>Du kan også sette inn et uttrykk. Da bytter du ut hver $x$ med uttrykket, og du setter det i parentes. For $h(x)=x^2-3x+1$ blir</p>
+  <div class="brok-math">$h(2a)=(2a)^2-3\cdot 2a+1=4a^2-6a+1$</div>
+  <p>Parentesen sørger for at både $2$ og $a$ blir kvadrert. Den samme sammenhengen kan vises på fire måter: som et uttrykk, en verditabell, en graf eller en tekst («startpris $45$ kr og $18$ kr per km»). I oppgaver flytter du deg ofte mellom disse formene.</p>
+  <h5>Grafen, nullpunkter og skjæring med aksene</h5>
+  <p>Grafen til $f$ består av alle punktene $(x, f(x))$ der $x$ er en tillatt verdi. Der grafen skjærer $x$-aksen, er $y=0$. De $x$-verdiene som gir $f(x)=0$, kaller vi <strong>nullpunkter</strong>. Der grafen skjærer $y$-aksen, er $x=0$, og punktet er $(0, f(0))$. Et punkt $(p, q)$ ligger på grafen nøyaktig når $f(p)=q$. Det er den raskeste kontrollen du har.</p>
+  <h5>Vertikal linjetest</h5>
+  <p>En kurve i et koordinatsystem er grafen til en funksjon bare hvis hver loddrett linje treffer kurven høyst én gang. Til venstre i figuren under treffer linja $x=3{,}5$ grafen til $f(x)=-0{,}5x^2+2x+1$ i ett punkt, $(3{,}5,\ 1{,}875)$. Slik er det for alle loddrette linjer mellom $x=0$ og $x=5$. Til høyre treffer linja $x=1$ sirkelen $x^2+y^2=4$ i to punkter, fordi $y^2=4-1=3$ gir $y=\sqrt{3}$ og $y=-\sqrt{3}$. Sirkelen er derfor ikke grafen til en funksjon.</p>
+  <figure class="fm-figur" id="fig-4A-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img" aria-labelledby="t-4A-2 d-4A-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4A-2">Vertikal linjetest, definisjonsmengde og verdimengde</title>
+<desc id="d-4A-2">To koordinatsystemer side om side. Til venstre grafen til f(x) = −0,5x² + 2x + 1 for x fra og med 0 til og med 5. Grafen starter i (0, 1), har toppunkt i (2, 3) og slutter i (5, −1,5). Definisjonsmengden Df = [0, 5] er markert som en tykk strek på x-aksen, og verdimengden Vf = [−1,5, 3] er markert som en tykk strek på y-aksen, med stiplede hjelpelinjer fra toppunktet og endepunktet. En loddrett linje x = 3,5 treffer grafen i ett punkt, (3,5, 1,875). Det er en funksjon. Til høyre sirkelen x² + y² = 4. Den loddrette linja x = 1 treffer sirkelen i to punkter, (1, −√3) og (1, √3). Én x-verdi gir to y-verdier, så sirkelen er ikke grafen til en funksjon.</desc>
+<text x="122" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Funksjon</text>
+<text x="355" y="22" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Ikke en funksjon</text>
+<line x1="80" y1="228" x2="80" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="108" y1="228" x2="108" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="136" y1="228" x2="136" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="164" y1="228" x2="164" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="192" y1="228" x2="192" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="24" y1="214" x2="220" y2="214" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="24" y1="186" x2="220" y2="186" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="24" y1="130" x2="220" y2="130" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="24" y1="102" x2="220" y2="102" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="24" y1="74" x2="220" y2="74" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="74" x2="108" y2="74" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="52" y1="200" x2="192" y2="200" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="192" y1="158" x2="192" y2="200" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="20" y1="158" x2="223" y2="158" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M232 158 L222 153.5 L222 162.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="52" y1="232" x2="52" y2="43" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M52 34 L47.5 44 L56.5 44 Z" fill="var(--fig-ink,#222)"/>
+<line x1="48" y1="74" x2="56" y2="74" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="79.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">3</text>
+<line x1="48" y1="200" x2="56" y2="200" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="205.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−1,5</text>
+<text x="234" y="180" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="62" y="42" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="192" y1="154" x2="192" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="194" y="149" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="52" y1="158" x2="192" y2="158" stroke="#D55E00" stroke-width="6" stroke-linecap="butt"/>
+<line x1="52" y1="200" x2="52" y2="74" stroke="#009E73" stroke-width="6" stroke-linecap="butt"/>
+<path d="M52 130 L52.35 129.3 L52.7 128.61 L53.05 127.91 L53.4 127.23 L53.75 126.55 L54.11 125.87 L54.46 125.2 L54.81 124.53 L55.16 123.86 L55.51 123.2 L55.86 122.55 L56.21 121.9 L56.56 121.25 L56.91 120.61 L57.26 119.97 L57.61 119.33 L57.96 118.71 L58.32 118.08 L58.67 117.46 L59.02 116.84 L59.37 116.23 L59.72 115.63 L60.07 115.02 L60.42 114.42 L60.77 113.83 L61.12 113.24 L61.47 112.66 L61.82 112.07 L62.18 111.5 L62.53 110.93 L62.88 110.36 L63.23 109.8 L63.58 109.24 L63.93 108.68 L64.28 108.13 L64.63 107.59 L64.98 107.04 L65.33 106.51 L65.68 105.98 L66.04 105.45 L66.39 104.92 L66.74 104.4 L67.09 103.89 L67.44 103.38 L67.79 102.87 L68.14 102.37 L68.49 101.87 L68.84 101.38 L69.19 100.89 L69.54 100.41 L69.89 99.93 L70.25 99.45 L70.6 98.98 L70.95 98.52 L71.3 98.05 L71.65 97.6 L72 97.14 L72.35 96.69 L72.7 96.25 L73.05 95.81 L73.4 95.37 L73.75 94.94 L74.11 94.52 L74.46 94.09 L74.81 93.67 L75.16 93.26 L75.51 92.85 L75.86 92.45 L76.21 92.05 L76.56 91.65 L76.91 91.26 L77.26 90.87 L77.61 90.49 L77.96 90.11 L78.32 89.73 L78.67 89.37 L79.02 89 L79.37 88.64 L79.72 88.28 L80.07 87.93 L80.42 87.58 L80.77 87.24 L81.12 86.9 L81.47 86.57 L81.82 86.23 L82.18 85.91 L82.53 85.59 L82.88 85.27 L83.23 84.96 L83.58 84.65 L83.93 84.35 L84.28 84.05 L84.63 83.75 L84.98 83.46 L85.33 83.17 L85.68 82.89 L86.04 82.62 L86.39 82.34 L86.74 82.07 L87.09 81.81 L87.44 81.55 L87.79 81.29 L88.14 81.04 L88.49 80.8 L88.84 80.55 L89.19 80.32 L89.54 80.08 L89.89 79.85 L90.25 79.63 L90.6 79.41 L90.95 79.19 L91.3 78.98 L91.65 78.77 L92 78.57 L92.35 78.37 L92.7 78.18 L93.05 77.99 L93.4 77.8 L93.75 77.62 L94.11 77.45 L94.46 77.28 L94.81 77.11 L95.16 76.94 L95.51 76.79 L95.86 76.63 L96.21 76.48 L96.56 76.34 L96.91 76.2 L97.26 76.06 L97.61 75.93 L97.96 75.8 L98.32 75.67 L98.67 75.56 L99.02 75.44 L99.37 75.33 L99.72 75.22 L100.07 75.12 L100.42 75.03 L100.77 74.93 L101.12 74.84 L101.47 74.76 L101.82 74.68 L102.18 74.61 L102.53 74.54 L102.88 74.47 L103.23 74.41 L103.58 74.35 L103.93 74.3 L104.28 74.25 L104.63 74.2 L104.98 74.16 L105.33 74.13 L105.68 74.1 L106.04 74.07 L106.39 74.05 L106.74 74.03 L107.09 74.01 L107.44 74.01 L107.79 74 L108.14 74 L108.49 74 L108.84 74.01 L109.19 74.03 L109.54 74.04 L109.89 74.06 L110.25 74.09 L110.6 74.12 L110.95 74.16 L111.3 74.19 L111.65 74.24 L112 74.29 L112.35 74.34 L112.7 74.39 L113.05 74.46 L113.4 74.52 L113.75 74.59 L114.11 74.67 L114.46 74.74 L114.81 74.83 L115.16 74.91 L115.51 75.01 L115.86 75.1 L116.21 75.2 L116.56 75.31 L116.91 75.42 L117.26 75.53 L117.61 75.65 L117.96 75.77 L118.32 75.9 L118.67 76.03 L119.02 76.17 L119.37 76.31 L119.72 76.45 L120.07 76.6 L120.42 76.76 L120.77 76.91 L121.12 77.08 L121.47 77.24 L121.82 77.41 L122.18 77.59 L122.53 77.77 L122.88 77.95 L123.23 78.14 L123.58 78.33 L123.93 78.53 L124.28 78.73 L124.63 78.94 L124.98 79.15 L125.33 79.37 L125.68 79.58 L126.04 79.81 L126.39 80.04 L126.74 80.27 L127.09 80.51 L127.44 80.75 L127.79 80.99 L128.14 81.24 L128.49 81.5 L128.84 81.76 L129.19 82.02 L129.54 82.29 L129.89 82.56 L130.25 82.84 L130.6 83.12 L130.95 83.4 L131.3 83.69 L131.65 83.99 L132 84.29 L132.35 84.59 L132.7 84.9 L133.05 85.21 L133.4 85.52 L133.75 85.84 L134.11 86.17 L134.46 86.5 L134.81 86.83 L135.16 87.17 L135.51 87.51 L135.86 87.86 L136.21 88.21 L136.56 88.57 L136.91 88.93 L137.26 89.29 L137.61 89.66 L137.96 90.03 L138.32 90.41 L138.67 90.79 L139.02 91.18 L139.37 91.57 L139.72 91.97 L140.07 92.37 L140.42 92.77 L140.77 93.18 L141.12 93.59 L141.47 94.01 L141.82 94.43 L142.18 94.86 L142.53 95.29 L142.88 95.72 L143.23 96.16 L143.58 96.6 L143.93 97.05 L144.28 97.51 L144.63 97.96 L144.98 98.42 L145.33 98.89 L145.68 99.36 L146.04 99.83 L146.39 100.31 L146.74 100.8 L147.09 101.28 L147.44 101.78 L147.79 102.27 L148.14 102.77 L148.49 103.28 L148.84 103.79 L149.19 104.3 L149.54 104.82 L149.89 105.34 L150.25 105.87 L150.6 106.4 L150.95 106.94 L151.3 107.48 L151.65 108.02 L152 108.57 L152.35 109.13 L152.7 109.68 L153.05 110.25 L153.4 110.81 L153.75 111.38 L154.11 111.96 L154.46 112.54 L154.81 113.12 L155.16 113.71 L155.51 114.31 L155.86 114.9 L156.21 115.5 L156.56 116.11 L156.91 116.72 L157.26 117.34 L157.61 117.96 L157.96 118.58 L158.32 119.21 L158.67 119.84 L159.02 120.48 L159.37 121.12 L159.72 121.77 L160.07 122.42 L160.42 123.07 L160.77 123.73 L161.12 124.39 L161.47 125.06 L161.82 125.73 L162.18 126.41 L162.53 127.09 L162.88 127.78 L163.23 128.47 L163.58 129.16 L163.93 129.86 L164.28 130.56 L164.63 131.27 L164.98 131.98 L165.33 132.7 L165.68 133.42 L166.04 134.14 L166.39 134.87 L166.74 135.61 L167.09 136.35 L167.44 137.09 L167.79 137.84 L168.14 138.59 L168.49 139.34 L168.84 140.1 L169.19 140.87 L169.54 141.64 L169.89 142.41 L170.25 143.19 L170.6 143.97 L170.95 144.76 L171.3 145.55 L171.65 146.34 L172 147.14 L172.35 147.95 L172.7 148.76 L173.05 149.57 L173.4 150.39 L173.75 151.21 L174.11 152.03 L174.46 152.86 L174.81 153.7 L175.16 154.54 L175.51 155.38 L175.86 156.23 L176.21 157.08 L176.56 157.94 L176.91 158.8 L177.26 159.67 L177.61 160.54 L177.96 161.41 L178.32 162.29 L178.67 163.17 L179.02 164.06 L179.37 164.95 L179.72 165.85 L180.07 166.75 L180.42 167.66 L180.77 168.57 L181.12 169.48 L181.47 170.4 L181.82 171.32 L182.18 172.25 L182.53 173.18 L182.88 174.12 L183.23 175.06 L183.58 176 L183.93 176.95 L184.28 177.91 L184.63 178.86 L184.98 179.83 L185.33 180.79 L185.68 181.76 L186.04 182.74 L186.39 183.72 L186.74 184.71 L187.09 185.69 L187.44 186.69 L187.79 187.69 L188.14 188.69 L188.49 189.69 L188.84 190.7 L189.19 191.72 L189.54 192.74 L189.89 193.76 L190.25 194.79 L190.6 195.82 L190.95 196.86 L191.3 197.9 L191.65 198.95 L192 200" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="130" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="192" cy="200" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="108" cy="74" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<line x1="150" y1="228" x2="150" y2="46" stroke="#CC79A7" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<circle cx="150" cy="105.5" r="6.5" fill="none" stroke="#CC79A7" stroke-width="2.5"/>
+<line x1="12" y1="256" x2="34" y2="256" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="262" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan><tspan dy="4.25" font-size="16"><tspan font-style="italic">f</tspan></tspan><tspan dy="-4.25"> </tspan> = [0, 5]</text>
+<line x1="12" y1="280" x2="34" y2="280" stroke="#009E73" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="286" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">V</tspan><tspan dy="4.25" font-size="16"><tspan font-style="italic">f</tspan></tspan><tspan dy="-4.25"> </tspan> = [−1,5, 3]</text>
+<text x="12" y="314" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Hver loddrett linje treffer</text>
+<text x="12" y="334" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">grafen høyst én gang.</text>
+<line x1="293" y1="232" x2="293" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="324" y1="232" x2="324" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="386" y1="232" x2="386" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="417" y1="232" x2="417" y2="46" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="262" y1="201" x2="448" y2="201" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="262" y1="170" x2="448" y2="170" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="262" y1="108" x2="448" y2="108" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="262" y1="77" x2="448" y2="77" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="258" y1="139" x2="449" y2="139" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M458 139 L448 134.5 L448 143.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="355" y1="236" x2="355" y2="45" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M355 36 L350.5 46 L359.5 46 Z" fill="var(--fig-ink,#222)"/>
+<text x="460" y="161" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="365" y="44" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<text x="427" y="159" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="349" y="71" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<path d="M417 139 L416.99 138.02 L416.97 137.05 L416.93 136.07 L416.88 135.1 L416.81 134.12 L416.72 133.15 L416.62 132.18 L416.51 131.21 L416.38 130.24 L416.23 129.28 L416.07 128.31 L415.9 127.35 L415.71 126.4 L415.5 125.44 L415.28 124.49 L415.04 123.54 L414.79 122.6 L414.53 121.66 L414.25 120.73 L413.95 119.79 L413.64 118.87 L413.32 117.95 L412.98 117.03 L412.62 116.12 L412.26 115.22 L411.88 114.32 L411.48 113.43 L411.07 112.54 L410.65 111.66 L410.21 110.79 L409.76 109.92 L409.29 109.06 L408.82 108.21 L408.32 107.37 L407.82 106.53 L407.3 105.7 L406.77 104.89 L406.23 104.07 L405.67 103.27 L405.1 102.48 L404.52 101.69 L403.93 100.92 L403.32 100.15 L402.7 99.4 L402.07 98.65 L401.43 97.91 L400.78 97.19 L400.12 96.47 L399.44 95.77 L398.75 95.07 L398.06 94.39 L397.35 93.72 L396.63 93.06 L395.9 92.41 L395.16 91.77 L394.41 91.14 L393.66 90.53 L392.89 89.92 L392.11 89.33 L391.32 88.76 L390.53 88.19 L389.72 87.64 L388.91 87.1 L388.09 86.57 L387.26 86.05 L386.42 85.55 L385.58 85.06 L384.72 84.59 L383.86 84.13 L383 83.68 L382.12 83.25 L381.24 82.83 L380.35 82.42 L379.46 82.03 L378.56 81.65 L377.65 81.29 L376.74 80.94 L375.82 80.6 L374.9 80.28 L373.97 79.97 L373.04 79.68 L372.11 79.41 L371.16 79.14 L370.22 78.9 L369.27 78.66 L368.32 78.45 L367.36 78.25 L366.41 78.06 L365.45 77.89 L364.48 77.73 L363.52 77.59 L362.55 77.46 L361.58 77.35 L360.61 77.25 L359.63 77.17 L358.66 77.11 L357.68 77.06 L356.71 77.02 L355.73 77 L354.76 77 L353.78 77.01 L352.8 77.04 L351.83 77.08 L350.85 77.14 L349.88 77.21 L348.91 77.3 L347.94 77.4 L346.97 77.52 L346 77.66 L345.04 77.81 L344.07 77.97 L343.11 78.15 L342.16 78.34 L341.2 78.55 L340.25 78.78 L339.31 79.02 L338.36 79.27 L337.43 79.54 L336.49 79.83 L335.56 80.13 L334.64 80.44 L333.72 80.77 L332.8 81.11 L331.9 81.47 L330.99 81.84 L330.09 82.22 L329.2 82.62 L328.32 83.03 L327.44 83.46 L326.57 83.9 L325.71 84.36 L324.85 84.82 L324 85.31 L323.16 85.8 L322.32 86.31 L321.5 86.83 L320.68 87.36 L319.87 87.91 L319.07 88.47 L318.28 89.04 L317.5 89.63 L316.73 90.22 L315.96 90.83 L315.21 91.45 L314.47 92.09 L313.73 92.73 L313.01 93.39 L312.3 94.05 L311.59 94.73 L310.9 95.42 L310.22 96.12 L309.55 96.83 L308.89 97.55 L308.25 98.28 L307.61 99.02 L306.99 99.77 L306.37 100.53 L305.77 101.31 L305.19 102.09 L304.61 102.87 L304.05 103.67 L303.5 104.48 L302.96 105.29 L302.44 106.12 L301.93 106.95 L301.43 107.79 L300.94 108.64 L300.47 109.49 L300.01 110.35 L299.57 111.22 L299.14 112.1 L298.72 112.98 L298.32 113.87 L297.93 114.77 L297.56 115.67 L297.2 116.58 L296.85 117.49 L296.52 118.41 L296.2 119.33 L295.9 120.26 L295.61 121.19 L295.34 122.13 L295.08 123.07 L294.84 124.02 L294.61 124.97 L294.4 125.92 L294.2 126.87 L294.01 127.83 L293.85 128.8 L293.69 129.76 L293.55 130.73 L293.43 131.69 L293.32 132.66 L293.23 133.64 L293.16 134.61 L293.09 135.58 L293.05 136.56 L293.02 137.54 L293 138.51 L293 139.49 L293.02 140.46 L293.05 141.44 L293.09 142.42 L293.16 143.39 L293.23 144.36 L293.32 145.34 L293.43 146.31 L293.55 147.27 L293.69 148.24 L293.85 149.2 L294.01 150.17 L294.2 151.13 L294.4 152.08 L294.61 153.03 L294.84 153.98 L295.08 154.93 L295.34 155.87 L295.61 156.81 L295.9 157.74 L296.2 158.67 L296.52 159.59 L296.85 160.51 L297.2 161.42 L297.56 162.33 L297.93 163.23 L298.32 164.13 L298.72 165.02 L299.14 165.9 L299.57 166.78 L300.01 167.65 L300.47 168.51 L300.94 169.36 L301.43 170.21 L301.93 171.05 L302.44 171.88 L302.96 172.71 L303.5 173.52 L304.05 174.33 L304.61 175.13 L305.19 175.91 L305.77 176.69 L306.37 177.47 L306.99 178.23 L307.61 178.98 L308.25 179.72 L308.89 180.45 L309.55 181.17 L310.22 181.88 L310.9 182.58 L311.59 183.27 L312.3 183.95 L313.01 184.61 L313.73 185.27 L314.47 185.91 L315.21 186.55 L315.96 187.17 L316.73 187.78 L317.5 188.37 L318.28 188.96 L319.07 189.53 L319.87 190.09 L320.68 190.64 L321.5 191.17 L322.32 191.69 L323.16 192.2 L324 192.69 L324.85 193.18 L325.71 193.64 L326.57 194.1 L327.44 194.54 L328.32 194.97 L329.2 195.38 L330.09 195.78 L330.99 196.16 L331.9 196.53 L332.8 196.89 L333.72 197.23 L334.64 197.56 L335.56 197.87 L336.49 198.17 L337.43 198.46 L338.36 198.73 L339.31 198.98 L340.25 199.22 L341.2 199.45 L342.16 199.66 L343.11 199.85 L344.07 200.03 L345.04 200.19 L346 200.34 L346.97 200.48 L347.94 200.6 L348.91 200.7 L349.88 200.79 L350.85 200.86 L351.83 200.92 L352.8 200.96 L353.78 200.99 L354.76 201 L355.73 201 L356.71 200.98 L357.68 200.94 L358.66 200.89 L359.63 200.83 L360.61 200.75 L361.58 200.65 L362.55 200.54 L363.52 200.41 L364.48 200.27 L365.45 200.11 L366.41 199.94 L367.36 199.75 L368.32 199.55 L369.27 199.34 L370.22 199.1 L371.16 198.86 L372.11 198.59 L373.04 198.32 L373.97 198.03 L374.9 197.72 L375.82 197.4 L376.74 197.06 L377.65 196.71 L378.56 196.35 L379.46 195.97 L380.35 195.58 L381.24 195.17 L382.12 194.75 L383 194.32 L383.86 193.87 L384.72 193.41 L385.58 192.94 L386.42 192.45 L387.26 191.95 L388.09 191.43 L388.91 190.9 L389.72 190.36 L390.53 189.81 L391.32 189.24 L392.11 188.67 L392.89 188.08 L393.66 187.47 L394.41 186.86 L395.16 186.23 L395.9 185.59 L396.63 184.94 L397.35 184.28 L398.06 183.61 L398.75 182.93 L399.44 182.23 L400.12 181.53 L400.78 180.81 L401.43 180.09 L402.07 179.35 L402.7 178.6 L403.32 177.85 L403.93 177.08 L404.52 176.31 L405.1 175.52 L405.67 174.73 L406.23 173.93 L406.77 173.11 L407.3 172.3 L407.82 171.47 L408.32 170.63 L408.82 169.79 L409.29 168.94 L409.76 168.08 L410.21 167.21 L410.65 166.34 L411.07 165.46 L411.48 164.57 L411.88 163.68 L412.26 162.78 L412.62 161.88 L412.98 160.97 L413.32 160.05 L413.64 159.13 L413.95 158.21 L414.25 157.27 L414.53 156.34 L414.79 155.4 L415.04 154.46 L415.28 153.51 L415.5 152.56 L415.71 151.6 L415.9 150.65 L416.07 149.69 L416.23 148.72 L416.38 147.76 L416.51 146.79 L416.62 145.82 L416.72 144.85 L416.81 143.88 L416.88 142.9 L416.93 141.93 L416.97 140.95 L416.99 139.98 L417 139" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="386" y1="232" x2="386" y2="46" stroke="#CC79A7" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<circle cx="386" cy="85.31" r="6.5" fill="none" stroke="#CC79A7" stroke-width="2.5"/>
+<circle cx="386" cy="192.69" r="6.5" fill="none" stroke="#CC79A7" stroke-width="2.5"/>
+<text x="262" y="262" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-7.14" font-size="16">2</tspan><tspan dy="7.14"> </tspan> + <tspan font-style="italic">y</tspan><tspan dy="-7.14" font-size="16">2</tspan><tspan dy="7.14"> </tspan> = 4</text>
+<text x="262" y="286" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = 1 gir <tspan font-style="italic">y</tspan> = ±√3</text>
+<text x="262" y="314" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">En loddrett linje treffer</text>
+<text x="262" y="334" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">kurven to ganger.</text>
+</svg>
+    <figcaption>En graf er en funksjon når hver loddrett linje treffer den høyst én gang. Definisjonsmengden leser vi på x-aksen og verdimengden på y-aksen.</figcaption>
+  </figure>
+  <h5>Definisjonsmengde og verdimengde</h5>
+  <p>Mengden av tillatte $x$-verdier kalles <strong>definisjonsmengden</strong> $D_f$. Mengden av verdier funksjonen faktisk gir, kalles <strong>verdimengden</strong> $V_f$. Definisjonsmengden kan komme fra situasjonen: en taxitur kan ikke være kortere enn $0$ km. Den kan også komme fra regningen: vi kan ikke ta kvadratroten av et negativt tall, og vi kan ikke dele på $0$. Står det ingen definisjonsmengde i oppgaven, bruker vi den største mulige, altså alle tall regningen tillater.</p>
+  <p>På grafen leser du $D_f$ på $x$-aksen og $V_f$ på $y$-aksen. Tenk deg at du lyser rett ned på grafen. Skyggen på $x$-aksen er $D_f$. Lyser du fra siden, er skyggen på $y$-aksen $V_f$. I figuren er $D_f=[0, 5]$. Endepunktene gir $f(0)=1$ og $f(5)=-1{,}5$, men grafen når høyere enn begge, opp til toppunktet $(2, 3)$. Derfor er $V_f=[-1{,}5,\ 3]$ og ikke $[-1{,}5,\ 1]$. Største og minste verdi kan ligge i et endepunkt eller i et topp- eller bunnpunkt inne i intervallet, og du må sjekke begge deler.</p>
+  <h5>Likningen $f(x)=d$</h5>
+  <p>Spørsmålet «hva er $f(3)$?» har alltid ett svar når $3$ ligger i $D_f$. Det motsatte spørsmålet, «for hvilke $x$ er $f(x)=d$?», kan ha null, ett eller flere svar. Grafisk tegner du den vannrette linja $y=d$ og ser hvor mange ganger den treffer grafen. Har likningen ingen løsning, ligger ikke $d$ i verdimengden.</p>
 </section>
 
-<section class="brok-section" id="fbg-regler">
+<section class="brok-section" id="fbg-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Definisjoner og begreper</h4>
@@ -103,6 +176,10 @@
   <div class="brok-box brok-box-ok">
     <strong>Funksjon</strong>
     <p>En funksjon $f$ består av en definisjonsmengde $D_f$ og en regel som til hver $x$ i $D_f$ gir <strong>nøyaktig én</strong> verdi $f(x)$. Flere $x$ kan gi samme verdi, men én $x$ kan aldri gi to ulike verdier.</p>
+    <strong>Vertikal linjetest</strong>
+    <p>En kurve er grafen til en funksjon hvis og bare hvis ingen loddrett linje treffer den mer enn én gang.</p>
+    <strong>Største mulige definisjonsmengde</strong>
+    <p>Under et rottegn må vi ha $\geq 0$. I en nevner må vi ha $\neq 0$. Står roten i nevneren, må uttrykket under roten være $\gt 0$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -110,21 +187,15 @@
         <tr><th>Begrep</th><th>Betyr</th><th>Slik finner du det</th></tr>
       </thead>
       <tbody>
-        <tr><td>Definisjonsmengde $D_f$</td><td>Alle tillatte $x$</td><td>Gitt i oppgaven, eller: under rottegn $\geq 0$, nevner $\neq 0$</td></tr>
-        <tr><td>Verdimengde $V_f$</td><td>Alle verdier $f(x)$ som faktisk oppnås</td><td>Minste og største verdi, ofte fra grafen</td></tr>
+        <tr><td>Definisjonsmengde $D_f$</td><td>Alle tillatte $x$</td><td>Gitt i oppgaven, ellers fra rot og nevner</td></tr>
+        <tr><td>Verdimengde $V_f$</td><td>Alle verdier $f(x)$ som faktisk oppnås</td><td>Minste og største verdi: endepunkter og topp- eller bunnpunkt</td></tr>
         <tr><td>Nullpunkt</td><td>$x$ der $f(x)=0$</td><td>Løs likningen $f(x)=0$</td></tr>
-        <tr><td>Skjæring med $y$-aksen</td><td>Punktet $(0,f(0))$</td><td>Regn ut $f(0)$</td></tr>
+        <tr><td>Skjæring med $y$-aksen</td><td>Punktet $(0, f(0))$</td><td>Regn ut $f(0)$</td></tr>
+        <tr><td>Skjæring mellom $f$ og $g$</td><td>Punkter der $f(x)=g(x)$</td><td>Løs likningen, regn så ut $y$</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="brok-box brok-box-tip">
-    <strong>Uttrykk, likning og funksjon</strong>
-    <p>$x^2-9$ er et <strong>uttrykk</strong>: du kan forenkle det eller sette inn tall. $x^2-9=0$ er en <strong>likning</strong>: den er sann bare for noen $x$ (her $x=3$ og $x=-3$). $f(x)=x^2-9$ med $D_f=\mathbb{R}$ er en <strong>funksjon</strong>: en regel som gir én verdi for hver $x$. Likningen $f(x)=0$ bruker funksjonen til å stille et spørsmål.</p>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <strong>Skrivemåte for intervaller</strong>
-    <p>$[2,5]$ betyr alle tall fra og med $2$ til og med $5$. $[0,\rightarrow\rangle$ betyr alle tall fra og med $0$ og oppover. $\langle\leftarrow,5]$ betyr alle tall til og med $5$. $\mathbb{R}$ er alle reelle tall.</p>
-  </div>
+  <p>Intervaller skrives med hakeparentes når endepunktet er med og med vinkelparentes når det ikke er med: $[0, 5]$, $\langle 0, 20\rangle$, $[-4,\rightarrow\rangle$ og $\langle\leftarrow, 3]$. Vi skriver alltid det minste tallet først. Uttrykket $x^2-9$ er ikke en funksjon i seg selv. Det blir en funksjon først når vi gir det et navn og en definisjonsmengde, for eksempel $f(x)=x^2-9$ med $D_f=\mathbb{R}$. Likningen $f(x)=0$ er et spørsmål vi stiller til funksjonen.</p>
 </section>
 
 <section class="brok-section" id="fbg-hvorfor">
@@ -132,11 +203,24 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor «nøyaktig én»?</h5>
-  <p>Hvis en $x$ kunne gi to verdier, ville $f(x)$ ikke ha noen bestemt betydning. Derfor krever definisjonen at hver $x$ gir én verdi. På en graf ser du dette slik: en loddrett linje gjennom en $x$-verdi i $D_f$ treffer grafen nøyaktig én gang. Sammenhengen $x^2+y^2=25$ er ikke en funksjon: for $x=3$ er $y^2=16$, så $y=4$ eller $y=-4$.</p>
+  <h5>Hvorfor må hver $x$ gi nøyaktig én verdi?</h5>
+  <p>Skrivemåten $f(3)$ betyr «tallet $f$ gir når $x=3$». Anta at regelen kunne gi både $2$ og $-2$ for $x=3$. Da ville både $f(3)=2$ og $f(3)=-2$ være sant, og ved å sette de to like hverandre får vi $2=-2$. Det er umulig. Uten entydighetskravet kan vi ikke regne med $f(3)$ som et tall, og da kan vi heller ikke sette inn, løse likninger eller tegne grafen punkt for punkt. Kravet er derfor ikke en tilfeldig regel. Det er det som gjør $f(x)$ til et tall vi kan regne med.</p>
+  <h5>Hvorfor virker den vertikale linjetesten?</h5>
+  <p>Vi viser begge retninger.</p>
+  <p><strong>Funksjon gir høyst ett treff.</strong> Grafen til $f$ er mengden av punktene $(x, f(x))$. Den loddrette linja $x=c$ består av alle punktene med førstekoordinat $c$. Et punkt på både linja og grafen må derfor være $(c, f(c))$. Hvis $c$ ligger i $D_f$, er det nøyaktig ett slikt punkt, fordi $f(c)$ er ett tall. Hvis $c$ ikke ligger i $D_f$, er det ingen.</p>
+  <p><strong>To treff gir ingen funksjon.</strong> Treffer linja $x=c$ kurven i to punkter $(c, y_1)$ og $(c, y_2)$ med $y_1\neq y_2$, hører to ulike verdier til samme $x$. Da bryter kurven kravet i definisjonen.</p>
+  <p>Sirkelen $x^2+y^2=4$ kan likevel deles i to funksjoner. Løser vi for $y$, får vi $y^2=4-x^2$, og da er $y=\sqrt{4-x^2}$ eller $y=-\sqrt{4-x^2}$. Hver av halvsirklene består den vertikale linjetesten.</p>
+  <h5>Hvordan henger $D_f$ og $V_f$ sammen med uttrykket?</h5>
+  <p>Vi ser på $g(x)=\sqrt{x}$ og viser at $V_g=[0,\rightarrow\rangle$. Det krever to ting.</p>
+  <ul class="brok-list">
+    <li><strong>Ingen verdi er negativ.</strong> En kvadratrot er definert som det ikke-negative tallet som kvadrert gir tallet under roten. Derfor er $g(x)\geq 0$ for alle $x$ i $D_g=[0,\rightarrow\rangle$.</li>
+    <li><strong>Alle ikke-negative tall oppnås.</strong> Velg et tall $y\geq 0$. Med $x=y^2$ er $x\geq 0$, og $g(y^2)=\sqrt{y^2}=y$. Hvert tall $y\geq 0$ er derfor en funksjonsverdi.</li>
+  </ul>
+  <p>Det første punktet viser at $V_g$ ikke er større enn $[0,\rightarrow\rangle$. Det andre viser at $V_g$ ikke er mindre. Samme tankegang ligger bak når du finner verdimengden fra en graf. En graf uten brudd eller hopp på et lukket intervall tar alle verdier mellom den minste og den største verdien. Derfor holder det å finne disse to. For $f(x)=-0{,}5x^2+2x+1$ på $[0, 5]$ kan vi skrive om uttrykket:</p>
+  <div class="brok-math">$-0{,}5(x-2)^2+3=-0{,}5(x^2-4x+4)+3=-0{,}5x^2+2x+1$</div>
+  <p>Kvadratet $(x-2)^2$ er aldri negativt, så $f(x)\leq 3$, med likhet bare for $x=2$. Det minste kvadratet på $[0, 5]$ er $0$, og det største er $(5-2)^2=9$ i $x=5$. Det gir minste verdi $-0{,}5\cdot 9+3=-1{,}5$. Dermed er $V_f=[-1{,}5,\ 3]$, slik figuren viser.</p>
   <h5>Hvorfor kan $f(x)=d$ ha flere løsninger?</h5>
-  <p>Kravet gjelder bare fra $x$ til verdi, ikke motsatt vei. For $f(x)=x^2$ er $f(3)=9$ og $f(-3)=9$. Likningen $f(x)=9$ har derfor to løsninger. Det bryter ikke definisjonen, for hver av de to $x$-verdiene gir bare én verdi.</p>
-  <p>For en lineær funksjon på et intervall $[a,b]$ ligger den minste og den største verdien i endepunktene, fordi linja stiger hele tiden eller synker hele tiden. For en parabel kan topp- eller bunnpunktet ligge inne i intervallet.</p>
+  <p>Kravet i definisjonen går bare én vei, fra $x$ til verdi. For $f(x)=x^2$ er $f(3)=9$ og $f(-3)=9$. Hver av de to $x$-verdiene gir bare én verdi, så definisjonen er oppfylt, men likningen $f(x)=9$ har to løsninger. En vannrett linje kan treffe en graf mange ganger. En loddrett linje kan ikke.</p>
 </section>
 
 <section class="brok-section" id="fbg-eksempler">
@@ -145,64 +229,81 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Gitt $f(x)=2x-3$. Regn ut $f(4)$ og $f(-1)$, og finn skjæringen med $y$-aksen og nullpunktet.</p>
-    <p><em>Tenk slik:</em> Bytt ut $x$ med tallet. Nullpunktet finner du ved å løse $f(x)=0$.</p>
-    <div class="brok-math">$f(4)=2\cdot 4-3=5\qquad f(-1)=2\cdot(-1)-3=-5\qquad f(0)=-3$</div>
-    <div class="brok-math">$2x-3=0\ \Rightarrow\ 2x=3\ \Rightarrow\ x=\dfrac{3}{2}$</div>
-    <p>Grafen skjærer $y$-aksen i $(0,-3)$, og nullpunktet er $x=\dfrac{3}{2}$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Gitt $f(x)=3x-5$. Regn ut $f(2)$, $f(-1)$ og $f(0)$, og finn nullpunktet.</p>
+    <p><em>Tenk slik:</em> Bytt ut $x$ med tallet, og sett negative tall i parentes. Nullpunktet finner du ved å løse $f(x)=0$.</p>
+    <div class="brok-math">$f(2)=3\cdot 2-5=1 \qquad f(-1)=3\cdot(-1)-5=-8 \qquad f(0)=-5$</div>
+    <div class="brok-math">$3x-5=0 \quad\Rightarrow\quad 3x=5 \quad\Rightarrow\quad x=\dfrac{5}{3}$</div>
+    <p><strong>Svar:</strong> $f(2)=1$, $f(-1)=-8$ og $f(0)=-5$. Grafen skjærer $y$-aksen i $(0, -5)$, og nullpunktet er $x=\dfrac{5}{3}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Gitt $h(x)=x^2-3x+1$. Finn $h(a)$, $h(2a)$ og $h(a+1)$.</p>
-    <p><em>Tenk slik:</em> Sett det nye uttrykket i parentes overalt der det står $x$. Bruk kvadratsetningen fra 2B.</p>
-    <div class="brok-math">$h(a)=a^2-3a+1$</div>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Gitt $h(x)=x^2-3x+1$. Finn $h(-2)$, $h(2a)$ og $h(a+1)$.</p>
+    <p><em>Tenk slik:</em> Sett det du setter inn i parentes overalt der det står $x$. Til $h(a+1)$ trenger du første kvadratsetning fra 2B.</p>
+    <div class="brok-math">$h(-2)=(-2)^2-3\cdot(-2)+1=4+6+1=11$</div>
     <div class="brok-math">$h(2a)=(2a)^2-3\cdot 2a+1=4a^2-6a+1$</div>
     <div class="brok-math">$h(a+1)=(a+1)^2-3(a+1)+1=a^2+2a+1-3a-3+1=a^2-a-1$</div>
+    <p><strong>Svar:</strong> $h(-2)=11$, $h(2a)=4a^2-6a+1$ og $h(a+1)=a^2-a-1$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Gitt $f(x)=4-x$ med $D_f=[-2,3]$. Finn verdimengden.</p>
-    <p><em>Tenk slik:</em> Grafen er en synkende rett linje. Da ligger den største verdien i venstre endepunkt og den minste i høyre.</p>
-    <div class="brok-math">$f(-2)=4-(-2)=6\qquad f(3)=4-3=1$</div>
-    <p>Verdimengden er $V_f=[1,6]$. Det minste tallet skrives først, selv om det kommer fra den største $x$-verdien.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Avgjør om sammenhengen gir $y$ som en funksjon av $x$.</p>
+    <p>a) Tabellen $x$: $1$, $2$, $3$, $4$ og $y$: $5$, $5$, $7$, $7$. b) Tabellen $x$: $1$, $2$, $2$, $3$ og $y$: $0$, $1$, $4$, $9$. c) Likningen $x^2+y^2=25$.</p>
+    <p><em>Tenk slik:</em> Se etter en $x$-verdi som får to ulike $y$-verdier. At to $x$ gir samme $y$, er lov.</p>
+    <p>a) Hver $x$ har én $y$. At $x=1$ og $x=2$ begge gir $5$, er tillatt. b) $x=2$ gir både $y=1$ og $y=4$. c) Med $x=3$ blir $y^2=25-9=16$, så $y=4$ eller $y=-4$.</p>
+    <p><strong>Svar:</strong> a) er en funksjon. b) og c) er ikke funksjoner.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Finn den største mulige definisjonsmengden og verdimengden til $g(x)=\sqrt{6-2x}$. Regn også ut $g(1)$.</p>
-    <p><em>Tenk slik:</em> Det som står under rottegnet, kan ikke være negativt.</p>
-    <div class="brok-math">$6-2x\geq 0\ \Rightarrow\ 6\geq 2x\ \Rightarrow\ x\leq 3$</div>
-    <p>Altså er $D_g=\langle\leftarrow,3]$. En kvadratrot er aldri negativ, og $g(3)=0$. Jo mindre $x$ er, desto større blir $g(x)$, uten grense. Derfor er $V_g=[0,\rightarrow\rangle$. Til slutt er $g(1)=\sqrt{4}=2$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Finn den største mulige definisjonsmengden til $f(x)=\sqrt{6-2x}$, $g(x)=\dfrac{3}{x-4}$ og $k(x)=\dfrac{x}{\sqrt{x+2}}$.</p>
+    <p><em>Tenk slik:</em> Under rottegnet må vi ha $\geq 0$, og en nevner kan ikke være $0$. I $k$ står roten i nevneren, så der må vi ha $\gt 0$.</p>
+    <div class="brok-math">$6-2x\geq 0 \quad\Rightarrow\quad 6\geq 2x \quad\Rightarrow\quad x\leq 3$</div>
+    <div class="brok-math">$x-4\neq 0 \quad\Rightarrow\quad x\neq 4$</div>
+    <div class="brok-math">$x+2\gt 0 \quad\Rightarrow\quad x\gt -2$</div>
+    <p><strong>Svar:</strong> $D_f=\langle\leftarrow, 3]$, $D_g=\mathbb{R}\setminus\{4\}$ og $D_k=\langle -2,\rightarrow\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Gitt $f(x)=x^2-2x-8$. Finn nullpunktene, skjæringen med $y$-aksen, verdimengden, og løs $f(x)=-8$.</p>
-    <p><em>Tenk slik:</em> Løs $x^2-2x-8=0$. To tall med produkt $-8$ og sum $-2$ er $-4$ og $2$, så $(x-4)(x+2)=0$. Bunnpunktet ligger midt mellom nullpunktene, fordi parabelen er symmetrisk.</p>
-    <div class="brok-math">$x^2-2x-8=0\ \Rightarrow\ (x-4)(x+2)=0\ \Rightarrow\ x=4\ \text{eller}\ x=-2$</div>
-    <p>$f(0)=-8$, så grafen skjærer $y$-aksen i $(0,-8)$. Midt mellom $-2$ og $4$ ligger $x=1$. Det gir $f(1)=1-2-8=-9$. Siden $a=1>0$, vender parabelen opp. Med $D_f=\mathbb{R}$ er da $V_f=[-9,\rightarrow\rangle$.</p>
-    <div class="brok-math">$x^2-2x-8=-8\ \Rightarrow\ x^2-2x=0\ \Rightarrow\ x(x-2)=0\ \Rightarrow\ x=0\ \text{eller}\ x=2$</div>
-    <p>Likningen $f(x)=-8$ har to løsninger. Det er helt i orden for en funksjon.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Funksjonen $f(x)=-0{,}5x^2+2x+1$ har $D_f=[0, 5]$. Grafen har toppunkt i $(2, 3)$. Finn verdimengden.</p>
+    <p><em>Tenk slik:</em> Den største og den minste verdien ligger i endepunktene eller i toppunktet. Regn ut alle tre og velg ut den minste og den største.</p>
+    <div class="brok-math">$f(0)=1 \qquad f(2)=-0{,}5\cdot 4+4+1=3 \qquad f(5)=-0{,}5\cdot 25+10+1=-1{,}5$</div>
+    <p>Største verdi er $3$ i toppunktet. Minste verdi er $-1{,}5$ i høyre endepunkt. Grafen har ingen brudd, så alle verdier mellom oppnås.</p>
+    <p><strong>Svar:</strong> $V_f=[-1{,}5,\ 3]$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Ligger punktene $(2,7)$ og $(-1,-3)$ på grafen til $f(x)=3x^2-5$?</p>
-    <p><em>Tenk slik:</em> Sett inn $x$-koordinaten og se om du får $y$-koordinaten.</p>
-    <div class="brok-math">$f(2)=3\cdot 4-5=7\qquad f(-1)=3\cdot 1-5=-2$</div>
-    <p>Punktet $(2,7)$ ligger på grafen. Punktet $(-1,-3)$ gjør det ikke, fordi $f(-1)=-2$ og ikke $-3$.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Gitt $f(x)=x^2-2x-3$ med $D_f=\mathbb{R}$. Løs $f(x)=5$, $f(x)=-4$ og $f(x)=-5$. Hva sier svarene om verdimengden?</p>
+    <p><em>Tenk slik:</em> Flytt alt over på venstre side og løs andregradslikningen. Antall løsninger er antall ganger den vannrette linja treffer grafen.</p>
+    <div class="brok-math">$x^2-2x-3=5 \quad\Rightarrow\quad x^2-2x-8=0 \quad\Rightarrow\quad (x+2)(x-4)=0$</div>
+    <div class="brok-math">$x^2-2x-3=-4 \quad\Rightarrow\quad x^2-2x+1=0 \quad\Rightarrow\quad (x-1)^2=0$</div>
+    <div class="brok-math">$x^2-2x-3=-5 \quad\Rightarrow\quad x^2-2x+2=0 \quad\Rightarrow\quad (x-1)^2=-1$</div>
+    <p>Den første har to løsninger, den andre én og den tredje ingen, fordi et kvadrat ikke kan være negativt. Siden $f(x)=(x-1)^2-4$, er $f(x)\geq -4$, og bunnpunktet er $(1, -4)$.</p>
+    <p><strong>Svar:</strong> $f(x)=5$ gir $x=-2$ eller $x=4$. $f(x)=-4$ gir $x=1$. $f(x)=-5$ har ingen løsning, og $V_f=[-4,\rightarrow\rangle$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> En sykkel koster $K(t)=40+25t$ kroner å leie i $t$ timer. Du kan leie den i høyst $8$ timer. Hva koster tre timer, hvor lenge kan du sykle for $190$ kroner, og hva er $D_K$ og $V_K$?</p>
-    <p><em>Tenk slik:</em> Den første delen er innsetting. Den andre er en likning. Definisjonsmengden kommer fra situasjonen.</p>
-    <div class="brok-math">$K(3)=40+25\cdot 3=115$</div>
-    <div class="brok-math">$40+25t=190\ \Rightarrow\ 25t=150\ \Rightarrow\ t=6$</div>
-    <p>Tre timer koster $115$ kroner. For $190$ kroner kan du sykle i $6$ timer. $D_K=[0,8]$. Funksjonen stiger, og $K(8)=240$, så $V_K=[40,240]$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Lag en verditabell for $f(x)=x^2-1$ med $x=-2,-1,0,1,2$, og forklar hvorfor $f(x)=3$ har to løsninger.</p>
-    <p><em>Tenk slik:</em> Sett inn hvert tall med parentes. Se så etter hvilke $x$ som gir $3$.</p>
-    <div class="brok-table-wrap"><table class="brok-table"><thead><tr><th>$x$</th><th>$-2$</th><th>$-1$</th><th>$0$</th><th>$1$</th><th>$2$</th></tr></thead><tbody><tr><td>$f(x)$</td><td>$3$</td><td>$0$</td><td>$-1$</td><td>$0$</td><td>$3$</td></tr></tbody></table></div>
-    <p>Både $x=-2$ og $x=2$ gir $3$. En funksjon gir én $y$ for hver $x$, men flere $x$ kan gi samme $y$.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Ola har $40$ m gjerde og skal lage en rektangulær innhegning inntil en lang vegg. Veggen er den ene langsiden, så gjerdet går langs tre sider. Kortsidene er $x$ meter.</p>
+    <p>a) Vis at arealet er $A(x)=x(40-2x)$, og finn $D_A$. b) Finn verdimengden $V_A$. c) For hvilke $x$ er arealet $150$ m²?</p>
+    <p><em>Tenk slik:</em> Gjerdet består av to kortsider og én langside. Lengdene må være positive, og det gir $D_A$. Største areal finner du i GeoGebra eller ved symmetri mellom nullpunktene.</p>
+    <p>a) Langsiden er $40-2x$, så $A(x)=x(40-2x)$. Vi trenger $x\gt 0$ og $40-2x\gt 0$, altså $0\lt x\lt 20$.</p>
+    <p>b) Nullpunktene til uttrykket er $x=0$ og $x=20$. Parabelen vender ned og er symmetrisk om midtpunktet $x=10$. Største areal er $A(10)=10\cdot 20=200$. Nær endepunktene går arealet mot $0$ uten å bli $0$.</p>
+    <div class="brok-math">$x(40-2x)=150 \quad\Rightarrow\quad -2x^2+40x-150=0 \quad\Rightarrow\quad x^2-20x+75=0 \quad\Rightarrow\quad (x-5)(x-15)=0$</div>
+    <p>c) Begge løsningene ligger i $D_A$. Med $x=5$ er innhegningen $5$ m ganger $30$ m, og med $x=15$ er den $15$ m ganger $10$ m.</p>
+    <p>I GeoGebra: <code>A(x) = x (40 - 2x), 0 &lt; x &lt; 20</code>, deretter <code>Ekstremalpunkt(A, 0, 20)</code> gir $(10, 200)$, og CAS-kommandoen <code>Løs(x (40 - 2x) = 150, x)</code> gir $\{x=5,\ x=15\}$.</p>
+    <p><strong>Svar:</strong> $D_A=\langle 0, 20\rangle$, $V_A=\langle 0, 200]$, og arealet er $150$ m² når $x=5$ m eller $x=15$ m.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-2">Middels</span> Finn den største mulige definisjonsmengden til $f(x)=\dfrac{3}{x-2}$ og til $g(x)=\sqrt{x+4}$.</p>
-    <p><em>Tenk slik:</em> Du kan ikke dele på $0$, og du kan ikke ta kvadratroten av et negativt tall.</p>
-    <p>$f$: $x-2\neq 0$, så $D_f=\mathbb{R}\setminus\{2\}$.</p>
-    <p>$g$: $x+4\geq 0$, så $D_g=[-4,\rightarrow\rangle$.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $q(x)=3-\sqrt{x+4}$. Finn $D_q$, $V_q$ og nullpunktet. Løs også $q(x)=1$ og $q(x)=5$.</p>
+    <p><em>Tenk slik:</em> Rottegnet bestemmer $D_q$. Siden $\sqrt{x+4}\geq 0$, trekker vi alltid fra et ikke-negativt tall fra $3$. Isoler roten før du kvadrerer.</p>
+    <div class="brok-math">$x+4\geq 0 \quad\Rightarrow\quad x\geq -4$</div>
+    <p>For $x=-4$ er $q(-4)=3$. Når $x$ vokser, vokser roten uten grense, så $q(x)$ tar alle verdier $\leq 3$.</p>
+    <div class="brok-math">$q(x)=0 \quad\Rightarrow\quad \sqrt{x+4}=3 \quad\Rightarrow\quad x+4=9 \quad\Rightarrow\quad x=5$</div>
+    <div class="brok-math">$q(x)=1 \quad\Rightarrow\quad \sqrt{x+4}=2 \quad\Rightarrow\quad x+4=4 \quad\Rightarrow\quad x=0$</div>
+    <div class="brok-math">$q(x)=5 \quad\Rightarrow\quad \sqrt{x+4}=-2$</div>
+    <p>Den siste er umulig, for en kvadratrot er aldri negativ. Det stemmer med at $5$ ikke ligger i $V_q$. Kontroll: $q(5)=3-\sqrt{9}=0$ og $q(0)=3-\sqrt{4}=1$.</p>
+    <p><strong>Svar:</strong> $D_q=[-4,\rightarrow\rangle$, $V_q=\langle\leftarrow, 3]$, nullpunktet er $x=5$, $q(x)=1$ gir $x=0$, og $q(x)=5$ har ingen løsning.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Parabelen $f(x)=x^2-2x-1$ og linja $g(x)=x+b$ skjærer hverandre i punktet $(4, 7)$. Finn $b$ og det andre skjæringspunktet. Ligger punktet $(1, -2)$ på noen av grafene?</p>
+    <p><em>Tenk slik:</em> Punktet $(4, 7)$ ligger på begge grafene, så $g(4)=7$. Skjæringspunktene finner du ved å løse $f(x)=g(x)$. Ett punkt ligger på en graf når innsetting gir riktig $y$-verdi.</p>
+    <div class="brok-math">$f(4)=16-8-1=7 \qquad g(4)=4+b=7 \quad\Rightarrow\quad b=3$</div>
+    <div class="brok-math">$x^2-2x-1=x+3 \quad\Rightarrow\quad x^2-3x-4=0 \quad\Rightarrow\quad (x-4)(x+1)=0$</div>
+    <p>$x=4$ kjenner vi fra før. For $x=-1$ er $g(-1)=-1+3=2$. Kontroll i $f$: $f(-1)=1+2-1=2$.</p>
+    <div class="brok-math">$f(1)=1-2-1=-2 \qquad g(1)=1+3=4\neq -2$</div>
+    <p><strong>Svar:</strong> $b=3$, det andre skjæringspunktet er $(-1, 2)$, og $(1, -2)$ ligger på parabelen, men ikke på linja.</p>
   </div>
 </section>
 
@@ -211,31 +312,33 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: å sette inn uten parentes.</strong></p>
-    <div class="brok-math">$(2k)^2+1 \neq 2k^2+1$</div>
-    <p>For $f(x)=x^2+1$ er $f(2k)=(2k)^2+1=4k^2+1$. Prøv med $k=1$. Riktig svar er $5$, men $2k^2+1$ gir $3$.</p>
+    <p><strong>Feil 1: å glemme parentesen rundt et negativt tall.</strong></p>
+    <div class="brok-math">$h(-2)\neq -2^2-3\cdot(-2)+1=3$</div>
+    <p>$-2^2$ betyr $-(2^2)=-4$. Skriv $(-2)^2=4$, og du får $h(-2)=4+6+1=11$, som i eksempel 2.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å blande nullpunkt og skjæring med $y$-aksen.</strong></p>
-    <p>$f(0)$ gir skjæringen med $y$-aksen. Det er et nullpunkt bare hvis $f(0)=0$. For $f(x)=x^2-2x-8$ er $f(0)=-8$, så $(0,-8)$ er ikke et nullpunkt. Nullpunktene er $x=-2$ og $x=4$, der $f(x)=0$.</p>
+    <p><strong>Feil 2: å tro at $h(a+1)=h(a)+1$.</strong></p>
+    <div class="brok-math">$h(a+1)\neq a^2-3a+1+1$</div>
+    <p>Du skal bytte ut $x$ med $a+1$, ikke legge til $1$ etterpå. Riktig er $h(a+1)=a^2-a-1$. Med $a=0$ ser du forskjellen: $h(1)=-1$, mens $h(0)+1=2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å tro at $f(x)=d$ bare har én løsning.</strong></p>
-    <p>Én $x$ gir én verdi, men samme verdi kan komme fra flere $x$. For $f(x)=x^2$ med $D_f=\mathbb{R}$ har $f(x)=4$ løsningene $x=2$ og $x=-2$.</p>
+    <p><strong>Feil 3: å finne verdimengden bare fra endepunktene.</strong></p>
+    <div class="brok-math">$V_f\neq[f(5),\ f(0)]=[-1{,}5,\ 1]$</div>
+    <p>For $f(x)=-0{,}5x^2+2x+1$ på $[0, 5]$ ligger toppunktet $(2, 3)$ inne i intervallet. Sjekk alltid om grafen har et topp- eller bunnpunkt i intervallet. Riktig er $[-1{,}5,\ 3]$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å glemme definisjonsmengden.</strong></p>
-    <p>For $g(x)=\sqrt{x-5}$ gir $x=1$ roten av $-4$, som ikke er et reelt tall. Derfor er $D_g=[5,\rightarrow\rangle$. Sjekk alltid rottegn og nevnere før du skriver $D_f=\mathbb{R}$.</p>
+    <p><strong>Feil 4: å bytte om $D_f$ og $V_f$.</strong></p>
+    <p>Definisjonsmengden handler om $x$ og leses på $x$-aksen. Verdimengden handler om $f(x)$ og leses på $y$-aksen. For taxituren $P(x)=45+18x$ med høyst $50$ km er $D_P=[0, 50]$ km, mens $V_P=[45, 945]$ kroner.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å regne $f(a+1)$ som $f(a)+1$.</strong></p>
-    <div class="brok-math">$(a+1)^2 \neq a^2+1$</div>
-    <p>For $f(x)=x^2$ er $f(a+1)=(a+1)^2=a^2+2a+1$. Prøv med $a=2$. Da er $(2+1)^2=9$, men $2^2+1=5$.</p>
+    <p><strong>Feil 5: å stoppe etter én løsning av $f(x)=d$.</strong></p>
+    <p>I eksempel 7 gir $A(x)=150$ både $x=5$ og $x=15$. Begge er gyldige innhegninger. Sjekk alle løsninger mot definisjonsmengden, og forkast bare de som faller utenfor.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Når du har funnet et nullpunkt, sett det inn og se at du får $0$. Når du har funnet $V_f$, sjekk at endepunktene virkelig er funksjonsverdier.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å glemme nevneren når roten står under brøkstreken.</strong></p>
+    <div class="brok-math">$D_k\neq[-2,\rightarrow\rangle \quad\text{for}\quad k(x)=\dfrac{x}{\sqrt{x+2}}$</div>
+    <p>For $x=-2$ blir nevneren $\sqrt{0}=0$, og vi kan ikke dele på $0$. Riktig er $D_k=\langle -2,\rightarrow\rangle$.</p>
   </div>
 </section>
 
@@ -244,18 +347,24 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Skriv <code>f(x)=x^2-2x-8</code> i algebrafeltet. Da tegnes grafen.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Her må du kunne sette inn for hånd, finne $D_f$ fra rot og nevner, og finne verdimengden ved å regne ut endepunktene og topp- eller bunnpunktet, som i eksempel 5 og 8. Skriv alltid hvilke verdier du har sammenlignet.</p>
+  <p><strong>Del 2: GeoGebra.</strong> Skriv funksjonen i algebrafeltet. En definisjonsmengde legger du til etter et komma.</p>
   <ul class="brok-list">
-    <li><code>Nullpunkt(f)</code> skal gi punktene $(-2,0)$ og $(4,0)$.</li>
-    <li><code>f(0)</code> skal gi $-8$.</li>
-    <li><code>Funksjon(4-x,-2,3)</code> tegner funksjonen fra eksempel 3 bare på $[-2,3]$, slik at du kan lese av verdimengden.</li>
-    <li>I CAS gir <code>h(x):=x^2-3x+1</code> og deretter <code>h(a+1)</code> uttrykket fra eksempel 2. Bruk <code>RegnUt</code> om svaret ikke er ganget ut.</li>
+    <li><code>f(x) = -0.5x^2 + 2x + 1, 0 &lt;= x &lt;= 5</code> tegner grafen fra figuren bare på $[0, 5]$.</li>
+    <li><code>Ekstremalpunkt(f, 0, 5)</code> gir toppunktet $(2, 3)$, og <code>f(5)</code> gir $-1{,}5$. Da kan du skrive $V_f=[-1{,}5,\ 3]$.</li>
+    <li><code>g(x) = x^2 - 2x - 1</code>, <code>h(x) = x + 3</code> og <code>Skjæring(g, h)</code> gir punktene $(-1, 2)$ og $(4, 7)$ fra eksempel 9.</li>
+    <li>I CAS gir <code>Løs(x^2 - 2x - 3 = 5, x)</code> resultatet $\{x=-2,\ x=4\}$, som i eksempel 6.</li>
   </ul>
-  <p><strong>Python.</strong> En funksjon i Python er også en regel med inn og ut.</p>
+  <p>GeoGebra viser desimaltall med punktum i kommandoene. I besvarelsen skriver du desimalkomma.</p>
+  <p><strong>Del 2: Python.</strong> En funksjon i Python er også en regel med inn og ut. Programmet regner ut funksjonsverdier i mange punkter på $[0, 5]$ og finner den minste og den største. Det bekrefter verdimengden fra eksempel 5. Python skriver desimaltall med punktum.</p>
   <pre><code>def f(x):
-    return 2*x - 3
+    return -0.5*x**2 + 2*x + 1
 
-print(f(4), f(-1))   # 5 -5</code></pre>
+xs = [i/100 for i in range(0, 501)]
+ys = [f(x) for x in xs]
+print(f(0), f(2), f(5))   # 1.0 3.0 -1.5
+print(min(ys), max(ys))   # -1.5 3.0</code></pre>
+  <p>Programmet prøver bare $501$ punkter. At toppunktet $x=2$ er blant dem, er grunnen til at maksimum blir nøyaktig $3.0$. Derfor er regning eller <code>Ekstremalpunkt</code> sikrere enn en tabell når du skal begrunne svaret.</p>
 </section>
 
 <section class="brok-section" id="fbg-sjekk">
@@ -265,20 +374,28 @@ print(f(4), f(-1))   # 5 -5</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">$f(x)=3x-2$. Hva er $f(-2)$?</span></summary>
-    <div class="brok-sjekk-svar">$3\cdot(-2)-2=-8$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Kan to ulike $x$-verdier gi samme funksjonsverdi? Kan én $x$-verdi gi to?</span></summary>
+    <div class="brok-sjekk-svar">Ja til det første: $f(x)=x^2$ gir $f(-2)=f(2)=4$. Nei til det andre: da er sammenhengen ikke en funksjon.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Er en sirkel grafen til en funksjon?</span></summary>
-    <div class="brok-sjekk-svar">Nei. En loddrett linje kan treffe den i to punkter.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Gitt $f(x)=2x^2-x$. Regn ut $f(-3)$.</span></summary>
+    <div class="brok-sjekk-svar">$f(-3)=2\cdot(-3)^2-(-3)=18+3=21$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er verdimengden til $f(x)=x^2$?</span></summary>
-    <div class="brok-sjekk-svar">$[0,\rightarrow\rangle$, fordi kvadratet aldri er negativt.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev skal finne verdimengden til $f(x)=x^2+1$ med $D_f=[-1, 2]$ og skriver $V_f=[f(-1),\ f(2)]=[2, 5]$.</span></summary>
+    <div class="brok-sjekk-svar">Bunnpunktet $(0, 1)$ ligger inne i intervallet, og $f(0)=1\lt 2$. Riktig er $V_f=[1, 5]$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva betyr $f(2)=5$ for grafen?</span></summary>
-    <div class="brok-sjekk-svar">Punktet $(2,5)$ ligger på grafen.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn den største mulige definisjonsmengden til $f(x)=\sqrt{10-2x}$.</span></summary>
+    <div class="brok-sjekk-svar">$10-2x\geq 0$ gir $x\leq 5$, så $D_f=\langle\leftarrow, 5]$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hvilken metode passer? Du skal avgjøre om kurven $x=y^2-1$ er grafen til en funksjon av $x$.</span></summary>
+    <div class="brok-sjekk-svar">Bruk den vertikale linjetesten, eller finn en $x$ med to $y$-verdier. $x=3$ gir $y^2=4$, altså $y=2$ og $y=-2$. Kurven er en liggende parabel og er ikke en funksjon av $x$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvor mange løsninger har $f(x)=2$ og $f(x)=0$ for $f(x)=-0{,}5x^2+2x+1$ med $D_f=[0, 5]$?</span></summary>
+    <div class="brok-sjekk-svar">$f(x)=2$ gir $x^2-4x+2=0$ og $x=2\pm\sqrt{2}$, det vil si $x\approx 0{,}59$ og $x\approx 3{,}41$. Begge ligger i $[0, 5]$, så det er to løsninger. $f(x)=0$ gir $x^2-4x-2=0$ og $x=2\pm\sqrt{6}$. Bare $x=2+\sqrt{6}\approx 4{,}45$ ligger i $[0, 5]$, så det er én løsning.</div>
   </details>
 </section>
 
@@ -287,29 +404,29 @@ print(f(4), f(-1))   # 5 -5</code></pre>
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.0">Oppgave 4.0</a></td><td>Koordinatsystemet, kvadrantene og en rett linje gjennom to punkter</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.1">Oppgave 4.1</a></td><td>Lag egne eksempler på $D_f$, $V_f$ og nullpunkt</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.2">Oppgave 4.2</a></td><td>Eksakte verdier med $\pi$, og verdimengde på et intervall</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.3">Oppgave 4.3</a></td><td>Nullpunkter, verdimengde og $g(x)=3$ for en parabel</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.0">Oppgave 4.0</a></td><td>Koordinatsystemet, kvadrantene og en linje gjennom to punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.1">Oppgave 4.1</a></td><td>Egne eksempler på $D_f$, $V_f$ og nullpunkt</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.2">Oppgave 4.2</a></td><td>Eksakte verdier med $\pi$ og verdimengde på et intervall</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.3">Oppgave 4.3</a></td><td>Nullpunkter, verdimengde og $g(x)=3$ for en parabel, som eksempel 6</td></tr>
         <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.4">Oppgave 4.4</a></td><td>Kan $h(c)$ og $h(x)=d$ ha flere svar?</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.5">Oppgave 4.5</a></td><td>Rotfunksjon: innsetting, likning, $D_p$ og $V_p$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.6">Oppgave 4.6</a></td><td>Sett inn $k$, $2k$ og $k-1$</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.7">Oppgave 4.7</a></td><td>Skjæring mellom en parabel og en linje, og om et punkt ligger på grafen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.5">Oppgave 4.5</a></td><td>Rotfunksjon med likning, $D_p$ og $V_p$, som eksempel 8</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.6">Oppgave 4.6</a></td><td>Sette inn $k$, $2k$ og $k-1$, som eksempel 2</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4.7">Oppgave 4.7</a></td><td>Skjæring mellom parabel og linje, som eksempel 9</td></tr>
         <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.9">Ekstraøving 1 (4A.9)</a></td><td>Lineær funksjon på et intervall</td></tr>
         <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.10">Ekstraøving 2 (4A.10)</a></td><td>Er $y$ en funksjon av $x$?</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.11">Ekstraøving 3 (4A.11)</a></td><td>Taxipris med definisjonsmengde fra situasjonen</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.12">Ekstraøving 4 (4A.12)</a></td><td>Største mulige definisjonsmengde for en rotfunksjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.11">Ekstraøving 3 (4A.11)</a></td><td>Taxipris med $D_P$ og $V_P$ fra situasjonen</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4A#oppgave-4A.12">Ekstraøving 4 (4A.12)</a></td><td>Definisjonsmengde og verdimengde for en rotfunksjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4OP#oppgave-4.OP1">Øveprøve 4.OP1</a></td><td>Verditabell, nullpunkter og verdimengde, uten hjelpemidler</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4A har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</p>
 </section>
 
 <section class="brok-section" id="fbg-oppsummering">
@@ -320,20 +437,21 @@ print(f(4), f(-1))   # 5 -5</code></pre>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+        <tr><th>Spørsmål</th><th>Slik gjør du</th><th>Eksempel</th></tr>
       </thead>
       <tbody>
-        <tr><td>Hva er $f(4)$?</td><td>$f(x)=2x-3$ gir $f(4)=5$</td><td>Ett svar</td></tr>
-        <tr><td>Når er $f(x)=d$?</td><td>$x^2=4$ gir $x=\pm 2$</td><td>Kan ha flere svar</td></tr>
-        <tr><td>Definisjonsmengde</td><td>$\sqrt{6-2x}$: $x\leq 3$</td><td>Rot $\geq 0$, nevner $\neq 0$</td></tr>
-        <tr><td>Verdimengde</td><td>$4-x$ på $[-2,3]$ gir $[1,6]$</td><td>Handler om $y$</td></tr>
-        <tr><td>Nullpunkt og $y$-akse</td><td>$f(x)=0$ og $f(0)$</td><td>Ikke bland dem</td></tr>
+        <tr><td>Er det en funksjon?</td><td>Én $y$ for hver $x$, vertikal linjetest</td><td>$x^2+y^2=25$ er ikke en funksjon</td></tr>
+        <tr><td>Funksjonsverdi</td><td>Sett inn i parentes</td><td>$h(-2)=(-2)^2+6+1=11$</td></tr>
+        <tr><td>$D_f$</td><td>Situasjonen, rot $\geq 0$, nevner $\neq 0$</td><td>$\sqrt{6-2x}$ gir $\langle\leftarrow, 3]$</td></tr>
+        <tr><td>$V_f$</td><td>Endepunkter og topp- eller bunnpunkt</td><td>$[-1{,}5,\ 3]$ på $[0, 5]$</td></tr>
+        <tr><td>$f(x)=d$</td><td>Løs likningen, sjekk mot $D_f$</td><td>Null, én eller flere løsninger</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>En funksjon gir nøyaktig én verdi for hver tillatt $x$.</li>
-    <li>Sett alltid det du setter inn, i parentes.</li>
-    <li>En funksjon er regelen sammen med definisjonsmengden. Likningen $f(x)=0$ er et spørsmål om funksjonen.</li>
+    <li>En funksjon gir nøyaktig én verdi for hver tillatt $x$. Det motsatte kravet gjelder ikke.</li>
+    <li>$D_f$ leses på $x$-aksen og $V_f$ på $y$-aksen.</li>
+    <li>Et punkt $(p, q)$ ligger på grafen nøyaktig når $f(p)=q$.</li>
   </ul>
+  <p>I <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a> ser du på den enkleste typen funksjon, der grafen er en rett linje og alt bestemmes av to tall.</p>
 </section>
