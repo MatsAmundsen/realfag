@@ -1,0 +1,593 @@
+<p class="brok-lead">En modelleringsoppgave på eksamen er sjelden bare én utregning. Du skal forstå situasjonen, lage en modell, bruke den og til slutt vurdere den. Her samler vi alt fra 6A og 6B i hele oppgaver om avkjøling, nedbrytning, pris og inntekt, areal og sammenligning av tilbud.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#mpr-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#mpr-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#mpr-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#mpr-setninger" class="brok-nav-card"><span>4</span>Modellene</a>
+  <a href="#mpr-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#mpr-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#mpr-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#mpr-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#mpr-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#mpr-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#mpr-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="mpr-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å gå gjennom de fire stegene i en modellering: forstå, lag modell, bruk og vurder</li>
+    <li>å modellere avkjøling og andre størrelser som nærmer seg en fast verdi</li>
+    <li>å finne største inntekt, overskudd eller areal med toppunktet til en andregradsmodell</li>
+    <li>å sammenligne to tilbud ved å finne skjæringspunktet mellom to modeller</li>
+    <li>å skrive et fullstendig svar med enhet, rimelig avrunding og en vurdering av modellen</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="mpr-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Modelltypene, vekstfaktor og gyldighetsområde. Se <a href="/oppgaver/kap6/6A">6A Matematiske modeller</a>.</li>
+    <li>Regresjon og vurdering med avvik. Se <a href="/oppgaver/kap6/6B">6B Regresjon</a>.</li>
+    <li>Toppunkt og nullpunkter, også med ABC-formelen. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> og <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Å løse likningssett og finne skjæringspunkt mellom linjer. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="mpr-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Fire steg</h5>
+  <p>Alle modelleringsoppgaver kan deles i de samme fire stegene. Først <strong>forstår</strong> vi situasjonen: Hva er den uavhengige variabelen, hva skal vi finne, og hvilke enheter brukes? Så <strong>lager vi modellen</strong>, enten fra opplysninger i teksten eller ved regresjon. Deretter <strong>bruker</strong> vi modellen: regner ut verdier, løser likninger og finner toppunkt eller skjæringspunkt. Til slutt <strong>vurderer</strong> vi svaret og modellen. Er svaret rimelig? Hvor gjelder modellen? Hva har vi sett bort fra?</p>
+  <figure class="fm-figur" id="fig-6C-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" role="img" aria-labelledby="t-6C-1 d-6C-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6C-1">Modelleringsløpet</title>
+<desc id="d-6C-1">Et flytskjema med seks bokser i en sløyfe. Øverst fra venstre: Problem (en virkelig situasjon), Forenkle (gjør antakelser) og Modellere (lag en funksjon). En pil går ned til Løse (regn, bruk CAS), og videre mot venstre til Tolke (hva betyr svaret) og Vurdere (er det rimelig). Fra Vurdere går en stiplet pil tilbake til Forenkle merket «nei: juster modellen». Hvis modellen passer godt nok, går en pil ned til «ja: svar på problemet».</desc>
+<rect x="8" y="22" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="81" y="48" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Problem</text>
+<text x="81" y="72" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">virkelig situasjon</text>
+<rect x="167" y="22" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="240" y="48" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Forenkle</text>
+<text x="240" y="72" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">gjør antakelser</text>
+<rect x="326" y="22" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="399" y="48" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Modellere</text>
+<text x="399" y="72" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">lag en funksjon</text>
+<rect x="326" y="176" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="399" y="202" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Løse</text>
+<text x="399" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">regn, bruk CAS</text>
+<rect x="167" y="176" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="240" y="202" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Tolke</text>
+<text x="240" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">hva betyr svaret?</text>
+<rect x="8" y="176" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="81" y="202" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Vurdere</text>
+<text x="81" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">er det rimelig?</text>
+<line x1="155" y1="53" x2="156" y2="53" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M165 53 L155 48.5 L155 57.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="314" y1="53" x2="315" y2="53" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M324 53 L314 48.5 L314 57.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="399" y1="85" x2="399" y2="165" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M399 174 L403.5 164 L394.5 164 Z" fill="var(--fig-ink,#222)"/>
+<line x1="325" y1="207" x2="324" y2="207" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M315 207 L325 211.5 L325 202.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="166" y1="207" x2="165" y2="207" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M156 207 L166 211.5 L166 202.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="81" y1="174" x2="189.03" y2="92.04" stroke="#D55E00" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<path d="M197 86 L185.52 89.06 L190.96 96.23 Z" fill="#D55E00"/>
+<text x="225" y="132" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">nei: juster</text>
+<text x="225" y="152" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">modellen</text>
+<line x1="81" y1="239" x2="81" y2="260" stroke="#009E73" stroke-width="2" stroke-linecap="butt"/>
+<path d="M81 270 L85.5 259 L76.5 259 Z" fill="#009E73"/>
+<text x="93" y="270" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">ja: svar på problemet</text>
+</svg>
+    <figcaption>Modelleringsløpet: fra et virkelig problem til en vurdert modell. Passer ikke modellen, går vi tilbake og justerer.</figcaption>
+  </figure>
+  <p>Figuren deler det samme arbeidet i seks trinn. «Forenkle» og «modellere» hører til vårt andre steg, og «løse» og «tolke» til det tredje. Pila tilbake viser at modellering ofte går i flere runder.</p>
+  <p>Det siste steget glemmes ofte, og det gir poengtap på eksamen. En vurdering trenger ikke være lang. To setninger om gyldighetsområdet og om hva modellen forenkler, er ofte nok.</p>
+  <h5>Størrelser som nærmer seg en fast verdi</h5>
+  <p>En kopp kaffe på $90\,^\circ$C i et rom på $20\,^\circ$C blir ikke kaldere enn rommet. Det er <em>forskjellen</em> mellom kaffen og rommet som minker med en fast prosent per minutt, ikke selve temperaturen. Derfor bruker vi en modell av formen</p>
+  <div class="brok-math">$T(t)=R+D_0\cdot b^t$</div>
+  <p>der $R$ er romtemperaturen, $D_0$ er forskjellen ved start og $b$ er vekstfaktoren for forskjellen. Når $t$ blir stor, går $b^t$ mot $0$, og $T(t)$ nærmer seg $R$. Grafen har en vannrett asymptote $y=R$.</p>
+  <figure class="fm-figur" id="fig-6C-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-6C-2 d-6C-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6C-2">Avkjølingskurve for en kopp kaffe</title>
+<desc id="d-6C-2">Grafen til K(t) = 20 + 70 · 0,92^t, temperaturen i grader celsius t minutter etter at kaffen er skjenket, for t fra 0 til 60. Kurven starter i 90 °C og synker raskt i begynnelsen, deretter stadig langsommere. Den nærmer seg den stiplede vannrette linja y = 20, romtemperaturen, men når den aldri.</desc>
+<line x1="117.33" y1="270" x2="117.33" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="182.67" y1="270" x2="182.67" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="248" y1="270" x2="248" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="313.33" y1="270" x2="313.33" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="378.67" y1="270" x2="378.67" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="444" y1="270" x2="444" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="246.6" x2="444" y2="246.6" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="223.2" x2="444" y2="223.2" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="199.8" x2="444" y2="199.8" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="176.4" x2="444" y2="176.4" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="153" x2="444" y2="153" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="129.6" x2="444" y2="129.6" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="106.2" x2="444" y2="106.2" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="82.8" x2="444" y2="82.8" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="59.4" x2="444" y2="59.4" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="36" x2="444" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="48" y1="270" x2="451" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M460 270 L450 265.5 L450 274.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="52" y1="274" x2="52" y2="29" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M52 20 L47.5 30 L56.5 30 Z" fill="var(--fig-ink,#222)"/>
+<line x1="117.33" y1="266" x2="117.33" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="117.33" y="292" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">10</text>
+<line x1="182.67" y1="266" x2="182.67" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="182.67" y="292" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">20</text>
+<line x1="248" y1="266" x2="248" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="248" y="292" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="313.33" y1="266" x2="313.33" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="313.33" y="292" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">40</text>
+<line x1="378.67" y1="266" x2="378.67" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="378.67" y="292" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">50</text>
+<line x1="444" y1="266" x2="444" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="444" y="292" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">60</text>
+<line x1="48" y1="223.2" x2="56" y2="223.2" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="228.7" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">20</text>
+<line x1="48" y1="176.4" x2="56" y2="176.4" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="181.9" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">40</text>
+<line x1="48" y1="129.6" x2="56" y2="129.6" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="135.1" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">60</text>
+<line x1="48" y1="82.8" x2="56" y2="82.8" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="88.3" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">80</text>
+<line x1="48" y1="36" x2="56" y2="36" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="44" y="41.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">100</text>
+<text x="462" y="292" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">t</tspan></text>
+<text x="62" y="28" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">K</tspan></text>
+<line x1="52" y1="223.2" x2="444" y2="223.2" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+<path d="M52 59.4 L52.98 61.44 L53.96 63.46 L54.95 65.45 L55.93 67.41 L56.91 69.35 L57.89 71.27 L58.88 73.16 L59.86 75.03 L60.84 76.88 L61.82 78.7 L62.81 80.5 L63.79 82.28 L64.77 84.04 L65.75 85.77 L66.74 87.48 L67.72 89.17 L68.7 90.84 L69.68 92.49 L70.67 94.12 L71.65 95.73 L72.63 97.32 L73.61 98.89 L74.6 100.44 L75.58 101.97 L76.56 103.48 L77.54 104.97 L78.53 106.44 L79.51 107.9 L80.49 109.33 L81.47 110.75 L82.46 112.15 L83.44 113.54 L84.42 114.9 L85.4 116.25 L86.39 117.59 L87.37 118.9 L88.35 120.2 L89.33 121.48 L90.32 122.75 L91.3 124 L92.28 125.24 L93.26 126.46 L94.25 127.67 L95.23 128.86 L96.21 130.03 L97.19 131.19 L98.18 132.34 L99.16 133.47 L100.14 134.59 L101.12 135.69 L102.11 136.78 L103.09 137.86 L104.07 138.92 L105.05 139.97 L106.04 141.01 L107.02 142.03 L108 143.05 L108.98 144.04 L109.96 145.03 L110.95 146.01 L111.93 146.97 L112.91 147.92 L113.89 148.86 L114.88 149.78 L115.86 150.7 L116.84 151.6 L117.82 152.49 L118.81 153.37 L119.79 154.24 L120.77 155.1 L121.75 155.95 L122.74 156.79 L123.72 157.62 L124.7 158.43 L125.68 159.24 L126.67 160.04 L127.65 160.82 L128.63 161.6 L129.61 162.37 L130.6 163.13 L131.58 163.88 L132.56 164.61 L133.54 165.34 L134.53 166.07 L135.51 166.78 L136.49 167.48 L137.47 168.17 L138.46 168.86 L139.44 169.54 L140.42 170.21 L141.4 170.87 L142.39 171.52 L143.37 172.16 L144.35 172.8 L145.33 173.43 L146.32 174.05 L147.3 174.66 L148.28 175.26 L149.26 175.86 L150.25 176.45 L151.23 177.03 L152.21 177.61 L153.19 178.18 L154.18 178.74 L155.16 179.29 L156.14 179.84 L157.12 180.38 L158.11 180.91 L159.09 181.44 L160.07 181.96 L161.05 182.47 L162.04 182.98 L163.02 183.48 L164 183.98 L164.98 184.47 L165.96 184.95 L166.95 185.43 L167.93 185.9 L168.91 186.36 L169.89 186.82 L170.88 187.27 L171.86 187.72 L172.84 188.16 L173.82 188.6 L174.81 189.03 L175.79 189.46 L176.77 189.88 L177.75 190.29 L178.74 190.7 L179.72 191.11 L180.7 191.51 L181.68 191.9 L182.67 192.29 L183.65 192.68 L184.63 193.06 L185.61 193.43 L186.6 193.8 L187.58 194.17 L188.56 194.53 L189.54 194.89 L190.53 195.24 L191.51 195.59 L192.49 195.93 L193.47 196.27 L194.46 196.61 L195.44 196.94 L196.42 197.27 L197.4 197.59 L198.39 197.91 L199.37 198.23 L200.35 198.54 L201.33 198.84 L202.32 199.15 L203.3 199.45 L204.28 199.74 L205.26 200.04 L206.25 200.32 L207.23 200.61 L208.21 200.89 L209.19 201.17 L210.18 201.44 L211.16 201.71 L212.14 201.98 L213.12 202.25 L214.11 202.51 L215.09 202.77 L216.07 203.02 L217.05 203.27 L218.04 203.52 L219.02 203.76 L220 204.01 L220.98 204.25 L221.96 204.48 L222.95 204.72 L223.93 204.95 L224.91 205.17 L225.89 205.4 L226.88 205.62 L227.86 205.84 L228.84 206.06 L229.82 206.27 L230.81 206.48 L231.79 206.69 L232.77 206.89 L233.75 207.1 L234.74 207.3 L235.72 207.5 L236.7 207.69 L237.68 207.88 L238.67 208.08 L239.65 208.26 L240.63 208.45 L241.61 208.63 L242.6 208.82 L243.58 208.99 L244.56 209.17 L245.54 209.35 L246.53 209.52 L247.51 209.69 L248.49 209.86 L249.47 210.02 L250.46 210.19 L251.44 210.35 L252.42 210.51 L253.4 210.67 L254.39 210.82 L255.37 210.98 L256.35 211.13 L257.33 211.28 L258.32 211.43 L259.3 211.58 L260.28 211.72 L261.26 211.86 L262.25 212.01 L263.23 212.15 L264.21 212.28 L265.19 212.42 L266.18 212.55 L267.16 212.69 L268.14 212.82 L269.12 212.95 L270.11 213.07 L271.09 213.2 L272.07 213.33 L273.05 213.45 L274.04 213.57 L275.02 213.69 L276 213.81 L276.98 213.93 L277.96 214.04 L278.95 214.15 L279.93 214.27 L280.91 214.38 L281.89 214.49 L282.88 214.6 L283.86 214.7 L284.84 214.81 L285.82 214.91 L286.81 215.02 L287.79 215.12 L288.77 215.22 L289.75 215.32 L290.74 215.42 L291.72 215.52 L292.7 215.61 L293.68 215.71 L294.67 215.8 L295.65 215.89 L296.63 215.98 L297.61 216.07 L298.6 216.16 L299.58 216.25 L300.56 216.34 L301.54 216.42 L302.53 216.51 L303.51 216.59 L304.49 216.67 L305.47 216.75 L306.46 216.83 L307.44 216.91 L308.42 216.99 L309.4 217.07 L310.39 217.14 L311.37 217.22 L312.35 217.29 L313.33 217.37 L314.32 217.44 L315.3 217.51 L316.28 217.58 L317.26 217.65 L318.25 217.72 L319.23 217.79 L320.21 217.86 L321.19 217.92 L322.18 217.99 L323.16 218.06 L324.14 218.12 L325.12 218.18 L326.11 218.25 L327.09 218.31 L328.07 218.37 L329.05 218.43 L330.04 218.49 L331.02 218.55 L332 218.6 L332.98 218.66 L333.96 218.72 L334.95 218.77 L335.93 218.83 L336.91 218.88 L337.89 218.94 L338.88 218.99 L339.86 219.04 L340.84 219.09 L341.82 219.15 L342.81 219.2 L343.79 219.25 L344.77 219.3 L345.75 219.34 L346.74 219.39 L347.72 219.44 L348.7 219.49 L349.68 219.53 L350.67 219.58 L351.65 219.62 L352.63 219.67 L353.61 219.71 L354.6 219.76 L355.58 219.8 L356.56 219.84 L357.54 219.88 L358.53 219.92 L359.51 219.96 L360.49 220.01 L361.47 220.04 L362.46 220.08 L363.44 220.12 L364.42 220.16 L365.4 220.2 L366.39 220.24 L367.37 220.27 L368.35 220.31 L369.33 220.35 L370.32 220.38 L371.3 220.42 L372.28 220.45 L373.26 220.49 L374.25 220.52 L375.23 220.55 L376.21 220.59 L377.19 220.62 L378.18 220.65 L379.16 220.68 L380.14 220.71 L381.12 220.74 L382.11 220.78 L383.09 220.81 L384.07 220.84 L385.05 220.86 L386.04 220.89 L387.02 220.92 L388 220.95 L388.98 220.98 L389.96 221.01 L390.95 221.03 L391.93 221.06 L392.91 221.09 L393.89 221.11 L394.88 221.14 L395.86 221.17 L396.84 221.19 L397.82 221.22 L398.81 221.24 L399.79 221.27 L400.77 221.29 L401.75 221.31 L402.74 221.34 L403.72 221.36 L404.7 221.38 L405.68 221.41 L406.67 221.43 L407.65 221.45 L408.63 221.47 L409.61 221.49 L410.6 221.51 L411.58 221.54 L412.56 221.56 L413.54 221.58 L414.53 221.6 L415.51 221.62 L416.49 221.64 L417.47 221.66 L418.46 221.68 L419.44 221.69 L420.42 221.71 L421.4 221.73 L422.39 221.75 L423.37 221.77 L424.35 221.79 L425.33 221.8 L426.32 221.82 L427.3 221.84 L428.28 221.86 L429.26 221.87 L430.25 221.89 L431.23 221.9 L432.21 221.92 L433.19 221.94 L434.18 221.95 L435.16 221.97 L436.14 221.98 L437.12 222 L438.11 222.01 L439.09 222.03 L440.07 222.04 L441.05 222.06 L442.04 222.07 L443.02 222.09 L444 222.1" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="59.4" r="5" fill="var(--fig-blue,#0072B2)"/>
+<text x="62.45" y="54.72" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(0, 90)</text>
+<text x="444" y="213.2" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">asymptote: <tspan font-style="italic">y</tspan> = 20</text>
+<text x="143.47" y="73.44" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">K</tspan>(<tspan font-style="italic">t</tspan>) = 20 + 70 · 0,92<tspan dy="-7.56" font-size="16"><tspan font-style="italic">t</tspan></tspan><tspan dy="7.56"> </tspan></text>
+<text x="474" y="322" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">t</tspan> i minutter, <tspan font-style="italic">K</tspan> i °C</text>
+</svg>
+    <figcaption>Kaffen kjøles fra 90 °C mot romtemperaturen 20 °C. Linja y = 20 er en vannrett asymptote.</figcaption>
+  </figure>
+  <h5>Største og minste verdi</h5>
+  <p>Mange spørsmål handler om å finne det beste valget: prisen som gir størst inntekt, mengden som gir størst overskudd, eller målene som gir størst areal. Når modellen er en andregradsfunksjon med negativt andregradsledd, er svaret toppunktet. Vi lager modellen ved å kombinere enklere modeller. Inntekt er pris ganger antall solgt. Overskudd er inntekt minus kostnad. Areal er lengde ganger bredde.</p>
+  <figure class="fm-figur" id="fig-6C-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-6C-3 d-6C-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6C-3">Hage mot en vegg: skisse og arealfunksjon</title>
+<desc id="d-6C-3">Til venstre en skisse sett ovenfra: en rektangulær hage ligger inntil en vegg, så gjerdet på 60 m dekker bare tre sider. De to sidene vinkelrett på veggen er x meter, og siden parallelt med veggen er 60 − 2x meter. Til høyre grafen til arealet A(x) = x(60 − 2x) for x fra 0 til 30. Grafen er en parabel med toppunkt i (15, 450): størst areal, 450 m², får vi når x = 15 m og den lange siden er 30 m.</desc>
+<line x1="10" y1="70" x2="203.6" y2="70" stroke="var(--fig-ink,#222)" stroke-width="3.5" stroke-linecap="butt"/>
+<line x1="10" y1="70" x2="19" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="22" y1="70" x2="31" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="34" y1="70" x2="43" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="46" y1="70" x2="55" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="58" y1="70" x2="67" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="70" y1="70" x2="79" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="82" y1="70" x2="91" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="94" y1="70" x2="103" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="106" y1="70" x2="115" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="118" y1="70" x2="127" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="130" y1="70" x2="139" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="142" y1="70" x2="151" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="154" y1="70" x2="163" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="166" y1="70" x2="175" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="178" y1="70" x2="187" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="190" y1="70" x2="199" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="202" y1="70" x2="211" y2="61" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="106.8" y="52" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">vegg</text>
+<rect x="24" y="70" width="165.6" height="55.2" fill="#009E73" fill-opacity="0.15"/>
+<path d="M24 70 L24 125.2 L189.6 125.2 L189.6 70" fill="none" stroke="#009E73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="16" y="103.6" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="197.6" y="103.6" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="106.8" y="149.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">60 − 2<tspan font-style="italic">x</tspan></text>
+<text x="106.8" y="103.6" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">hage</text>
+<text x="12" y="206" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Gjerde: 2<tspan font-style="italic">x</tspan> + (60 − 2<tspan font-style="italic">x</tspan>) = 60</text>
+<text x="12" y="234" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan>(<tspan font-style="italic">x</tspan>) = <tspan font-style="italic">x</tspan>(60 − 2<tspan font-style="italic">x</tspan>)</text>
+<line x1="282.67" y1="290" x2="282.67" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="315.33" y1="290" x2="315.33" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="348" y1="290" x2="348" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="380.67" y1="290" x2="380.67" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="413.33" y1="290" x2="413.33" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="446" y1="290" x2="446" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="250" y1="240" x2="446" y2="240" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="250" y1="190" x2="446" y2="190" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="250" y1="140" x2="446" y2="140" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="250" y1="90" x2="446" y2="90" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="250" y1="40" x2="446" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="246" y1="290" x2="453" y2="290" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M462 290 L452 285.5 L452 294.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="250" y1="294" x2="250" y2="33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M250 24 L245.5 34 L254.5 34 Z" fill="var(--fig-ink,#222)"/>
+<line x1="348" y1="286" x2="348" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="348" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">15</text>
+<line x1="446" y1="286" x2="446" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="446" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="246" y1="240" x2="254" y2="240" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="242" y="245.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">100</text>
+<line x1="246" y1="190" x2="254" y2="190" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="242" y="195.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">200</text>
+<line x1="246" y1="140" x2="254" y2="140" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="242" y="145.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">300</text>
+<line x1="246" y1="90" x2="254" y2="90" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="242" y="95.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">400</text>
+<text x="464" y="282" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="260" y="32" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<path d="M250 290 L250.49 287.75 L250.98 285.51 L251.47 283.28 L251.96 281.07 L252.46 278.86 L252.95 276.67 L253.44 274.49 L253.93 272.32 L254.42 270.16 L254.91 268.01 L255.4 265.87 L255.89 263.75 L256.39 261.63 L256.88 259.53 L257.37 257.44 L257.86 255.36 L258.35 253.29 L258.84 251.23 L259.33 249.18 L259.82 247.15 L260.32 245.12 L260.81 243.11 L261.3 241.11 L261.79 239.12 L262.28 237.14 L262.77 235.17 L263.26 233.22 L263.75 231.27 L264.25 229.34 L264.74 227.42 L265.23 225.51 L265.72 223.61 L266.21 221.72 L266.7 219.84 L267.19 217.98 L267.68 216.12 L268.18 214.28 L268.67 212.45 L269.16 210.63 L269.65 208.82 L270.14 207.02 L270.63 205.24 L271.12 203.46 L271.61 201.7 L272.11 199.94 L272.6 198.2 L273.09 196.47 L273.58 194.75 L274.07 193.05 L274.56 191.35 L275.05 189.67 L275.54 187.99 L276.04 186.33 L276.53 184.68 L277.02 183.04 L277.51 181.41 L278 179.8 L278.49 178.19 L278.98 176.6 L279.47 175.01 L279.96 173.44 L280.46 171.88 L280.95 170.33 L281.44 168.79 L281.93 167.27 L282.42 165.75 L282.91 164.25 L283.4 162.76 L283.89 161.28 L284.39 159.81 L284.88 158.35 L285.37 156.9 L285.86 155.46 L286.35 154.04 L286.84 152.63 L287.33 151.22 L287.82 149.83 L288.32 148.45 L288.81 147.09 L289.3 145.73 L289.79 144.38 L290.28 143.05 L290.77 141.73 L291.26 140.42 L291.75 139.12 L292.25 137.83 L292.74 136.55 L293.23 135.28 L293.72 134.03 L294.21 132.78 L294.7 131.55 L295.19 130.33 L295.68 129.12 L296.18 127.92 L296.67 126.73 L297.16 125.56 L297.65 124.39 L298.14 123.24 L298.63 122.1 L299.12 120.97 L299.61 119.85 L300.11 118.74 L300.6 117.64 L301.09 116.56 L301.58 115.48 L302.07 114.42 L302.56 113.37 L303.05 112.33 L303.54 111.3 L304.04 110.28 L304.53 109.28 L305.02 108.28 L305.51 107.3 L306 106.33 L306.49 105.37 L306.98 104.42 L307.47 103.48 L307.96 102.55 L308.46 101.63 L308.95 100.73 L309.44 99.84 L309.93 98.95 L310.42 98.08 L310.91 97.22 L311.4 96.38 L311.89 95.54 L312.39 94.71 L312.88 93.9 L313.37 93.1 L313.86 92.31 L314.35 91.53 L314.84 90.76 L315.33 90 L315.82 89.25 L316.32 88.52 L316.81 87.8 L317.3 87.08 L317.79 86.38 L318.28 85.69 L318.77 85.01 L319.26 84.35 L319.75 83.69 L320.25 83.05 L320.74 82.41 L321.23 81.79 L321.72 81.18 L322.21 80.58 L322.7 79.99 L323.19 79.42 L323.68 78.85 L324.18 78.3 L324.67 77.76 L325.16 77.22 L325.65 76.7 L326.14 76.19 L326.63 75.7 L327.12 75.21 L327.61 74.74 L328.11 74.27 L328.6 73.82 L329.09 73.38 L329.58 72.95 L330.07 72.53 L330.56 72.12 L331.05 71.73 L331.54 71.34 L332.04 70.97 L332.53 70.61 L333.02 70.26 L333.51 69.92 L334 69.59 L334.49 69.28 L334.98 68.97 L335.47 68.68 L335.96 68.39 L336.46 68.12 L336.95 67.86 L337.44 67.61 L337.93 67.38 L338.42 67.15 L338.91 66.93 L339.4 66.73 L339.89 66.54 L340.39 66.36 L340.88 66.19 L341.37 66.03 L341.86 65.88 L342.35 65.75 L342.84 65.62 L343.33 65.51 L343.82 65.41 L344.32 65.32 L344.81 65.24 L345.3 65.17 L345.79 65.11 L346.28 65.07 L346.77 65.04 L347.26 65.01 L347.75 65 L348.25 65 L348.74 65.01 L349.23 65.04 L349.72 65.07 L350.21 65.11 L350.7 65.17 L351.19 65.24 L351.68 65.32 L352.18 65.41 L352.67 65.51 L353.16 65.62 L353.65 65.75 L354.14 65.88 L354.63 66.03 L355.12 66.19 L355.61 66.36 L356.11 66.54 L356.6 66.73 L357.09 66.93 L357.58 67.15 L358.07 67.38 L358.56 67.61 L359.05 67.86 L359.54 68.12 L360.04 68.39 L360.53 68.68 L361.02 68.97 L361.51 69.28 L362 69.59 L362.49 69.92 L362.98 70.26 L363.47 70.61 L363.96 70.97 L364.46 71.34 L364.95 71.73 L365.44 72.12 L365.93 72.53 L366.42 72.95 L366.91 73.38 L367.4 73.82 L367.89 74.27 L368.39 74.74 L368.88 75.21 L369.37 75.7 L369.86 76.19 L370.35 76.7 L370.84 77.22 L371.33 77.76 L371.82 78.3 L372.32 78.85 L372.81 79.42 L373.3 79.99 L373.79 80.58 L374.28 81.18 L374.77 81.79 L375.26 82.41 L375.75 83.05 L376.25 83.69 L376.74 84.35 L377.23 85.01 L377.72 85.69 L378.21 86.38 L378.7 87.08 L379.19 87.8 L379.68 88.52 L380.18 89.25 L380.67 90 L381.16 90.76 L381.65 91.53 L382.14 92.31 L382.63 93.1 L383.12 93.9 L383.61 94.71 L384.11 95.54 L384.6 96.38 L385.09 97.22 L385.58 98.08 L386.07 98.95 L386.56 99.84 L387.05 100.73 L387.54 101.63 L388.04 102.55 L388.53 103.48 L389.02 104.42 L389.51 105.37 L390 106.33 L390.49 107.3 L390.98 108.28 L391.47 109.28 L391.96 110.28 L392.46 111.3 L392.95 112.33 L393.44 113.37 L393.93 114.42 L394.42 115.48 L394.91 116.56 L395.4 117.64 L395.89 118.74 L396.39 119.85 L396.88 120.97 L397.37 122.1 L397.86 123.24 L398.35 124.39 L398.84 125.56 L399.33 126.73 L399.82 127.92 L400.32 129.12 L400.81 130.33 L401.3 131.55 L401.79 132.78 L402.28 134.03 L402.77 135.28 L403.26 136.55 L403.75 137.83 L404.25 139.12 L404.74 140.42 L405.23 141.73 L405.72 143.05 L406.21 144.38 L406.7 145.73 L407.19 147.09 L407.68 148.45 L408.18 149.83 L408.67 151.22 L409.16 152.63 L409.65 154.04 L410.14 155.46 L410.63 156.9 L411.12 158.35 L411.61 159.81 L412.11 161.28 L412.6 162.76 L413.09 164.25 L413.58 165.75 L414.07 167.27 L414.56 168.79 L415.05 170.33 L415.54 171.88 L416.04 173.44 L416.53 175.01 L417.02 176.6 L417.51 178.19 L418 179.8 L418.49 181.41 L418.98 183.04 L419.47 184.68 L419.96 186.33 L420.46 187.99 L420.95 189.67 L421.44 191.35 L421.93 193.05 L422.42 194.75 L422.91 196.47 L423.4 198.2 L423.89 199.94 L424.39 201.7 L424.88 203.46 L425.37 205.24 L425.86 207.02 L426.35 208.82 L426.84 210.63 L427.33 212.45 L427.82 214.28 L428.32 216.12 L428.81 217.98 L429.3 219.84 L429.79 221.72 L430.28 223.61 L430.77 225.51 L431.26 227.42 L431.75 229.34 L432.25 231.27 L432.74 233.22 L433.23 235.17 L433.72 237.14 L434.21 239.12 L434.7 241.11 L435.19 243.11 L435.68 245.12 L436.18 247.15 L436.67 249.18 L437.16 251.23 L437.65 253.29 L438.14 255.36 L438.63 257.44 L439.12 259.53 L439.61 261.63 L440.11 263.75 L440.6 265.87 L441.09 268.01 L441.58 270.16 L442.07 272.32 L442.56 274.49 L443.05 276.67 L443.54 278.86 L444.04 281.07 L444.53 283.28 L445.02 285.51 L445.51 287.75 L446 290" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="348" y1="65" x2="348" y2="290" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="250" y1="65" x2="348" y2="65" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<circle cx="348" cy="65" r="5.5" fill="#D55E00"/>
+<text x="348" y="53" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">(15, 450)</text>
+<text x="12" y="262" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> i meter, <tspan font-style="italic">A</tspan> i m²</text>
+</svg>
+    <figcaption>Hagen har sidene x, x og 60 − 2x. Arealet A(x) = x(60 − 2x) er størst, 450 m², når x = 15 m.</figcaption>
+  </figure>
+  <h5>Når lønner det seg?</h5>
+  <p>To tilbud med fastpris og pris per enhet er to lineære modeller. Tilbudet med lavest fastpris er billigst ved lite bruk. Tilbudet med lavest enhetspris er billigst ved mye bruk. Skjæringspunktet mellom linjene viser hvor de koster like mye. Vi finner det ved å sette modellene lik hverandre, eller med <code>Skjæring</code> i GeoGebra.</p>
+  <figure class="fm-figur" id="fig-6C-4">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-6C-4 d-6C-4" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6C-4">To mobilabonnementer: når lønner hvert seg</title>
+<desc id="d-6C-4">To rette linjer viser månedsprisen i kroner som funksjon av antall ringeminutter x, fra 0 til 200. Abonnement A koster A(x) = 100 + x, altså 100 kr fast og 1 kr per minutt. Abonnement B koster B(x) = 150 + 0,5x, altså 150 kr fast og 0,50 kr per minutt. Linjene skjærer hverandre i (100, 200): ved 100 minutter koster begge 200 kr. Under 100 minutter er A billigst, over 100 minutter er B billigst.</desc>
+<line x1="94.4" y1="280" x2="94.4" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="132.8" y1="280" x2="132.8" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="171.2" y1="280" x2="171.2" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="209.6" y1="280" x2="209.6" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="248" y1="280" x2="248" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="286.4" y1="280" x2="286.4" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="324.8" y1="280" x2="324.8" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="363.2" y1="280" x2="363.2" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="401.6" y1="280" x2="401.6" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="440" y1="280" x2="440" y2="36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="56" y1="241.88" x2="440" y2="241.88" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="56" y1="203.75" x2="440" y2="203.75" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="56" y1="165.62" x2="440" y2="165.62" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="56" y1="127.5" x2="440" y2="127.5" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="56" y1="89.38" x2="440" y2="89.38" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="56" y1="51.25" x2="440" y2="51.25" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="52" y1="280" x2="447" y2="280" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M456 280 L446 275.5 L446 284.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="56" y1="284" x2="56" y2="29" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M56 20 L51.5 30 L60.5 30 Z" fill="var(--fig-ink,#222)"/>
+<line x1="132.8" y1="276" x2="132.8" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="132.8" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">40</text>
+<line x1="209.6" y1="276" x2="209.6" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="209.6" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">80</text>
+<line x1="286.4" y1="276" x2="286.4" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="286.4" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">120</text>
+<line x1="363.2" y1="276" x2="363.2" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="363.2" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">160</text>
+<line x1="440" y1="276" x2="440" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="440" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">200</text>
+<line x1="52" y1="241.88" x2="60" y2="241.88" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="247.38" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">50</text>
+<line x1="52" y1="203.75" x2="60" y2="203.75" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="209.25" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">100</text>
+<line x1="52" y1="165.62" x2="60" y2="165.62" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="171.12" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">150</text>
+<line x1="52" y1="127.5" x2="60" y2="127.5" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="133" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">200</text>
+<line x1="52" y1="89.38" x2="60" y2="89.38" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="94.88" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">250</text>
+<line x1="52" y1="51.25" x2="60" y2="51.25" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="48" y="56.75" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">300</text>
+<text x="458" y="272" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="66" y="28" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">kr</text>
+<line x1="248" y1="127.5" x2="248" y2="280" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="56" y1="127.5" x2="248" y2="127.5" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="56" y1="203.75" x2="440" y2="51.25" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<line x1="56" y1="165.62" x2="440" y2="89.38" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<circle cx="248" cy="127.5" r="6" fill="var(--fig-ink,#222)"/>
+<text x="258" y="151.5" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(100, 200)</text>
+<text x="386.24" y="55.25" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan>(<tspan font-style="italic">x</tspan>) = 100 + <tspan font-style="italic">x</tspan></text>
+<text x="63.68" y="113.78" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan>(<tspan font-style="italic">x</tspan>) = 150 + 0,5<tspan font-style="italic">x</tspan></text>
+<text x="152" y="234.25" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">A billigst</text>
+<text x="344" y="234.25" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">B billigst</text>
+<line x1="112" y1="248.25" x2="70.68" y2="248.25" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M63.68 248.25 L71.68 252.75 L71.68 243.75 Z" fill="var(--fig-guide2,#aaa)"/>
+<line x1="192" y1="248.25" x2="233.32" y2="248.25" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M240.32 248.25 L232.32 243.75 L232.32 252.75 Z" fill="var(--fig-guide2,#aaa)"/>
+<line x1="304" y1="248.25" x2="262.68" y2="248.25" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M255.68 248.25 L263.68 252.75 L263.68 243.75 Z" fill="var(--fig-guide2,#aaa)"/>
+<line x1="384" y1="248.25" x2="425.32" y2="248.25" stroke="var(--fig-guide2,#aaa)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M432.32 248.25 L424.32 243.75 L424.32 252.75 Z" fill="var(--fig-guide2,#aaa)"/>
+<text x="474" y="322" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> er antall ringeminutter per måned</text>
+</svg>
+    <figcaption>Ved 100 minutter koster begge abonnementene 200 kr. Ringer du mindre, er A billigst, ringer du mer, er B billigst.</figcaption>
+  </figure>
+  <h5>Et godt svar</h5>
+  <p>Avslutt hver deloppgave med en setning som svarer på det situasjonen spør om. Ta med enhet. Rund av slik at svaret gir mening: Antall lamper skal være et helt tall, og et folketall i millioner holder med to desimaler. Skriv hvilket verktøy du brukte i Del 2, for eksempel «Løst med CAS i GeoGebra».</p>
+</section>
+
+<section class="brok-section" id="mpr-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Modellene du trenger</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Situasjon</th><th>Modell</th><th>Spørsmålet løses med</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Avkjøling mot temperaturen $R$</td><td>$T(t)=R+D_0\cdot b^t$</td><td>Likning, asymptote $y=R$</td></tr>
+        <tr><td>Nedbrytning med $p\,\%$ per time</td><td>$M(t)=M_0\cdot\left(1-\frac{p}{100}\right)^t$</td><td>Likning, graf</td></tr>
+        <tr><td>Inntekt med lineær etterspørsel</td><td>$I(p)=p\cdot N(p)$</td><td>Toppunkt</td></tr>
+        <tr><td>Overskudd</td><td>$O(x)=I(x)-K(x)$</td><td>Toppunkt og nullpunkter</td></tr>
+        <tr><td>To tilbud</td><td>$A(x)=F_A+a_Ax$ og $B(x)=F_B+a_Bx$</td><td>Skjæringspunkt, $A(x)=B(x)$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Tre resultater som sparer regning</strong>
+    <p>1. Inntekten $I(p)=p\,(N_0-kp)$ er størst for $p=\dfrac{N_0}{2k}$. Da selges halvparten av $N_0$.</p>
+    <p>2. Med $L$ meter gjerde på tre sider av et rektangel inntil en vegg er arealet størst når de to sidene ut fra veggen er $\dfrac{L}{4}$. Arealet er da $\dfrac{L^2}{8}$.</p>
+    <p>3. To tilbud $F_A+a_Ax$ og $F_B+a_Bx$ koster like mye når $x=\dfrac{F_A-F_B}{a_B-a_A}$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="mpr-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Avkjølingsmodellen</h5>
+  <p>Målinger viser at en varm gjenstand mister varme raskere jo større forskjellen er mellom den og omgivelsene. En enkel modell er at forskjellen $D(t)=T(t)-R$ minker med den samme prosenten per minutt. Da er $D(t)$ en eksponentiell modell, $D(t)=D_0\cdot b^t$ med $0\lt b\lt 1$. Vi legger til $R$ på begge sider:</p>
+  <div class="brok-math">$T(t)=R+D(t)=R+D_0\cdot b^t$</div>
+  <p>Ved start er $b^0=1$, så $T(0)=R+D_0$. Når $t$ vokser, blir $b^t$ så liten vi vil, men aldri negativ. Temperaturen nærmer seg derfor $R$ ovenfra uten å komme under. Det stemmer med det vi ser i virkeligheten. Det forklarer også hvorfor vi må trekke fra $R$ før vi gjør eksponentiell regresjon på målte temperaturer, som i eksempel 8.</p>
+  <h5>Største inntekt</h5>
+  <p>La antall solgte være $N(p)=N_0-kp$ med $k\gt 0$. Da er</p>
+  <div class="brok-math">$I(p)=p\,(N_0-kp)=-kp^2+N_0\,p$</div>
+  <p>Nullpunktene er $p=0$ og $p=\frac{N_0}{k}$. En parabel er symmetrisk om toppunktet, så toppunktet ligger midt mellom nullpunktene:</p>
+  <div class="brok-math">$p=\dfrac{0+\frac{N_0}{k}}{2}=\dfrac{N_0}{2k}, \qquad N\left(\dfrac{N_0}{2k}\right)=N_0-k\cdot\dfrac{N_0}{2k}=\dfrac{N_0}{2}$</div>
+  <p>Den samme $p$ får vi fra $p=-\frac{b}{2a}=-\frac{N_0}{2\cdot(-k)}$. Resultatet sier noe overraskende: Den beste prisen er den som selger akkurat halvparten av det du ville solgt gratis.</p>
+  <h5>Største areal inntil en vegg</h5>
+  <p>Med $L$ meter gjerde og sidene $x$, $x$ og $L-2x$ er arealet $A(x)=x\,(L-2x)$. Nullpunktene er $x=0$ og $x=\frac{L}{2}$, så toppunktet er i $x=\frac{L}{4}$. Da er siden langs veggen $L-\frac{L}{2}=\frac{L}{2}$, og</p>
+  <div class="brok-math">$A\left(\dfrac{L}{4}\right)=\dfrac{L}{4}\cdot\dfrac{L}{2}=\dfrac{L^2}{8}$</div>
+  <p>Den lange siden er altså dobbelt så lang som hver av de korte. Med $L=60$ gir det $x=15$ og arealet $450$ m², som i oppgave 6.18.</p>
+  <h5>Når to tilbud koster like mye</h5>
+  <div class="brok-math">$F_A+a_Ax=F_B+a_Bx \;\Rightarrow\; (a_B-a_A)\,x=F_A-F_B \;\Rightarrow\; x=\dfrac{F_A-F_B}{a_B-a_A}$</div>
+  <p>Telleren er hvor mye mer du betaler i fastpris for tilbud A. Nevneren er hvor mye du sparer per enhet med A. Brøken sier hvor mange enheter du må bruke før sparingen har tjent inn den høyere fastprisen. Er $a_A=a_B$, er linjene parallelle, og tilbudene koster aldri like mye med mindre fastprisene også er like.</p>
+</section>
+
+<section class="brok-section" id="mpr-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Strømavtale A koster $49$ kr per måned pluss $1{,}10$ kr per kWh. Avtale B har ingen fastpris, men koster $1{,}45$ kr per kWh. Når koster de like mye? Hvilken avtale lønner seg ved $100$ kWh og ved $200$ kWh?</p>
+    <p><em>Tenk slik:</em> Lag én lineær modell for hver avtale og sett dem lik hverandre.</p>
+    <div class="brok-math">$A(x)=1{,}10x+49, \qquad B(x)=1{,}45x$</div>
+    <div class="brok-math">$1{,}10x+49=1{,}45x \;\Rightarrow\; 49=0{,}35x \;\Rightarrow\; x=\dfrac{49}{0{,}35}=140$</div>
+    <div class="brok-math">$A(100)=159, \quad B(100)=145, \qquad A(200)=269, \quad B(200)=290$</div>
+    <p><strong>Svar:</strong> Avtalene koster like mye, $203$ kr, ved $140$ kWh. Ved $100$ kWh lønner B seg, og ved $200$ kWh lønner A seg.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 2 · med hjelpemidler.</em> En person får i seg $200$ mg koffein. Anta at $13\,\%$ av koffeinen i kroppen brytes ned hver time. Hvor mye er igjen etter $4$ timer, og når er det $50$ mg igjen?</p>
+    <p><em>Tenk slik:</em> Fast prosent nedgang gir vekstfaktor $1-0{,}13=0{,}87$.</p>
+    <div class="brok-math">$M(t)=200\cdot 0{,}87^t, \qquad M(4)=200\cdot 0{,}87^4\approx 114{,}6$</div>
+    <div class="brok-math">$200\cdot 0{,}87^t=50 \;\Rightarrow\; 0{,}87^t=0{,}25 \;\Rightarrow\; t\approx 9{,}95$</div>
+    <p><strong>Svar:</strong> Etter $4$ timer er ca. $115$ mg igjen. Etter ca. $10$ timer er det $50$ mg igjen.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En bonde har $120$ m gjerde og vil lage en rektangulær beitehage inntil en elv. Langs elva trengs ikke gjerde. Finn målene som gir størst areal, og angi gyldighetsområdet.</p>
+    <p><em>Tenk slik:</em> La $x$ være de to sidene ut fra elva. Da er siden langs elva $120-2x$.</p>
+    <div class="brok-math">$A(x)=x\,(120-2x)=-2x^2+120x$</div>
+    <div class="brok-math">$x=-\dfrac{120}{2\cdot(-2)}=30, \qquad A(30)=30\cdot 60=1800$</div>
+    <p>Begge sidene må være positive: $x\gt 0$ og $120-2x\gt 0$, altså $x\lt 60$.</p>
+    <p><strong>Svar:</strong> Sidene ut fra elva skal være $30$ m og siden langs elva $60$ m. Arealet blir $1800$ m². Gyldighetsområdet er $0\lt x\lt 60$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Et busselskap regner med at $N(p)=900-6p$ personer kjøper billett til en tur når prisen er $p$ kr. Finn prisen som gir størst inntekt.</p>
+    <p><em>Tenk slik:</em> Inntekt er pris ganger antall. Det gir en andregradsfunksjon med toppunkt.</p>
+    <div class="brok-math">$I(p)=p\,(900-6p)=-6p^2+900p$</div>
+    <div class="brok-math">$p=-\dfrac{900}{2\cdot(-6)}=75, \qquad N(75)=900-450=450, \qquad I(75)=75\cdot 450=33\,750$</div>
+    <p>Gyldighetsområdet er $0\le p\le 150$, fordi antall solgte ikke kan være negativt.</p>
+    <p><strong>Svar:</strong> Prisen $75$ kr gir størst inntekt, $33\,750$ kr, med $450$ solgte billetter.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En kopp te avkjøles i et rom. Temperaturen etter $t$ minutter er $T(t)=21+74\cdot 0{,}93^t$ grader. Hva er romtemperaturen og starttemperaturen? Finn temperaturen etter $10$ minutter, og når teen er $60\,^\circ$C.</p>
+    <p><em>Tenk slik:</em> Les av $R$ og $D_0$ i modellen. Bruk CAS til likningen.</p>
+    <div class="brok-math">$R=21, \qquad T(0)=21+74=95$</div>
+    <div class="brok-math">$T(10)=21+74\cdot 0{,}93^{10}\approx 56{,}8$</div>
+    <div class="brok-math">$21+74\cdot 0{,}93^t=60 \;\Rightarrow\; 0{,}93^t=\dfrac{39}{74} \;\Rightarrow\; t\approx 8{,}83$</div>
+    <p><strong>Svar:</strong> Rommet holder $21\,^\circ$C, og teen starter på $95\,^\circ$C. Etter $10$ minutter er den ca. $56{,}8\,^\circ$C, og den er $60\,^\circ$C etter knapt $9$ minutter.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Et badeland bruker modellen $B(x)=-2x^2+120x-1300$ for antall besøkende en dag med $x\,^\circ$C. Finn den beste temperaturen og drøft gyldighetsområdet.</p>
+    <p><em>Tenk slik:</em> Toppunktet gir flest besøkende. Nullpunktene viser hvor modellen gir negative tall.</p>
+    <div class="brok-math">$x=-\dfrac{120}{2\cdot(-2)}=30, \qquad B(30)=-1800+3600-1300=500$</div>
+    <div class="brok-math">$B(x)=0 \;\Rightarrow\; x=\dfrac{-120\pm\sqrt{120^2-4\cdot(-2)\cdot(-1300)}}{2\cdot(-2)}=30\mp 5\sqrt{10}$, &nbsp; altså $x\approx 14{,}2$ eller $x\approx 45{,}8$</div>
+    <p>Under ca. $14\,^\circ$C gir modellen negativt antall besøkende, og det er umulig. Badeland har også besøkende på kalde dager. Over $30\,^\circ$C gir modellen færre besøkende, som kan være rimelig hvis folk drar til stranda i stedet. Svært høye temperaturer er sjeldne i Norge, så modellen er knapt prøvd ut der.</p>
+    <p><strong>Svar:</strong> Modellen gir flest besøkende, $500$, ved $30\,^\circ$C. Et rimelig gyldighetsområde er omtrent $15\le x\le 35$.</p>
+  </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> En gryte med suppe er $80\,^\circ$C og settes i et rom på $20\,^\circ$C. Etter $10$ minutter er den $50\,^\circ$C. Lag en avkjølingsmodell, og finn temperaturen etter $20$ minutter. Når er suppa $27{,}5\,^\circ$C?</p>
+    <p><em>Tenk slik:</em> Forskjellen til rommet går fra $60$ til $30$ på $10$ minutter. Den halveres altså hvert tiende minutt.</p>
+    <div class="brok-math">$D_0=80-20=60, \qquad 60\cdot b^{10}=30 \;\Rightarrow\; b^{10}=\dfrac{1}{2}$</div>
+    <div class="brok-math">$T(t)=20+60\cdot\left(\dfrac{1}{2}\right)^{t/10}$</div>
+    <div class="brok-math">$T(20)=20+60\cdot\left(\dfrac{1}{2}\right)^{2}=20+15=35$</div>
+    <div class="brok-math">$20+60\cdot\left(\dfrac{1}{2}\right)^{t/10}=27{,}5 \;\Rightarrow\; \left(\dfrac{1}{2}\right)^{t/10}=\dfrac{7{,}5}{60}=\dfrac{1}{8}=\left(\dfrac{1}{2}\right)^{3} \;\Rightarrow\; t=30$</div>
+    <p><strong>Svar:</strong> $T(t)=20+60\cdot\left(\frac{1}{2}\right)^{t/10}$. Etter $20$ minutter er suppa $35\,^\circ$C, og etter $30$ minutter er den $27{,}5\,^\circ$C.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En elev målte temperaturen i en kopp kakao i et rom på $20\,^\circ$C (tenkte data). Lag en avkjølingsmodell ved regresjon, og finn når kakaoen er $25\,^\circ$C.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$t$ (min)</th><th>$0$</th><th>$5$</th><th>$10$</th><th>$15$</th><th>$20$</th><th>$25$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$T$ ($^\circ$C)</td><td>$85$</td><td>$68{,}5$</td><td>$56$</td><td>$46{,}5$</td><td>$39{,}5$</td><td>$34$</td></tr>
+          <tr><td>$T-20$</td><td>$65$</td><td>$48{,}5$</td><td>$36$</td><td>$26{,}5$</td><td>$19{,}5$</td><td>$14$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><em>Tenk slik:</em> <em>RegEksp</em> direkte på $T$ gir en modell som går mot $0\,^\circ$C. Det er feil, for kakaoen nærmer seg romtemperaturen. Gjør derfor regresjon på forskjellen $T-20$ og legg til $20$ etterpå.</p>
+    <div class="brok-math"><em>RegEksp</em> på $(t,\;T-20)$: $D(t)\approx 65{,}79\cdot 0{,}9406^t$</div>
+    <div class="brok-math">$T(t)\approx 20+65{,}79\cdot 0{,}9406^t$</div>
+    <div class="brok-math">Avvik for $T-20$: $-0{,}79,\;\; 0{,}06,\;\; 0{,}34,\;\; 0{,}24,\;\; 0{,}17,\;\; -0{,}23$</div>
+    <div class="brok-math">$20+65{,}79\cdot 0{,}9406^t=25 \;\Rightarrow\; t\approx 42{,}1$</div>
+    <p>Avvikene er under en grad og uten tydelig mønster, så modellen passer godt. Forskjellen til rommet minker med ca. $5{,}9\,\%$ per minutt. Svaret for $25\,^\circ$C er ekstrapolering, fordi målingene stopper etter $25$ minutter.</p>
+    <p><strong>Svar:</strong> $T(t)\approx 20+65{,}8\cdot 0{,}941^t$. Ifølge modellen er kakaoen $25\,^\circ$C etter ca. $42$ minutter.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En bedrift lager $x$ sykkelhjelmer per måned. Kostnadene er $K(x)=0{,}02x^2+30x+4500$ kr, og hver hjelm selges for $90$ kr. Finn produksjonen som gir størst overskudd, og hvor mange hjelmer bedriften må lage for å gå med overskudd.</p>
+    <p><em>Tenk slik:</em> Overskudd er inntekt minus kostnad. Toppunktet gir største overskudd, og nullpunktene gir grensene.</p>
+    <div class="brok-math">$O(x)=90x-(0{,}02x^2+30x+4500)=-0{,}02x^2+60x-4500$</div>
+    <div class="brok-math">$x=-\dfrac{60}{2\cdot(-0{,}02)}=1500, \qquad O(1500)=-45\,000+90\,000-4500=40\,500$</div>
+    <div class="brok-math">$O(x)=0 \;\Rightarrow\; x=\dfrac{-60\pm\sqrt{60^2-4\cdot(-0{,}02)\cdot(-4500)}}{2\cdot(-0{,}02)}=\dfrac{60\mp\sqrt{3240}}{0{,}04}$</div>
+    <div class="brok-math">$x\approx 76{,}98 \quad\text{eller}\quad x\approx 2923{,}02$</div>
+    <p>Antall hjelmer er et helt tall. $O(76)$ er negativ og $O(77)$ er positiv, og tilsvarende i den andre enden.</p>
+    <p><strong>Svar:</strong> $1500$ hjelmer per måned gir størst overskudd, $40\,500$ kr. Bedriften går med overskudd når den lager fra $77$ til $2923$ hjelmer. Modellen forutsetter at alle hjelmene blir solgt til $90$ kr, og det er lite trolig ved svært stor produksjon.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="mpr-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme romtemperaturen i en avkjølingsmodell.</strong></p>
+    <p>En elev gjør <em>RegEksp</em> direkte på temperaturene i eksempel 8 og får en modell som går mot $0\,^\circ$C. Modellen blir $T(t)\approx 82{,}65\cdot 0{,}9640^t$. Allerede etter ca. $39$ minutter sier den at kakaoen er kaldere enn rommet, og etter to timer gir den ca. $1\,^\circ$C. Trekk fra romtemperaturen før regresjonen, og legg den til igjen etterpå.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å dele før du har trukket fra.</strong></p>
+    <div class="brok-math">$20+70\cdot 0{,}92^t=40 \;\Rightarrow\; 0{,}92^t=\dfrac{40}{70}$ &nbsp; er feil.</div>
+    <p>Trekk først fra $20$ på begge sider: $70\cdot 0{,}92^t=20$, så $0{,}92^t=\frac{20}{70}$. Det gir $t\approx 15{,}0$ minutter, ikke ca. $6{,}7$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å legge sammen pris og antall.</strong></p>
+    <p>Inntekten er pris ganger antall solgt: $I(p)=p\cdot N(p)$. Uttrykket $p+N(p)$ har ingen mening, fordi kroner og antall personer ikke kan legges sammen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å avrunde uten å tenke på situasjonen.</strong></p>
+    <p>Nullpunktet $x\approx 76{,}98$ i eksempel 9 betyr ikke at bedriften kan lage $76{,}98$ hjelmer. Sjekk de hele tallene på hver side. Her gir $76$ underskudd og $77$ overskudd. Et svar som «$236{,}7$ is» skal på samme måte bli «ca. $237$ is».</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å stoppe etter utregningen.</strong></p>
+    <p>«$x=30$» er ikke et svar på spørsmålet «hvilke mål gir størst areal?». Svar med ord, enhet og alle målene. Ta med en kort vurdering av gyldighetsområdet, og forkast løsninger som ikke gir mening, som negative tider.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="mpr-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Velg metoder som går for hånd: toppunkt med $x=-\frac{b}{2a}$ eller midt mellom nullpunktene, skjæringspunkt ved å sette modellene lik hverandre, og halveringer eller doblinger når tallene tillater det, som i eksempel 7.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra kan du løse alle spørsmålene i dette delkapitlet med disse kommandoene:</p>
+  <ul class="brok-list">
+    <li><code>A(x)=1.10x+49</code>, <code>B(x)=1.45x</code> og <code>Skjæring(A, B)</code> gir punktet $(140,\;203)$.</li>
+    <li><code>Ekstremalpunkt(-6x^2+900x)</code> gir $(75,\;33\,750)$.</li>
+    <li><code>NLøs(21+74*0.93^t=60)</code> i CAS gir $t\approx 8{,}83$.</li>
+    <li><code>Asymptote(20+60*0.5^(x/10))</code> gir $y=20$.</li>
+    <li><code>O(x)=-0.02x^2+60x-4500</code> og <code>Nullpunkt(O)</code> gir $x\approx 76{,}98$ og $x\approx 2923{,}02$.</li>
+  </ul>
+  <p>Tegn grafen i et passende vindu og bare i gyldighetsområdet, for eksempel med <code>Funksjon(-6x^2+900x, 0, 150)</code>. Det gjør det lettere å se om svaret er rimelig.</p>
+  <p><strong>Python.</strong> Programmet prøver alle hele priser fra $0$ til $150$ kr i eksempel 4 og finner den som gir størst inntekt. Programmet finner det samme toppunktet som regningen.</p>
+  <pre><code>best_p = 0
+best_I = 0
+for p in range(0, 151):
+    I = p * (900 - 6 * p)
+    if I &gt; best_I:
+        best_p = p
+        best_I = I
+print(best_p, best_I)
+# 75 33750</code></pre>
+  <p>Det neste programmet går fram i små tidssteg på $0{,}01$ minutt til teen i eksempel 5 er nede i $60\,^\circ$C.</p>
+  <pre><code>t = 0
+T = 95
+while T &gt; 60:
+    t = t + 0.01
+    T = 21 + 74 * pow(0.93, t)
+print(round(t, 2), round(T, 2))
+# 8.83 59.99</code></pre>
+</section>
+
+<section class="brok-section" id="mpr-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">I modellen $K(t)=20+70\cdot 0{,}92^t$ for en kopp kaffe: Hva betyr $20$, og hva betyr $70$?</span></summary>
+    <div class="brok-sjekk-svar">$20$ er romtemperaturen, som kaffen nærmer seg. $70$ er hvor mange grader varmere enn rommet kaffen er ved start, så starttemperaturen er $90\,^\circ$C.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Inntekten er $I(p)=p\,(600-4p)$. Hvilken pris gir størst inntekt, og hvor stor er den?</span></summary>
+    <div class="brok-sjekk-svar">Nullpunktene er $0$ og $150$, så toppunktet er i $p=75$. $I(75)=75\cdot 300=22\,500$ kr.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: «$20+70\cdot 0{,}92^t=40$ gir $0{,}92^t=\frac{40}{70}$.»</span></summary>
+    <div class="brok-sjekk-svar">Eleven har ikke trukket fra $20$ først. Riktig er $70\cdot 0{,}92^t=20$, altså $0{,}92^t=\frac{20}{70}=\frac{2}{7}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Et legemiddel brytes ned med $15\,\%$ per time. Er lineær eller eksponentiell modell riktig valg?</span></summary>
+    <div class="brok-sjekk-svar">Eksponentiell, fordi nedgangen er en fast prosent av det som er igjen: $M(t)=M_0\cdot 0{,}85^t$. En lineær modell ville trukket fra like mange mg hver time og blitt negativ.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Arealet av en hage er $A(x)=x\,(40-2x)$. Finn gyldighetsområdet.</span></summary>
+    <div class="brok-sjekk-svar">Begge sidene må være positive: $x\gt 0$ og $40-2x\gt 0$. Det gir $0\lt x\lt 20$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Treningssenter A koster $150$ kr pluss $2$ kr per besøk, B koster $60$ kr pluss $5$ kr per besøk. Ved hvor mange besøk koster de like mye?</span></summary>
+    <div class="brok-sjekk-svar">$150+2x=60+5x$ gir $3x=90$, altså $x=30$ besøk. Ved flere besøk lønner A seg.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="mpr-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap6/6C">6C Modellering i praksis</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.16">Oppgave 6.16</a></td><td>Avkjølingsmodell og hva den nærmer seg</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.17">Oppgave 6.17</a></td><td>Pris som gir størst inntekt</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.18">Oppgave 6.18</a></td><td>Største areal med gjerde inntil en vegg</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.19">Oppgave 6.19</a></td><td>Sammenligne to abonnementer</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.20">Oppgave 6.20</a></td><td>Nedbrytning av et legemiddel</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.21">Oppgave 6.21</a></td><td>Regresjon, interpolering og gyldighetsområde</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Til øveprøven: <a href="/oppgaver/kap6/6OP#oppgave-6.OP3">Oppgave 3</a> (Del 1, toppunkt), <a href="/oppgaver/kap6/6OP#oppgave-6.OP6">Oppgave 6</a> (avkjøling) og <a href="/oppgaver/kap6/6OP#oppgave-6.OP10">Oppgave 10</a> (sammensatt modellering av overskudd) passer godt etter dette delkapitlet.</p>
+</section>
+
+<section class="brok-section" id="mpr-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Spør deg selv</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1. Forstå</td><td>Hva er variabelen, hva skal finnes, og hvilke enheter brukes?</td></tr>
+        <tr><td>2. Lag modell</td><td>Tekst eller data? Fast beløp, fast prosent, toppunkt eller en verdi den nærmer seg?</td></tr>
+        <tr><td>3. Bruk</td><td>Verdi, likning, toppunkt eller skjæringspunkt?</td></tr>
+        <tr><td>4. Vurder</td><td>Er svaret rimelig, hvor gjelder modellen, og hva er forenklet?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Avkjøling: $T(t)=R+D_0\cdot b^t$, som nærmer seg $R$.</li>
+    <li>Inntekt er pris ganger antall, overskudd er inntekt minus kostnad.</li>
+    <li>Svar med ord, enhet og en rimelig avrunding, og vurder alltid modellen.</li>
+  </ul>
+  <p>Med dette er kapittel 6 ferdig. I kapittel 7 går vi over til geometri og trigonometri, og starter med <a href="/oppgaver/kap7/7A">7A Pytagorassetningen</a>. Også der lager vi modeller: Vi tegner en skisse av en virkelig situasjon, for eksempel en stige mot en vegg, og regner ut lengder vi ikke kan måle direkte.</p>
+</section>

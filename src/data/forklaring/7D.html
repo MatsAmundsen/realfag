@@ -1,0 +1,479 @@
+<p class="brok-lead">I 7C definerte vi $\sin v$, $\cos v$ og $\tan v$ som forhold mellom sider i en rettvinklet trekant. Da kan $v$ bare ligge mellom $0^\circ$ og $90^\circ$. I en trekant kan en vinkel også være stump, og arealsetningen, sinussetningen og cosinussetningen i 7E–7G trenger sinus og cosinus til slike vinkler. Her utvider vi definisjonen med enhetssirkelen, slik at den gjelder for alle vinkler fra $0^\circ$ til $180^\circ$.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#enh-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#enh-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#enh-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#enh-setninger" class="brok-nav-card"><span>4</span>Definisjoner og regler</a>
+  <a href="#enh-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#enh-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#enh-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#enh-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#enh-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#enh-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#enh-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="enh-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å definere $\sin v$ og $\cos v$ som koordinatene til et punkt på enhetssirkelen</li>
+    <li>å forklare hvorfor den nye definisjonen stemmer med den gamle for spisse vinkler</li>
+    <li>å bruke supplementvinkler: $\sin(180^\circ-v)=\sin v$ og $\cos(180^\circ-v)=-\cos v$</li>
+    <li>å finne eksakte verdier for vinkler som $120^\circ$, $135^\circ$ og $150^\circ$</li>
+    <li>å avgjøre fortegnet til $\sin v$, $\cos v$ og $\tan v$ for spisse og stumpe vinkler</li>
+    <li>å bruke enhetsformelen $\sin^2 v+\cos^2 v=1$</li>
+    <li>å løse likninger som $\sin v=k$ og $\cos v=k$ når $0^\circ\le v\le 180^\circ$</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="enh-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Sinus, cosinus og tangens i en rettvinklet trekant, og de eksakte verdiene for $30^\circ$, $45^\circ$ og $60^\circ$. Se <a href="/oppgaver/kap7/7C">7C Tangens, sinus og cosinus</a>.</li>
+    <li>Pytagorassetningen. Se <a href="/oppgaver/kap7/7A">7A Pytagorassetningen</a>.</li>
+    <li>Koordinatsystemet og avstand fra origo. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
+    <li>Å regne med kvadratrøtter og brøker, for eksempel $\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$ og $\left(\dfrac{\sqrt3}{2}\right)^2=\dfrac34$.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="enh-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: enhetssirkelen</h5>
+  <p><strong>Enhetssirkelen</strong> er sirkelen med sentrum i origo og radius $1$. Vi måler en vinkel $v$ fra den positive $x$-aksen og mot klokka. Det andre vinkelbeinet skjærer sirkelen i et punkt $P$. Når $v$ går fra $0^\circ$ til $180^\circ$, flytter $P$ seg langs den øvre halvdelen av sirkelen, fra $(1,0)$ via $(0,1)$ til $(-1,0)$.</p>
+  <h5>Steg 2: den nye definisjonen</h5>
+  <p>Vi <strong>definerer</strong> $\cos v$ som $x$-koordinaten og $\sin v$ som $y$-koordinaten til $P$:</p>
+  <div class="brok-math">$P=(\cos v,\ \sin v)$</div>
+  <p>For en spiss vinkel gir dette de samme tallene som i 7C. Trekk en loddrett linje fra $P$ ned til $x$-aksen. Da får du en rettvinklet trekant med hypotenus $1$. Den vannrette kateten er $x$, og den loddrette er $y$. I avsnittet «Hvorfor stemmer det?» viser vi dette nøye. Det nye er at definisjonen også virker når $v$ er $90^\circ$ eller større, selv om det da ikke finnes noen rettvinklet trekant med vinkelen $v$.</p>
+  <figure class="fm-figur" id="fig-7D-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img" aria-labelledby="t-7D-1 d-7D-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7D-1">Enhetssirkelen med punktene P₁ og P₂ for en spiss og en stump vinkel</title>
+<desc id="d-7D-1">Øvre halvdel av enhetssirkelen, en sirkel med sentrum i origo og radius 1, i et koordinatsystem med lik skala på aksene. Punktet P₁ ligger på sirkelen der radien danner den spisse vinkelen v₁ = 60° med den positive x-aksen. Punktet P₂ ligger der radien danner den stumpe vinkelen v₂ = 130°. Fra hvert punkt går en stiplet linje loddrett ned til x-aksen. Førstekoordinaten til punktet er cos v og andrekoordinaten er sin v. For den spisse vinkelen er cos v₁ positiv, for den stumpe vinkelen er cos v₂ negativ. Begge sinusverdiene er positive. Under figuren står P = (cos v, sin v).</desc>
+<line x1="46" y1="212" x2="425" y2="212" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M434 212 L424 216.5 L424 207.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="240" y1="226" x2="240" y2="25" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M240 16 L244.5 26 L235.5 26 Z" fill="var(--fig-ink,#222)"/>
+<text x="432" y="197" font-size="19" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="251" y="28" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M400 212 A160 160 0 0 0 80 212" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<line x1="240" y1="212" x2="320" y2="73.44" stroke="#D55E00" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="320" y1="212" x2="320" y2="73.44" stroke="#D55E00" stroke-width="1.8" stroke-dasharray="6 4" stroke-linecap="butt"/>
+<line x1="240" y1="212" x2="320" y2="212" stroke="#D55E00" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="320" cy="73.44" r="5.5" fill="#D55E00"/>
+<circle cx="320" cy="212" r="3.5" fill="#D55E00"/>
+<text x="334.31" y="53.75" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">P</tspan><tspan font-size="16" dy="5.2">1</tspan></text>
+<text x="280" y="233.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">cos <tspan font-style="italic">v</tspan><tspan font-size="16" dy="4.68">1</tspan></text>
+<text x="347.44" y="147.31" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">v</tspan><tspan font-size="16" dy="4.68">1</tspan></text>
+<line x1="240" y1="212" x2="137.15" y2="89.43" stroke="#009E73" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="137.15" y1="212" x2="137.15" y2="89.43" stroke="#009E73" stroke-width="1.8" stroke-dasharray="6 4" stroke-linecap="butt"/>
+<line x1="240" y1="212" x2="137.15" y2="212" stroke="#009E73" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="137.15" cy="89.43" r="5.5" fill="#009E73"/>
+<circle cx="137.15" cy="212" r="3.5" fill="#009E73"/>
+<text x="118.38" y="72.16" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">P</tspan><tspan font-size="16" dy="5.2">2</tspan></text>
+<text x="188.58" y="233.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">cos <tspan font-style="italic">v</tspan><tspan font-size="16" dy="4.68">2</tspan></text>
+<text x="164.6" y="179.82" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">v</tspan><tspan font-size="16" dy="4.68">2</tspan></text>
+<path d="M270 212 A30 30 0 0 0 255 186.02" fill="none" stroke="#D55E00" stroke-width="1.8"/>
+<text x="282.7" y="195.5" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">v</tspan><tspan font-size="16" dy="4.94">1</tspan></text>
+<path d="M308 212 A68 68 0 0 0 196.29 159.91" fill="none" stroke="#009E73" stroke-width="1.8"/>
+<text x="207.03" y="133.11" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">v</tspan><tspan font-size="16" dy="4.94">2</tspan></text>
+<text x="276.93" y="123.62" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="402" y="234" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="78" y="234" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">−1</text>
+<text x="240" y="278" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">Et punkt på enhetssirkelen:  <tspan font-style="italic">P</tspan> = (cos <tspan font-style="italic">v</tspan>, sin <tspan font-style="italic">v</tspan>)</text>
+</svg>
+    <figcaption>På enhetssirkelen er $P=(\cos v,\sin v)$. For en stump vinkel er $\cos v$ negativ.</figcaption>
+  </figure>
+  <p>Tangens definerer vi som før, som forholdet mellom sinus og cosinus:</p>
+  <div class="brok-math">$\tan v=\dfrac{\sin v}{\cos v}\qquad (v\neq 90^\circ)$</div>
+  <p>For $v=90^\circ$ er $\cos v=0$. Da kan vi ikke dele, og $\tan 90^\circ$ er ikke definert.</p>
+  <h5>Steg 3: fortegn</h5>
+  <p>For $0^\circ\lt v\lt 90^\circ$ ligger $P$ i første kvadrant. Begge koordinatene er positive, så $\sin v$, $\cos v$ og $\tan v$ er positive. For $90^\circ\lt v\lt 180^\circ$ ligger $P$ i andre kvadrant, til venstre for $y$-aksen. Da er $\sin v$ fortsatt positiv, men $\cos v$ er negativ. Derfor er også $\tan v$ negativ. Akkurat dette fortegnet på cosinus avslører om en vinkel i en trekant er spiss eller stump.</p>
+  <h5>Steg 4: supplementvinkler</h5>
+  <p>To vinkler med sum $180^\circ$ kalles <strong>supplementvinkler</strong>, for eksempel $30^\circ$ og $150^\circ$. Punktene for $v$ og $180^\circ-v$ er speilbilder av hverandre om $y$-aksen. De har samme høyde over $x$-aksen, men ligger like langt ut på hver sin side. Derfor har de lik sinus og motsatt cosinus. Med dette kan vi finne eksakte verdier for $120^\circ$, $135^\circ$ og $150^\circ$ fra verdiene vi kjenner for $60^\circ$, $45^\circ$ og $30^\circ$.</p>
+  <figure class="fm-figur" id="fig-7D-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t-7D-2 d-7D-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7D-2">Supplementvinkler i enhetssirkelen: v og 180° − v</title>
+<desc id="d-7D-2">Øvre halvdel av enhetssirkelen med to punkter som ligger speilvendt om y-aksen. Punktet P hører til vinkelen v og har koordinatene (cos v, sin v). Punktet Q hører til vinkelen 180° − v og har koordinatene (−cos v, sin v). Begge radiene danner vinkelen v med x-aksen, P på høyre side og Q på venstre side. En stiplet vannrett linje viser at punktene ligger like høyt, så sinusverdiene er like. Førstekoordinatene har samme tallverdi, men motsatt fortegn. Under figuren står sin(180° − v) = sin v og cos(180° − v) = −cos v.</desc>
+<line x1="80" y1="186" x2="391" y2="186" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M400 186 L390 190.5 L390 181.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="240" y1="200" x2="240" y2="31" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M240 22 L244.5 32 L235.5 32 Z" fill="var(--fig-ink,#222)"/>
+<text x="398" y="171" font-size="19" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="251" y="34" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M370 186 A130 130 0 0 0 110 186" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<line x1="140.41" y1="102.44" x2="339.59" y2="102.44" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-dasharray="6 4" stroke-linecap="butt"/>
+<line x1="240" y1="186" x2="339.59" y2="102.44" stroke="#D55E00" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="339.59" y1="186" x2="339.59" y2="102.44" stroke="#D55E00" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="butt"/>
+<line x1="240" y1="186" x2="339.59" y2="186" stroke="#D55E00" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="339.59" cy="102.44" r="5.5" fill="#D55E00"/>
+<line x1="240" y1="186" x2="140.41" y2="102.44" stroke="#009E73" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="140.41" y1="186" x2="140.41" y2="102.44" stroke="#009E73" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="butt"/>
+<line x1="240" y1="186" x2="140.41" y2="186" stroke="#009E73" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="140.41" cy="102.44" r="5.5" fill="#009E73"/>
+<path d="M274 186 A34 34 0 0 0 266.05 164.15" fill="none" stroke="#D55E00" stroke-width="1.8"/>
+<text x="292.74" y="174.53" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">v</tspan></text>
+<path d="M213.95 164.15 A34 34 0 0 0 206 186" fill="none" stroke="#009E73" stroke-width="1.8"/>
+<text x="187.26" y="174.53" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">v</tspan></text>
+<path d="M255.32 173.14 A20 20 0 0 0 224.68 173.14" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="358.87" y="102.72" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">P</tspan></text>
+<text x="120.29" y="102.51" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">Q</tspan></text>
+<text x="349.59" y="74.44" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(cos <tspan font-style="italic">v</tspan>, sin <tspan font-style="italic">v</tspan>)</text>
+<text x="130.41" y="74.44" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">(−cos <tspan font-style="italic">v</tspan>, sin <tspan font-style="italic">v</tspan>)</text>
+<text x="289.79" y="207.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">cos <tspan font-style="italic">v</tspan></text>
+<text x="190.21" y="207.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">−cos <tspan font-style="italic">v</tspan></text>
+<text x="247" y="92.44" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">v</tspan></text>
+<text x="128" y="256" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">sin(180<tspan dx="-1.98">°</tspan> − <tspan font-style="italic">v</tspan>) = sin <tspan font-style="italic">v</tspan></text>
+<text x="352" y="256" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">cos(180<tspan dx="-1.98">°</tspan> − <tspan font-style="italic">v</tspan>) = −cos <tspan font-style="italic">v</tspan></text>
+<text x="240" y="284" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Vinkelen til <tspan font-style="italic">Q</tspan> er 180<tspan dx="-1.87">°</tspan> − <tspan font-style="italic">v</tspan>.</text>
+</svg>
+    <figcaption>$v$ og $180^\circ-v$ gir punkter som er speilet om $y$-aksen. Sinus er lik, og cosinus skifter fortegn.</figcaption>
+  </figure>
+  <h5>Steg 5: likninger med sinus og cosinus</h5>
+  <p>Likningen $\sin v=k$ spør etter de punktene på halvsirkelen som har høyden $k$. Tegn den vannrette linja $y=k$. Hvis $0\lt k\lt 1$, skjærer den halvsirkelen i to punkter. Det gir to løsninger, $v$ og $180^\circ-v$. Hvis $k=1$, er det bare ett punkt, $v=90^\circ$. Hvis $k=0$, er løsningene $0^\circ$ og $180^\circ$.</p>
+  <p>Likningen $\cos v=k$ spør etter punktene med $x$-koordinat $k$. Den loddrette linja $x=k$ skjærer den øvre halvsirkelen i nøyaktig ett punkt når $-1\le k\le 1$. Derfor har $\cos v=k$ bare én løsning mellom $0^\circ$ og $180^\circ$. Kalkulatoren gir deg den direkte, også når vinkelen er stump.</p>
+  <p>Det samme ser du på grafene til $\sin v$ og $\cos v$ for $0^\circ\le v\le 180^\circ$. En vannrett linje $y=k$ med $0\lt k\lt 1$ skjærer sinusgrafen to ganger, symmetrisk om $v=90^\circ$. Cosinusgrafen synker hele veien fra $1$ til $-1$, så den samme linja skjærer den bare én gang.</p>
+  <figure class="fm-figur" id="fig-7D-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-7D-3 d-7D-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7D-3">Grafene til sin v og cos v for v mellom 0° og 180°</title>
+<desc id="d-7D-3">Et koordinatsystem med vinkelen v i grader langs den vannrette aksen fra 0° til 180° og verdier fra −1 til 1 langs den loddrette aksen. Grafen til sin v starter i 0, når toppunktet 1 ved 90° og går ned til 0 igjen ved 180°, så sin v er aldri negativ her. Grafen til cos v starter i 1, er 0 ved 90° og ender i −1 ved 180°. Grafene skjærer hverandre ved v = 45°, der sin 45° = cos 45° = √2/2 ≈ 0,71.</desc>
+<line x1="64" y1="39.04" x2="64" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="127.33" y1="39.04" x2="127.33" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="190.67" y1="39.04" x2="190.67" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="254" y1="39.04" x2="254" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="317.33" y1="39.04" x2="317.33" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="380.67" y1="39.04" x2="380.67" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="444" y1="39.04" x2="444" y2="280.96" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="268" x2="444" y2="268" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="214" x2="444" y2="214" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="106" x2="444" y2="106" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="52" x2="444" y2="52" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="64" y1="160" x2="465" y2="160" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M474 160 L464 164.5 L464 155.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="64" y1="280.96" x2="64" y2="28.04" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M64 19.04 L68.5 29.04 L59.5 29.04 Z" fill="var(--fig-ink,#222)"/>
+<text x="474" y="145" font-size="19" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">v</tspan></text>
+<line x1="60" y1="52" x2="68" y2="52" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="55" y="57.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1</text>
+<line x1="60" y1="106" x2="68" y2="106" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="55" y="111.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">0,5</text>
+<line x1="60" y1="214" x2="68" y2="214" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="55" y="219.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−0,5</text>
+<line x1="60" y1="268" x2="68" y2="268" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="55" y="273.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">−1</text>
+<text x="55" y="165.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">0</text>
+<text x="127.33" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">30<tspan dx="-1.76">°</tspan></text>
+<text x="190.67" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">60<tspan dx="-1.76">°</tspan></text>
+<text x="254" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">90<tspan dx="-1.76">°</tspan></text>
+<text x="317.33" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">120<tspan dx="-1.76">°</tspan></text>
+<text x="380.67" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">150<tspan dx="-1.76">°</tspan></text>
+<text x="444" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">180<tspan dx="-1.76">°</tspan></text>
+<text x="64" y="300.96" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">0<tspan dx="-1.76">°</tspan></text>
+<path d="M64 160 L65.06 159.06 L66.11 158.12 L67.17 157.17 L68.22 156.23 L69.28 155.29 L70.33 154.35 L71.39 153.41 L72.44 152.47 L73.5 151.53 L74.56 150.59 L75.61 149.65 L76.67 148.71 L77.72 147.77 L78.78 146.84 L79.83 145.9 L80.89 144.97 L81.94 144.04 L83 143.11 L84.06 142.17 L85.11 141.25 L86.17 140.32 L87.22 139.39 L88.28 138.47 L89.33 137.55 L90.39 136.62 L91.44 135.71 L92.5 134.79 L93.56 133.87 L94.61 132.96 L95.67 132.05 L96.72 131.14 L97.78 130.23 L98.83 129.33 L99.89 128.42 L100.94 127.52 L102 126.63 L103.06 125.73 L104.11 124.84 L105.17 123.95 L106.22 123.06 L107.28 122.18 L108.33 121.3 L109.39 120.42 L110.44 119.54 L111.5 118.67 L112.56 117.8 L113.61 116.94 L114.67 116.07 L115.72 115.21 L116.78 114.36 L117.83 113.5 L118.89 112.66 L119.94 111.81 L121 110.97 L122.06 110.13 L123.11 109.3 L124.17 108.47 L125.22 107.64 L126.28 106.82 L127.33 106 L128.39 105.19 L129.44 104.38 L130.5 103.57 L131.56 102.77 L132.61 101.97 L133.67 101.18 L134.72 100.39 L135.78 99.61 L136.83 98.83 L137.89 98.05 L138.94 97.28 L140 96.52 L141.06 95.76 L142.11 95 L143.17 94.25 L144.22 93.51 L145.28 92.77 L146.33 92.03 L147.39 91.3 L148.44 90.58 L149.5 89.86 L150.56 89.15 L151.61 88.44 L152.67 87.73 L153.72 87.04 L154.78 86.34 L155.83 85.66 L156.89 84.98 L157.94 84.3 L159 83.63 L160.06 82.97 L161.11 82.31 L162.17 81.66 L163.22 81.01 L164.28 80.37 L165.33 79.74 L166.39 79.11 L167.44 78.49 L168.5 77.88 L169.56 77.27 L170.61 76.66 L171.67 76.07 L172.72 75.48 L173.78 74.89 L174.83 74.32 L175.89 73.75 L176.94 73.18 L178 72.63 L179.06 72.08 L180.11 71.53 L181.17 70.99 L182.22 70.46 L183.28 69.94 L184.33 69.42 L185.39 68.91 L186.44 68.41 L187.5 67.91 L188.56 67.43 L189.61 66.94 L190.67 66.47 L191.72 66 L192.78 65.54 L193.83 65.09 L194.89 64.64 L195.94 64.2 L197 63.77 L198.06 63.35 L199.11 62.93 L200.17 62.52 L201.22 62.12 L202.28 61.72 L203.33 61.34 L204.39 60.96 L205.44 60.59 L206.5 60.22 L207.56 59.86 L208.61 59.51 L209.67 59.17 L210.72 58.84 L211.78 58.51 L212.83 58.19 L213.89 57.88 L214.94 57.58 L216 57.29 L217.06 57 L218.11 56.72 L219.17 56.45 L220.22 56.18 L221.28 55.93 L222.33 55.68 L223.39 55.44 L224.44 55.21 L225.5 54.98 L226.56 54.77 L227.61 54.56 L228.67 54.36 L229.72 54.17 L230.78 53.98 L231.83 53.81 L232.89 53.64 L233.94 53.48 L235 53.33 L236.06 53.19 L237.11 53.05 L238.17 52.92 L239.22 52.81 L240.28 52.69 L241.33 52.59 L242.39 52.5 L243.44 52.41 L244.5 52.33 L245.56 52.26 L246.61 52.2 L247.67 52.15 L248.72 52.1 L249.78 52.07 L250.83 52.04 L251.89 52.02 L252.94 52 L254 52 L255.06 52 L256.11 52.02 L257.17 52.04 L258.22 52.07 L259.28 52.1 L260.33 52.15 L261.39 52.2 L262.44 52.26 L263.5 52.33 L264.56 52.41 L265.61 52.5 L266.67 52.59 L267.72 52.69 L268.78 52.81 L269.83 52.92 L270.89 53.05 L271.94 53.19 L273 53.33 L274.06 53.48 L275.11 53.64 L276.17 53.81 L277.22 53.98 L278.28 54.17 L279.33 54.36 L280.39 54.56 L281.44 54.77 L282.5 54.98 L283.56 55.21 L284.61 55.44 L285.67 55.68 L286.72 55.93 L287.78 56.18 L288.83 56.45 L289.89 56.72 L290.94 57 L292 57.29 L293.06 57.58 L294.11 57.88 L295.17 58.19 L296.22 58.51 L297.28 58.84 L298.33 59.17 L299.39 59.51 L300.44 59.86 L301.5 60.22 L302.56 60.59 L303.61 60.96 L304.67 61.34 L305.72 61.72 L306.78 62.12 L307.83 62.52 L308.89 62.93 L309.94 63.35 L311 63.77 L312.06 64.2 L313.11 64.64 L314.17 65.09 L315.22 65.54 L316.28 66 L317.33 66.47 L318.39 66.94 L319.44 67.43 L320.5 67.91 L321.56 68.41 L322.61 68.91 L323.67 69.42 L324.72 69.94 L325.78 70.46 L326.83 70.99 L327.89 71.53 L328.94 72.08 L330 72.63 L331.06 73.18 L332.11 73.75 L333.17 74.32 L334.22 74.89 L335.28 75.48 L336.33 76.07 L337.39 76.66 L338.44 77.27 L339.5 77.88 L340.56 78.49 L341.61 79.11 L342.67 79.74 L343.72 80.37 L344.78 81.01 L345.83 81.66 L346.89 82.31 L347.94 82.97 L349 83.63 L350.06 84.3 L351.11 84.98 L352.17 85.66 L353.22 86.34 L354.28 87.04 L355.33 87.73 L356.39 88.44 L357.44 89.15 L358.5 89.86 L359.56 90.58 L360.61 91.3 L361.67 92.03 L362.72 92.77 L363.78 93.51 L364.83 94.25 L365.89 95 L366.94 95.76 L368 96.52 L369.06 97.28 L370.11 98.05 L371.17 98.83 L372.22 99.61 L373.28 100.39 L374.33 101.18 L375.39 101.97 L376.44 102.77 L377.5 103.57 L378.56 104.38 L379.61 105.19 L380.67 106 L381.72 106.82 L382.78 107.64 L383.83 108.47 L384.89 109.3 L385.94 110.13 L387 110.97 L388.06 111.81 L389.11 112.66 L390.17 113.5 L391.22 114.36 L392.28 115.21 L393.33 116.07 L394.39 116.94 L395.44 117.8 L396.5 118.67 L397.56 119.54 L398.61 120.42 L399.67 121.3 L400.72 122.18 L401.78 123.06 L402.83 123.95 L403.89 124.84 L404.94 125.73 L406 126.63 L407.06 127.52 L408.11 128.42 L409.17 129.33 L410.22 130.23 L411.28 131.14 L412.33 132.05 L413.39 132.96 L414.44 133.87 L415.5 134.79 L416.56 135.71 L417.61 136.62 L418.67 137.55 L419.72 138.47 L420.78 139.39 L421.83 140.32 L422.89 141.25 L423.94 142.17 L425 143.11 L426.06 144.04 L427.11 144.97 L428.17 145.9 L429.22 146.84 L430.28 147.77 L431.33 148.71 L432.39 149.65 L433.44 150.59 L434.5 151.53 L435.56 152.47 L436.61 153.41 L437.67 154.35 L438.72 155.29 L439.78 156.23 L440.83 157.17 L441.89 158.12 L442.94 159.06 L444 160" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 52 L65.06 52 L66.11 52.02 L67.17 52.04 L68.22 52.07 L69.28 52.1 L70.33 52.15 L71.39 52.2 L72.44 52.26 L73.5 52.33 L74.56 52.41 L75.61 52.5 L76.67 52.59 L77.72 52.69 L78.78 52.81 L79.83 52.92 L80.89 53.05 L81.94 53.19 L83 53.33 L84.06 53.48 L85.11 53.64 L86.17 53.81 L87.22 53.98 L88.28 54.17 L89.33 54.36 L90.39 54.56 L91.44 54.77 L92.5 54.98 L93.56 55.21 L94.61 55.44 L95.67 55.68 L96.72 55.93 L97.78 56.18 L98.83 56.45 L99.89 56.72 L100.94 57 L102 57.29 L103.06 57.58 L104.11 57.88 L105.17 58.19 L106.22 58.51 L107.28 58.84 L108.33 59.17 L109.39 59.51 L110.44 59.86 L111.5 60.22 L112.56 60.59 L113.61 60.96 L114.67 61.34 L115.72 61.72 L116.78 62.12 L117.83 62.52 L118.89 62.93 L119.94 63.35 L121 63.77 L122.06 64.2 L123.11 64.64 L124.17 65.09 L125.22 65.54 L126.28 66 L127.33 66.47 L128.39 66.94 L129.44 67.43 L130.5 67.91 L131.56 68.41 L132.61 68.91 L133.67 69.42 L134.72 69.94 L135.78 70.46 L136.83 70.99 L137.89 71.53 L138.94 72.08 L140 72.63 L141.06 73.18 L142.11 73.75 L143.17 74.32 L144.22 74.89 L145.28 75.48 L146.33 76.07 L147.39 76.66 L148.44 77.27 L149.5 77.88 L150.56 78.49 L151.61 79.11 L152.67 79.74 L153.72 80.37 L154.78 81.01 L155.83 81.66 L156.89 82.31 L157.94 82.97 L159 83.63 L160.06 84.3 L161.11 84.98 L162.17 85.66 L163.22 86.34 L164.28 87.04 L165.33 87.73 L166.39 88.44 L167.44 89.15 L168.5 89.86 L169.56 90.58 L170.61 91.3 L171.67 92.03 L172.72 92.77 L173.78 93.51 L174.83 94.25 L175.89 95 L176.94 95.76 L178 96.52 L179.06 97.28 L180.11 98.05 L181.17 98.83 L182.22 99.61 L183.28 100.39 L184.33 101.18 L185.39 101.97 L186.44 102.77 L187.5 103.57 L188.56 104.38 L189.61 105.19 L190.67 106 L191.72 106.82 L192.78 107.64 L193.83 108.47 L194.89 109.3 L195.94 110.13 L197 110.97 L198.06 111.81 L199.11 112.66 L200.17 113.5 L201.22 114.36 L202.28 115.21 L203.33 116.07 L204.39 116.94 L205.44 117.8 L206.5 118.67 L207.56 119.54 L208.61 120.42 L209.67 121.3 L210.72 122.18 L211.78 123.06 L212.83 123.95 L213.89 124.84 L214.94 125.73 L216 126.63 L217.06 127.52 L218.11 128.42 L219.17 129.33 L220.22 130.23 L221.28 131.14 L222.33 132.05 L223.39 132.96 L224.44 133.87 L225.5 134.79 L226.56 135.71 L227.61 136.62 L228.67 137.55 L229.72 138.47 L230.78 139.39 L231.83 140.32 L232.89 141.25 L233.94 142.17 L235 143.11 L236.06 144.04 L237.11 144.97 L238.17 145.9 L239.22 146.84 L240.28 147.77 L241.33 148.71 L242.39 149.65 L243.44 150.59 L244.5 151.53 L245.56 152.47 L246.61 153.41 L247.67 154.35 L248.72 155.29 L249.78 156.23 L250.83 157.17 L251.89 158.12 L252.94 159.06 L254 160 L255.06 160.94 L256.11 161.88 L257.17 162.83 L258.22 163.77 L259.28 164.71 L260.33 165.65 L261.39 166.59 L262.44 167.53 L263.5 168.47 L264.56 169.41 L265.61 170.35 L266.67 171.29 L267.72 172.23 L268.78 173.16 L269.83 174.1 L270.89 175.03 L271.94 175.96 L273 176.89 L274.06 177.83 L275.11 178.75 L276.17 179.68 L277.22 180.61 L278.28 181.53 L279.33 182.45 L280.39 183.38 L281.44 184.29 L282.5 185.21 L283.56 186.13 L284.61 187.04 L285.67 187.95 L286.72 188.86 L287.78 189.77 L288.83 190.67 L289.89 191.58 L290.94 192.48 L292 193.37 L293.06 194.27 L294.11 195.16 L295.17 196.05 L296.22 196.94 L297.28 197.82 L298.33 198.7 L299.39 199.58 L300.44 200.46 L301.5 201.33 L302.56 202.2 L303.61 203.06 L304.67 203.93 L305.72 204.79 L306.78 205.64 L307.83 206.5 L308.89 207.34 L309.94 208.19 L311 209.03 L312.06 209.87 L313.11 210.7 L314.17 211.53 L315.22 212.36 L316.28 213.18 L317.33 214 L318.39 214.81 L319.44 215.62 L320.5 216.43 L321.56 217.23 L322.61 218.03 L323.67 218.82 L324.72 219.61 L325.78 220.39 L326.83 221.17 L327.89 221.95 L328.94 222.72 L330 223.48 L331.06 224.24 L332.11 225 L333.17 225.75 L334.22 226.49 L335.28 227.23 L336.33 227.97 L337.39 228.7 L338.44 229.42 L339.5 230.14 L340.56 230.85 L341.61 231.56 L342.67 232.27 L343.72 232.96 L344.78 233.66 L345.83 234.34 L346.89 235.02 L347.94 235.7 L349 236.37 L350.06 237.03 L351.11 237.69 L352.17 238.34 L353.22 238.99 L354.28 239.63 L355.33 240.26 L356.39 240.89 L357.44 241.51 L358.5 242.12 L359.56 242.73 L360.61 243.34 L361.67 243.93 L362.72 244.52 L363.78 245.11 L364.83 245.68 L365.89 246.25 L366.94 246.82 L368 247.37 L369.06 247.92 L370.11 248.47 L371.17 249.01 L372.22 249.54 L373.28 250.06 L374.33 250.58 L375.39 251.09 L376.44 251.59 L377.5 252.09 L378.56 252.57 L379.61 253.06 L380.67 253.53 L381.72 254 L382.78 254.46 L383.83 254.91 L384.89 255.36 L385.94 255.8 L387 256.23 L388.06 256.65 L389.11 257.07 L390.17 257.48 L391.22 257.88 L392.28 258.28 L393.33 258.66 L394.39 259.04 L395.44 259.41 L396.5 259.78 L397.56 260.14 L398.61 260.49 L399.67 260.83 L400.72 261.16 L401.78 261.49 L402.83 261.81 L403.89 262.12 L404.94 262.42 L406 262.71 L407.06 263 L408.11 263.28 L409.17 263.55 L410.22 263.82 L411.28 264.07 L412.33 264.32 L413.39 264.56 L414.44 264.79 L415.5 265.02 L416.56 265.23 L417.61 265.44 L418.67 265.64 L419.72 265.83 L420.78 266.02 L421.83 266.19 L422.89 266.36 L423.94 266.52 L425 266.67 L426.06 266.81 L427.11 266.95 L428.17 267.08 L429.22 267.19 L430.28 267.31 L431.33 267.41 L432.39 267.5 L433.44 267.59 L434.5 267.67 L435.56 267.74 L436.61 267.8 L437.67 267.85 L438.72 267.9 L439.78 267.93 L440.83 267.96 L441.89 267.98 L442.94 268 L444 268" fill="none" stroke="#D55E00" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="160" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="254" cy="52" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="444" cy="160" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="64" cy="52" r="4.5" fill="#D55E00"/>
+<circle cx="254" cy="160" r="4.5" fill="#D55E00"/>
+<circle cx="444" cy="268" r="4.5" fill="#D55E00"/>
+<line x1="159" y1="83.63" x2="159" y2="160" stroke="var(--fig-guide,#888)" stroke-width="1.3" stroke-dasharray="5 4" stroke-linecap="butt"/>
+<circle cx="159" cy="83.63" r="5" fill="var(--fig-ink,#222)"/>
+<text x="159" y="190" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">sin 45<tspan dx="-1.87">°</tspan> = cos 45<tspan dx="-1.87">°</tspan></text>
+<text x="159" y="214" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">= √2/2 ≈ 0,71</text>
+<text x="338.44" y="65.27" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">v</tspan></text>
+<text x="321.56" y="247.23" font-size="19" text-anchor="end" fill="var(--fig-ink,#222)">cos <tspan font-style="italic">v</tspan></text>
+</svg>
+    <figcaption>Grafene til $\sin v$ og $\cos v$ for $0^\circ\le v\le 180^\circ$. De skjærer hverandre ved $v=45^\circ$.</figcaption>
+  </figure>
+</section>
+
+<section class="brok-section" id="enh-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjoner og regler</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Definisjon</strong>
+    <p>For $0^\circ\le v\le 180^\circ$ er $P=(\cos v,\ \sin v)$ punktet på enhetssirkelen der vinkelen $v$ treffer. Videre er $\tan v=\dfrac{\sin v}{\cos v}$ når $v\neq 90^\circ$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Supplementvinkler</strong>
+    <div class="brok-math">$\sin(180^\circ-v)=\sin v\qquad \cos(180^\circ-v)=-\cos v\qquad \tan(180^\circ-v)=-\tan v$</div>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Enhetsformelen</strong>
+    <div class="brok-math">$\sin^2 v+\cos^2 v=1$</div>
+    <p>Her betyr $\sin^2 v$ det samme som $(\sin v)^2$.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>$v$</th><th>$0^\circ$</th><th>$30^\circ$</th><th>$45^\circ$</th><th>$60^\circ$</th><th>$90^\circ$</th><th>$120^\circ$</th><th>$135^\circ$</th><th>$150^\circ$</th><th>$180^\circ$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$\sin v$</td><td>$0$</td><td>$\dfrac12$</td><td>$\dfrac{\sqrt2}{2}$</td><td>$\dfrac{\sqrt3}{2}$</td><td>$1$</td><td>$\dfrac{\sqrt3}{2}$</td><td>$\dfrac{\sqrt2}{2}$</td><td>$\dfrac12$</td><td>$0$</td></tr>
+        <tr><td>$\cos v$</td><td>$1$</td><td>$\dfrac{\sqrt3}{2}$</td><td>$\dfrac{\sqrt2}{2}$</td><td>$\dfrac12$</td><td>$0$</td><td>$-\dfrac12$</td><td>$-\dfrac{\sqrt2}{2}$</td><td>$-\dfrac{\sqrt3}{2}$</td><td>$-1$</td></tr>
+        <tr><td>$\tan v$</td><td>$0$</td><td>$\dfrac{\sqrt3}{3}$</td><td>$1$</td><td>$\sqrt3$</td><td>ikke def.</td><td>$-\sqrt3$</td><td>$-1$</td><td>$-\dfrac{\sqrt3}{3}$</td><td>$0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Likning ($0^\circ\le v\le 180^\circ$)</th><th>Antall løsninger</th><th>Løsninger</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$\sin v=k$, $0\lt k\lt 1$</td><td>To</td><td>$v_1=\sin^{-1}k$ og $v_2=180^\circ-v_1$</td></tr>
+        <tr><td>$\sin v=1$</td><td>Én</td><td>$v=90^\circ$</td></tr>
+        <tr><td>$\sin v=k$, $k\lt 0$ eller $k\gt 1$</td><td>Ingen</td><td>–</td></tr>
+        <tr><td>$\cos v=k$, $-1\le k\le 1$</td><td>Én</td><td>$v=\cos^{-1}k$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="enh-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>1. Den nye definisjonen stemmer med den gamle for spisse vinkler</h5>
+  <p>La $0^\circ\lt v\lt 90^\circ$, og la $P=(x,y)$ være punktet på enhetssirkelen. Trekk normalen fra $P$ ned på $x$-aksen, og kall fotpunktet $Q=(x,0)$. Trekanten $OQP$ har en rett vinkel i $Q$ og vinkelen $v$ i $O$. Hypotenusen er radien $OP=1$. Den hosliggende kateten er $OQ=x$, og den motstående kateten er $QP=y$. Definisjonene fra 7C gir da</p>
+  <div class="brok-math">$\cos v=\dfrac{\text{hosliggende}}{\text{hypotenus}}=\dfrac{x}{1}=x \qquad \sin v=\dfrac{\text{motstående}}{\text{hypotenus}}=\dfrac{y}{1}=y$</div>
+  <p>For spisse vinkler gir altså den gamle og den nye definisjonen samme tall. Den nye definisjonen er en utvidelse, ikke en ny betydning. Det samme argumentet med en sirkel med radius $r$ gir at punktet der vinkelen $v$ treffer, er $(r\cos v,\ r\sin v)$.</p>
+  <h5>2. Supplementvinkler</h5>
+  <p>La $P=(x,y)$ være punktet for vinkelen $v$. Speil $P$ om $y$-aksen. Speilbildet er $P'=(-x,y)$, og det ligger også på enhetssirkelen fordi speilingen ikke endrer avstanden til origo. Speilingen fører den positive $x$-aksen over i den negative $x$-aksen og bevarer vinkler. Vinkelen mellom $OP'$ og den negative $x$-aksen er derfor $v$. Målt fra den positive $x$-aksen blir vinkelen til $OP'$ lik $180^\circ-v$. Da sier definisjonen at</p>
+  <div class="brok-math">$\cos(180^\circ-v)=-x=-\cos v \qquad \sin(180^\circ-v)=y=\sin v$</div>
+  <p>Argumentet bruker ikke at $v$ er spiss, så det gjelder for alle $v$ fra $0^\circ$ til $180^\circ$. For $v=90^\circ$ er $P=P'=(0,1)$, og formlene sier $\cos 90^\circ=-\cos 90^\circ$, altså $\cos 90^\circ=0$. Det stemmer. Når $\cos v\neq 0$, får vi også</p>
+  <div class="brok-math">$\tan(180^\circ-v)=\dfrac{\sin(180^\circ-v)}{\cos(180^\circ-v)}=\dfrac{\sin v}{-\cos v}=-\tan v$</div>
+  <h5>3. Enhetsformelen</h5>
+  <p>Punktet $P=(\cos v,\sin v)$ ligger på enhetssirkelen, så avstanden fra origo til $P$ er $1$. Hvis $P$ ikke ligger på en akse, danner $O$, $Q=(\cos v,0)$ og $P$ en rettvinklet trekant med kateter $|\cos v|$ og $\sin v$ og hypotenus $1$. Pytagoras gir</p>
+  <div class="brok-math">$|\cos v|^2+(\sin v)^2=1^2 \quad\Rightarrow\quad \sin^2 v+\cos^2 v=1$</div>
+  <p>Absoluttverdien forsvinner fordi et tall og den motsatte verdien har samme kvadrat. Hvis $P$ ligger på en akse, er $v$ lik $0^\circ$, $90^\circ$ eller $180^\circ$. Da kan du sjekke direkte: $0^2+1^2=1$ og $1^2+0^2=1$. Formelen gjelder altså for alle $v$ i intervallet.</p>
+  <h5>4. Hvorfor gir $\cos v=k$ bare én løsning?</h5>
+  <p>Når $v$ øker fra $0^\circ$ til $180^\circ$, flytter $P$ seg hele tiden mot venstre langs den øvre halvsirkelen. $x$-koordinaten avtar altså fra $1$ til $-1$ og treffer hver verdi nøyaktig én gang. $y$-koordinaten stiger fra $0$ til $1$ og synker så tilbake til $0$. Derfor treffer sinus de fleste verdier to ganger.</p>
+</section>
+
+<section class="brok-section" id="enh-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn koordinatene til punktet $P$ på enhetssirkelen for $v=120^\circ$ eksakt.</p>
+    <p><em>Tenk slik:</em> $120^\circ=180^\circ-60^\circ$. Bruk supplementvinkelen $60^\circ$.</p>
+    <div class="brok-math">$\cos 120^\circ=-\cos 60^\circ=-\dfrac12 \qquad \sin 120^\circ=\sin 60^\circ=\dfrac{\sqrt3}{2}$</div>
+    <p>Kontroll med enhetsformelen: $\left(-\dfrac12\right)^2+\left(\dfrac{\sqrt3}{2}\right)^2=\dfrac14+\dfrac34=1$.</p>
+    <p><strong>Svar:</strong> $P=\left(-\dfrac12,\ \dfrac{\sqrt3}{2}\right)$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Avgjør fortegnet til $\sin 100^\circ$, $\cos 100^\circ$ og $\tan 100^\circ$ uten kalkulator.</p>
+    <p><em>Tenk slik:</em> $100^\circ$ ligger mellom $90^\circ$ og $180^\circ$. Punktet ligger over $x$-aksen og til venstre for $y$-aksen.</p>
+    <p>$y$-koordinaten er positiv, så $\sin 100^\circ\gt 0$. $x$-koordinaten er negativ, så $\cos 100^\circ\lt 0$. Da er $\tan 100^\circ=\dfrac{\text{positiv}}{\text{negativ}}\lt 0$.</p>
+    <p><strong>Svar:</strong> $\sin 100^\circ$ er positiv, $\cos 100^\circ$ og $\tan 100^\circ$ er negative.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn $\cos 135^\circ$ og $\tan 150^\circ$ eksakt.</p>
+    <p><em>Tenk slik:</em> $135^\circ=180^\circ-45^\circ$ og $150^\circ=180^\circ-30^\circ$.</p>
+    <div class="brok-math">$\cos 135^\circ=-\cos 45^\circ=-\dfrac{\sqrt2}{2}$</div>
+    <div class="brok-math">$\tan 150^\circ=\dfrac{\sin 150^\circ}{\cos 150^\circ}=\dfrac{\frac12}{-\frac{\sqrt3}{2}}=-\dfrac{1}{\sqrt3}=-\dfrac{\sqrt3}{3}$</div>
+    <p><strong>Svar:</strong> $\cos 135^\circ=-\dfrac{\sqrt2}{2}$ og $\tan 150^\circ=-\dfrac{\sqrt3}{3}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs likningen $\sin v=\dfrac{\sqrt2}{2}$ for $0^\circ\le v\le 180^\circ$.</p>
+    <p><em>Tenk slik:</em> Linja $y=\dfrac{\sqrt2}{2}$ skjærer halvsirkelen i to punkter. Den ene vinkelen kjenner du fra tabellen, den andre er supplementvinkelen.</p>
+    <div class="brok-math">$v_1=45^\circ \qquad v_2=180^\circ-45^\circ=135^\circ$</div>
+    <p><strong>Svar:</strong> $v=45^\circ$ eller $v=135^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Løs likningene for $0^\circ\le v\le 180^\circ$: (a) $\sin v=0{,}8$ og (b) $\cos v=-0{,}35$.</p>
+    <p><em>Tenk slik:</em> Sinus gir to løsninger, cosinus gir én. Kalkulatoren må stå i grader.</p>
+    <div class="brok-math">$\text{(a)}\quad v_1=\sin^{-1}(0{,}8)\approx 53{,}1^\circ \qquad v_2=180^\circ-53{,}1^\circ=126{,}9^\circ$</div>
+    <div class="brok-math">$\text{(b)}\quad v=\cos^{-1}(-0{,}35)\approx 110{,}5^\circ$</div>
+    <p>I (b) gir kalkulatoren den stumpe vinkelen direkte, og det finnes ingen flere løsninger i intervallet.</p>
+    <p><strong>Svar:</strong> (a) $v\approx 53{,}1^\circ$ eller $v\approx 126{,}9^\circ$ (b) $v\approx 110{,}5^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et punkt på sirkelen med sentrum i origo og radius $5$ har koordinatene $(-3,4)$. Finn vinkelen $v$ mellom den positive $x$-aksen og linja fra origo til punktet.</p>
+    <p><em>Tenk slik:</em> På en sirkel med radius $r$ er punktet $(r\cos v,\ r\sin v)$. Bruk $x$-koordinaten, for cosinus gir vinkelen entydig.</p>
+    <div class="brok-math">$5\cos v=-3 \quad\Rightarrow\quad \cos v=-\dfrac35=-0{,}6 \quad\Rightarrow\quad v=\cos^{-1}(-0{,}6)\approx 126{,}9^\circ$</div>
+    <p>Kontroll: $5\sin 126{,}9^\circ\approx 4{,}0$. Det stemmer med $y$-koordinaten.</p>
+    <p><strong>Svar:</strong> $v\approx 126{,}9^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Vinkelen $v$ er stump, og $\sin v=\dfrac{5}{13}$. Finn $\cos v$ og $\tan v$ eksakt.</p>
+    <p><em>Tenk slik:</em> Enhetsformelen gir $\cos^2 v$. Fortegnet bestemmer du med kvadranten: en stump vinkel har negativ cosinus.</p>
+    <div class="brok-math">$\cos^2 v=1-\sin^2 v=1-\dfrac{25}{169}=\dfrac{144}{169}$</div>
+    <div class="brok-math">$\cos v=\pm\dfrac{12}{13}\quad\text{og}\quad v \text{ stump}\quad\Rightarrow\quad \cos v=-\dfrac{12}{13}$</div>
+    <div class="brok-math">$\tan v=\dfrac{\sin v}{\cos v}=\dfrac{\frac{5}{13}}{-\frac{12}{13}}=-\dfrac{5}{12}$</div>
+    <p><strong>Svar:</strong> $\cos v=-\dfrac{12}{13}$ og $\tan v=-\dfrac{5}{12}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs likningen $4\sin^2 v=3$ for $0^\circ\le v\le 180^\circ$.</p>
+    <p><em>Tenk slik:</em> Løs først for $\sin v$. Husk at sinus aldri er negativ i dette intervallet.</p>
+    <div class="brok-math">$\sin^2 v=\dfrac34 \quad\Rightarrow\quad \sin v=\dfrac{\sqrt3}{2}\ \ \text{eller}\ \ \sin v=-\dfrac{\sqrt3}{2}$</div>
+    <p>Den negative verdien gir ingen løsning, fordi $\sin v\ge 0$ for $0^\circ\le v\le 180^\circ$. Den positive gir to vinkler:</p>
+    <div class="brok-math">$v_1=60^\circ \qquad v_2=180^\circ-60^\circ=120^\circ$</div>
+    <p>Kontroll: $4\cdot\left(\dfrac{\sqrt3}{2}\right)^2=4\cdot\dfrac34=3$.</p>
+    <p><strong>Svar:</strong> $v=60^\circ$ eller $v=120^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs likningen $2\cos v+\sqrt3=0$ for $0^\circ\le v\le 180^\circ$, og forklar hvorfor det bare finnes én løsning.</p>
+    <p><em>Tenk slik:</em> Isoler $\cos v$. Finn den spisse vinkelen med samme tallverdi, og bruk $\cos(180^\circ-v)=-\cos v$.</p>
+    <div class="brok-math">$\cos v=-\dfrac{\sqrt3}{2}=-\cos 30^\circ=\cos(180^\circ-30^\circ)=\cos 150^\circ$</div>
+    <p>Den loddrette linja $x=-\dfrac{\sqrt3}{2}$ skjærer den øvre halvsirkelen i bare ett punkt. Derfor finnes det bare én løsning.</p>
+    <p><strong>Svar:</strong> $v=150^\circ$</p>
+  </div>
+</section>
+
+<section class="brok-section" id="enh-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: kalkulatoren eller Python regner i radianer.</strong></p>
+    <p>I Python gir <code>math.sin(150)</code> omtrent $-0{,}7149$, fordi tallet tolkes som $150$ radianer. Riktig verdi er $\sin 150^\circ=0{,}5$. Skriv <code>math.sin(math.radians(150))</code>, og sjekk at kalkulatoren står i DEG.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme den stumpe løsningen av $\sin v=k$.</strong></p>
+    <p>Kalkulatoren gir $\sin^{-1}(0{,}8)\approx 53{,}1^\circ$ og stopper der. Men også $180^\circ-53{,}1^\circ=126{,}9^\circ$ har sinus $0{,}8$. Tegn linja $y=k$ i enhetssirkelen for å se begge.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: feil fortegn på cosinus for stumpe vinkler.</strong></p>
+    <div class="brok-math">$\cos 120^\circ\neq \dfrac12$</div>
+    <p>Punktet for $120^\circ$ ligger til venstre for $y$-aksen, så $\cos 120^\circ=-\dfrac12$. Når du finner $\cos v$ fra enhetsformelen, får du $\pm$. Velg fortegn ut fra om vinkelen er spiss eller stump.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å lete etter to løsninger av $\cos v=k$.</strong></p>
+    <p>$\cos v=-0{,}35$ har bare løsningen $v\approx 110{,}5^\circ$. Vinkelen $180^\circ-110{,}5^\circ=69{,}5^\circ$ har cosinus $+0{,}35$, ikke $-0{,}35$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å blande $\sin^{-1}$ og $\dfrac{1}{\sin}$.</strong></p>
+    <p>$\sin^{-1}(0{,}5)=30^\circ$ er vinkelen som har sinus $0{,}5$. Det er noe helt annet enn $\dfrac{1}{\sin 30^\circ}=2$. Opphøyd i $-1$ betyr her «den omvendte funksjonen», ikke «én delt på».</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Sett svaret inn i enhetsformelen, og se om fortegnet passer med kvadranten.
+  </div>
+</section>
+
+<section class="brok-section" id="enh-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Her må du kunne tabellen med eksakte verdier og reglene for supplementvinkler. Svar med brøker og kvadratrøtter, for eksempel $\cos 150^\circ=-\dfrac{\sqrt3}{2}$, ikke $-0{,}866$.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong> Skriv gradtegnet med <code>Alt+O</code> eller velg det fra symbolmenyen.</p>
+  <ul class="brok-list">
+    <li><code>sin(120°)</code> gir det eksakte svaret $\dfrac{\sqrt3}{2}$, og <code>cos(135°)</code> gir $-\dfrac{\sqrt2}{2}$.</li>
+    <li><code>asind(0.8)</code> gir vinkelen i grader, ca. $53{,}13^\circ$. Bruk knappen ≈ for desimalsvar. Den andre løsningen, $180^\circ-53{,}13^\circ=126{,}87^\circ$, må du skrive opp selv.</li>
+    <li><code>acosd(-0.35)</code> gir ca. $110{,}49^\circ$. Det er den eneste løsningen i intervallet.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> Modulen <code>math</code> regner i radianer. Gjør om med <code>math.radians</code> og <code>math.degrees</code>. Python skriver punktum som desimaltegn.</p>
+  <pre><code>import math
+
+v = 120
+print(round(math.cos(math.radians(v)), 4))    # -0.5
+print(round(math.sin(math.radians(v)), 4))    # 0.866
+
+v1 = math.degrees(math.asin(0.8))
+print(round(v1, 2), round(180 - v1, 2))       # 53.13 126.87
+
+print(round(math.degrees(math.acos(-0.35)), 2))   # 110.49
+print(round(math.sin(150), 4))                # -0.7149  (feil: 150 radianer)</code></pre>
+  <p>Den siste linja viser feil 1. Uten <code>math.radians</code> får du sinus til $150$ radianer.</p>
+</section>
+
+<section class="brok-section" id="enh-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er $\cos v$ og $\sin v$ i enhetssirkelen?</span></summary>
+    <div class="brok-sjekk-svar">$\cos v$ er $x$-koordinaten og $\sin v$ er $y$-koordinaten til punktet der vinkelen $v$ treffer enhetssirkelen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn $\sin 150^\circ$ og $\cos 150^\circ$ eksakt.</span></summary>
+    <div class="brok-sjekk-svar">$\sin 150^\circ=\sin 30^\circ=\dfrac12$ og $\cos 150^\circ=-\cos 30^\circ=-\dfrac{\sqrt3}{2}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Vinkelen $v$ er spiss, og $\sin v=0{,}6$. Finn $\cos v$ uten kalkulator.</span></summary>
+    <div class="brok-sjekk-svar">$\cos^2 v=1-0{,}36=0{,}64$. Vinkelen er spiss, så $\cos v=0{,}8$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «$\sin v=0{,}5$ gir $v=30^\circ$. Ferdig.»</span></summary>
+    <div class="brok-sjekk-svar">Løsningen $v=150^\circ$ mangler. Begge vinklene har sinus $0{,}5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hvilket fortegn har $\tan v$ når $90^\circ\lt v\lt 180^\circ$?</span></summary>
+    <div class="brok-sjekk-svar">Negativt. Sinus er positiv og cosinus er negativ, så brøken blir negativ.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du vet at en vinkel i en trekant har $\sin v=0{,}6$ og vil vite om den er spiss eller stump. Holder det? Hva bør du heller vite?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Både ca. $36{,}9^\circ$ og ca. $143{,}1^\circ$ har sinus $0{,}6$. Kjenner du $\cos v$, er vinkelen entydig: positiv cosinus gir spiss vinkel, negativ gir stump.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="enh-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7D">7D Generell definisjon av sin v og cos v</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.24">Oppgave 7.24</a></td><td>Koordinatene til et punkt på enhetssirkelen, eksakt</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.25">Oppgave 7.25</a></td><td>Fortegn for sinus, cosinus og tangens</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.26">Oppgave 7.26</a></td><td>Supplementvinkler med kalkulator og enhetssirkel</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.27">Oppgave 7.27</a></td><td>To løsninger av $\sin v=k$</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.28">Oppgave 7.28</a></td><td>Én løsning av $\cos v=k$</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.29">Oppgave 7.29</a></td><td>Tabell med eksakte verdier for stumpe vinkler</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7D#oppgave-7.30">Oppgave 7.30</a></td><td>Enhetsformelen og fortegn for stump vinkel</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7OP#oppgave-7.OP3">Kapitteltest 7.OP3</a></td><td>Del 1: eksakte verdier og likning</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7SM#oppgave-7.S3">Sammendrag 7.S3</a></td><td>Repetisjon av enhetssirkelen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Neste tema er <a href="/oppgaver/kap7/7E">7E Arealsetningen</a>.</p>
+</section>
+
+<section class="brok-section" id="enh-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Vinkel</th><th>$\sin v$</th><th>$\cos v$</th><th>$\tan v$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Spiss, $0^\circ\lt v\lt 90^\circ$</td><td>Positiv</td><td>Positiv</td><td>Positiv</td></tr>
+        <tr><td>Rett, $v=90^\circ$</td><td>$1$</td><td>$0$</td><td>Ikke definert</td></tr>
+        <tr><td>Stump, $90^\circ\lt v\lt 180^\circ$</td><td>Positiv</td><td>Negativ</td><td>Negativ</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>$P=(\cos v,\ \sin v)$ på enhetssirkelen. For spisse vinkler stemmer det med definisjonene i rettvinklede trekanter.</li>
+    <li>$\sin(180^\circ-v)=\sin v$ og $\cos(180^\circ-v)=-\cos v$.</li>
+    <li>$\sin^2 v+\cos^2 v=1$. Fortegnet på $\cos v$ velger du ut fra om vinkelen er spiss eller stump.</li>
+    <li>$\sin v=k$ har ofte to løsninger, $\cos v=k$ har bare én.</li>
+  </ul>
+  <p>I 7E bruker vi at $\sin(180^\circ-v)=\sin v$ til å vise at arealsetningen gjelder for alle trekanter, også de med en stump vinkel.</p>
+</section>

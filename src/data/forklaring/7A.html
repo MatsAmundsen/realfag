@@ -1,0 +1,413 @@
+<p class="brok-lead">Pytagorassetningen knytter sammen de tre sidene i en rettvinklet trekant. Kjenner vi to av sidene, kan vi regne ut den tredje, og med den omvendte setningen kan vi avgjøre om en vinkel er rett uten å måle den. Setningen bygger på kvadrater og kvadratrøtter fra kapittel 1 og blir grunnmuren for resten av trigonometrien i kapittel 7.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#pyt-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#pyt-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#pyt-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#pyt-setninger" class="brok-nav-card"><span>4</span>Setningene</a>
+  <a href="#pyt-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#pyt-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#pyt-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#pyt-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#pyt-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#pyt-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#pyt-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="pyt-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å kjenne igjen katetene og hypotenusen i en rettvinklet trekant</li>
+    <li>å regne ut hypotenusen eller en katet når de to andre sidene er kjent</li>
+    <li>å gi svaret eksakt med forenklede kvadratrøtter når oppgaven ber om det</li>
+    <li>å bruke den omvendte setningen til å avgjøre om en trekant er rettvinklet, spissvinklet eller stumpvinklet</li>
+    <li>å finne rettvinklede trekanter i praktiske situasjoner, i koordinatsystemet og i rommet</li>
+    <li>å forklare hvorfor setningen gjelder, med et arealbevis</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pyt-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Kvadrattall og kvadratrot, for eksempel at $\sqrt{144}=12$ og at $\sqrt{50}=\sqrt{25\cdot 2}=5\sqrt2$. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Første kvadratsetning, $(a+b)^2=a^2+2ab+b^2$. Den bruker vi i beviset. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</li>
+    <li>Likninger som $x^2=225$ og andregradslikninger. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</li>
+    <li>Areal av rektangel og trekant, $A=g\cdot h$ og $A=\dfrac{g\cdot h}{2}$, og at vinkelsummen i en trekant er $180^\circ$.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="pyt-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Navnene på sidene</h5>
+  <p>En trekant med én vinkel på $90^\circ$ kaller vi <strong>rettvinklet</strong>. De to sidene som danner den rette vinkelen, heter <strong>kateter</strong>. Den tredje siden ligger rett overfor den rette vinkelen og heter <strong>hypotenusen</strong>. Hypotenusen er alltid den lengste siden. Det er lurt å finne den først, før du regner noe som helst.</p>
+  <figure class="fm-figur" id="fig-7A-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t-7A-2 d-7A-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7A-2">Rettvinklet trekant med kateter og hypotenus</title>
+<desc id="d-7A-2">En rettvinklet trekant med den rette vinkelen nede til venstre, markert med et lite kvadrat og 90°. De to korte sidene som danner den rette vinkelen, er katetene a og b. Den lengste sida, som ligger rett overfor den rette vinkelen, er hypotenusen c. Under trekanten står omvendt Pytagoras: Hvis a² + b² = c², er vinkelen mellom a og b lik 90°.</desc>
+<path d="M150 206 L150 32 L382 206 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150" y1="206" x2="150" y2="32" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<line x1="150" y1="206" x2="382" y2="206" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<line x1="150" y1="32" x2="382" y2="206" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="butt"/>
+<path d="M150 190 L166 190 L166 206" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="172" y="182" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">90<tspan dx="-1.87">°</tspan></text>
+<text x="114.9" y="123.59" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">katet <tspan font-style="italic">a</tspan></text>
+<text x="266" y="227.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">katet <tspan font-style="italic">b</tspan></text>
+<text x="273.16" y="75.38" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">hypotenus <tspan font-style="italic">c</tspan></text>
+<text x="240" y="262" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">Omvendt Pytagoras: Hvis <tspan font-style="italic">a</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> + </tspan><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2">,</tspan></text>
+<text x="240" y="288" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">er vinkelen mellom <tspan font-style="italic">a</tspan> og <tspan font-style="italic">b</tspan> lik 90<tspan dx="-1.98">°</tspan>.</text>
+</svg>
+    <figcaption>Katetene $a$ og $b$ danner den rette vinkelen. Hypotenusen $c$ ligger rett overfor den.</figcaption>
+  </figure>
+  <h5>Hva setningen sier</h5>
+  <p>Tenk deg at vi tegner et kvadrat på hver av de tre sidene. Kvadratet på hypotenusen har da nøyaktig like stort areal som de to andre kvadratene til sammen. Med katetene $a$ og $b$ og hypotenusen $c$ blir det $a^2+b^2=c^2$. I en trekant med katetene $3$ og $4$ er $3^2+4^2=9+16=25$. Kvadratet på hypotenusen har altså arealet $25$, og hypotenusen er $5$.</p>
+  <h5>Ukjent hypotenus eller ukjent katet</h5>
+  <p>Likningen $a^2+b^2=c^2$ har tre bokstaver. Kjenner vi to av dem, kan vi løse for den tredje. Er hypotenusen ukjent, legger vi sammen kvadratene av katetene og tar kvadratroten. Er en katet ukjent, trekker vi kvadratet av den kjente kateten fra kvadratet av hypotenusen. En kjapp kontroll er at hypotenusen skal bli lengst. En lengde er positiv, så vi tar bare med den positive roten.</p>
+  <h5>Eksakt svar eller desimaltall</h5>
+  <p>Ofte går ikke roten opp. I Del 1 av eksamen skal du da gi svaret <em>eksakt</em> og forenkle roten. Vi ser etter en kvadratfaktor under rottegnet, for eksempel $\sqrt{40}=\sqrt{4\cdot 10}=2\sqrt{10}$. I Del 2 og i praktiske oppgaver runder vi av til et fornuftig antall sifre, gjerne like mange som i målene vi fikk oppgitt.</p>
+  <h5>Den omvendte veien</h5>
+  <p>Setningen kan også brukes baklengs. Hvis tre sider passer i $a^2+b^2=c^2$, er trekanten rettvinklet. Håndverkere bruker dette når de setter ut et hjørne. De måler $3$ m langs den ene veggen og $4$ m langs den andre, og justerer til diagonalen er $5$ m. Passer ikke sidene i likningen, sier sammenligningen oss likevel noe. Er $c^2$ mindre enn $a^2+b^2$, er vinkelen overfor $c$ spiss. Er $c^2$ større, er vinkelen stump.</p>
+  <h5>Rettvinklede trekanter i skjul</h5>
+  <p>Mange oppgaver nevner ikke trekanten direkte. Avstanden mellom to punkter i et koordinatsystem er hypotenusen i en trekant med vannrett og loddrett katet. Høyden i en likebeint trekant deler den i to rettvinklede trekanter. I en eske finner vi romdiagonalen ved å bruke setningen to ganger, først i bunnen og så på skrå opp. Lag alltid en skisse og marker den rette vinkelen.</p>
+</section>
+
+<section class="brok-section" id="pyt-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Setningene</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Pytagorassetningen</strong>
+    <p>I en rettvinklet trekant med kateter $a$ og $b$ og hypotenus $c$ er</p>
+    <div class="brok-math">$a^2+b^2=c^2$</div>
+    <p>Det gir $c=\sqrt{a^2+b^2}$ og $b=\sqrt{c^2-a^2}$.</p>
+    <strong>Den omvendte setningen</strong>
+    <p>Hvis sidene i en trekant oppfyller $a^2+b^2=c^2$, er vinkelen overfor $c$ rett.</p>
+    <strong>Spiss, rett eller stump</strong>
+    <p>La $c$ være den lengste siden. Vinkelen overfor $c$ er</p>
+    <div class="brok-math">$\text{spiss hvis } c^2\lt a^2+b^2,\qquad \text{rett hvis } c^2=a^2+b^2,\qquad \text{stump hvis } c^2\gt a^2+b^2$</div>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Pytagoreisk trippel</th><th>Kontroll</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$3,\ 4,\ 5$</td><td>$9+16=25$</td></tr>
+        <tr><td>$5,\ 12,\ 13$</td><td>$25+144=169$</td></tr>
+        <tr><td>$8,\ 15,\ 17$</td><td>$64+225=289$</td></tr>
+        <tr><td>$7,\ 24,\ 25$</td><td>$49+576=625$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Ganger vi alle tre tallene i en trippel med samme tall, får vi en ny trippel. Fra $3,4,5$ får vi for eksempel $6,8,10$ og $9,12,15$.</p>
+</section>
+
+<section class="brok-section" id="pyt-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Et arealbevis</h5>
+  <p>Vi tar fire like rettvinklede trekanter med katetene $a$ og $b$ og hypotenusen $c$. De spisse vinklene kaller vi $u$ og $w$. Fordi vinkelsummen er $180^\circ$ og den ene vinkelen er $90^\circ$, er $u+w=90^\circ$.</p>
+  <p>Nå legger vi de fire trekantene inn i et stort kvadrat med side $a+b$, slik at hver side av kvadratet består av en $a$-katet og en $b$-katet. Hypotenusene danner da en firkant inne i det store kvadratet.</p>
+  <figure class="fm-figur" id="fig-7A-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-7A-1 d-7A-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7A-1">Arealbevis for Pytagoras’ setning</title>
+<desc id="d-7A-1">To like store kvadrater med side a + b ved siden av hverandre. I det venstre ligger fire like rettvinklede trekanter med katetene a og b og hypotenusen c i hvert sitt hjørne, og i midten står et skrått kvadrat med side c og areal c². I det høyre er de samme fire trekantene flyttet sammen to og to til to rektangler, slik at det blir igjen ett kvadrat med areal a² og ett med areal b². Begge de store kvadratene har like stort areal, og de fire trekantene tar like stor plass i begge. Derfor er a² + b² = c².</desc>
+<path d="M115 239 L223 239 L223 158 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223 158 L223 50 L142 50 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142 50 L34 50 L34 131 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 131 L34 239 L115 239 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115 239 L223 158 L142 50 L34 131 Z" fill="#D55E00" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115 239 L223 158 L142 50 L34 131 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="128.5" y="152.5" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-8.8">2</tspan></text>
+<path d="M124.6 231.8 L117.4 222.2 L107.8 229.4" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="160.41" y="191.63" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<text x="96.59" y="106.55" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<path d="M34 239 L223 239 L223 50 L34 50 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="34" y1="239" x2="34" y2="239" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<text x="74.5" y="258.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<line x1="115" y1="239" x2="115" y2="239" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<text x="169" y="258.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="23.86" y="189.59" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="23.4" y="95.09" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<line x1="115" y1="234" x2="115" y2="244" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="29" y1="131" x2="39" y2="131" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="128.5" y="36" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Areal (<tspan font-style="italic">a</tspan> + <tspan font-style="italic">b</tspan>)<tspan font-size="16" dy="-6.8">2</tspan></text>
+<text x="128.5" y="287" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">4 trekanter + <tspan font-style="italic">c</tspan><tspan font-size="16" dy="-6.8">2</tspan></text>
+<path d="M347 239 L455 239 L455 158 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347 239 L347 158 L455 158 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266 158 L347 158 L266 50 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347 158 L347 50 L266 50 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266 239 L347 239 L347 158 L266 158 Z" fill="#009E73" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347 158 L455 158 L455 50 L347 50 Z" fill="#CC79A7" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="347" y1="239" x2="347" y2="50" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="266" y1="158" x2="455" y2="158" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="347" y1="239" x2="455" y2="158" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="347" y1="158" x2="266" y2="50" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="306.5" y="206.5" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8.8">2</tspan></text>
+<text x="401" y="112" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-8.8">2</tspan></text>
+<path d="M266 239 L455 239 L455 50 L266 50 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="266" y1="239" x2="266" y2="239" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<text x="306.5" y="258.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<line x1="347" y1="239" x2="347" y2="239" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<text x="401" y="258.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="255.4" y="203.09" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="255.86" y="108.59" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<line x1="347" y1="234" x2="347" y2="244" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="261" y1="158" x2="271" y2="158" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<text x="360.5" y="36" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Areal (<tspan font-style="italic">a</tspan> + <tspan font-style="italic">b</tspan>)<tspan font-size="16" dy="-6.8">2</tspan></text>
+<text x="360.5" y="287" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">4 trekanter + <tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> + </tspan><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-6.8">2</tspan></text>
+<text x="240" y="317" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">Samme areal, altså er <tspan font-style="italic">a</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> + </tspan><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2">.</tspan></text>
+</svg>
+    <figcaption>Arealbevis: Det store kvadratet med side $a+b$ har samme areal i begge oppsettene. Når de fire trekantene tas bort, står $c^2$ igjen til venstre og $a^2+b^2$ til høyre.</figcaption>
+  </figure>
+  <p>Den indre firkanten har fire sider med lengde $c$. I hvert hjørne av firkanten møtes vinklene $u$, $w$ og firkantens egen vinkel langs en rett linje. Firkantens vinkel er derfor $180^\circ-(u+w)=180^\circ-90^\circ=90^\circ$. Firkanten har fire like sider og fire rette vinkler, så den er et kvadrat med areal $c^2$.</p>
+  <p>Nå regner vi ut arealet av det store kvadratet på to måter. Som ett kvadrat er arealet $(a+b)^2$. Som summen av delene er det fire trekanter pluss det indre kvadratet:</p>
+  <div class="brok-math">$(a+b)^2=4\cdot\dfrac{a\cdot b}{2}+c^2$</div>
+  <p>Vi ganger ut venstre side med første kvadratsetning og forenkler høyre side:</p>
+  <div class="brok-math">$a^2+2ab+b^2=2ab+c^2$</div>
+  <p>Trekker vi $2ab$ fra begge sider, står det $a^2+b^2=c^2$. Beviset bruker ingen bestemte tall, så setningen gjelder for alle rettvinklede trekanter.</p>
+  <p>Den høyre delen av figuren viser det samme uten algebra. Der er de fire trekantene flyttet sammen to og to til to rektangler med sider $a$ og $b$. Resten av det store kvadratet består da av ett kvadrat med areal $a^2$ og ett med areal $b^2$. Trekantene tar like stor plass i begge kvadratene, så det som blir igjen, må også være like stort: $a^2+b^2=c^2$.</p>
+  <h5>Hvorfor gjelder den omvendte setningen?</h5>
+  <p>Anta at en trekant har sider $a$, $b$ og $c$ med $a^2+b^2=c^2$. Vi tegner en ny trekant med en rett vinkel og katetene $a$ og $b$. Etter Pytagorassetningen er hypotenusen i den nye trekanten $\sqrt{a^2+b^2}=\sqrt{c^2}=c$. De to trekantene har dermed tre like lange sider. Trekanter med tre like lange sider er kongruente, altså nøyaktig like. Da må også vinkelen overfor $c$ i den første trekanten være $90^\circ$.</p>
+  <h5>Hvorfor avslører $c^2$ om vinkelen er spiss eller stump?</h5>
+  <p>Hold sidene $a$ og $b$ faste og tenk på dem som to armer med et hengsel mellom. Når vinkelen i hengselet er $90^\circ$, er avstanden mellom endene akkurat $\sqrt{a^2+b^2}$. Åpner vi vinkelen mer, blir avstanden $c$ større. Lukker vi den, blir $c$ mindre. Derfor gir $c^2\gt a^2+b^2$ en stump vinkel og $c^2\lt a^2+b^2$ en spiss vinkel. I <a href="/oppgaver/kap7/7G">7G Cosinussetningen</a> får du en formel som viser nøyaktig hvor mye $c^2$ avviker.</p>
+</section>
+
+<section class="brok-section" id="pyt-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Katetene i en rettvinklet trekant er $9$ cm og $12$ cm. Finn hypotenusen.</p>
+    <p><em>Tenk slik:</em> Hypotenusen er ukjent, så vi legger sammen kvadratene av katetene.</p>
+    <div class="brok-math">$c^2=9^2+12^2=81+144=225$</div>
+    <div class="brok-math">$c=\sqrt{225}=15$</div>
+    <p>Kontroll: $15$ er lengre enn begge katetene. Trekanten er $3,4,5$-trekanten ganget med $3$.</p>
+    <p><strong>Svar:</strong> Hypotenusen er $15$ cm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Hypotenusen i en rettvinklet trekant er $17$, og den ene kateten er $8$. Finn den andre kateten.</p>
+    <p><em>Tenk slik:</em> Nå er en katet ukjent. Vi trekker kvadratet av den kjente kateten fra kvadratet av hypotenusen.</p>
+    <div class="brok-math">$b^2=17^2-8^2=289-64=225$</div>
+    <div class="brok-math">$b=\sqrt{225}=15$</div>
+    <p><strong>Svar:</strong> Den andre kateten er $15$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Avgjør om trekantene er spissvinklede, rettvinklede eller stumpvinklede. (a) Sider $20$, $21$ og $29$. (b) Sider $8$, $9$ og $12$.</p>
+    <p><em>Tenk slik:</em> Kvadrer den lengste siden og sammenlign med summen av kvadratene av de to andre.</p>
+    <div class="brok-math">$\text{(a)}\quad 20^2+21^2=400+441=841=29^2$</div>
+    <div class="brok-math">$\text{(b)}\quad 8^2+9^2=64+81=145,\qquad 12^2=144$</div>
+    <p>I (b) er $144\lt 145$, altså er kvadratet av den lengste siden litt mindre enn summen. Vinkelen overfor siden $12$ er spiss, og da er alle vinklene spisse.</p>
+    <p><strong>Svar:</strong> (a) rettvinklet (b) spissvinklet</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Gi svarene eksakt. (a) Katetene er $2$ og $6$. Finn hypotenusen. (b) Finn diagonalen i et kvadrat med side $5$.</p>
+    <p><em>Tenk slik:</em> Røttene går ikke opp. Vi leter etter en kvadratfaktor under rottegnet.</p>
+    <div class="brok-math">$\text{(a)}\quad c=\sqrt{2^2+6^2}=\sqrt{4+36}=\sqrt{40}=\sqrt{4\cdot 10}=2\sqrt{10}$</div>
+    <div class="brok-math">$\text{(b)}\quad d=\sqrt{5^2+5^2}=\sqrt{50}=\sqrt{25\cdot 2}=5\sqrt2$</div>
+    <p>Til kontroll: $2\sqrt{10}\approx 6{,}32$ og $5\sqrt2\approx 7{,}07$. Begge er lengre enn katetene.</p>
+    <p><strong>Svar:</strong> (a) $2\sqrt{10}$ (b) $5\sqrt2$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> En rektangulær plen er $24$ m lang og $10$ m bred. Hvor mange meter sparer du på å gå diagonalt over plenen i stedet for langs to av kantene?</p>
+    <p><em>Tenk slik:</em> Diagonalen er hypotenusen i en rettvinklet trekant med plenens sider som kateter.</p>
+    <div class="brok-math">$d=\sqrt{24^2+10^2}=\sqrt{576+100}=\sqrt{676}=26$</div>
+    <div class="brok-math">$24+10-26=34-26=8$</div>
+    <p><strong>Svar:</strong> Du sparer $8$ m.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> En likebeint trekant har to sider på $10$ cm og en grunnlinje på $12$ cm. Finn høyden og arealet.</p>
+    <p><em>Tenk slik:</em> Høyden fra toppunktet treffer midt på grunnlinjen. Den deler trekanten i to rettvinklede trekanter med hypotenus $10$ og katet $6$.</p>
+    <div class="brok-math">$h=\sqrt{10^2-6^2}=\sqrt{100-36}=\sqrt{64}=8$</div>
+    <div class="brok-math">$A=\dfrac{12\cdot 8}{2}=48$</div>
+    <p><strong>Svar:</strong> Høyden er $8$ cm, og arealet er $48$ cm².</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Finn avstanden mellom punktene $A(-2,1)$ og $B(4,9)$.</p>
+    <p><em>Tenk slik:</em> Gå vannrett fra $A$ og loddrett opp til $B$. Da får vi en rettvinklet trekant der $AB$ er hypotenusen.</p>
+    <div class="brok-math">$\Delta x=4-(-2)=6,\qquad \Delta y=9-1=8$</div>
+    <div class="brok-math">$AB=\sqrt{6^2+8^2}=\sqrt{36+64}=\sqrt{100}=10$</div>
+    <p><strong>Svar:</strong> $AB=10$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> I en rettvinklet trekant er den ene kateten $9$. Hypotenusen er $1$ lengre enn den andre kateten. Finn de ukjente sidene.</p>
+    <p><em>Tenk slik:</em> Kall den ukjente kateten $x$. Da er hypotenusen $x+1$. Sett opp Pytagoras og løs likningen.</p>
+    <div class="brok-math">$x^2+9^2=(x+1)^2$</div>
+    <div class="brok-math">$x^2+81=x^2+2x+1$</div>
+    <div class="brok-math">$80=2x\quad\Rightarrow\quad x=40$</div>
+    <p>Andregradsleddene forsvant, så likningen ble lineær. Kontroll: $40^2+9^2=1600+81=1681=41^2$.</p>
+    <p><strong>Svar:</strong> Kateten er $40$, og hypotenusen er $41$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En mast er $12{,}0$ m høy. Tre barduner er festet $2{,}0$ m under toppen av masten og i bakken $6{,}5$ m fra foten av masten. Hvor mange meter vaier trengs til de tre bardunene?</p>
+    <p><em>Tenk slik:</em> Hver bardun er hypotenusen i en trekant med loddrett katet $12{,}0-2{,}0=10{,}0$ og vannrett katet $6{,}5$. Vi venter med å runde av til slutt.</p>
+    <div class="brok-math">$L=\sqrt{10{,}0^2+6{,}5^2}=\sqrt{100+42{,}25}=\sqrt{142{,}25}\approx 11{,}927$</div>
+    <div class="brok-math">$3\cdot L\approx 3\cdot 11{,}927\approx 35{,}78$</div>
+    <p>Hadde vi rundet av til $11{,}9$ først, ville vi fått $35{,}7$ m. Vaieren kunne da blitt for kort.</p>
+    <p><strong>Svar:</strong> Det trengs omtrent $35{,}8$ m vaier.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En eske er $30$ cm lang, $20$ cm bred og $10$ cm høy. Hvor lang er den lengste rette pinnen som får plass i esken?</p>
+    <p><em>Tenk slik:</em> Den lengste pinnen ligger langs romdiagonalen. Vi bruker Pytagoras to ganger: først i bunnen, så i trekanten med bunndiagonalen og høyden som kateter.</p>
+    <div class="brok-math">$d^2=30^2+20^2=900+400=1300$</div>
+    <div class="brok-math">$D^2=d^2+10^2=1300+100=1400$</div>
+    <div class="brok-math">$D=\sqrt{1400}=\sqrt{100\cdot 14}=10\sqrt{14}\approx 37{,}4$</div>
+    <p>Legg merke til at vi aldri trengte $d$ selv, bare $d^2$. Samlet er $D^2=30^2+20^2+10^2$.</p>
+    <p><strong>Svar:</strong> Pinnen kan være omtrent $37{,}4$ cm lang.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pyt-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å legge sammen når kateten er ukjent.</strong></p>
+    <p>Med hypotenus $13$ og katet $5$ skriver noen $\sqrt{13^2+5^2}=\sqrt{194}\approx 13{,}9$. Svaret er lengre enn hypotenusen, og det er umulig for en katet. Riktig er $\sqrt{169-25}=\sqrt{144}=12$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta roten ledd for ledd.</strong></p>
+    <div class="brok-math">$\sqrt{3^2+4^2}\neq 3+4$</div>
+    <p>Venstre side er $\sqrt{25}=5$, mens høyre side er $7$. Vi må regne ut summen under rottegnet før vi tar roten.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å gange med $2$ i stedet for å kvadrere.</strong></p>
+    <p>$6^2$ er $6\cdot 6=36$, ikke $6\cdot 2=12$. Feilen gir $c^2=12+16=28$ i stedet for $c^2=36+64=100$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å bruke feil side i den omvendte setningen.</strong></p>
+    <p>For sidene $7$, $24$ og $25$ tester noen $7^2+25^2=674$ mot $24^2=576$ og konkluderer med at trekanten ikke er rettvinklet. Det er den lengste siden som skal stå alene: $7^2+24^2=625=25^2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å bruke setningen når trekanten ikke er rettvinklet.</strong></p>
+    <p>I en trekant med sidene $8$, $9$ og $12$ gir $\sqrt{8^2+9^2}\approx 12{,}04$, ikke $12$. Pytagoras gjelder bare når vinkelen er nøyaktig $90^\circ$. For andre trekanter trenger vi cosinussetningen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å runde av underveis.</strong></p>
+    <p>I eksempel 9 gir avrunding til $11{,}9$ før vi ganger med $3$ svaret $35{,}7$ m i stedet for $35{,}8$ m. Behold alle sifrene på kalkulatoren til siste steg.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="pyt-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1, uten hjelpemidler.</strong> Her har du ingen kalkulator. Lær deg kvadrattallene opp til $20^2=400$ og triplene i tabellen over. Forenkle røtter ved å finne den største kvadratfaktoren, som $\sqrt{72}=\sqrt{36\cdot 2}=6\sqrt2$. Et overslag avslører grove feil: $\sqrt{40}$ ligger mellom $6$ og $7$, fordi $36\lt 40\lt 49$.</p>
+  <p><strong>Del 2, GeoGebra.</strong> Bruk CAS når tallene er stygge, og skriv kommandoen i besvarelsen.</p>
+  <ul class="brok-list">
+    <li><code>Løs(c^2 = 9^2 + 12^2, c)</code> gir $\{c=-15,\ c=15\}$. Bare den positive løsningen er en lengde.</li>
+    <li><code>sqrt(10^2 + 6.5^2)</code> gir $11{,}93$ når du ber om tilnærmet svar (knappen ≈). GeoGebra bruker punktum som desimaltegn i inntastingen.</li>
+    <li><code>Avstand((-2, 1), (4, 9))</code> i algebrafeltet gir $10$, som i eksempel 7.</li>
+    <li><code>Løs(x^2 + 9^2 = (x + 1)^2, x)</code> gir $\{x=40\}$, som i eksempel 8.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet regner ut hypotenusen på to måter og leter så etter alle pytagoreiske tripler med hypotenus opp til $30$. Funksjonen <code>math.hypot</code> regner ut $\sqrt{a^2+b^2}$ direkte.</p>
+  <pre><code>import math
+
+a, b = 9, 12
+print(math.sqrt(a**2 + b**2))   # 15.0
+print(math.hypot(10, 6.5))      # 11.926860441876563
+
+for c in range(1, 31):
+    for a in range(1, c):
+        for b in range(a, c):
+            if a**2 + b**2 == c**2:
+                print(a, b, c)</code></pre>
+  <p>Løkka skriver ut $11$ tripler, fra <code>3 4 5</code> til <code>18 24 30</code>. Blant dem er <code>20 21 29</code> fra eksempel 3.</p>
+</section>
+
+<section class="brok-section" id="pyt-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Trekant $ABC$ har en rett vinkel i $B$. Hvilken side er hypotenusen?</span></summary>
+    <div class="brok-sjekk-svar">$AC$. Hypotenusen ligger rett overfor den rette vinkelen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Katetene er $1$ og $1$. Finn hypotenusen eksakt.</span></summary>
+    <div class="brok-sjekk-svar">$c=\sqrt{1+1}=\sqrt2\approx 1{,}41$</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hypotenusen er $25$ og den ene kateten er $24$. Hvor lang er den andre kateten?</span></summary>
+    <div class="brok-sjekk-svar">$\sqrt{625-576}=\sqrt{49}=7$</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «$c^2=6^2+8^2=12+16=28$, så $c=\sqrt{28}$.»</span></summary>
+    <div class="brok-sjekk-svar">Kvadratene er regnet som $6\cdot 2$ og $8\cdot 2$. Riktig er $36+64=100$, så $c=10$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Er en trekant med sider $6$, $7$ og $9$ spissvinklet, rettvinklet eller stumpvinklet?</span></summary>
+    <div class="brok-sjekk-svar">$6^2+7^2=36+49=85$ og $9^2=81$. Siden $81\lt 85$, er trekanten spissvinklet.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du skal vise at en trekant med sider $10$, $24$ og $26$ har en rett vinkel. Hvilken setning bruker du, og hvordan?</span></summary>
+    <div class="brok-sjekk-svar">Den omvendte Pytagorassetningen: $10^2+24^2=100+576=676=26^2$. Derfor er vinkelen overfor siden $26$ rett.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="pyt-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7A">7A Pytagorassetningen</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.1">Oppgave 7.1</a></td><td>Finn hypotenusen</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.2">Oppgave 7.2</a></td><td>Finn en ukjent katet</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.3">Oppgave 7.3</a></td><td>Den omvendte setningen, rett eller stump vinkel</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.4">Oppgave 7.4</a></td><td>Stige mot en vegg</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.5">Oppgave 7.5</a></td><td>TV-skjerm med forholdet $16:9$</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.6">Oppgave 7.6</a></td><td>Høyde og areal i likesidet trekant, eksakt</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.7">Oppgave 7.7</a></td><td>Pytagoras som andregradslikning</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7A#oppgave-7.8">Oppgave 7.8</a></td><td>Romdiagonal i en eske</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Oppgavene på kapitteltesten som bruker Pytagoras, er <a href="/oppgaver/kap7/7OP#oppgave-7.OP1">7.OP1</a> (Del 1, eksakt svar).</p>
+</section>
+
+<section class="brok-section" id="pyt-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Du finner</th><th>Regning</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>To kateter</td><td>Hypotenusen</td><td>$c=\sqrt{a^2+b^2}$</td></tr>
+        <tr><td>Hypotenus og katet</td><td>Den andre kateten</td><td>$b=\sqrt{c^2-a^2}$</td></tr>
+        <tr><td>Tre sider</td><td>Type vinkel overfor $c$</td><td>Sammenlign $c^2$ med $a^2+b^2$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Finn hypotenusen først. Den ligger overfor den rette vinkelen og er lengst.</li>
+    <li>Gi eksakte svar i Del 1 og forenkle røttene. Rund av først til slutt i Del 2.</li>
+    <li>Setningen gjelder bare i rettvinklede trekanter.</li>
+  </ul>
+  <p>Pytagoras sier hvordan sidene i én rettvinklet trekant henger sammen. I <a href="/oppgaver/kap7/7B">7B Formlikhet</a> sammenligner vi to trekanter med samme form. Der får du også et nytt bevis for Pytagorassetningen.</p>
+</section>
