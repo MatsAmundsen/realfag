@@ -1,10 +1,10 @@
-<p class="brok-lead">En andregradslikning har den ukjente i andre potens. Her lærer du tre typer som kan løses uten abc-formelen: kvadratrot, felles faktor og produktregelen. Når tallet foran $x^2$ ikke er $1$, bruker vi også abc-formelen fra 3D. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En andregradslikning har den ukjente i andre potens, og den kan ha to, én eller ingen løsninger. I dette delkapitlet løser vi de typene som ikke trenger abc-formelen: kvadratrot, felles faktor og faktorisering med produktregelen. Vi bruker kvadratsetningene og faktoriseringen fra kapittel 2, og vi ser hvorfor metodene gir alle løsningene.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#al-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#al-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#al-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#al-regler" class="brok-nav-card"><span>4</span>Typer og regler</a>
+  <a href="#al-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#al-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#al-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#al-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,11 +20,11 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å kjenne igjen en andregradslikning og skille den fra en førstegradslikning</li>
-    <li>å løse likninger av typen $x^2=k$ med kvadratrot, og vite når det er to, én eller ingen løsninger</li>
+    <li>å kjenne igjen en andregradslikning og skrive den på formen $ax^2+bx+c=0$</li>
+    <li>å løse $x^2=k$ og $(x-p)^2=k$ med kvadratrot, og vite når det er to, én eller ingen løsninger</li>
     <li>å bruke produktregelen når et produkt er lik $0$</li>
-    <li>å løse likninger uten konstantledd ved å sette $x$ utenfor en parentes</li>
-    <li>å flytte alle ledd til én side og faktorisere før du bruker produktregelen</li>
+    <li>å løse likninger uten konstantledd ved å sette $x$ utenfor parentes, uten å dele på $x$</li>
+    <li>å fullføre kvadratet og forstå hvorfor det virker</li>
     <li>å forkaste løsninger som ikke passer i en tekstoppgave</li>
   </ul>
 </section>
@@ -36,10 +36,10 @@
   </div>
   <ul class="brok-list">
     <li>Å løse førstegradslikninger og sette prøve. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
-    <li>Å sette felles faktor utenfor en parentes. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
-    <li>Å faktorisere et andregradsuttrykk. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
-    <li>Kvadratsetningene. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</li>
-    <li>Potenser og kvadratrot. Se <a href="/oppgaver/kap1/1D">1D Potenser</a> og <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Kvadratsetningene og konjugatsetningen. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</li>
+    <li>Felles faktor utenfor parentes. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
+    <li>Å faktorisere andregradsuttrykk med sum og produkt. Se <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</li>
+    <li>Kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
   </ul>
 </section>
 
@@ -48,33 +48,33 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <p>En <strong>andregradslikning</strong> er en likning der den ukjente, etter at likningen er ordnet, står i andre potens og ikke i noen høyere potens. Den kan alltid skrives på formen $ax^2+bx+c=0$, der $a\neq 0$. Eksempler er $x^2=16$, $x^2+6x=0$ og $(x-2)(x+5)=0$. I en førstegradslikning er den høyeste potensen $1$. Likningen $ax+b=0$ med $a\neq 0$ har nøyaktig én løsning. Hvis $a=0$, kan likningen være uten løsning (når $b\neq 0$), eller alle $x$ kan være løsning (når $b=0$), som i 3A eksempel 5. En andregradslikning kan ha to løsninger, én løsning eller ingen.</p>
+  <p>En <strong>andregradslikning</strong> er en likning som etter omforming kan skrives som $ax^2+bx+c=0$, der $a\neq 0$. Tallet $a$ står foran $x^2$, $b$ foran $x$, og $c$ er <strong>konstantleddet</strong>. Eksempler er $x^2=16$, $x^2+6x=0$ og $(x-2)(x+5)=0$. Den siste ser ikke slik ut med en gang, men ganger vi ut, får vi $x^2+3x-10=0$.</p>
+  <p>I 3A så vi at en førstegradslikning med $a\neq 0$ har nøyaktig én løsning. En andregradslikning kan ha to løsninger, én løsning eller ingen. Derfor må vi passe på at metoden vi velger, finner alle.</p>
   <h5>Produktregelen</h5>
-  <p>Hvis $p\cdot q=0$, må $p=0$ eller $q=0$ (eller begge). Det er den eneste regelen vi trenger for å løse en likning som er faktorisert og lik $0$.</p>
-  <h5>Tre typer, tre metoder</h5>
-  <p>Se først på likningen. Hvis den bare har et $x^2$-ledd og et tall, tar du kvadratrot. Hvis konstantleddet mangler, setter du $x$ utenfor. Hvis den har tre ledd, må du faktorisere.</p>
-  <ul class="brok-list">
-    <li><strong>Steg 1.</strong> Ordne likningen. For typer med produktregelen må den ene siden være $0$.</li>
-    <li><strong>Steg 2.</strong> Finnes det bare et $x^2$-ledd og et tall? Isoler $x^2$ og ta kvadratroten, med både pluss og minus. Hvis tallet er negativt, er det ingen løsning.</li>
-    <li><strong>Steg 3.</strong> Finnes det ingen konstantledd? Sett $x$ (eller en felles faktor) utenfor en parentes.</li>
-    <li><strong>Steg 4.</strong> Står et kvadrat av en parentes alene på én side, ta kvadratroten med både pluss og minus og løs to førstegradslikninger. Er det tre ledd? Faktoriser som i 2D. Hvis tallet foran $x^2$ ikke er $1$, finn nullpunktene med abc-formelen (3D) og skriv $a(x-x_1)(x-x_2)$.</li>
-    <li><strong>Steg 5.</strong> Bruk produktregelen på faktorene, løs hver faktor lik $0$, og sett prøve.</li>
-  </ul>
-  <div class="brok-utdyp">
-  <h5>Utdyping: se på likningen før du regner</h5>
-  <ul class="brok-list">
-    <li><strong>Mangler $x$-leddet</strong>, som $3x^2-12=0$: isoler $x^2$ og ta kvadratrot. Husk $\pm$.</li>
-    <li><strong>Mangler konstantleddet</strong>, som $x^2-5x=0$: sett $x$ utenfor parentes og bruk produktregelen. Ikke del på $x$.</li>
-    <li><strong>Er venstresiden et produkt og høyresiden $0$</strong>: produktregelen direkte.</li>
-    <li><strong>Alle tre leddene er med</strong>: prøv sum og produkt hvis tallene er små, ellers abc-formelen (3D).</li>
-  </ul>
-  </div>
+  <p>Den viktigste regelen i delkapitlet handler om produkter. Hvis $p\cdot q=0$, må $p=0$ eller $q=0$. Klarer vi å skrive den ene siden som et produkt og den andre som $0$, blir én andregradslikning til to førstegradslikninger. I $(x-2)(x+5)=0$ må $x-2=0$ eller $x+5=0$, så $x=2$ eller $x=-5$.</p>
+  <p>Regelen gjelder bare for tallet $0$. Fra $p\cdot q=6$ kan vi ikke slutte noe om hver faktor, for $6$ kan være $2\cdot 3$, $1\cdot 6$, $12\cdot\dfrac{1}{2}$ og uendelig mange andre produkter. Derfor ordner vi alltid likningen slik at den ene siden er $0$ før vi faktoriserer.</p>
+  <h5>Se på likningen før du regner</h5>
+  <p>Formen på likningen forteller hvilken metode som er raskest. Mangler $x$-leddet, som i $3x^2-12=0$, isolerer vi $x^2$ og tar kvadratroten med både pluss og minus. Mangler konstantleddet, som i $x^2-5x=0$, er $x$ en felles faktor. Vi setter den utenfor parentes, $x(x-5)=0$, og bruker produktregelen. Står et kvadrat av en parentes alene, som i $(x-3)^2=16$, tar vi kvadratroten av begge sider. Er alle tre leddene med og tallene små, prøver vi å faktorisere med sum og produkt som i 2D.</p>
+  <h5>Fullføre kvadratet</h5>
+  <p>Noen ganger går ikke faktoriseringen i hodet. Da kan vi lage et kvadrat selv. I $x^2+6x=16$ ser vi at $x^2+6x$ er starten på $(x+3)^2=x^2+6x+9$. Legger vi til $9$ på begge sider, får vi $(x+3)^2=25$. Nå står et kvadrat alene, og kvadratroten gir $x+3=5$ eller $x+3=-5$. Tallet vi legger til, er alltid kvadratet av halvparten av tallet foran $x$. Denne metoden er grunnlaget for abc-formelen i 3D.</p>
 </section>
 
-<section class="brok-section" id="al-regler">
+<section class="brok-section" id="al-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Typer andregradslikninger og regler</h4>
+    <h4>Regler og setninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Produktregelen</strong>
+    <p>For alle reelle tall $p$ og $q$ gjelder $p\cdot q=0\Leftrightarrow p=0\ \text{eller}\ q=0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Setning: likningen $x^2=k$</strong>
+    <p>Er $k\gt 0$, har likningen to løsninger, $x=\sqrt{k}$ og $x=-\sqrt{k}$. Er $k=0$, er $x=0$ eneste løsning. Er $k\lt 0$, finnes det ingen reell løsning.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fullføre kvadratet</strong>
+    <p>For hvert tall $b$ er $x^2+bx+\left(\dfrac{b}{2}\right)^2=\left(x+\dfrac{b}{2}\right)^2$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -82,25 +82,18 @@
         <tr><th>Type</th><th>Eksempel</th><th>Metode</th></tr>
       </thead>
       <tbody>
-        <tr><td>Bare $x^2$ og et tall</td><td>$3x^2=48$</td><td>Isoler $x^2$, ta kvadratrot</td></tr>
+        <tr><td>Bare $x^2$ og et tall</td><td>$3x^2=48$</td><td>Isoler $x^2$, ta kvadratrot med $\pm$</td></tr>
         <tr><td>Ingen konstantledd</td><td>$x^2+6x=0$</td><td>Sett $x$ utenfor, produktregelen</td></tr>
         <tr><td>Allerede faktorisert</td><td>$(x-2)(x+5)=0$</td><td>Produktregelen direkte</td></tr>
-        <tr><td>Tre ledd</td><td>$x^2+x-12=0$</td><td>Faktoriser, så produktregelen</td></tr>
-        <tr><td>Kvadrat lik tall</td><td>$(x-3)^2=16$</td><td>Kvadratrot, så løs to førstegradslikninger</td></tr>
+        <tr><td>Kvadrat lik tall</td><td>$(x-3)^2=16$</td><td>Kvadratrot med $\pm$, så to førstegradslikninger</td></tr>
+        <tr><td>Tre ledd, små tall</td><td>$x^2+x-12=0$</td><td>Faktoriser med sum og produkt</td></tr>
+        <tr><td>Tre ledd ellers</td><td>$x^2+6x-16=0$</td><td>Fullfør kvadratet, eller bruk abc-formelen i 3D</td></tr>
       </tbody>
     </table>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Hvor mange løsninger har $x^2=k$?</strong>
-    <p>Hvis $k>0$, er det to løsninger: $x=\sqrt{k}$ og $x=-\sqrt{k}$. Hvis $k=0$, er det én løsning: $x=0$. Hvis $k<0$, er det ingen løsning blant de reelle tallene.</p>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Hvis du kjenner løsningene</strong>
-    <p>Hvis $ax^2+bx+c=0$ ($a\neq 0$) har løsningene $x_1$ og $x_2$, kan uttrykket skrives $a(x-x_1)(x-x_2)$. Hvis det bare er én løsning, er $x_1=x_2$ og uttrykket blir $a(x-x_1)^2$. Hvis det ikke er noen løsning, kan uttrykket ikke skrives som et produkt av to førstegradsuttrykk med reelle tall. Dette er nullpunktfaktorisering. Vi bruker det i 2D og begrunner det i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>. Hvis tallet foran $x^2$ ikke er $1$, er det den sikreste veien til faktorene.</p>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <strong>Produktregelen gjelder bare for $0$</strong>
-    <p>Fra $(x-1)(x-2)=2$ kan du ikke slutte at $x-1=2$ eller $x-2=2$. $x-1=2$ gir $x=3$, som tilfeldigvis er en løsning, men $x-2=2$ gir $x=4$, og $(4-1)(4-2)=6$, ikke $2$. Den andre løsningen $x=0$ blir ikke funnet. Skriv først likningen med $0$ på én side.</p>
+    <strong>Setning: høyst to løsninger</strong>
+    <p>En andregradslikning har aldri mer enn to reelle løsninger.</p>
   </div>
 </section>
 
@@ -109,8 +102,13 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor to løsninger fra kvadratrot?</h5>
-  <p>Både $4\cdot 4$ og $(-4)\cdot(-4)$ er $16$. Derfor har $x^2=16$ de to løsningene $x=4$ og $x=-4$. Du kan også se det slik: $x^2-16=0$ er konjugatsetningen baklengs, altså $(x-4)(x+4)=0$, og produktregelen gir $x=4$ eller $x=-4$. For $x^2=0$ er $x=0$ den eneste løsningen, fordi $x\cdot x=0$ bare når $x=0$.</p>
+  <h5>Bevis for produktregelen</h5>
+  <p>Anta at $p\cdot q=0$. Er $p=0$, er påstanden oppfylt. Er $p\neq 0$, kan vi dele begge sider på $p$, og da får vi $q=\dfrac{0}{p}=0$. I begge tilfeller er minst én av faktorene $0$. Den andre veien er enkel: er $p=0$ eller $q=0$, blir produktet $0$. Regelen er derfor en ekvivalens.</p>
+  <h5>Hvorfor har $x^2=k$ to løsninger når $k\gt 0$?</h5>
+  <p>Vi skriver om likningen slik at produktregelen kan brukes. Konjugatsetningen fra 2B gir</p>
+  <div class="brok-math">$x^2-k=\left(x-\sqrt{k}\right)\left(x+\sqrt{k}\right)$</div>
+  <p>Likningen $x^2=k$ er derfor ekvivalent med $\left(x-\sqrt{k}\right)\left(x+\sqrt{k}\right)=0$. Produktregelen gir $x=\sqrt{k}$ eller $x=-\sqrt{k}$, og det finnes ingen andre løsninger. Er $k=0$, står det $x\cdot x=0$, og produktregelen gir bare $x=0$. Er $k\lt 0$, kan ingen $x$ passe, fordi et reelt tall ganget med seg selv aldri er negativt: produktet av to positive tall er positivt, og produktet av to negative tall er også positivt.</p>
+  <p>Figuren viser det samme grafisk. Løsningene av $x^2=k$ er $x$-verdiene der parabelen $y=x^2$ møter den vannrette linja $y=k$.</p>
   <figure class="fm-figur" id="fig-3C-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 418" role="img" aria-labelledby="t-3C-1 d-3C-1" style="max-width:100%;height:auto">
 <title id="t-3C-1">Parabelen y = x² og linja y = k: to, én eller ingen skjæringer</title>
@@ -165,14 +163,17 @@
 </svg>
     <figcaption>Parabelen y = x² og linja y = k for k > 0, k = 0 og k < 0.</figcaption>
   </figure>
-  <h5>Hvorfor ingen løsning for $x^2=-9$?</h5>
-  <p>Et reelt tall ganget med seg selv er aldri negativt. Likningen har derfor ingen løsning. Vi skriver $L=\emptyset$.</p>
-  <h5>Hvorfor virker produktregelen?</h5>
-  <p>Anta at $p\cdot q=0$. Hvis $p=0$, er vi ferdige. Hvis $p\neq 0$, kan vi dele begge sider på $p$ og får $q=0$. Altså er minst én av faktorene $0$.</p>
-  <h5>Hvorfor kan vi ikke dele på $x$?</h5>
-  <p>I $x^2=5x$ kan det virke greit å dele på $x$ og få $x=5$. Men $x=0$ er også en løsning. Den forsvinner. Å dele på $x$ er å anta at $x\neq 0$. Flytt heller alt over, $x^2-5x=0$, og sett $x$ utenfor: $x(x-5)=0$.</p>
+  <p>Når $k=16$, skjærer linja parabelen i $x=-4$ og $x=4$. Når $k=0$, berører linja parabelen bare i origo. Når $k=-9$, ligger linja under hele parabelen, og da finnes det ingen løsning.</p>
+  <h5>Hvorfor mister vi en løsning når vi deler på $x$?</h5>
+  <p>I $x^2=5x$ er det fristende å dele på $x$ og få $x=5$. Men å dele på $x$ er bare lov når $x\neq 0$, så vi har stilltiende antatt at $x=0$ ikke er en løsning. Det er feil, for $0^2=5\cdot 0$. Den sikre veien er å trekke fra $5x$: $x^2-5x=0$, altså $x(x-5)=0$. Produktregelen gir både $x=0$ og $x=5$.</p>
+  <h5>Fullføre kvadratet som et areal</h5>
+  <p>Tenk på $x^2+6x$ som et areal når $x\gt 0$. Leddet $x^2$ er et kvadrat med side $x$. Leddet $6x$ deler vi i to rektangler på $3\cdot x$ og legger dem langs to av sidene i kvadratet. Da mangler det bare et lite hjørne for at figuren skal bli et stort kvadrat med side $x+3$. Hjørnet er et kvadrat med side $3$ og areal $9$. Derfor er $x^2+6x+9=(x+3)^2$. Det er den første kvadratsetningen lest baklengs, og den samme tegningen med bokstaver ser du i 3D.</p>
+  <p>For $x^2+6x=16$ legger vi hjørnet til på begge sider: $(x+3)^2=25$. Da er $x+3=5$ eller $x+3=-5$, altså $x=2$ eller $x=-8$. Arealtegningen gjelder bare for positive lengder, men regningen gjelder for alle reelle $x$, fordi den bygger på kvadratsetningen.</p>
   <h5>Hvorfor høyst to løsninger?</h5>
-  <p>Anta at likningen har en løsning $x_1$. Da kan uttrykket skrives som $(x-x_1)$ ganger en førstegradsfaktor, og den faktoren gir høyst én ny løsning. Derfor er det aldri flere enn to. Hvis likningen ikke har noen løsning, som $x^2+9=0$, er det null løsninger. Hvorfor en løsning gir en faktor, viser vi i 3G.</p>
+  <p>Vi deler likningen på $a$ og kaller de nye tallene $p$ og $q$, slik at den blir $x^2+px+q=0$. Anta at $r$ er en løsning, altså $r^2+pr+q=0$. Vi trekker denne likheten fra venstre side:</p>
+  <div class="brok-math">$x^2+px+q=\left(x^2+px+q\right)-\left(r^2+pr+q\right)=\left(x^2-r^2\right)+p(x-r)$</div>
+  <div class="brok-math">$=(x-r)(x+r)+p(x-r)=(x-r)(x+r+p)$</div>
+  <p>Likningen er altså $(x-r)(x+r+p)=0$. Produktregelen gir $x=r$ eller $x=-r-p$. Hver løsning er ett av disse to tallene. Dermed kan det ikke finnes mer enn to løsninger. Er de to tallene like, har likningen bare én løsning.</p>
 </section>
 
 <section class="brok-section" id="al-eksempler">
@@ -181,64 +182,77 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Løs $3x^2=48$.</p>
-    <p><em>Tenk slik:</em> Del på $3$ for å få $x^2$ alene, og ta kvadratroten med både pluss og minus.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $3x^2=48$.</p>
+    <p><em>Tenk slik:</em> Det finnes ingen $x$-ledd. Del på $3$ for å få $x^2$ alene, og ta kvadratroten med både pluss og minus.</p>
     <div class="brok-math">$3x^2=48\ \Rightarrow\ x^2=16\ \Rightarrow\ x=4\ \text{eller}\ x=-4$</div>
+    <p>Prøve: $3\cdot 4^2=3\cdot(-4)^2=48$.</p>
+    <p><strong>Svar:</strong> $x=4$ eller $x=-4$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs $x^2+9=0$.</p>
-    <p><em>Tenk slik:</em> Isoler $x^2$. Hva må kvadratet være?</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $x^2+9=0$.</p>
+    <p><em>Tenk slik:</em> Isoler $x^2$, og se på fortegnet til tallet på den andre siden.</p>
     <div class="brok-math">$x^2+9=0\ \Rightarrow\ x^2=-9$</div>
-    <p>Et reelt tall i andre potens kan ikke være negativt. Derfor har likningen ingen løsning. $L=\emptyset$.</p>
+    <p>Et reelt tall i andre potens kan ikke være negativt.</p>
+    <p><strong>Svar:</strong> Ingen løsning, $L=\emptyset$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Løs $(x-3)^2=16$.</p>
-    <p><em>Tenk slik:</em> Kvadratet står alene på venstre side. Ta kvadratroten med begge fortegn, og løs så to enkle likninger.</p>
-    <div class="brok-math">$x-3=4\ \text{eller}\ x-3=-4\ \Rightarrow\ x=7\ \text{eller}\ x=-1$</div>
-    <p>Prøve for $x=-1$: $(-1-3)^2=(-4)^2=16$. Prøve for $x=7$: $(7-3)^2=16$.</p>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Løs $4x^2+12x=0$.</p>
-    <p><em>Tenk slik:</em> Begge ledd har felles faktor $4x$. Sett den utenfor og bruk produktregelen.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $4x^2+12x=0$.</p>
+    <p><em>Tenk slik:</em> Konstantleddet mangler. Begge ledd har den felles faktoren $4x$.</p>
     <div class="brok-math">$4x(x+3)=0\ \Rightarrow\ 4x=0\ \text{eller}\ x+3=0\ \Rightarrow\ x=0\ \text{eller}\ x=-3$</div>
+    <p>Prøve for $x=-3$: $4\cdot 9+12\cdot(-3)=36-36=0$.</p>
+    <p><strong>Svar:</strong> $x=0$ eller $x=-3$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Løs $(x+2)(x-5)=0$.</p>
-    <p><em>Tenk slik:</em> Likningen er allerede faktorisert og lik $0$. Sett hver faktor lik $0$.</p>
-    <div class="brok-math">$x+2=0\ \text{eller}\ x-5=0\ \Rightarrow\ x=-2\ \text{eller}\ x=5$</div>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs $(x-3)^2=16$.</p>
+    <p><em>Tenk slik:</em> Kvadratet står alene. Ta kvadratroten med begge fortegn, og løs to førstegradslikninger. Ikke gang ut.</p>
+    <div class="brok-math">$x-3=4\ \text{eller}\ x-3=-4\ \Rightarrow\ x=7\ \text{eller}\ x=-1$</div>
+    <p>Prøve: $(7-3)^2=4^2=16$ og $(-1-3)^2=(-4)^2=16$.</p>
+    <p><strong>Svar:</strong> $x=7$ eller $x=-1$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Løs $x^2+x=12$.</p>
-    <p><em>Tenk slik:</em> Flytt $12$ over slik at høyre side blir $0$. Finn to tall med produkt $-12$ og sum $1$, som i 2D.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+x=12$.</p>
+    <p><em>Tenk slik:</em> Høyre side er ikke $0$, så produktregelen kan ikke brukes ennå. Flytt $12$ over, og finn to tall med produkt $-12$ og sum $1$, som i 2D. Det er $4$ og $-3$.</p>
     <div class="brok-math">$x^2+x-12=0\ \Rightarrow\ (x+4)(x-3)=0\ \Rightarrow\ x=-4\ \text{eller}\ x=3$</div>
-    <p>Prøve for $x=-4$: $16-4=12$. Prøve for $x=3$: $9+3=12$.</p>
+    <p>Prøve: $(-4)^2+(-4)=12$ og $3^2+3=12$.</p>
+    <p><strong>Svar:</strong> $x=-4$ eller $x=3$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> Løs $2x^2+5x-3=0$.</p>
-    <p><em>Tenk slik:</em> Tallet foran $x^2$ er ikke $1$. Abc-formelen (3D) gir løsningene direkte. Faktoriseringen $2(x-x_1)(x-x_2)$ (nullpunktfaktorisering fra 2D) viser sammenhengen mellom løsninger og faktorer, og lar deg sjekke svaret.</p>
-    <div class="brok-math">$x=\dfrac{-5\pm\sqrt{5^2-4\cdot 2\cdot(-3)}}{2\cdot 2}=\dfrac{-5\pm 7}{4}\ \Rightarrow\ x=\dfrac{1}{2}\ \text{eller}\ x=-3$</div>
-    <div class="brok-math">$2x^2+5x-3=2\left(x-\dfrac{1}{2}\right)(x+3)=(2x-1)(x+3)$</div>
-    <p><strong>Alternativ måte (ac-metoden).</strong> Produktet av $2$ og $-3$ er $-6$. To tall med produkt $-6$ og sum $5$ er $-1$ og $6$. Del midtleddet og grupper: $2x^2-x+6x-3=x(2x-1)+3(2x-1)=(2x-1)(x+3)$. Begge metodene gir samme faktorer.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $5x^2=20x$.</p>
+    <p><em>Tenk slik:</em> Ikke del på $x$. Samle alt på én side og sett den felles faktoren $5x$ utenfor.</p>
+    <div class="brok-math">$5x^2-20x=0\ \Rightarrow\ 5x(x-4)=0\ \Rightarrow\ x=0\ \text{eller}\ x=4$</div>
+    <p>Hadde vi delt på $5x$, ville vi bare funnet $x=4$.</p>
+    <p><strong>Svar:</strong> $x=0$ eller $x=4$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> Et rektangel har areal $60$. Lengden er $4$ mer enn bredden. Finn sidene.</p>
-    <p><em>Tenk slik:</em> La bredden være $x$. Da er lengden $x+4$. Sett opp arealet, flytt alt til én side og faktoriser.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+6x=16$ ved å fullføre kvadratet.</p>
+    <p><em>Tenk slik:</em> Halvparten av $6$ er $3$, og $3^2=9$. Legg til $9$ på begge sider, så blir venstre side et fullstendig kvadrat.</p>
+    <div class="brok-math">$x^2+6x+9=16+9\ \Rightarrow\ (x+3)^2=25\ \Rightarrow\ x+3=\pm 5$</div>
+    <div class="brok-math">$x=-3+5=2\ \text{eller}\ x=-3-5=-8$</div>
+    <p>Kontroll ved faktorisering: $x^2+6x-16=(x+8)(x-2)$.</p>
+    <p><strong>Svar:</strong> $x=2$ eller $x=-8$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et rektangel har areal $60\ \text{cm}^2$. Lengden er $4$ cm mer enn bredden. Finn sidene.</p>
+    <p><em>Tenk slik:</em> La bredden være $x$ cm. Da er lengden $x+4$ cm. Sett opp arealet, flytt alt til én side og faktoriser.</p>
     <div class="brok-math">$x(x+4)=60\ \Rightarrow\ x^2+4x-60=0\ \Rightarrow\ (x+10)(x-6)=0$</div>
-    <p>Løsningene er $x=-10$ og $x=6$. En bredde kan ikke være negativ. Derfor er $x=6$. Sidene er $6$ og $10$. Prøve: $6\cdot 10=60$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $5x^2=20x$.</p>
-    <p><em>Tenk slik:</em> Samle alt på én side og sett felles faktor utenfor.</p>
-    <div class="brok-math">$5x^2-20x=0 \ \Rightarrow\ 5x(x-4)=0 \ \Rightarrow\ x=0 \ \text{eller}\ x=4$</div>
-    <p>Hadde du delt på $x$, ville du mistet løsningen $x=0$.</p>
+    <p>Likningen gir $x=-10$ eller $x=6$. En bredde kan ikke være negativ, så vi forkaster $x=-10$. Prøve: $6\cdot 10=60$.</p>
+    <p><strong>Svar:</strong> Bredden er $6$ cm og lengden $10$ cm.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $(2x-1)^2=9$ og $x^2-6x+9=0$.</p>
-    <p><em>Tenk slik:</em> Den første har et kvadrat alene på venstre side. Den andre er et fullstendig kvadrat.</p>
-    <div class="brok-math">$2x-1=\pm 3 \ \Rightarrow\ x=2 \ \text{eller}\ x=-1$</div>
-    <div class="brok-math">$x^2-6x+9=(x-3)^2=0 \ \Rightarrow\ x=3$</div>
-    <p>Den andre likningen har bare én løsning. Begge faktorene $(x-3)$ gir samme tall.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $(2x-1)^2=(x+4)^2$.</p>
+    <p><em>Tenk slik:</em> To kvadrater er like når grunntallene er like, eller når de er motsatte tall. Det følger av $u^2=v^2\Leftrightarrow u^2-v^2=0\Leftrightarrow(u-v)(u+v)=0$.</p>
+    <div class="brok-math">$2x-1=x+4\ \text{eller}\ 2x-1=-(x+4)$</div>
+    <div class="brok-math">$x=5\ \text{eller}\ 3x=-3\ \Rightarrow\ x=5\ \text{eller}\ x=-1$</div>
+    <p>Prøve: $x=5$ gir $9^2=9^2$, og $x=-1$ gir $(-3)^2=3^2$.</p>
+    <p><strong>Svar:</strong> $x=5$ eller $x=-1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Sidene i ett kvadrat er $3$ cm lengre enn sidene i et annet. Til sammen har kvadratene areal $117\ \text{cm}^2$. Finn sidene. Kontroller med CAS.</p>
+    <p><em>Tenk slik:</em> La sidene i det lille kvadratet være $x$ cm. Det store har da sider $x+3$. Sett opp summen av arealene, ordne likningen og del på $2$ før du faktoriserer.</p>
+    <div class="brok-math">$x^2+(x+3)^2=117\ \Rightarrow\ 2x^2+6x+9=117\ \Rightarrow\ 2x^2+6x-108=0$</div>
+    <div class="brok-math">$x^2+3x-54=0\ \Rightarrow\ (x+9)(x-6)=0\ \Rightarrow\ x=-9\ \text{eller}\ x=6$</div>
+    <p>En side kan ikke være negativ, så $x=6$. I GeoGebra CAS gir <code>Løs(x^2+(x+3)^2=117)</code> løsningene $x=-9$ og $x=6$. Prøve: $36+81=117$.</p>
+    <p><strong>Svar:</strong> Sidene er $6$ cm og $9$ cm.</p>
   </div>
 </section>
 
@@ -247,30 +261,29 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å glemme den negative roten.</strong></p>
-    <p>Fra $x^2=9$ får du både $x=3$ og $x=-3$. Prøv med $x=-3$. Da er $(-3)^2=9$. Å skrive bare $x=3$ gir ett svar for lite.</p>
+    <p>Fra $x^2=9$ skriver mange bare $x=3$. Men $(-3)^2=9$, så $x=-3$ er også en løsning. Skriv $x=\pm 3$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å dele på $x$.</strong></p>
-    <p>Fra $x^2=5x$ gir deling på $x$ bare $x=5$. Men $x=0$ er også en løsning, siden $0^2=5\cdot 0$. Skriv $x(x-5)=0$ i stedet.</p>
+    <p>Fra $x^2=5x$ gir deling på $x$ bare $x=5$. Men $0^2=5\cdot 0$, så $x=0$ er også en løsning. Skriv $x(x-5)=0$ i stedet.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å bruke produktregelen når produktet ikke er $0$.</strong></p>
-    <p>Likningen $(x+1)(x+3)=8$ er ikke løst av $x+1=8$ eller $x+3=8$. Prøv med $x=7$. Da er $(7+1)(7+3)=80$, ikke $8$. Gang ut og flytt: $x^2+4x-5=0$, altså $(x+5)(x-1)=0$ og $x=-5$ eller $x=1$.</p>
+    <p>Fra $(x+1)(x+3)=8$ skriver noen $x+1=8$ eller $x+3=8$. Prøv med $x=7$: $(7+1)(7+3)=80$, ikke $8$. Gang ut og flytt: $x^2+4x-5=0$, altså $(x+5)(x-1)=0$ og $x=-5$ eller $x=1$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å beholde en løsning som ikke passer i teksten.</strong></p>
-    <p>I eksempel 8 gir likningen også $x=-10$. En bredde på $-10$ gir ingen mening. Derfor forkastes den. Les alltid svaret opp mot oppgaven.</p>
+    <p><strong>Feil 4: å ta kvadratroten av hvert ledd.</strong></p>
+    <p>Fra $x^2+16=25$ skriver noen $x+4=5$ og får $x=1$. Men $1^2+16=17$. Isoler kvadratet først: $x^2=9$, så $x=\pm 3$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 5: å blande kvadratsetningen med konjugatsetningen.</strong></p>
-    <div class="brok-math">$(x-3)^2 \neq x^2-9$</div>
-    <p>Prøv med $x=5$. Venstre side er $4$, og høyre side er $16$. Kvadratet har et ledd i midten. Ved $(x-3)^2=16$ kan du ikke gange ut slik. Ta kvadratrot som i eksempel 3, eller se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</p>
+    <p>Noen skriver $(x-3)^2$ som $x^2-9$. Med $x=5$ er $(5-3)^2=4$, men $5^2-9=16$. Riktig er $(x-3)^2=x^2-6x+9$, men ved $(x-3)^2=16$ er det enklest ikke å gange ut i det hele tatt.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett hver løsning inn i den opprinnelige likningen. En likning med to løsninger skal stemme for begge. Prøven viser at løsningene du har, er riktige. Den viser ikke at du har funnet alle. Husk at en andregradslikning kan ha to løsninger.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å beholde en løsning som ikke passer i teksten.</strong></p>
+    <p>I eksempel 8 gir likningen også $x=-10$. En bredde på $-10$ cm gir ingen mening, så den forkastes. Les alltid svaret opp mot oppgaven.</p>
   </div>
 </section>
 
@@ -279,15 +292,33 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere løsningene dine.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Likningene i 3C er laget for å løses for hånd. Vis omformingen til et produkt lik $0$ eller til et kvadrat lik et tall, og skriv begge løsningene. Prøven viser at løsningene du har funnet, stemmer, men ikke at du har funnet alle. Derfor er det metoden som må være riktig.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS kan du kontrollere svar og faktorer.</p>
   <ul class="brok-list">
-    <li><code>Løs(x^2+x=12)</code> skal gi løsningene $x=-4$ og $x=3$.</li>
-    <li><code>Faktoriser(x^2+x-12)</code> skal gi de samme faktorene, kanskje i en annen rekkefølge: $(x+4)$ og $(x-3)$.</li>
+    <li><code>Løs(x^2+x=12)</code> gir løsningene $x=-4$ og $x=3$, som i eksempel 5.</li>
+    <li><code>Faktoriser(x^2+x-12)</code> gir de samme faktorene, kanskje i en annen rekkefølge: $(x+4)(x-3)$.</li>
+    <li><code>Løs(x^2+9=0)</code> gir en tom liste, som i eksempel 2.</li>
+    <li><code>Løs(x^2+(x+3)^2=117)</code> gir $x=-9$ og $x=6$, som i eksempel 10.</li>
   </ul>
-  <p><strong>Regneark.</strong> Skriv en kandidat for $x$ i A1 og regn ut venstre side minus høyre side i B1: <code>=A1^2+A1-12</code>. En løsning gir $0$. Prøv $-4$, $3$ og $2$.</p>
-  <p><strong>Python.</strong> Programmet setter to løsninger inn i likningen fra eksempel 6 og skriver ut venstre side minus høyre side. Begge skal gi $0$.</p>
-  <pre><code>for x in (-4, 3):
-    print(x**2 + x - 12)   # 0 og 0</code></pre>
+  <p><strong>Python.</strong> Det første programmet går gjennom heltallene fra $-10$ til $10$ og skriver ut dem som passer i $x^2+x-12=0$. Det finner bare heltallsløsninger i dette intervallet, men her vet vi fra setningen om høyst to løsninger at det ikke finnes flere.</p>
+  <pre><code>for x in range(-10, 11):
+    if x**2 + x - 12 == 0:
+        print(x)
+# -4
+# 3</code></pre>
+  <p>Det andre programmet følger setningen om $x^2=k$ og skriver ut løsningene for tre verdier av $k$.</p>
+  <pre><code>from math import sqrt
+
+for k in (16, 0, -9):
+    if k &gt; 0:
+        print(k, sqrt(k), -sqrt(k))
+    elif k == 0:
+        print(k, 0)
+    else:
+        print(k, "ingen reell løsning")
+# 16 4.0 -4.0
+# 0 0
+# -9 ingen reell løsning</code></pre>
 </section>
 
 <section class="brok-section" id="al-sjekk">
@@ -295,22 +326,30 @@
     <div class="brok-num">?</div>
     <h4>Sjekk at du har forstått</h4>
   </div>
-  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <p>Svar for deg selv før du åpner svaret.</p>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $x^2=49$.</span></summary>
     <div class="brok-sjekk-svar">$x=7$ eller $x=-7$.</div>
   </details>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $x(x+3)=0$.</span></summary>
-    <div class="brok-sjekk-svar">$x=0$ eller $x=-3$.</div>
+    <div class="brok-sjekk-svar">Produktregelen gir $x=0$ eller $x+3=0$, altså $x=0$ eller $x=-3$.</div>
   </details>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor har $x^2=-4$ ingen reell løsning?</span></summary>
-    <div class="brok-sjekk-svar">Et kvadrat av et reelt tall er aldri negativt.</div>
+    <div class="brok-sjekk-svar">Et reelt tall ganget med seg selv er aldri negativt. Grafisk ligger linja $y=-4$ under hele parabelen $y=x^2$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Kan du bruke produktregelen på $(x-1)(x+2)=4$?</span></summary>
-    <div class="brok-sjekk-svar">Nei, produktet må være $0$. Gang ut og samle alt på én side først.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev løser $(x-1)(x+2)=4$ med $x-1=4$ eller $x+2=4$ og får $x=5$ eller $x=2$.</span></summary>
+    <div class="brok-sjekk-svar">Produktregelen gjelder bare når produktet er $0$. Riktig: $x^2+x-2=4$, altså $x^2+x-6=0$ og $(x+3)(x-2)=0$. Løsningene er $x=-3$ og $x=2$. At $x=2$ ble riktig, var tilfeldig, og $x=5$ gir $4\cdot 7=28$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Velg metode og løs: a) $2x^2-18=0$, b) $x^2-7x=0$, c) $x^2-7x+12=0$.</span></summary>
+    <div class="brok-sjekk-svar">a) Kvadratrot: $x^2=9$, så $x=\pm 3$. b) Felles faktor: $x(x-7)=0$, så $x=0$ eller $x=7$. c) Sum og produkt: $(x-3)(x-4)=0$, så $x=3$ eller $x=4$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvilket tall må du legge til på begge sider av $x^2+10x=11$ for å fullføre kvadratet, og hva blir løsningene?</span></summary>
+    <div class="brok-sjekk-svar">$\left(\dfrac{10}{2}\right)^2=25$. Da er $(x+5)^2=36$, så $x+5=\pm 6$, og $x=1$ eller $x=-11$.</div>
   </details>
 </section>
 
@@ -319,25 +358,25 @@
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.7">Oppgave 3.7</a></td><td>Forklar andregradslikninger og produktregelen med eksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.7">Oppgave 3.7</a></td><td>Forklare andregradslikninger og produktregelen med eksempel</td></tr>
         <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.8">Oppgave 3.8</a></td><td>Likninger av typen $x^2=k$</td></tr>
         <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.9">Oppgave 3.9</a></td><td>Produktregelen og felles faktor</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.28">Ekstraøving 1 (3.28)</a></td><td>Kvadratrot, produktregelen og felles faktor</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.29">Ekstraøving 2 (3.29)</a></td><td>Rektangel med gitt areal</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.44">Ekstraøving 3 (3.44)</a></td><td>Kvadratrot og produktregelen, også fullstendig kvadrat</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.45">Ekstraøving 4 (3.45)</a></td><td>Flytt alt til venstre og faktoriser</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.46">Ekstraøving 5 (3.46)</a></td><td>Tekstoppgaver som gir andregradslikninger</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.28">Oppgave 3.28</a></td><td>Kvadratrot, produktregelen og felles faktor</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.29">Oppgave 3.29</a></td><td>Rektangel med gitt areal</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.44">Oppgave 3.44</a></td><td>Kvadratrot og produktregelen, også fullstendig kvadrat</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.45">Oppgave 3.45</a></td><td>Flytt alt til venstre og faktoriser</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3C#oppgave-3.46">Oppgave 3.46</a></td><td>Tekstoppgaver som gir andregradslikninger</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3C har 14 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>, som løser alle andregradslikninger.</p>
+  <p>I oppgave 3.7 b) kan du bruke beviset for produktregelen fra Hvorfor stemmer det. Oppgave 3.29 og 3.46 ligner eksempel 8 og 10, så husk å forkaste løsninger som ikke passer i teksten.</p>
 </section>
 
 <section class="brok-section" id="al-oppsummering">
@@ -352,16 +391,17 @@
       </thead>
       <tbody>
         <tr><td>Bare $x^2$ og tall</td><td>$x^2=16\Rightarrow x=\pm 4$</td><td>Både pluss og minus</td></tr>
-        <tr><td>Ingen løsning</td><td>$x^2=-9$</td><td>$L=\emptyset$</td></tr>
+        <tr><td>Negativt kvadrat</td><td>$x^2=-9$</td><td>$L=\emptyset$</td></tr>
         <tr><td>Ingen konstantledd</td><td>$x^2+6x=0\Rightarrow x(x+6)=0$</td><td>Aldri del på $x$</td></tr>
-        <tr><td>Faktorisert</td><td>$(x-2)(x+5)=0$</td><td>Hver faktor lik $0$</td></tr>
-        <tr><td>Tre ledd</td><td>$x^2+x-12=0$</td><td>Flytt alt til én side, faktoriser</td></tr>
+        <tr><td>Produkt lik $0$</td><td>$(x-2)(x+5)=0$</td><td>Hver faktor lik $0$</td></tr>
+        <tr><td>Tre ledd</td><td>$x^2+6x=16\Rightarrow(x+3)^2=25$</td><td>Faktoriser eller fullfør kvadratet</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Produktregelen gjelder bare når produktet er $0$.</li>
-    <li>Sett prøve for hver løsning, og forkast de som ikke passer i teksten.</li>
-    <li>Hvis tallet foran $x^2$ ikke er $1$, bruker du nullpunktfaktorisering og abc-formelen i 3D.</li>
+    <li>Produktregelen gjør en andregradslikning om til to førstegradslikninger, men bare når den ene siden er $0$.</li>
+    <li>En andregradslikning har høyst to løsninger.</li>
+    <li>Sett prøve for hver løsning, og forkast løsninger som ikke passer i teksten.</li>
   </ul>
+  <p>Fullføring av kvadratet virker på alle andregradslikninger. Gjør vi det én gang med bokstavene $a$, $b$ og $c$, får vi en formel som løser hver andregradslikning direkte. Det er abc-formelen i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</p>
 </section>

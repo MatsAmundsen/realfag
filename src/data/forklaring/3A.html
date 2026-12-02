@@ -1,10 +1,10 @@
-<p class="brok-lead">En likning er en påstand med en ukjent. Som regel er den sann for noen verdier av den ukjente. Av og til er den sann for alle verdier, eller for ingen. Å løse likningen er å finne alle verdiene som gjør den sann. Metoden er alltid den samme: du gjør det samme på begge sider av likhetstegnet. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En likning er en påstand om at to uttrykk er like, og å løse den er å finne alle tall som gjør påstanden sann. I kapittel 2 lærte vi å skrive om uttrykk uten å endre verdien. Nå bruker vi de samme omskrivingene på begge sider av et likhetstegn, og vi ser hvorfor de ikke endrer løsningene.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#fl-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#fl-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#fl-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#fl-regler" class="brok-nav-card"><span>4</span>Reglene</a>
+  <a href="#fl-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#fl-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#fl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -21,10 +21,10 @@
   </div>
   <ul class="brok-list">
     <li>å forklare hva en likning, en løsning og en løsningsmengde er</li>
-    <li>å løse førstegradslikninger, også med parenteser og brøker</li>
-    <li>å sette prøve på svaret og forklare hvorfor du gjør det</li>
-    <li>å gjøre en tekst om til en likning og løse den</li>
-    <li>å kjenne igjen likninger uten løsning og likninger som stemmer for alle reelle tall</li>
+    <li>å løse førstegradslikninger med parenteser, brøker og desimaltall</li>
+    <li>å begrunne hvorfor de tillatte stegene gir en likning med de samme løsningene</li>
+    <li>å kjenne igjen likninger uten løsning og likninger som er sanne for alle reelle tall</li>
+    <li>å gjøre en tekst om til en likning, løse den og kontrollere svaret mot teksten</li>
   </ul>
 </section>
 
@@ -34,9 +34,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Bokstavuttrykk: å gange ut parenteser og trekke sammen. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Regning med negative tall og regnerekkefølge. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
     <li>Brøk og fellesnevner. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
-    <li>Negative tall og regneregler. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Å gange ut parenteser og trekke sammen like ledd. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Forskjellen på implikasjon og ekvivalens. Se <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</li>
   </ul>
 </section>
 
@@ -45,55 +46,124 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <p>En <strong>likning</strong> består av to uttrykk med et likhetstegn mellom, for eksempel $3x+2=14$. Bokstaven $x$ er den <strong>ukjente</strong>. En <strong>løsning</strong> er et tall som gjør at begge sidene blir like. Her er $x=4$ en løsning, siden $3\cdot 4+2=14$. Alle løsningene til en likning kalles <strong>løsningsmengden</strong>. Den skrives $L$.</p>
-  <p>En <strong>førstegradslikning</strong> har ukjent bare i første potens. Det er ingen $x^2$, og $x$ står ikke i nevner. Det gjelder etter at du har ganget ut og trukket sammen. Noen likninger mister $x$ underveis, se eksempel 5.</p>
+  <p>En <strong>likning</strong> består av to uttrykk med et likhetstegn mellom, for eksempel $3x+2=14$. Bokstaven $x$ er den <strong>ukjente</strong>. Et tall er en <strong>løsning</strong> hvis begge sidene får samme verdi når vi setter tallet inn for $x$. Her er $x=4$ en løsning, fordi $3\cdot 4+2=14$. Mengden av alle løsningene kaller vi <strong>løsningsmengden</strong> og skriver $L$.</p>
+  <p>Likningen er en <strong>førstegradslikning</strong> når den ukjente bare står i første potens etter at vi har ganget ut og trukket sammen. Da finnes det ingen $x^2$, og $x$ står ikke i en nevner. De fleste førstegradslikninger har nøyaktig én løsning, men vi skal se at det finnes to unntak.</p>
   <h5>Gjør det samme på begge sider</h5>
-  <p>Tenk på en vekt i balanse. Legger du like mye på begge skålene, er den fortsatt i balanse. Slik er det med likninger. Du kan legge til eller trekke fra det samme på begge sider. Du kan også gange eller dele begge sider med det samme tallet, så lenge tallet ikke er $0$. Målet er å få $x$ alene på én side.</p>
-  <p>Når du sier at du «flytter over og bytter fortegn», er det en snarvei. Du trekker egentlig fra det samme tallet på begge sider.</p>
-  <h5>Fem steg</h5>
-  <ul class="brok-list">
-    <li><strong>Steg 1.</strong> Gang ut parenteser. Husk at minus foran en parentes snur alle fortegn inni.</li>
-    <li><strong>Steg 2.</strong> Er det brøker? Gang alle ledd med fellesnevneren.</li>
-    <li><strong>Steg 3.</strong> Samle leddene med $x$ på én side og tallene på den andre.</li>
-    <li><strong>Steg 4.</strong> Trekk sammen.</li>
-    <li><strong>Steg 5.</strong> Del med tallet foran $x$. Sett så prøve.</li>
-  </ul>
+  <p>En likning ligner en vekt i balanse. Tar vi bort like mye fra begge skålene, er vekten fortsatt i balanse. Det samme skjer når vi deler innholdet på begge skålene i like mange like deler. Målet er å få $x$ alene på én side.</p>
+  <figure class="fm-figur" id="fig-3A-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 372" role="img" aria-labelledby="t-3A-1 d-3A-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-3A-1">Likningen 3x + 2 = 14 som en vekt i balanse</title>
+<desc id="d-3A-1">Tre vekter i balanse under hverandre. Øverst ligger tre blå bokser med x og to små oransje lodd på venstre side, og 14 små lodd på høyre side: 3x + 2 = 14. Vi tar bort 2 lodd på begge sider. I midten ligger tre bokser med x til venstre og 12 lodd til høyre: 3x = 12. Vi deler begge sider i tre like deler. Nederst ligger én boks med x til venstre og 4 lodd til høyre: x = 4. Vekten er i balanse hele tiden fordi vi gjør det samme på begge sider.</desc>
+<line x1="166" y1="84" x2="470" y2="84" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<path d="M318 86 L300 118 L336 118 Z" fill="var(--fig-guide,#888)" fill-opacity="0.3" stroke="var(--fig-guide,#888)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<rect x="160.5" y="50" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="176.5" y="72" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="196.5" y="50" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="212.5" y="72" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="232.5" y="50" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="248.5" y="72" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="272.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="288.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="350.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="366.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="382.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="398.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="414.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="430.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="446.5" y="69" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="350.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="366.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="382.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="398.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="414.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="430.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="446.5" y="53" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<text x="10" y="78" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">3<tspan font-style="italic">x</tspan> + 2 = 14</text>
+<text x="10" y="114" font-size="16" text-anchor="start" fill="var(--fig-guide,#888)">trekk fra 2</text>
+<text x="10" y="132" font-size="16" text-anchor="start" fill="var(--fig-guide,#888)">på begge sider</text>
+<line x1="128" y1="104" x2="128" y2="129" stroke="var(--fig-guide,#888)" stroke-width="1.4" stroke-linecap="butt"/>
+<path d="M128 136 L124.2 128 L131.8 128 Z" fill="var(--fig-guide,#888)"/>
+<line x1="166" y1="204" x2="470" y2="204" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<path d="M318 206 L300 238 L336 238 Z" fill="var(--fig-guide,#888)" fill-opacity="0.3" stroke="var(--fig-guide,#888)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<rect x="179" y="170" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="195" y="192" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="215" y="170" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="231" y="192" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="251" y="170" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="267" y="192" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="358.5" y="189" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="374.5" y="189" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="390.5" y="189" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="406.5" y="189" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="422.5" y="189" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="438.5" y="189" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="358.5" y="173" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="374.5" y="173" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="390.5" y="173" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="406.5" y="173" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="422.5" y="173" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="438.5" y="173" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<text x="10" y="198" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">3<tspan font-style="italic">x</tspan> = 12</text>
+<text x="10" y="234" font-size="16" text-anchor="start" fill="var(--fig-guide,#888)">del begge</text>
+<text x="10" y="252" font-size="16" text-anchor="start" fill="var(--fig-guide,#888)">sidene på 3</text>
+<line x1="128" y1="224" x2="128" y2="249" stroke="var(--fig-guide,#888)" stroke-width="1.4" stroke-linecap="butt"/>
+<path d="M128 256 L124.2 248 L131.8 248 Z" fill="var(--fig-guide,#888)"/>
+<line x1="166" y1="324" x2="470" y2="324" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="butt"/>
+<path d="M318 326 L300 358 L336 358 Z" fill="var(--fig-guide,#888)" fill-opacity="0.3" stroke="var(--fig-guide,#888)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<rect x="215" y="290" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="231" y="312" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<rect x="374.5" y="309" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="390.5" y="309" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="406.5" y="309" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<rect x="422.5" y="309" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.4" stroke="#D55E00" stroke-width="1.2"/>
+<text x="10" y="318" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = 4</text>
+</svg>
+    <figcaption>Gjør du det samme på begge sider, er vekten fortsatt i balanse: $3x+2=14$ gir $3x=12$ og $x=4$.</figcaption>
+  </figure>
+  <p>I likningen $3x+2=14$ trekker vi først fra $2$ på begge sider og får $3x=12$. Så deler vi begge sider på $3$ og får $x=4$. Rekkefølgen er ikke tilfeldig. Vi fjerner først det som er lagt til, og deretter faktoren som $x$ er ganget med.</p>
+  <p>Mange sier at de «flytter over og bytter fortegn». Det er en snarvei for det samme. Når $+2$ forsvinner fra venstre side og $-2$ dukker opp til høyre, har vi egentlig trukket fra $2$ på begge sider.</p>
+  <h5>En arbeidsgang som virker hver gang</h5>
+  <p>Først fjerner vi parenteser ved å gange ut. Minus foran en parentes snur fortegnet på hvert ledd inni. Står det brøker i likningen, ganger vi <em>alle</em> ledd på begge sider med fellesnevneren. Da forsvinner nevnerne. Deretter samler vi leddene med $x$ på den ene siden og tallene på den andre, trekker sammen og deler på tallet foran $x$. Til slutt setter vi <strong>prøve</strong>: vi regner ut venstre side (V.S.) og høyre side (H.S.) hver for seg med svaret vårt, i den opprinnelige likningen.</p>
+  <h5>Når $x$ forsvinner</h5>
+  <p>Av og til faller $x$ helt bort underveis. I $3(x+2)=3x+5$ gir utgangingen $3x+6=3x+5$, og trekker vi fra $3x$, står det $6=5$. Det er usant uansett hva $x$ er, så likningen har ingen løsning. Ender vi i stedet med noe som alltid er sant, som $6=6$, er hvert reelt tall en løsning.</p>
   <h5>Fra tekst til likning</h5>
-  <p>Velg en bokstav for det du ikke vet. Skriv de andre størrelsene med den bokstaven. Finn en sammenheng i teksten som gir en likning. Løs den, og skriv svaret med enhet og i en setning. Sett til slutt prøve på teksten, ikke bare på likningen.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: fra tekst til likning i fire trinn</h5>
-  <ol class="brok-list">
-    <li>Bestem hva $x$ skal være, og skriv det med ord og enhet: «$x$ er prisen på én billett i kroner».</li>
-    <li>Uttrykk de andre størrelsene med $x$.</li>
-    <li>Finn opplysningen som sier at to ting er like. Den blir likningen.</li>
-    <li>Løs, sett prøve i teksten (ikke bare i likningen), og svar med en hel setning og enhet.</li>
-  </ol>
-  </div>
+  <p>I en tekstoppgave bestemmer vi først hva den ukjente skal stå for, og skriver det med ord og enhet: «$b$ er beløpet Bo betaler, i kroner». Så uttrykker vi de andre størrelsene med den samme bokstaven. Likningen kommer fra den opplysningen i teksten som sier at to størrelser er like, for eksempel at summen er $540$ kr. Svaret skriver vi som en hel setning med enhet, og prøven setter vi på teksten, ikke bare på likningen.</p>
 </section>
 
-<section class="brok-section" id="fl-regler">
+<section class="brok-section" id="fl-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Definisjoner og regler</h4>
+    <h4>Regler og setninger</h4>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Tillatte steg</strong>
-    <p>Legge til eller trekke fra det samme tallet eller uttrykket på begge sider. Gange eller dele begge sider med det samme tallet, når tallet ikke er $0$. Slike steg gir en likning med akkurat de samme løsningene.</p>
+    <strong>Ekvivalente omforminger</strong>
+    <p>Disse stegene gir en ny likning med nøyaktig de samme løsningene som den gamle:</p>
+    <ul class="brok-list">
+      <li>legge til eller trekke fra det samme tallet eller uttrykket på begge sider</li>
+      <li>gange eller dele begge sider med det samme tallet, når tallet ikke er $0$</li>
+      <li>skrive om ett av uttrykkene uten å endre verdien, for eksempel gange ut eller trekke sammen</li>
+    </ul>
   </div>
-  <p>Når du har samlet og trukket sammen, har likningen formen $ax=b$. Det er tre muligheter:</p>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>Utfall</th><th>Hvordan det ser ut</th><th>Løsningsmengde</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Én løsning</td><td>$ax=b$ med $a\neq 0$</td><td>$x=\dfrac{b}{a}$</td></tr>
-        <tr><td>Ingen løsning</td><td>$ax=b$ med $a=0$ og $b\neq 0$, som $6=5$</td><td>$L=\emptyset$</td></tr>
-        <tr><td>Alle reelle tall</td><td>$ax=b$ med $a=0$ og $b=0$, som $6=6$</td><td>Alle reelle tall</td></tr>
-      </tbody>
-    </table>
+  <div class="brok-box brok-box-ok">
+    <strong>Setning: tre mulige utfall</strong>
+    <p>Hver førstegradslikning kan skrives om til formen $ax=b$. Da gjelder:</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>Tilfelle</th><th>Eksempel</th><th>Løsningsmengde</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$a\neq 0$</td><td>$4x=16$</td><td>Én løsning, $x=\dfrac{b}{a}$</td></tr>
+          <tr><td>$a=0$ og $b\neq 0$</td><td>$0\cdot x=1$, altså $6=5$ etter omforming</td><td>Ingen løsning, $L=\emptyset$</td></tr>
+          <tr><td>$a=0$ og $b=0$</td><td>$0\cdot x=0$, altså $6=6$ etter omforming</td><td>Alle reelle tall, $L=\mathbb{R}$</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
-  <p><strong>Prøve:</strong> sett svaret inn i den opprinnelige likningen. Hvis venstre side (V.S.) og høyre side (H.S.) blir like, stemmer svaret.</p>
+  <div class="brok-box brok-box-ok">
+    <strong>Prøve</strong>
+    <p>Sett svaret inn i den <em>opprinnelige</em> likningen, og regn ut hver side for seg. Blir V.S. og H.S. like, er tallet en løsning.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fl-hvorfor">
@@ -101,16 +171,20 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor kan vi gjøre det samme på begge sider?</h5>
-  <p>Hvis to størrelser er like, er de fortsatt like etter at vi har lagt det samme tallet eller uttrykket til begge. Fra $a=b$ følger $a+c=b+c$, der $c$ også kan inneholde $x$. Fordi vi også kan trekke fra $c$ igjen, kan vi gå tilbake. Da har likningene før og etter akkurat de samme løsningene. Slike steg er altså <em>ekvivalente</em>, og du mister ingen løsninger og får ingen nye. I utregningene skriver vi $\Rightarrow$ («gir»). Alle stegene i dette delkapitlet er ekvivalente, så de kunne også vært skrevet med $\Leftrightarrow$.</p>
-  <p>Samme begrunnelse gjelder for å gange og dele. Fra $a=b$ følger $ca=cb$. Hvis $c\neq 0$, kan vi gange tilbake med $\dfrac{1}{c}$.</p>
-  <h5>Hvorfor ikke gange med $0$ eller dele på $0$?</h5>
-  <p>Å gange begge sider med $0$ gir $0=0$ uansett hva $x$ er. Da er all informasjon borte, og vi kan ikke gå tilbake. Å dele på $0$ er ikke definert.</p>
+  <h5>Hvorfor endrer ikke addisjon på begge sider løsningene?</h5>
+  <p>La likningen være $A=B$, der $A$ og $B$ er uttrykk med $x$, og la $C$ være et tredje uttrykk. Vi vil vise at $A=B$ og $A+C=B+C$ har de samme løsningene. Vi gjør det i to retninger.</p>
+  <p>Anta at tallet $x_0$ er en løsning av $A=B$. Da har $A$ og $B$ samme verdi for $x=x_0$. Legger vi verdien av $C$ til to like tall, får vi to like tall. Altså er $x_0$ også en løsning av $A+C=B+C$.</p>
+  <p>Anta omvendt at $x_0$ er en løsning av $A+C=B+C$. Trekker vi verdien av $C$ fra begge sider, får vi at $A$ og $B$ har samme verdi. Altså er $x_0$ en løsning av $A=B$. Fordi vi kan gå begge veier, er likningene <strong>ekvivalente</strong>, og vi kan skrive $A=B\Leftrightarrow A+C=B+C$. Å trekke fra $C$ er det samme som å legge til $-C$, så den regelen er bevist samtidig.</p>
+  <h5>Hvorfor må tallet vi ganger med, være forskjellig fra $0$?</h5>
+  <p>Samme resonnement viser at $A=B$ gir $cA=cB$. For å gå tilbake må vi gange med $\dfrac{1}{c}$, og det tallet finnes bare når $c\neq 0$. Ganger vi med $0$, blir begge sider $0$, og likningen $0=0$ er sann for alle $x$. Da har vi fått nye «løsninger» som ikke passer i den opprinnelige likningen. Å dele på $0$ er ikke definert i det hele tatt.</p>
+  <h5>Hvorfor kan vi ikke dele på $x$?</h5>
+  <p>Se på $3x=5x$. Deler vi begge sider på $x$, får vi $3=5$, og det ser ut som om likningen ikke har løsning. Men $x=0$ passer: $3\cdot 0=5\cdot 0$. Feilen er at $x$ kan være $0$, og da deler vi på $0$. Riktig vei er å trekke fra $3x$ på begge sider: $0=2x$, altså $x=0$. Det samme problemet kommer igjen i 3C, der deling på $x$ får en andregradslikning til å miste en løsning.</p>
+  <p>Den motsatte feilen finnes også. Ganger vi begge sider av $x=2$ med uttrykket $x-1$, får vi $x(x-1)=2(x-1)$. Den nye likningen har også løsningen $x=1$, fordi begge sider da blir $0$. Å gange med et uttrykk som kan bli $0$, kan altså gi falske løsninger. Dette møter vi igjen i 3E.</p>
   <h5>Hvorfor har $ax=b$ nøyaktig én løsning når $a\neq 0$?</h5>
-  <p>Vi deler begge sider med $a$ og får $x=\dfrac{b}{a}$. Dette er det eneste tallet som kan passe, og det passer: $a\cdot\dfrac{b}{a}=b$.</p>
-  <p>Hvis $a=0$, blir likningen $0=b$. Hvis $b\neq 0$, er det et usant utsagn. Da finnes det ingen løsning. Hvis $b=0$, er utsagnet sant for alle reelle $x$.</p>
-  <h5>Hvorfor sette prøve?</h5>
-  <p>Prøven oppdager regnefeil. Den kontrollerer svaret mot den opprinnelige likningen, ikke mot linjene du har regnet ut underveis.</p>
+  <p>Vi må vise to ting: at det finnes en løsning, og at det ikke finnes flere. Tallet $x=\dfrac{b}{a}$ er en løsning, fordi $a\cdot\dfrac{b}{a}=b$. Anta så at $x_0$ er en hvilken som helst løsning, slik at $ax_0=b$. Deler vi begge sider på $a$, får vi $x_0=\dfrac{b}{a}$. Hver løsning er altså lik $\dfrac{b}{a}$, og da finnes det bare én.</p>
+  <p>Når $a=0$, står det $0\cdot x=b$, altså $0=b$. Det inneholder ingen $x$. Er $b\neq 0$, er påstanden usann for hver $x$, og $L=\emptyset$. Er $b=0$, er den sann for hver $x$, og $L=\mathbb{R}$.</p>
+  <h5>En geometrisk tolkning</h5>
+  <p>Hver side av en førstegradslikning er et uttrykk på formen $px+q$. Grafen til et slikt uttrykk er en rett linje. Å løse likningen er å finne $x$-verdien der de to linjene møtes. To rette linjer i samme koordinatsystem skjærer hverandre i ett punkt, er parallelle uten felles punkt eller faller sammen. Det er nøyaktig de tre utfallene i setningen. I $3(x+2)=3x+5$ har begge linjene stigningstall $3$, men ulike konstantledd, så de er parallelle.</p>
 </section>
 
 <section class="brok-section" id="fl-eksempler">
@@ -118,63 +192,129 @@
     <div class="brok-num">6</div>
     <h4>Gjennomgåtte eksempler</h4>
   </div>
-  <h5>Løse likninger</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Løs $6x+5=2x+21$.</p>
-    <p><em>Tenk slik:</em> Samle $x$ til venstre og tall til høyre.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $6x+5=2x+21$.</p>
+    <p><em>Tenk slik:</em> Samle leddene med $x$ til venstre og tallene til høyre. Trekk fra $2x$ og $5$ på begge sider.</p>
     <div class="brok-math">$6x-2x=21-5\ \Rightarrow\ 4x=16\ \Rightarrow\ x=4$</div>
-    <p>Prøve: V.S. $=6\cdot 4+5=29$ og H.S. $=2\cdot 4+21=29$. Svar: $x=4$.</p>
+    <p>Prøve: V.S. $=6\cdot 4+5=29$ og H.S. $=2\cdot 4+21=29$.</p>
+    <p><strong>Svar:</strong> $x=4$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs $2(3x-1)-(x+4)=3x+10$.</p>
-    <p><em>Tenk slik:</em> Gang ut først. Minus foran den siste parentesen snur begge fortegnene.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $5-2x=3x-10$.</p>
+    <p><em>Tenk slik:</em> Tallet foran $x$ blir negativt om vi samler til venstre. Det går fint. I en likning deler vi bare på det negative tallet, og ingenting snus.</p>
+    <div class="brok-math">$-2x-3x=-10-5\ \Rightarrow\ -5x=-15\ \Rightarrow\ x=\dfrac{-15}{-5}=3$</div>
+    <p>Prøve: V.S. $=5-2\cdot 3=-1$ og H.S. $=3\cdot 3-10=-1$.</p>
+    <p><strong>Svar:</strong> $x=3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs a) $3(x+2)=3x+5$ og b) $2(x+3)=2x+6$.</p>
+    <p><em>Tenk slik:</em> Gang ut og samle som vanlig. Forsvinner $x$, avgjør det som står igjen, hvor mange løsninger det finnes.</p>
+    <div class="brok-math">a) $3x+6=3x+5\ \Rightarrow\ 6=5$</div>
+    <div class="brok-math">b) $2x+6=2x+6\ \Rightarrow\ 6=6$</div>
+    <p>I a) er $6=5$ usant for hver $x$. I b) er $6=6$ sant for hver $x$.</p>
+    <p><strong>Svar:</strong> a) Ingen løsning, $L=\emptyset$. b) Alle reelle tall er løsninger, $L=\mathbb{R}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs $2(3x-1)-(x+4)=3x+10$.</p>
+    <p><em>Tenk slik:</em> Gang ut først. Minus foran den siste parentesen snur fortegnet på begge leddene inni.</p>
     <div class="brok-math">$6x-2-x-4=3x+10\ \Rightarrow\ 5x-6=3x+10\ \Rightarrow\ 2x=16\ \Rightarrow\ x=8$</div>
-    <p>Prøve: V.S. $=2(3\cdot 8-1)-(8+4)=2\cdot 23-12=34$ og H.S. $=3\cdot 8+10=34$. Svar: $x=8$.</p>
+    <p>Prøve: V.S. $=2(3\cdot 8-1)-(8+4)=2\cdot 23-12=34$ og H.S. $=3\cdot 8+10=34$.</p>
+    <p><strong>Svar:</strong> $x=8$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Løs $\dfrac{x+2}{2}-\dfrac{x}{3}=3$.</p>
-    <p><em>Tenk slik:</em> Fellesnevneren er $6$. Gang <em>alle</em> ledd med $6$, også tallet $3$ til høyre.</p>
-    <div class="brok-math">$3(x+2)-2x=18\ \Rightarrow\ x+6=18\ \Rightarrow\ x=12$</div>
-    <p>Prøve: V.S. $=\dfrac{14}{2}-\dfrac{12}{3}=7-4=3$, og H.S. er $3$. Svar: $x=12$.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{x+2}{2}-\dfrac{x}{3}=3$.</p>
+    <p><em>Tenk slik:</em> Fellesnevneren er $6$. Vi ganger <em>alle</em> ledd med $6$, også tallet $3$ på høyre side. Telleren $x+2$ settes i parentes, fordi hele telleren skal ganges.</p>
+    <div class="brok-math">$6\cdot\dfrac{x+2}{2}-6\cdot\dfrac{x}{3}=6\cdot 3\ \Rightarrow\ 3(x+2)-2x=18\ \Rightarrow\ x+6=18\ \Rightarrow\ x=12$</div>
+    <p>Prøve: V.S. $=\dfrac{14}{2}-\dfrac{12}{3}=7-4=3$ og H.S. $=3$.</p>
+    <p><strong>Svar:</strong> $x=12$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Løs $5-2x=3x-10$.</p>
-    <p><em>Tenk slik:</em> Når du deler med et negativt tall i en likning, snur du ingenting. Du deler bare.</p>
-    <div class="brok-math">$-2x-3x=-10-5\ \Rightarrow\ -5x=-15\ \Rightarrow\ x=3$</div>
-    <p>Prøve: V.S. $=5-6=-1$ og H.S. $=9-10=-1$. Svar: $x=3$.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $0{,}4x-1{,}2=0{,}1x+0{,}6$.</p>
+    <p><em>Tenk slik:</em> Ganger vi begge sider med $10$, forsvinner desimaltallene. Det er en ekvivalent omforming, fordi $10\neq 0$.</p>
+    <div class="brok-math">$4x-12=x+6\ \Rightarrow\ 3x=18\ \Rightarrow\ x=6$</div>
+    <p>Prøve: V.S. $=0{,}4\cdot 6-1{,}2=1{,}2$ og H.S. $=0{,}1\cdot 6+0{,}6=1{,}2$.</p>
+    <p><strong>Svar:</strong> $x=6$</p>
   </div>
-  <h5>Ingen løsning og alle reelle tall</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Løs a) $3(x+2)=3x+5$ og b) $2(x+3)=2x+6$.</p>
-    <p><em>Tenk slik:</em> Gang ut og samle. Hvis du ser et utsagn uten $x$, avgjør det om det er løsning eller ikke.</p>
-    <div class="brok-math">a) $3x+6=3x+5\ \Rightarrow\ 6=5$. Usant, så $L=\emptyset$.</div>
-    <div class="brok-math">b) $2x+6=2x+6\ \Rightarrow\ 6=6$. Sant for alle $x$.</div>
-  </div>
-  <h5>Tekstoppgaver</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Tre venner deler en regning på $540$ kr. Anna betaler $60$ kr mer enn Bo, og Carl betaler dobbelt så mye som Bo. Hva betaler hver?</p>
-    <p><em>Tenk slik:</em> La Bo betale $b$ kr. Da betaler Anna $b+60$ og Carl $2b$.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Tre venner deler en regning på $540$ kr. Anna betaler $60$ kr mer enn Bo, og Carl betaler dobbelt så mye som Bo. Hvor mye betaler hver av dem?</p>
+    <p><em>Tenk slik:</em> Bo er den alle de andre sammenlignes med. La $b$ være beløpet Bo betaler, i kroner. Da betaler Anna $b+60$ og Carl $2b$, og summen er $540$.</p>
     <div class="brok-math">$b+(b+60)+2b=540\ \Rightarrow\ 4b+60=540\ \Rightarrow\ 4b=480\ \Rightarrow\ b=120$</div>
-    <p>Bo betaler $120$ kr, Anna $180$ kr og Carl $240$ kr. Sjekk mot teksten: $120+180+240=540$.</p>
+    <p>Anna betaler $120+60=180$ kr og Carl $2\cdot 120=240$ kr. Sjekk mot teksten: $120+180+240=540$.</p>
+    <figure class="fm-figur" id="fig-3A-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 368" role="img" aria-labelledby="t-3A-2 d-3A-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-3A-2">Stolpemodell: tre venner deler en regning på 540 kr</title>
+<desc id="d-3A-2">Tre stolper. Bo betaler b kroner, tegnet som én blå del b. Anna betaler b + 60, tegnet som en blå del b og en oransje del 60. Carl betaler 2b, tegnet som to blå deler b. Under er alle delene lagt etter hverandre i én stolpe: fire blå deler b og én oransje del 60. Til sammen er det 540 kr. Det gir likningen b + (b + 60) + 2b = 540, altså 4b + 60 = 540, så 4b = 480 og b = 120. Bo betaler 120 kr, Anna 180 kr og Carl 240 kr.</desc>
+<text x="10" y="37" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">Bo</text>
+<path d="M84 14 L180 14 L180 46 L84 46 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 14 L180 14 L180 46 L84 46 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="132" y="37" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="194" y="37" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= <tspan font-style="italic">b</tspan></text>
+<text x="10" y="85" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">Anna</text>
+<path d="M84 62 L180 62 L180 94 L84 94 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 62 L180 62 L180 94 L84 94 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="132" y="85" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<path d="M180 62 L228 62 L228 94 L180 94 Z" fill="#D55E00" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 62 L228 62 L228 94 L180 94 Z" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="204" y="85" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">60</text>
+<text x="242" y="85" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= <tspan font-style="italic">b</tspan> + 60</text>
+<text x="10" y="133" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">Carl</text>
+<path d="M84 110 L180 110 L180 142 L84 142 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 110 L180 110 L180 142 L84 142 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="132" y="133" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<path d="M180 110 L276 110 L276 142 L180 142 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 110 L276 110 L276 142 L180 142 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="228" y="133" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="290" y="133" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= 2<tspan font-style="italic">b</tspan></text>
+<text x="10" y="186" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Alle delene etter hverandre:</text>
+<path d="M24 198 L120 198 L120 230 L24 230 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 198 L120 198 L120 230 L24 230 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="72" y="221" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<path d="M120 198 L216 198 L216 230 L120 230 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 198 L216 198 L216 230 L120 230 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="168" y="221" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<path d="M216 198 L312 198 L312 230 L216 230 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M216 198 L312 198 L312 230 L216 230 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="264" y="221" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<path d="M312 198 L408 198 L408 230 L312 230 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 198 L408 198 L408 230 L312 230 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="360" y="221" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<path d="M408 198 L456 198 L456 230 L408 230 Z" fill="#D55E00" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M408 198 L456 198 L456 230 L408 230 Z" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="432" y="221" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">60</text>
+<line x1="24" y1="240" x2="456" y2="240" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="24" y1="234" x2="24" y2="240" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="456" y1="234" x2="456" y2="240" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="240" y1="240" x2="240" y2="246" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="240" y="266" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">540 kr</text>
+<text x="240" y="300" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan> + (<tspan font-style="italic">b</tspan> + 60) + 2<tspan font-style="italic">b</tspan> = 540   ⇒   4<tspan font-style="italic">b</tspan> + 60 = 540</text>
+<text x="240" y="328" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4<tspan font-style="italic">b</tspan> = 480   ⇒   <tspan font-style="italic">b</tspan> = 120</text>
+<text x="240" y="356" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">Bo 120 kr, Anna 180 kr og Carl 240 kr</text>
+</svg>
+      <figcaption>Stolpemodellen gir likningen $b+(b+60)+2b=540$, og $b=120$.</figcaption>
+    </figure>
+    <p><strong>Svar:</strong> Bo betaler $120$ kr, Anna $180$ kr og Carl $240$ kr.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> Et rektangel har omkrets $36$ cm. Lengden er $2$ cm mindre enn tre ganger bredden. Finn sidene.</p>
-    <p><em>Tenk slik:</em> Omkrets er $2\cdot(\text{lengde}+\text{bredde})$. La bredden være $b$. Lengden er da $3b-2$.</p>
-    <div class="brok-math">$2(b+3b-2)=36\ \Rightarrow\ 8b-4=36\ \Rightarrow\ 8b=40\ \Rightarrow\ b=5$</div>
-    <p>Bredden er $5$ cm og lengden er $3\cdot 5-2=13$ cm. Sjekk: $2\cdot(5+13)=36$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $0{,}4x-1{,}2=0{,}1x+0{,}6$.</p>
-    <p><em>Tenk slik:</em> Gang begge sider med $10$ for å bli kvitt desimaltallene, eller regn direkte med desimaler.</p>
-    <div class="brok-math">$4x-12=x+6 \ \Rightarrow\ 3x=18 \ \Rightarrow\ x=6$</div>
-    <p>Prøve: $0{,}4\cdot 6-1{,}2=1{,}2$ og $0{,}1\cdot 6+0{,}6=1{,}2$.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Mobilabonnement A koster $199$ kr per måned og $2{,}50$ kr per GB. Abonnement B koster $99$ kr per måned og $6{,}50$ kr per GB. Ved hvilket forbruk koster de like mye? Vis hvordan du bruker CAS.</p>
+    <p><em>Tenk slik:</em> La $x$ være forbruket i GB per måned. Prisen er fastbeløpet pluss prisen per GB ganget med $x$. Like pris gir en likning.</p>
+    <div class="brok-math">$199+2{,}5x=99+6{,}5x\ \Rightarrow\ 100=4x\ \Rightarrow\ x=25$</div>
+    <p>I GeoGebra CAS gir <code>Løs(199+2.5x=99+6.5x)</code> svaret $x=25$. Prisen blir da $199+2{,}5\cdot 25=261{,}5$ kr for begge. Bruker du mindre enn $25$ GB, er B billigst, fordi B har lavest fastpris.</p>
+    <p><strong>Svar:</strong> Ved $25$ GB per måned koster begge abonnementene $261{,}50$ kr.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En jakke er satt ned med $30\ \%$ og koster nå $840$ kr. Hva kostet den før?</p>
-    <p><em>Tenk slik:</em> La $x$ være den gamle prisen. Etter rabatten er $70\ \%$ igjen, altså $0{,}7x$.</p>
-    <div class="brok-math">$0{,}7x=840 \ \Rightarrow\ x=\dfrac{840}{0{,}7}=1200$</div>
-    <p>Jakka kostet $1200$ kr. Det er feil å legge $30\ \%$ til $840$ kr, for rabatten ble regnet av den gamle prisen, ikke av den nye.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $\dfrac{2x-1}{3}-\dfrac{x-2}{4}=\dfrac{x}{2}+1$.</p>
+    <p><em>Tenk slik:</em> Fellesnevneren for $3$, $4$ og $2$ er $12$. Gang hvert ledd med $12$, også tallet $1$. Sett tellerne i parentes, slik at minus foran den andre brøken virker på hele telleren.</p>
+    <div class="brok-math">$4(2x-1)-3(x-2)=6x+12$</div>
+    <div class="brok-math">$8x-4-3x+6=6x+12\ \Rightarrow\ 5x+2=6x+12\ \Rightarrow\ -x=10\ \Rightarrow\ x=-10$</div>
+    <p>Prøve: V.S. $=\dfrac{-21}{3}-\dfrac{-12}{4}=-7+3=-4$ og H.S. $=\dfrac{-10}{2}+1=-4$.</p>
+    <p><strong>Svar:</strong> $x=-10$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En jakke settes ned med $30$ prosent. På den nye prisen får du i tillegg $10$ prosent studentrabatt, og du betaler $756$ kr. Hva kostet jakka før nedsettelsen?</p>
+    <p><em>Tenk slik:</em> La $x$ være den opprinnelige prisen i kroner. Etter $30$ prosent avslag er $70$ prosent igjen, altså $0{,}7x$. Studentrabatten regnes av den nye prisen, så da er $90$ prosent av $0{,}7x$ igjen.</p>
+    <div class="brok-math">$0{,}9\cdot 0{,}7x=756\ \Rightarrow\ 0{,}63x=756\ \Rightarrow\ x=\dfrac{756}{0{,}63}=1200$</div>
+    <p>Kontroll: $0{,}7\cdot 1200=840$ og $0{,}9\cdot 840=756$. Det er feil å regne med $40$ prosent avslag til sammen, for det gir $0{,}6\cdot 1200=720$ kr.</p>
+    <p><strong>Svar:</strong> Jakka kostet $1200$ kr før nedsettelsen.</p>
   </div>
 </section>
 
@@ -183,30 +323,29 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>I $a\neq 0$ betyr tegnet bare at $a$ ikke er lik $0$. I Feil 3 betyr $\neq$ at sidene ikke er like for alle verdier av $x$. Her er de faktisk aldri like. Derfor kan vi vise feilen med ett tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å glemme å bytte fortegn når et ledd flyttes.</strong></p>
-    <p>I $5x-8=2x+7$ er riktig neste linje $5x-2x=7+8$. Hvis du skriver $5x+2x=7-8$, får du $x=-\dfrac{1}{7}$. Prøve: V.S. $=-\dfrac{5}{7}-8=-\dfrac{61}{7}$ og H.S. $=-\dfrac{2}{7}+7=\dfrac{47}{7}$. De er ikke like. Svaret er altså feil. Riktig svar er $x=5$.</p>
+    <p>I $5x-8=2x+7$ blir riktig neste linje $5x-2x=7+8$, altså $3x=15$ og $x=5$. Skriver du $5x+2x=7-8$, får du $7x=-1$ og $x=-\dfrac{1}{7}$. Prøven avslører feilen: med $x=5$ blir begge sider $17$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å gange bare brøkene med fellesnevneren.</strong></p>
-    <p>I $\dfrac{x}{2}+3=5$ må både tallet $3$ og tallet $5$ ganges med $2$. Riktig er $x+6=10$, altså $x=4$. Hvis du bare ganger brøken, får du $x+3=5$ og $x=2$. Prøve med $x=2$: V.S. $=1+3=4$, men H.S. $=5$.</p>
+    <p>I $\dfrac{x}{2}+3=5$ må også $3$ og $5$ ganges med $2$. Riktig er $x+6=10$, altså $x=4$. Ganger du bare brøken, får du $x+3=5$ og $x=2$. Prøve med $x=2$: V.S. $=1+3=4$, men H.S. $=5$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å glemme at minus foran en parentes gjelder alle leddene.</strong></p>
-    <div class="brok-math">$7-(x-2) \neq 7-x-2$</div>
-    <p>Riktig er $7-x+2=9-x$. Prøv med $x=1$. Venstre side er $7-(-1)=8$, og høyre side er $4$.</p>
+    <p>Mange skriver $7-(x-2)$ som $7-x-2$. Riktig er $7-x+2=9-x$. Med $x=1$ er $7-(1-2)=8$, mens $7-1-2=4$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å glemme å dele alle leddene.</strong></p>
-    <p>Når du skal dele $2x+6=10$ på $2$, må du dele alle leddene: $x+3=5$, altså $x=2$. Hvis du deler $2x$ og $10$, men glemmer å dele $6$, får du $x+6=5$ og $x=-1$. Prøve: V.S. $=-2+6=4$, men H.S. $=10$.</p>
+    <p><strong>Feil 4: å dele bare noen av leddene.</strong></p>
+    <p>Skal du dele $2x+6=10$ på $2$, må hvert ledd deles: $x+3=5$, altså $x=2$. Glemmer du å dele $6$, får du $x+6=5$ og $x=-1$. Prøve med $x=-1$: V.S. $=-2+6=4$, men H.S. $=10$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 5: å svare $x=0$ når $x$ faller bort.</strong></p>
-    <p>I $3(x+2)=3x+5$ blir det til slutt $6=5$. Det betyr ikke $x=0$. Det betyr at det ikke finnes noen løsning. Prøv $x=0$: V.S. er $6$ og H.S. er $5$.</p>
+    <p>I $3(x+2)=3x+5$ ender du med $6=5$. Det betyr ikke $x=0$, men at det ikke finnes noen løsning. Prøv selv med $x=0$: V.S. $=6$ og H.S. $=5$.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett svaret inn i den opprinnelige likningen. For tekstoppgaver: sjekk også at svaret passer med det teksten sier.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å dele på $x$.</strong></p>
+    <p>Fra $4x=7x$ gir deling på $x$ påstanden $4=7$, og det er fristende å svare «ingen løsning». Men $x=0$ passer, fordi begge sider da er $0$. Trekk heller fra $4x$: $0=3x$, altså $x=0$.</p>
   </div>
 </section>
 
@@ -215,16 +354,32 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere svaret ditt.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Her må hvert steg stå på papiret. Sensor ser etter at du ganger ut riktig, ganger alle ledd med fellesnevneren og avslutter med prøve, slik som i eksempel 4 og 9. Prøven er også din egen kontroll når du ikke har CAS.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Med CAS kan du løse likningen direkte, men du må fortsatt vise hvilken likning du setter opp, og forklare svaret.</p>
   <ul class="brok-list">
-    <li><code>Løs(6x+5=2x+21)</code> skal gi løsningen $x=4$.</li>
-    <li><code>Løs(3(x+2)=3x+5)</code> skal gi en tom løsningsmengde.</li>
+    <li><code>Løs(6x+5=2x+21)</code> gir $x=4$, som i eksempel 1.</li>
+    <li><code>Løs((x+2)/2-x/3=3)</code> gir $x=12$, som i eksempel 5.</li>
+    <li><code>Løs(3(x+2)=3x+5)</code> gir en tom liste, altså ingen løsning, som i eksempel 3 a).</li>
+    <li><code>Løs(0.9*0.7*x=756)</code> gir $x=1200$, som i eksempel 10.</li>
   </ul>
-  <p><strong>Regneark.</strong> Skriv tallene $1, 2, 3, \dots$ nedover i kolonne A, fra A2. I B2 skriver du <code>=6*A2+5</code> og i C2 <code>=2*A2+21</code>. Dra formlene nedover. Der B og C er like, har du en løsning.</p>
-  <p><strong>Python.</strong> Programmet leter etter heltall fra $-20$ til $20$ som løser likningen i eksempel 1. Det finner bare heltall i dette intervallet, så det kan ikke vise at det ikke finnes flere løsninger.</p>
-  <pre><code>for x in range(-20, 21):
-    if 6*x + 5 == 2*x + 21:
-        print(x)   # 4</code></pre>
+  <p><strong>Python.</strong> Hver førstegradslikning kan skrives som $ax+b=cx+d$. Samler vi leddene, får vi $(a-c)x=d-b$, og setningen om de tre utfallene blir et lite program. Funksjonen under sjekker først om tallet foran $x$ blir $0$.</p>
+  <pre><code>def los(a, b, c, d):
+    # løser a*x + b = c*x + d
+    if a == c:
+        if b == d:
+            return "alle reelle tall"
+        return "ingen løsning"
+    return (d - b) / (a - c)
+
+print(los(6, 5, 2, 21))
+print(los(3, 6, 3, 5))
+print(los(2, 6, 2, 6))
+print(los(2.5, 199, 6.5, 99))
+# 4.0
+# ingen løsning
+# alle reelle tall
+# 25.0</code></pre>
+  <p>De fire kallene svarer til eksempel 1, eksempel 3 a) og b) og eksempel 8. Python skriver desimaltall med punktum, så <code>25.0</code> betyr $25$.</p>
 </section>
 
 <section class="brok-section" id="fl-sjekk">
@@ -232,22 +387,30 @@
     <div class="brok-num">?</div>
     <h4>Sjekk at du har forstått</h4>
   </div>
-  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <p>Svar for deg selv før du åpner svaret.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $7-x=2x+1$.</span></summary>
-    <div class="brok-sjekk-svar">$6=3x$, så $x=2$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva betyr det at to likninger er ekvivalente?</span></summary>
+    <div class="brok-sjekk-svar">De har nøyaktig de samme løsningene. Hver løsning av den ene er en løsning av den andre, og omvendt.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor mange løsninger har $2(x+1)=2x+2$?</span></summary>
-    <div class="brok-sjekk-svar">Uendelig mange. Likningen er sann for alle $x$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $7-x=2x+1$, og sett prøve.</span></summary>
+    <div class="brok-sjekk-svar">$7-1=2x+x$ gir $6=3x$, så $x=2$. Prøve: V.S. $=7-2=5$ og H.S. $=2\cdot 2+1=5$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor setter vi prøve?</span></summary>
-    <div class="brok-sjekk-svar">For å oppdage regnefeil. En prøve sjekker at tallet faktisk passer i den opprinnelige likningen.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev løser $\dfrac{x}{4}+1=3$ slik: $x+1=12$, så $x=11$.</span></summary>
+    <div class="brok-sjekk-svar">Tallet $1$ er ikke ganget med $4$. Riktig er $x+4=12$, så $x=8$. Prøve: $\dfrac{8}{4}+1=3$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Løs $\dfrac{x}{4}=\dfrac{3}{2}$.</span></summary>
-    <div class="brok-sjekk-svar">$x=6$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvor mange løsninger har a) $2(x+1)=2x+2$ og b) $2(x+1)=2x+1$?</span></summary>
+    <div class="brok-sjekk-svar">a) Alle reelle tall, fordi vi ender med $2=2$. b) Ingen, fordi vi ender med $2=1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Summen av tre hele tall som følger etter hverandre, er $87$. Hvilken ukjent velger du, og hvilke tall er det?</span></summary>
+    <div class="brok-sjekk-svar">La $n$ være det minste tallet. Da er $n+(n+1)+(n+2)=87$, altså $3n+3=87$, $3n=84$ og $n=28$. Tallene er $28$, $29$ og $30$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvorfor er det ikke lov å dele begge sider av $5x=2x$ på $x$?</span></summary>
+    <div class="brok-sjekk-svar">Fordi $x$ kan være $0$, og da deler du på $0$. Deling gir $5=2$ og ingen løsning, men $x=0$ er faktisk en løsning. Trekk fra $2x$ i stedet: $3x=0$, så $x=0$.</div>
   </details>
 </section>
 
@@ -256,24 +419,24 @@
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.1">Oppgave 3.1</a></td><td>Løse likninger og sette prøve, også med brøk, og forklare hvorfor prøve</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.2">Oppgave 3.2</a></td><td>Fotballbane: omkrets og areal</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.3">Oppgave 3.3</a></td><td>Tre YouTube-kanaler: tekst til likning</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.23">Ekstraøving 1 (3.23)</a></td><td>Løse likninger med parentes og fellesnevner, med prøve</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.24">Ekstraøving 2 (3.24)</a></td><td>Rektangel med omkrets $54$ cm</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.38">Ekstraøving 3 (3.38)</a></td><td>Fem likninger med brøk og parenteser</td></tr>
-        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.40">Ekstraøving 4 (3.40)</a></td><td>Fra tekst til likning: tall, alder, hage og billetter</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.1">Oppgave 3.1</a></td><td>Løse likninger og sette prøve, også med brøk</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.2">Oppgave 3.2</a></td><td>Fotballbane: fra omkrets til lengde og bredde</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.3">Oppgave 3.3</a></td><td>Tre YouTube-kanaler: fra tekst til likning</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.23">Oppgave 3.23</a></td><td>Likninger med parentes og fellesnevner, med prøve</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.24">Oppgave 3.24</a></td><td>Rektangel med omkrets $54$ cm</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.38">Oppgave 3.38</a></td><td>Fem likninger med brøk og parenteser</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3A#oppgave-3.40">Oppgave 3.40</a></td><td>Fra tekst til likning: tall, alder og andre sammenhenger</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 3A har 15 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap3/3B">3B Formler</a>, der du bruker de samme reglene på formler.</p>
+  <p>Oppgave 3.3 ligner eksempel 7, og der kan en stolpemodell hjelpe deg å sette opp likningen. Oppgave 3.38 krever samme framgangsmåte som eksempel 5 og 9.</p>
 </section>
 
 <section class="brok-section" id="fl-oppsummering">
@@ -284,20 +447,21 @@
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Situasjon</th><th>Hva du gjør</th><th>Merk deg</th></tr>
+        <tr><th>Situasjon</th><th>Gjør dette</th></tr>
       </thead>
       <tbody>
-        <tr><td>Parenteser</td><td>Gang ut</td><td>Minus foran snur alle fortegn</td></tr>
-        <tr><td>Brøker</td><td>Gang alle ledd med fellesnevneren</td><td>Også ledd uten brøk</td></tr>
-        <tr><td>$ax=b$</td><td>Del begge sider med $a$</td><td>Negativt $a$ snur ingenting</td></tr>
-        <tr><td>$6=5$</td><td>Ingen løsning</td><td>$L=\emptyset$</td></tr>
-        <tr><td>$6=6$</td><td>Alle reelle tall</td><td>Sant for alle reelle $x$</td></tr>
+        <tr><td>Parenteser</td><td>Gang ut, og la minus foran snu hvert fortegn inni</td></tr>
+        <tr><td>Brøker</td><td>Gang alle ledd med fellesnevneren, også ledd uten brøk</td></tr>
+        <tr><td>$ax=b$ med $a\neq 0$</td><td>Del begge sider på $a$: $x=\dfrac{b}{a}$</td></tr>
+        <tr><td>$x$ faller bort</td><td>Usant utsagn gir $L=\emptyset$, sant utsagn gir $L=\mathbb{R}$</td></tr>
+        <tr><td>Tekstoppgave</td><td>Definer den ukjente med enhet, sett opp likningen, svar i en setning</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Gjør alltid det samme på begge sider.</li>
-    <li>Sett prøve i den opprinnelige likningen.</li>
-    <li>I tekstoppgaver: definer den ukjente, sett opp likningen, løs den og svar i en setning med enhet.</li>
+    <li>Å legge til, trekke fra, gange eller dele med det samme på begge sider gir en ekvivalent likning, så lenge vi ikke ganger eller deler med $0$.</li>
+    <li>Del aldri på et uttrykk som kan være $0$, for eksempel $x$.</li>
+    <li>Sett prøve i den opprinnelige likningen eller i teksten.</li>
   </ul>
+  <p>I <a href="/oppgaver/kap3/3B">3B Formler</a> bruker vi de samme omformingene på formler med flere bokstaver. Da blir svaret ikke et tall, men en ny formel.</p>
 </section>
