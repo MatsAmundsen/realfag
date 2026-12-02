@@ -1,10 +1,10 @@
-<p class="brok-lead">Figurtall er tall du kan tegne som mønstre av prikker. Primtall er byggesteinene alle hele tall kan settes sammen av. Kvadratroten er det motsatte av å kvadrere. Her lærer du å finne formler for mønstre, primtallsfaktorisere og forenkle røtter. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I 1A ordnet vi tallene i tallmengder. Nå ser vi nærmere på de naturlige tallene: Noen kan tegnes som mønstre av prikker, og alle kan bygges av primtall. Primtallsfaktoriseringen forteller hva et tall er delelig med, om det er et kvadrattall, og hvordan en kvadratrot kan forenkles.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#fpk-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#fpk-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#fpk-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#fpk-regler" class="brok-nav-card"><span>4</span>Regler</a>
+  <a href="#fpk-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#fpk-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#fpk-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fpk-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,11 +20,11 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å kjenne kvadrattall, trekanttall, rektangeltall og kubikktall</li>
-    <li>å finne en formel for figur nummer $n$ i et mønster</li>
-    <li>å forklare hva et primtall er og primtallsfaktorisere et tall</li>
+    <li>å kjenne kvadrattall, trekanttall, rektangeltall og kubikktall og begrunne formlene for dem</li>
+    <li>å finne og kontrollere en formel for figur nummer $n$ i et mønster</li>
+    <li>å forklare hva et primtall er, avgjøre om et tall er et primtall og primtallsfaktorisere</li>
     <li>å bruke faktoriseringen til å avgjøre delelighet og om et tall er et kvadrattall</li>
-    <li>å forenkle kvadratrøtter og rasjonalisere en nevner</li>
+    <li>å forenkle kvadratrøtter, trekke sammen like røtter og rasjonalisere en nevner</li>
   </ul>
 </section>
 
@@ -34,9 +34,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Potenser som $3^2=3\cdot 3$. Mer om potenser står i <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
-    <li>Tallmengder og regnerekkefølge. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
-    <li>Gangetabellen og deling med hele tall.</li>
+    <li>Tallmengdene, regnerekkefølgen og forskjellen på rasjonale og irrasjonale tall fra <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>. Der viste vi at $\sqrt{2}$ er irrasjonal.</li>
+    <li>Potenser som $3^2=3\cdot 3$ og $2^3=2\cdot 2\cdot 2$. Reglene for potenser kommer i <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Gangetabellen og divisjon med hele tall.</li>
   </ul>
 </section>
 
@@ -45,36 +45,33 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: figurtall</h5>
-  <p>Hvis du legger prikker i et kvadrat med $n$ prikker på hver side, får du <strong>kvadrattallene</strong> $n^2$: $1, 4, 9, 16, \ldots$ Prikker i en trekant med $1, 2, 3, \ldots, n$ prikker i radene gir <strong>trekanttallene</strong> $\dfrac{n(n+1)}{2}$: $1, 3, 6, 10, \ldots$ Et rektangel med $n$ og $n+1$ prikker på sidene gir <strong>rektangeltallene</strong> $n(n+1)$. Terninger av små kuber gir <strong>kubikktallene</strong> $n^3$.</p>
-  <h5>Steg 2: formel for figur $n$</h5>
-  <p>Lag en tabell med figurnummer og antall. Se på hvor mye antallet øker fra figur til figur. Hvis det øker med like mye hver gang, er formelen på formen $a\cdot n+b$. Hvis antallene er kvadrattall eller ligner på dem, prøv med $n^2$. Sjekk alltid formelen på en figur du ikke brukte til å finne den.</p>
-  <h5>Steg 3: primtall</h5>
-  <p>Et <strong>primtall</strong> er et naturlig tall større enn $1$ som bare kan deles på $1$ og seg selv. De første er $2, 3, 5, 7, 11, 13$. Tallet $1$ er ikke et primtall. Et tall større enn $1$ som ikke er et primtall, kalles <strong>sammensatt</strong>.</p>
-  <h5>Steg 4: primtallsfaktorisering</h5>
-  <p>Del på det minste primtallet som går opp, og fortsett med svaret til du står igjen med $1$. Samle like faktorer som potenser. Hvert naturlig tall større enn $1$ har bare én primtallsfaktorisering, bortsett fra rekkefølgen.</p>
-  <h5>Steg 5: kvadratrot</h5>
-  <p>$\sqrt{a}$ er det tallet som er $0$ eller positivt, og som ganget med seg selv gir $a$. Derfor er $\sqrt{25}=5$ og ikke $-5$. Roten av et negativt tall er ikke et reelt tall. For å forenkle en rot finner du det største kvadrattallet som er en faktor under rottegnet, og trekker roten av det ut foran.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: fra mønster til formel, og fra faktorer til røtter</h5>
-  <p><strong>Finn formelen i tre trinn.</strong> 1) Skriv opp antallet i figur $1$, $2$, $3$, $4$. 2) Regn ut hvor mye det øker fra figur til figur. 3) Er økningen den samme hver gang, er formelen på formen $a\cdot n+b$, der $a$ er økningen. Øker økningen med det samme hver gang, inneholder formelen $n^2$. Kvadrattallene $n^2$ og trekanttallene $\dfrac{n(n+1)}{2}$ er de to du oftest møter.</p>
-  <p><strong>Primtallsfaktorer forteller alt om et tall.</strong> Når du har skrevet et tall som et produkt av primtall, kan du lese av hva det er delelig med, om det er et kvadrattall, og hvordan roten kan forenkles. $72=2^3\cdot 3^2$. Alle eksponentene må være partall for at tallet skal være et kvadrattall, så $72$ er ikke et. Til roten tar du ut parene: $\sqrt{72}=\sqrt{2^2\cdot 3^2\cdot 2}=2\cdot 3\cdot\sqrt{2}=6\sqrt{2}$.</p>
-  </div>
+  <h5>Figurtall</h5>
+  <p>Legger vi prikker i et kvadrat med $n$ prikker på hver side, får vi <strong>kvadrattallene</strong> $n^2$: $1, 4, 9, 16, \ldots$ Prikker i en trekant med $1, 2, 3, \ldots, n$ prikker i radene gir <strong>trekanttallene</strong> $1, 3, 6, 10, \ldots$ Et rektangel med $n$ rader og $n+1$ prikker i hver rad gir <strong>rektangeltallene</strong> $n(n+1)$: $2, 6, 12, 20, \ldots$ Bygger vi terninger av små kuber, får vi <strong>kubikktallene</strong> $n^3$: $1, 8, 27, 64, \ldots$</p>
+  <h5>Fra mønster til formel</h5>
+  <p>Vi setter opp antallet i figur $1$, $2$, $3$ og $4$ i en tabell og ser på hvor mye det øker fra figur til figur. Øker antallet med det samme tallet $d$ hver gang, er formelen $d\cdot n+b$. Konstanten $b$ finner vi fra figur $1$. Øker selve økningen med det samme hver gang, inneholder formelen et $n^2$-ledd. Da lønner det seg å sammenligne med kvadrattallene eller rektangeltallene. En formel er ikke ferdig før vi har kontrollert den på en figur vi ikke brukte for å finne den.</p>
+  <h5>Primtall</h5>
+  <p>Et <strong>primtall</strong> er et naturlig tall større enn $1$ som bare er delelig med $1$ og seg selv. De første primtallene er $2, 3, 5, 7, 11, 13, 17, 19$. Et tall større enn $1$ som ikke er et primtall, kalles <strong>sammensatt</strong>, fordi det kan skrives som et produkt av mindre tall. Tallet $1$ regnes verken som primtall eller sammensatt.</p>
+  <p>For å avgjøre om et tall $n$ er et primtall, prøver vi å dele det på primtallene $2, 3, 5, \ldots$ Vi kan stoppe når primtallet blir større enn $\sqrt{n}$. Hvorfor det holder, viser vi i avsnittet «Hvorfor stemmer det?».</p>
+  <h5>Primtallsfaktorisering</h5>
+  <p>Å <strong>primtallsfaktorisere</strong> betyr å skrive et tall som et produkt av primtall. Vi deler på det minste primtallet som går opp, og fortsetter med svaret til vi står igjen med $1$. Like faktorer samler vi som potenser:</p>
+  <div class="brok-math">$60=2\cdot 30=2\cdot 2\cdot 15=2\cdot 2\cdot 3\cdot 5=2^2\cdot 3\cdot 5$</div>
+  <p>Hvert naturlig tall større enn $1$ har nøyaktig én slik faktorisering når vi ser bort fra rekkefølgen. Derfor kan vi lese av egenskaper fra den. Et tall går opp i $60$ hvis det bare er bygd av faktorer som finnes i $2^2\cdot 3\cdot 5$. For eksempel går $12=2^2\cdot 3$ opp, mens $8=2^3$ ikke gjør det, fordi $60$ bare har to toere.</p>
+  <h5>Kvadratrot</h5>
+  <p>Kvadratroten $\sqrt{a}$ er det tallet som er $0$ eller positivt, og som ganget med seg selv gir $a$. Derfor er $\sqrt{25}=5$ og ikke $-5$. Roten av et negativt tall er ikke et reelt tall, fordi ingen reelle tall i andre blir negative. Er $a$ ikke et kvadrattall, er $\sqrt{a}$ irrasjonal, og da skriver vi roten så enkelt som mulig i stedet for å runde av.</p>
+  <p>Vi forenkler ved å finne det største kvadrattallet som går opp i tallet under rottegnet. Primtallsfaktoriseringen viser det direkte. Hvert par av like faktorer kan tas ut foran roten:</p>
+  <div class="brok-math">$\sqrt{72}=\sqrt{2^3\cdot 3^2}=\sqrt{2^2\cdot 3^2\cdot 2}=2\cdot 3\cdot\sqrt{2}=6\sqrt{2}$</div>
+  <p>En brøk med rot i nevneren gjør vi enklere å regne med ved å <strong>rasjonalisere</strong>: Vi ganger teller og nevner med roten. Da blir nevneren et helt tall, fordi $\sqrt{a}\cdot\sqrt{a}=a$.</p>
 </section>
 
-<section class="brok-section" id="fpk-regler">
+<section class="brok-section" id="fpk-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Figurtall, primtall og regler for kvadratrot</h4>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Regler for kvadratrot</strong>
-    <p>For $a\geq 0$ og $b\geq 0$ er $\sqrt{a\cdot b}=\sqrt{a}\cdot\sqrt{b}$. For $a\geq 0$ og $b>0$ er $\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}$. Like røtter kan legges sammen: $3\sqrt{5}+2\sqrt{5}=5\sqrt{5}$.</p>
+    <h4>Regler og setninger</h4>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Figurtall</th><th>Formel</th><th>De første</th></tr>
+        <tr><th>Figurtall</th><th>Formel for nummer $n$</th><th>De fem første</th></tr>
       </thead>
       <tbody>
         <tr><td>Kvadrattall</td><td>$n^2$</td><td>$1, 4, 9, 16, 25$</td></tr>
@@ -84,6 +81,14 @@
       </tbody>
     </table>
   </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Primtall</strong>
+    <p>Hvert naturlig tall større enn $1$ kan skrives som et produkt av primtall på nøyaktig én måte, bortsett fra rekkefølgen. Det finnes uendelig mange primtall. Har $n$ ingen primfaktor som er mindre enn eller lik $\sqrt{n}$, er $n$ et primtall. Et naturlig tall er et kvadrattall hvis og bare hvis alle eksponentene i primtallsfaktoriseringen er partall.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Regler for kvadratrot</strong>
+    <p>For $a\geq 0$ og $b\geq 0$ er $\sqrt{a\cdot b}=\sqrt{a}\cdot\sqrt{b}$. For $a\geq 0$ og $b>0$ er $\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}$. Like røtter trekkes sammen som like ledd: $3\sqrt{5}+2\sqrt{5}=5\sqrt{5}$. Det finnes ingen tilsvarende regel for $\sqrt{a+b}$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fpk-hvorfor">
@@ -91,8 +96,8 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor er trekanttallene $\dfrac{n(n+1)}{2}$?</h5>
-  <p>Ta to like trekanter med $n$ rader og snu den ene. Sammen danner de et rektangel med $n$ rader og $n+1$ prikker i hver rad, altså $n(n+1)$ prikker. Én trekant er halvparten.</p>
+  <h5>Trekanttallene er $\dfrac{n(n+1)}{2}$</h5>
+  <p>Ta to like trekanter med $n$ rader og snu den ene. Sammen danner de et rektangel med $n$ rader og $n+1$ prikker i hver rad, altså $n(n+1)$ prikker. Én trekant er halvparten. I figuren er $n=4$: Rektangelet har $4\cdot 5=20$ prikker, og hver trekant har $1+2+3+4=10$.</p>
   <figure class="fm-figur" id="fig-1B-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 308" role="img" aria-labelledby="t-1B-1 d-1B-1" style="max-width:100%;height:auto">
 <title id="t-1B-1">To like trekanter av prikker danner et rektangel</title>
@@ -138,8 +143,13 @@
 </svg>
     <figcaption>To like trekanter av prikker, den ene snudd, danner et rektangel.</figcaption>
   </figure>
-  <h5>Hvorfor er summen av de $n$ første oddetallene $n^2$?</h5>
-  <p>Et kvadrat med side $n$ kan bygges lag for lag. Fra kvadratet med side $n-1$ legger du til en vinkel langs to sider. Den har $2n-1$ prikker, som er oddetall nummer $n$.</p>
+  <p>Det samme argumentet kan skrives med symboler. Vi skriver summen to ganger, den andre gangen baklengs, og legger sammen ledd for ledd:</p>
+  <div class="brok-math">$T_n=1+2+\cdots+n$</div>
+  <div class="brok-math">$T_n=n+(n-1)+\cdots+1$</div>
+  <div class="brok-math">$2T_n=(n+1)+(n+1)+\cdots+(n+1)=n(n+1)$</div>
+  <p>Hvert par har summen $n+1$, og det er $n$ par. Derfor er $T_n=\dfrac{n(n+1)}{2}$. Rektangeltallene er altså det dobbelte av trekanttallene.</p>
+  <h5>Summen av de $n$ første oddetallene er $n^2$</h5>
+  <p>Et kvadrat med side $n$ kan bygges lag for lag. Fra kvadratet med side $n-1$ legger vi til en vinkel langs to sider. Vinkelen har $n$ prikker langs den ene siden og $n-1$ langs den andre, altså $2n-1$ prikker. Det er oddetall nummer $n$.</p>
   <figure class="fm-figur" id="fig-1B-2">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 292" role="img" aria-labelledby="t-1B-2 d-1B-2" style="max-width:100%;height:auto">
 <title id="t-1B-2">Kvadrattall bygd lag for lag med oddetall</title>
@@ -189,10 +199,21 @@
 </svg>
     <figcaption>Hvert kvadrat er forrige kvadrat pluss en vinkel av oddetall prikker.</figcaption>
   </figure>
-  <h5>Hvorfor er $\sqrt{a\cdot b}=\sqrt{a}\cdot\sqrt{b}$?</h5>
-  <p>Kvadrer $\sqrt{a}\cdot\sqrt{b}$. Det gir $\sqrt{a}\cdot\sqrt{a}\cdot\sqrt{b}\cdot\sqrt{b}=a\cdot b$. Produktet er heller ikke negativt, så $\sqrt{a}\cdot\sqrt{b}$ er kvadratroten av $a\cdot b$, altså $\sqrt{a\cdot b}$.</p>
-  <h5>Hvorfor avslører eksponentene et kvadrattall?</h5>
-  <p>Når du kvadrerer et tall, dobles alle eksponentene i faktoriseringen. Et kvadrattall har derfor bare partall som eksponenter.</p>
+  <p>Algebraisk ser vi det samme: $n^2-(n-1)^2=n^2-(n^2-2n+1)=2n-1$. Hvert nytt kvadrattall er det forrige pluss neste oddetall, så $1+3+5+\cdots+(2n-1)=n^2$.</p>
+  <h5>Det holder å prøve primfaktorer opp til $\sqrt{n}$</h5>
+  <p>Anta at $n$ er sammensatt, altså $n=a\cdot b$ med $1\lt a\leq b$. Da er $a\cdot a\leq a\cdot b=n$, så $a^2\leq n$ og $a\leq\sqrt{n}$. Den minste faktoren er altså aldri større enn $\sqrt{n}$. Primfaktorene til $a$ er enda mindre. Finner vi ingen primfaktor opp til $\sqrt{n}$, kan $n$ derfor ikke være sammensatt.</p>
+  <h5>Det finnes uendelig mange primtall</h5>
+  <p>Dette beviset er over 2000 år gammelt og står hos Euklid. Anta at det bare fantes endelig mange primtall, $p_1, p_2, \ldots, p_k$. Vi ganger dem sammen og legger til $1$:</p>
+  <div class="brok-math">$N=p_1\cdot p_2\cdot\ldots\cdot p_k+1$</div>
+  <p>Deler vi $N$ på et av primtallene i lista, får vi alltid rest $1$. Ingen av dem går altså opp i $N$. Men $N$ er større enn $1$ og har derfor minst én primfaktor. Den kan ikke stå i lista, og det strider mot at lista inneholdt alle primtallene. Prøv selv: $2\cdot 3\cdot 5\cdot 7+1=211$, som er et primtall. Og $2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13+1=30\,031=59\cdot 509$. Her er $N$ sammensatt, men begge primfaktorene er nye.</p>
+  <h5>Kvadrattall har bare partall som eksponenter</h5>
+  <p>Når vi kvadrerer et tall, dobles alle eksponentene i faktoriseringen. For eksempel er $(2^2\cdot 3)^2=2^4\cdot 3^2$. Et kvadrattall har derfor bare partall som eksponenter. Det motsatte gjelder også: Er alle eksponentene partall, kan vi halvere dem og finne roten. For eksempel er $3600=2^4\cdot 3^2\cdot 5^2=(2^2\cdot 3\cdot 5)^2=60^2$. Fordi faktoriseringen er entydig, kan et tall med en odde eksponent aldri være et kvadrattall.</p>
+  <h5>Hvorfor er $1$ ikke et primtall?</h5>
+  <p>Hvis $1$ var et primtall, kunne vi skrive $6=2\cdot 3=1\cdot 2\cdot 3=1\cdot 1\cdot 2\cdot 3$, og faktoriseringen ville ikke lenger vært entydig. Det er derfor vi krever at et primtall er større enn $1$.</p>
+  <h5>Hvorfor er $\sqrt{a\cdot b}=\sqrt{a}\cdot\sqrt{b}$, men ikke $\sqrt{a+b}=\sqrt{a}+\sqrt{b}$?</h5>
+  <p>Vi kvadrerer høyresiden: $(\sqrt{a}\cdot\sqrt{b})^2=\sqrt{a}\cdot\sqrt{a}\cdot\sqrt{b}\cdot\sqrt{b}=a\cdot b$. Tallet $\sqrt{a}\cdot\sqrt{b}$ er heller ikke negativt. Da er det per definisjon kvadratroten av $a\cdot b$. For summen går det galt:</p>
+  <div class="brok-math">$(\sqrt{a}+\sqrt{b})^2=a+2\sqrt{a}\sqrt{b}+b$</div>
+  <p>Leddet $2\sqrt{a}\sqrt{b}$ er positivt når både $a$ og $b$ er positive. Da er $\sqrt{a}+\sqrt{b}$ større enn $\sqrt{a+b}$.</p>
 </section>
 
 <section class="brok-section" id="fpk-eksempler">
@@ -201,58 +222,80 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Finn trekanttall nummer $5$ og nummer $10$.</p>
-    <p><em>Tenk slik:</em> Sett inn i formelen.</p>
-    <div class="brok-math">$\dfrac{5\cdot 6}{2}=15$</div>
-    <div class="brok-math">$\dfrac{10\cdot 11}{2}=55$</div>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn trekanttall nummer $5$ og nummer $10$.</p>
+    <p><em>Tenk slik:</em> Vi setter inn i formelen $T_n=\dfrac{n(n+1)}{2}$.</p>
+    <div class="brok-math">$T_5=\dfrac{5\cdot 6}{2}=\dfrac{30}{2}=15\qquad T_{10}=\dfrac{10\cdot 11}{2}=\dfrac{110}{2}=55$</div>
+    <p>Kontroll av den første: $1+2+3+4+5=15$.</p>
+    <p><strong>Svar:</strong> $T_5=15$ og $T_{10}=55$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Et mønster av fyrstikker har $4$, $7$, $10$ og $13$ fyrstikker i figur $1$ til $4$. Finn en formel og antallet i figur $20$.</p>
-    <p><em>Tenk slik:</em> Antallet øker med $3$ hver gang, så formelen er $3n+b$. Figur $1$ gir $3+b=4$, altså $b=1$.</p>
-    <p>Formelen er $a_n=3n+1$. Sjekk med figur $4$: $3\cdot 4+1=13$. Figur $20$ har $3\cdot 20+1=61$ fyrstikker.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Et mønster av fyrstikker har $4$, $7$, $10$ og $13$ fyrstikker i figur $1$ til $4$. Finn en formel for figur $n$ og antallet i figur $20$.</p>
+    <p><em>Tenk slik:</em> Antallet øker med $3$ hver gang, så formelen er $3n+b$. Figur $1$ gir $3\cdot 1+b=4$, altså $b=1$.</p>
+    <div class="brok-math">$a_n=3n+1$</div>
+    <p>Kontroll med figur $4$, som vi ikke brukte: $3\cdot 4+1=13$. Det stemmer. Figur $20$ har $3\cdot 20+1=61$ fyrstikker.</p>
+    <p><strong>Svar:</strong> $a_n=3n+1$, og figur $20$ har $61$ fyrstikker.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Primtallsfaktoriser $252$. Er $252$ delelig med $6$? Er det et kvadrattall?</p>
-    <p><em>Tenk slik:</em> Del på $2$ så lenge det går, deretter på $3$, og så videre.</p>
-    <div class="brok-math">$252=2\cdot 126=2\cdot 2\cdot 63=2\cdot 2\cdot 3\cdot 21=2\cdot 2\cdot 3\cdot 3\cdot 7$</div>
-    <p>Altså $252=2^2\cdot 3^2\cdot 7$. Både $2$ og $3$ er med, så $6$ går opp: $252:6=42$. Eksponenten til $7$ er $1$, et oddetall, så $252$ er ikke et kvadrattall.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Primtallsfaktoriser $252$. Er $252$ delelig med $6$? Er det et kvadrattall?</p>
+    <p><em>Tenk slik:</em> Vi deler på $2$ så lenge det går, deretter på $3$, og så videre.</p>
+    <div class="brok-math">$252=2\cdot 126=2\cdot 2\cdot 63=2\cdot 2\cdot 3\cdot 21=2\cdot 2\cdot 3\cdot 3\cdot 7=2^2\cdot 3^2\cdot 7$</div>
+    <p>Både $2$ og $3$ finnes i faktoriseringen, så $6=2\cdot 3$ går opp: $252:6=42$. Eksponenten til $7$ er $1$, som er et oddetall.</p>
+    <p><strong>Svar:</strong> $252=2^2\cdot 3^2\cdot 7$. Tallet er delelig med $6$, men det er ikke et kvadrattall.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Forenkle $\sqrt{48}$ og $\sqrt{27}+\sqrt{12}$.</p>
-    <p><em>Tenk slik:</em> Finn et kvadrattall som er faktor under rota.</p>
-    <div class="brok-math">$\sqrt{48}=\sqrt{16\cdot 3}=4\sqrt{3}$</div>
-    <div class="brok-math">$\sqrt{27}+\sqrt{12}=3\sqrt{3}+2\sqrt{3}=5\sqrt{3}$</div>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Forenkle $\sqrt{48}$ og $\sqrt{27}+\sqrt{12}$.</p>
+    <p><em>Tenk slik:</em> Vi finner det største kvadrattallet som går opp i tallet under roten. Faktoriseringen $48=2^4\cdot 3$ viser at det er $2^4=16$.</p>
+    <div class="brok-math">$\sqrt{48}=\sqrt{16\cdot 3}=\sqrt{16}\cdot\sqrt{3}=4\sqrt{3}$</div>
+    <div class="brok-math">$\sqrt{27}+\sqrt{12}=\sqrt{9\cdot 3}+\sqrt{4\cdot 3}=3\sqrt{3}+2\sqrt{3}=5\sqrt{3}$</div>
+    <p>Kontroll: $(4\sqrt{3})^2=16\cdot 3=48$.</p>
+    <p><strong>Svar:</strong> $\sqrt{48}=4\sqrt{3}$ og $\sqrt{27}+\sqrt{12}=5\sqrt{3}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Regn ut $\sqrt{\dfrac{4}{25}}$ og $\sqrt{3}\cdot\sqrt{12}$.</p>
-    <p><em>Tenk slik:</em> Bruk brøkregelen og produktregelen.</p>
-    <div class="brok-math">$\sqrt{\dfrac{4}{25}}=\dfrac{\sqrt{4}}{\sqrt{25}}=\dfrac{2}{5}$</div>
-    <div class="brok-math">$\sqrt{3}\cdot\sqrt{12}=\sqrt{36}=6$</div>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Er $91$ et primtall? Er $97$ et primtall?</p>
+    <p><em>Tenk slik:</em> Vi trenger bare å prøve primtall opp til $\sqrt{n}$.</p>
+    <p>$\sqrt{91}\approx 9{,}5$, så vi prøver $2$, $3$, $5$ og $7$. Vi finner at $91=7\cdot 13$.</p>
+    <p>$\sqrt{97}\approx 9{,}8$, så vi prøver de samme primtallene. Tallet $97$ er et oddetall, tverrsummen $16$ er ikke delelig med $3$, og siste siffer er ikke $0$ eller $5$. Til slutt er $97=7\cdot 13+6$, så $7$ går heller ikke opp.</p>
+    <p><strong>Svar:</strong> $91=7\cdot 13$ er ikke et primtall. $97$ er et primtall.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Rasjonaliser nevneren i $\dfrac{6}{\sqrt{2}}$.</p>
-    <p><em>Tenk slik:</em> Gang teller og nevner med $\sqrt{2}$. Da blir nevneren $\sqrt{2}\cdot\sqrt{2}=2$.</p>
-    <div class="brok-math">$\dfrac{6}{\sqrt{2}}=\dfrac{6\sqrt{2}}{2}=3\sqrt{2}$</div>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Er $91$ et primtall? Er $97$ et primtall?</p>
-    <p><em>Tenk slik:</em> Du trenger bare å prøve primtall opp til $\sqrt{n}$. Har tallet en faktor større enn roten, har det også en mindre.</p>
-    <p>$\sqrt{91}\approx 9{,}5$, så vi prøver $2$, $3$, $5$ og $7$. $91=7\cdot 13$, så $91$ er ikke et primtall.</p>
-    <p>$\sqrt{97}\approx 9{,}8$. $97$ er ikke delelig med $2$, $3$, $5$ eller $7$. Da er $97$ et primtall.</p>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Figur $1$ har $2$ prikker, figur $2$ har $6$, figur $3$ har $12$ og figur $4$ har $20$. Finn en formel for figur $n$, og finn figur $10$.</p>
-    <p><em>Tenk slik:</em> Økningen er $4$, $6$, $8$. Den øker med $2$ hver gang, så formelen har et $n^2$-ledd. Prøv å skrive tallene som et produkt.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Figur $1$ har $2$ prikker, figur $2$ har $6$, figur $3$ har $12$ og figur $4$ har $20$. Finn en formel for figur $n$, og finn antallet i figur $10$.</p>
+    <p><em>Tenk slik:</em> Økningen er $4$, $6$ og $8$. Den øker med $2$ hver gang, så formelen har et $n^2$-ledd. Vi prøver å skrive tallene som produkter.</p>
     <div class="brok-math">$2=1\cdot 2,\quad 6=2\cdot 3,\quad 12=3\cdot 4,\quad 20=4\cdot 5$</div>
-    <p>Mønsteret er $n(n+1)=n^2+n$. Figur $10$ har $10\cdot 11=110$ prikker. Dette er rektangeltall, og de er det dobbelte av trekanttallene.</p>
+    <p>Mønsteret er $n(n+1)=n^2+n$. Dette er rektangeltallene. Figur $10$ har $10\cdot 11=110$ prikker.</p>
+    <p><strong>Svar:</strong> Figur $n$ har $n(n+1)$ prikker, og figur $10$ har $110$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Forenkle $\sqrt{50}-\sqrt{18}+\sqrt{8}$ og $\dfrac{\sqrt{45}}{\sqrt{5}}$.</p>
-    <p><em>Tenk slik:</em> Primtallsfaktoriser tallet under roten og ta ut kvadratfaktorene. Bare like røtter kan legges sammen.</p>
-    <div class="brok-math">$\sqrt{50}=\sqrt{25\cdot 2}=5\sqrt{2},\quad \sqrt{18}=3\sqrt{2},\quad \sqrt{8}=2\sqrt{2}$</div>
-    <div class="brok-math">$5\sqrt{2}-3\sqrt{2}+2\sqrt{2}=4\sqrt{2}$</div>
-    <div class="brok-math">$\dfrac{\sqrt{45}}{\sqrt{5}}=\sqrt{\dfrac{45}{5}}=\sqrt{9}=3$</div>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $\sqrt{3}\cdot\sqrt{12}$, og rasjonaliser nevneren i $\dfrac{6}{\sqrt{2}}$.</p>
+    <p><em>Tenk slik:</em> Produktregelen samler de to røttene til én. I brøken ganger vi teller og nevner med $\sqrt{2}$, slik at nevneren blir $\sqrt{2}\cdot\sqrt{2}=2$.</p>
+    <div class="brok-math">$\sqrt{3}\cdot\sqrt{12}=\sqrt{3\cdot 12}=\sqrt{36}=6$</div>
+    <div class="brok-math">$\dfrac{6}{\sqrt{2}}=\dfrac{6\cdot\sqrt{2}}{\sqrt{2}\cdot\sqrt{2}}=\dfrac{6\sqrt{2}}{2}=3\sqrt{2}$</div>
+    <p><strong>Svar:</strong> $\sqrt{3}\cdot\sqrt{12}=6$ og $\dfrac{6}{\sqrt{2}}=3\sqrt{2}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Lise har $500$ like, kvadratiske fliser. Hun vil legge et kvadrat som er så stort som mulig. Hvor mange fliser blir det langs hver side, og hvor mange fliser blir til overs? Hvor mange fliser mangler hun for å lage et kvadrat med én flis mer langs hver side?</p>
+    <p><em>Tenk slik:</em> Et kvadrat med $s$ fliser langs siden bruker $s^2$ fliser. Vi leter etter det største kvadrattallet som ikke er større enn $500$.</p>
+    <div class="brok-math">$\sqrt{500}\approx 22{,}36$</div>
+    <div class="brok-math">$22^2=484\qquad 500-484=16\qquad 23^2=529\qquad 529-500=29$</div>
+    <p>Programmet i avsnittet «Digitale verktøy» regner ut det samme med heltallsrot.</p>
+    <p><strong>Svar:</strong> Kvadratet får $22$ fliser langs hver side, og $16$ fliser blir til overs. For $23$ fliser langs siden mangler hun $29$ fliser.</p>
+  </div>
+  <h5 class="brok-flere">Krevende eksempler</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Skriv så enkelt som mulig: a) $\sqrt{50}-\sqrt{18}+\sqrt{8}$ b) $\dfrac{\sqrt{45}}{\sqrt{5}}$ c) $\dfrac{10}{\sqrt{5}}$</p>
+    <p><em>Tenk slik:</em> Vi tar ut kvadratfaktorene. Bare like røtter kan trekkes sammen. I b) bruker vi brøkregelen, og i c) rasjonaliserer vi.</p>
+    <div class="brok-math">$\text{a)}\ \sqrt{50}=\sqrt{25\cdot 2}=5\sqrt{2},\quad \sqrt{18}=\sqrt{9\cdot 2}=3\sqrt{2},\quad \sqrt{8}=\sqrt{4\cdot 2}=2\sqrt{2}$</div>
+    <div class="brok-math">$5\sqrt{2}-3\sqrt{2}+2\sqrt{2}=(5-3+2)\sqrt{2}=4\sqrt{2}$</div>
+    <div class="brok-math">$\text{b)}\ \dfrac{\sqrt{45}}{\sqrt{5}}=\sqrt{\dfrac{45}{5}}=\sqrt{9}=3$</div>
+    <div class="brok-math">$\text{c)}\ \dfrac{10}{\sqrt{5}}=\dfrac{10\sqrt{5}}{\sqrt{5}\cdot\sqrt{5}}=\dfrac{10\sqrt{5}}{5}=2\sqrt{5}$</div>
+    <p><strong>Svar:</strong> a) $4\sqrt{2}$ b) $3$ c) $2\sqrt{5}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Finn det minste naturlige tallet $k$ slik at $252\cdot k$ er et kvadrattall. Regn deretter ut $\sqrt{252\cdot k}$.</p>
+    <p><em>Tenk slik:</em> Et kvadrattall har bare partall som eksponenter. Fra eksempel 3 vet vi at $252=2^2\cdot 3^2\cdot 7$. Bare eksponenten til $7$ er odde.</p>
+    <p>Vi må gange med minst én faktor $7$ til, ellers blir eksponenten til $7$ odde. Med $k=7$ blir alle eksponentene partall:</p>
+    <div class="brok-math">$252\cdot 7=2^2\cdot 3^2\cdot 7^2=(2\cdot 3\cdot 7)^2=42^2=1764$</div>
+    <div class="brok-math">$\sqrt{1764}=2\cdot 3\cdot 7=42$</div>
+    <p><strong>Svar:</strong> $k=7$, og $\sqrt{252\cdot 7}=\sqrt{1764}=42$.</p>
   </div>
 </section>
 
@@ -261,31 +304,32 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall når vi vil vise at en omforming er gal.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å dele opp roten av en sum.</strong></p>
     <div class="brok-math">$\sqrt{9+16} \neq \sqrt{9}+\sqrt{16}$</div>
-    <p>Venstre side er $\sqrt{25}=5$, høyre side er $3+4=7$. Produktregelen gjelder for ganging, ikke for pluss.</p>
+    <p>Venstre side er $\sqrt{25}=5$, og høyre side er $3+4=7$. Produktregelen gjelder for ganging, ikke for pluss.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å legge sammen ulike røtter.</strong></p>
     <div class="brok-math">$\sqrt{2}+\sqrt{3} \neq \sqrt{5}$</div>
-    <p>Venstre side er omtrent $3{,}15$, høyre side er omtrent $2{,}24$. Bare like røtter kan samles.</p>
+    <p>Venstre side er omtrent $3{,}15$, og høyre side er omtrent $2{,}24$. Bare like røtter kan trekkes sammen, som $2\sqrt{3}+5\sqrt{3}=7\sqrt{3}$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å si at $\sqrt{9}$ er $\pm 3$.</strong></p>
-    <p>$\sqrt{9}=3$. Det er likningen $x^2=9$ som har to løsninger, $x=3$ og $x=-3$.</p>
+    <p>$\sqrt{9}=3$, fordi kvadratroten per definisjon ikke er negativ. Det er likningen $x^2=9$ som har to løsninger, $x=3$ og $x=-3$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 4: å tro at $1$ er et primtall.</strong></p>
-    <p>Et primtall må være større enn $1$. Ellers ville ikke faktoriseringen vært entydig, for du kunne lagt til så mange enere du ville.</p>
+    <p>Et primtall må være større enn $1$. Ellers ville faktoriseringen ikke vært entydig, fordi vi kunne lagt til så mange enere vi ville.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 5: å stoppe faktoriseringen for tidlig.</strong></p>
-    <p>$48=4\cdot 12$ er riktig regning, men ikke en primtallsfaktorisering, for $4$ og $12$ er ikke primtall. Fortsett til alle faktorene er primtall: $48=2^4\cdot 3$.</p>
+    <p>$48=4\cdot 12$ er riktig regning, men ikke en primtallsfaktorisering, fordi $4$ og $12$ ikke er primtall. Fortsett til alle faktorene er primtall: $48=2^4\cdot 3$. Gang ut til slutt og kontroller at du får tallet du startet med.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Gang ut faktoriseringen din og se at du får tallet du startet med. Kvadrer den forenklede roten og se at du får tallet under rota.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å bruke økningen som hele formelen.</strong></p>
+    <p>Fyrstikkmønsteret i eksempel 2 øker med $3$, og mange skriver $a_n=3n$. Men da får figur $1$ bare $3$ fyrstikker, ikke $4$. Økningen gir tallet foran $n$. Konstantleddet må du finne fra en av figurene, og formelen må kontrolleres på en annen figur.</p>
   </div>
 </section>
 
@@ -294,13 +338,15 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> CAS kan faktorisere og forenkle røtter.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Primtallsfaktorisering, forenkling av røtter og formler for enkle mønstre er typiske Del 1-oppgaver, som i eksempel 2, 4 og 9. Vis delingene trinn for trinn, og kontroller en forenklet rot ved å kvadrere den.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Med store tall eller mange figurer er digitale verktøy raskest, som i eksempel 8. GeoGebra CAS faktoriserer og forenkler røtter eksakt.</p>
   <ul class="brok-list">
     <li><code>Faktoriser(252)</code> gir $2^2\cdot 3^2\cdot 7$.</li>
-    <li><code>Primfaktorer(252)</code> gir listen $\{2, 2, 3, 3, 7\}$.</li>
-    <li><code>sqrt(48)</code> gir $4\sqrt{3}$.</li>
+    <li><code>Primfaktorer(252)</code> gir lista $\{2, 2, 3, 3, 7\}$, og <code>Primfaktorer(91)</code> gir $\{7, 13\}$.</li>
+    <li><code>sqrt(48)</code> gir $4\sqrt{3}$, og <code>sqrt(50)-sqrt(18)+sqrt(8)</code> gir $4\sqrt{2}$.</li>
+    <li><code>6/sqrt(2)</code> gir $3\sqrt{2}$.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet deler på $2, 3, 4, \ldots$ så lenge det går, og lister trekanttallene.</p>
+  <p><strong>Python.</strong> Det første programmet deler på $2, 3, 4, \ldots$ så lenge det går, og skriver ut primfaktorene. Til slutt lister det de fem første trekanttallene.</p>
   <pre><code>n = 252
 d = 2
 faktorer = []
@@ -313,7 +359,26 @@ print(faktorer)
 print([k * (k + 1) // 2 for k in range(1, 6)])
 # [2, 2, 3, 3, 7]
 # [1, 3, 6, 10, 15]</code></pre>
-  <p>Programmet prøver også $d=4$, men da er alle toerne allerede delt bort, så $4$ går aldri opp.</p>
+  <p>Programmet prøver også $d=4$, men da er alle toerne allerede delt bort, så $4$ går aldri opp. Det neste programmet tester om et tall er et primtall ved å prøve faktorer så lenge $d\cdot d\leq n$, altså opp til $\sqrt{n}$. Til slutt regner det ut flisene i eksempel 8 med <code>math.isqrt</code>, som gir heltallsdelen av kvadratroten.</p>
+  <pre><code>import math
+
+def er_primtall(n):
+    if n &lt; 2:
+        return False
+    d = 2
+    while d * d &lt;= n:
+        if n % d == 0:
+            return False
+        d = d + 1
+    return True
+
+print(er_primtall(91), er_primtall(97))
+print([n for n in range(80, 100) if er_primtall(n)])
+s = math.isqrt(500)
+print(s, s * s, 500 - s * s)
+# False True
+# [83, 89, 97]
+# 22 484 16</code></pre>
 </section>
 
 <section class="brok-section" id="fpk-sjekk">
@@ -324,19 +389,27 @@ print([k * (k + 1) // 2 for k in range(1, 6)])
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor er $2$ det eneste primtallet som er et partall?</span></summary>
-    <div class="brok-sjekk-svar">Alle andre partall er delelige med $2$ og har dermed minst tre faktorer: $1$, $2$ og seg selv.</div>
+    <div class="brok-sjekk-svar">Alle andre partall er delelige med $2$. De har derfor minst tre faktorer: $1$, $2$ og seg selv.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Primtallsfaktoriser $180$.</span></summary>
-    <div class="brok-sjekk-svar">$180=2^2\cdot 3^2\cdot 5$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Primtallsfaktoriser $180$. Er $180$ et kvadrattall?</span></summary>
+    <div class="brok-sjekk-svar">$180=2\cdot 90=2\cdot 2\cdot 45=2\cdot 2\cdot 3\cdot 15=2^2\cdot 3^2\cdot 5$. Eksponenten til $5$ er odde, så $180$ er ikke et kvadrattall.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Er $\sqrt{2}+\sqrt{3}=\sqrt{5}$?</span></summary>
-    <div class="brok-sjekk-svar">Nei. $\sqrt{2}+\sqrt{3}\approx 3{,}15$, mens $\sqrt{5}\approx 2{,}24$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: «$\sqrt{16+9}=4+3=7$.»</span></summary>
+    <div class="brok-sjekk-svar">Roten kan ikke deles opp over pluss. Riktig er $\sqrt{16+9}=\sqrt{25}=5$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Et mønster øker med $5$ hver gang og starter med $3$ i figur $1$. Hva er formelen?</span></summary>
-    <div class="brok-sjekk-svar">$5n-2$. Sjekk: figur $1$ gir $3$, figur $2$ gir $8$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Et mønster har $3$, $8$ og $13$ prikker i figur $1$, $2$ og $3$. Finn en formel for figur $n$.</span></summary>
+    <div class="brok-sjekk-svar">Antallet øker med $5$, så formelen er $5n+b$. Figur $1$ gir $5+b=3$, altså $b=-2$. Formelen er $5n-2$. Kontroll med figur $3$: $5\cdot 3-2=13$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Du vil avgjøre om $221$ er et primtall. Hvilke primtall må du prøve, og hva blir svaret?</span></summary>
+    <div class="brok-sjekk-svar">$\sqrt{221}\approx 14{,}9$, så du prøver $2$, $3$, $5$, $7$, $11$ og $13$. Du finner $221=13\cdot 17$, så $221$ er ikke et primtall.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Forenkle $\sqrt{72}$, og kontroller svaret.</span></summary>
+    <div class="brok-sjekk-svar">$\sqrt{72}=\sqrt{36\cdot 2}=6\sqrt{2}$. Kontroll: $(6\sqrt{2})^2=36\cdot 2=72$.</div>
   </details>
 </section>
 
@@ -353,20 +426,20 @@ print([k * (k + 1) // 2 for k in range(1, 6)])
       </thead>
       <tbody>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.28">Oppgave 1.28</a></td><td>Kubikktall og formel for tall nummer $n$</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.29">Oppgave 1.29</a></td><td>Primtallsfaktorisering og delelighet</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.29">Oppgave 1.29</a></td><td>Primtallsfaktorisering og delelighet, som i eksempel 3</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.30">Oppgave 1.30</a></td><td>Kvadrattall som prikkmønster</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.31">Oppgave 1.31</a></td><td>Summen av oddetall</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.32">Oppgave 1.32</a></td><td>Forenkle og trekke sammen røtter</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.32">Oppgave 1.32</a></td><td>Forenkle og trekke sammen røtter, som i eksempel 4</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.33">Oppgave 1.33</a></td><td>Hva et primtall er, og faktorisering med potenser</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.34">Oppgave 1.34</a></td><td>Flere primtallsfaktoriseringer</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.35">Oppgave 1.35</a></td><td>Delelighet og kvadrattall fra eksponentene</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.35">Oppgave 1.35</a></td><td>Delelighet og kvadrattall fra eksponentene, som i eksempel 10</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.36">Oppgave 1.36</a></td><td>Grunnreglene for kvadratrot</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K1">Ekstraøving 1 (1B-K1)</a></td><td>Forenkle røtter</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K2">Ekstraøving 2 (1B-K2)</a></td><td>Brøk under rota og rasjonalisering</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K2">Ekstraøving 2 (1B-K2)</a></td><td>Brøk under roten og rasjonalisering, som i eksempel 9</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1B har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</p>
+  <p>Til øveprøven for kapittel 1: <a href="/oppgaver/kap1/1OP#oppgave-1.OP3">Oppgave 3</a> handler om en formel for et mønster, <a href="/oppgaver/kap1/1OP#oppgave-1.OP4">oppgave 4</a> om primtallsfaktorisering og <a href="/oppgaver/kap1/1OP#oppgave-1.OP7">oppgave 7</a> om å forenkle røtter.</p>
 </section>
 
 <section class="brok-section" id="fpk-oppsummering">
@@ -377,19 +450,15 @@ print([k * (k + 1) // 2 for k in range(1, 6)])
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Tema</th><th>Kort</th></tr>
+        <tr><th>Tema</th><th>Det viktigste</th></tr>
       </thead>
       <tbody>
-        <tr><td>Figurtall</td><td>$n^2$, $\dfrac{n(n+1)}{2}$, $n(n+1)$, $n^3$</td></tr>
-        <tr><td>Primtall</td><td>Større enn $1$, bare delelig med $1$ og seg selv</td></tr>
-        <tr><td>Faktorisering</td><td>Del på minste primtall til du står igjen med $1$</td></tr>
-        <tr><td>Kvadratrot</td><td>$\sqrt{ab}=\sqrt{a}\sqrt{b}$, men ikke over pluss</td></tr>
+        <tr><td>Figurtall</td><td>$n^2$, $\dfrac{n(n+1)}{2}$, $n(n+1)$ og $n^3$. Kontroller en mønsterformel på en figur du ikke brukte.</td></tr>
+        <tr><td>Primtall</td><td>Større enn $1$ og bare delelig med $1$ og seg selv. Prøv faktorer opp til $\sqrt{n}$.</td></tr>
+        <tr><td>Faktorisering</td><td>Entydig. Viser delelighet, og kvadrattall har bare partall som eksponenter.</td></tr>
+        <tr><td>Kvadratrot</td><td>$\sqrt{ab}=\sqrt{a}\sqrt{b}$, men aldri over pluss. Ta ut par av like faktorer.</td></tr>
       </tbody>
     </table>
   </div>
-  <ul class="brok-list">
-    <li>Sjekk en mønsterformel på en figur du ikke brukte.</li>
-    <li>Et kvadrattall har bare partall som eksponenter i faktoriseringen.</li>
-    <li>$\sqrt{a}$ er aldri negativ.</li>
-  </ul>
+  <p>I neste delkapittel, <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>, bruker vi primtallsfaktoriseringen til å finne største felles faktor og minste felles multiplum av to tall. Det er nøyaktig det vi trenger for å forkorte brøker og finne fellesnevner.</p>
 </section>

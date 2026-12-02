@@ -1,10 +1,10 @@
-<p class="brok-lead">Når en av likningene inneholder $x^2$, $y^2$ eller $xy$, er settet ikkelineært. Da kan antallet løsninger være et annet enn for et lineært sett. Når innsettingen gir en andregradslikning, er det to, én eller ingen. Her lærer du å løse slike sett med innsetting, å finne alle tallparene og å bruke diskriminanten til å avgjøre hvor mange løsninger det finnes. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I 5A løste du likningssett der begge likningene var lineære. Nå inneholder minst én av likningene $x^2$, $y^2$ eller $xy$, og da er settet <strong>ikkelineært</strong>. Metoden er fortsatt innsetting, men nå ender du med en andregradslikning fra 3C og 3D. Derfor kan settet ha to, én eller ingen løsninger, og diskriminanten forteller hvilket av tilfellene du har.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#ils-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#ils-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#ils-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#ils-regler" class="brok-nav-card"><span>4</span>Innsetting og antall løsninger</a>
+  <a href="#ils-setninger" class="brok-nav-card"><span>4</span>Metode og antall løsninger</a>
   <a href="#ils-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#ils-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ils-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,10 +20,11 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å løse et sett med en lineær og en ikkelineær likning ved innsetting</li>
+    <li>å løse et sett med én lineær og én ikkelineær likning ved innsetting</li>
     <li>å finne alle tallparene og regne ut riktig $y$ til hver $x$</li>
-    <li>å tolke løsningene som skjæringspunkter mellom en linje og en parabel</li>
-    <li>å bruke diskriminanten til å avgjøre om det er to, én eller ingen løsninger når innsettingen gir en andregradslikning</li>
+    <li>å tolke løsningene som skjæringspunkter mellom en linje og en parabel, en sirkel eller en annen kurve</li>
+    <li>å bruke diskriminanten til å avgjøre om settet har to, én eller ingen løsninger, også når settet inneholder en ukjent konstant</li>
+    <li>å forklare hvorfor innsetting gir nøyaktig de samme løsningene som det opprinnelige settet</li>
     <li>å sette opp og løse ikkelineære sett fra geometri og praktiske situasjoner</li>
   </ul>
 </section>
@@ -34,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Innsettingsmetoden. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
+    <li>Innsettingsmetoden for lineære sett. Se <a href="/oppgaver/kap5/5A">5A To ukjente</a>.</li>
     <li>Andregradslikninger og nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
-    <li>abc-formelen og diskriminanten. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
-    <li>Kvadratsetningene. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+    <li>abc-formelen og diskriminanten $D=b^2-4ac$. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
+    <li>Kvadratsetningene, for eksempel $(a-b)^2=a^2-2ab+b^2$. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
   </ul>
 </section>
 
@@ -46,83 +47,14 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: løs den lineære likningen for én ukjent</h5>
-  <p>Ofte er den ene likningen lineær, som $x+y=7$ eller $y=x+1$. Løs den for $y$ (eller $x$).</p>
-  <h5>Steg 2: sett inn i den andre</h5>
-  <p>Hvis du setter uttrykket inn i den ikkelineære likningen, får du én likning med én ukjent. Den blir som regel en andregradslikning. Ordne den på formen $ax^2+bx+c=0$.</p>
-  <h5>Steg 3: løs andregradslikningen</h5>
-  <p>Bruk nullpunktfaktorisering eller abc-formelen. Du kan få to, én eller ingen løsninger for $x$.</p>
-  <h5>Steg 4: finn $y$ til hver $x$</h5>
-  <p>Hver $x$ gir sin egen $y$. Regn ut $y$ i den lineære likningen, og skriv svaret som par. To $x$-verdier gir to par.</p>
-  <h5>Steg 5: antall løsninger og diskriminanten</h5>
-  <p>Grafisk er løsningene skjæringspunktene mellom grafene. En linje og en parabel kan skjære hverandre i to punkter, berøre hverandre i ett punkt, eller ikke møtes. Diskriminanten $D=b^2-4ac$ i andregradslikningen fra steg 2 avgjør det: $D>0$ gir to løsninger, $D=0$ gir én og $D\lt 0$ gir ingen.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: linje og parabel kan møtes 0, 1 eller 2 ganger</h5>
-  <p>Tegn en parabel og flytt en rett linje rundt. Linja kan skjære parabelen i to punkter, berøre den i ett punkt (da er linja en tangent), eller gå helt utenom. Derfor kan et ikkelineært sett med én andregradslikning og én lineær likning ha $2$, $1$ eller $0$ løsninger. Det er aldri flere enn to, fordi innsetting gir en andregradslikning.</p>
-  <p>Når du setter inn, får du en andregradslikning i én ukjent. Diskriminanten til denne likningen forteller hvor mange løsninger settet har: $D>0$ gir to, $D=0$ gir én og $D\lt 0$ ingen. Husk at hver $x$ gir sin egen $y$. Svaret er tallpar, ikke bare $x$-verdier.</p>
-  <p>To parabler kan også skjære hverandre i høyst to punkter, så lenge $x^2$-leddene ikke faller bort.</p>
-  </div>
-</section>
-
-<section class="brok-section" id="ils-regler">
-  <div class="brok-section-head">
-    <div class="brok-num">4</div>
-    <h4>Innsetting og antall løsninger</h4>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Fremgangsmåte</strong>
-    <p>Løs den lineære for én ukjent, sett inn i den andre, løs andregradslikningen, og regn ut den andre ukjente for hver løsning.</p>
-  </div>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>Diskriminanten</th><th>Grafene</th><th>Antall løsninger</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>$D>0$</td><td>Linja skjærer parabelen to ganger</td><td>To par</td></tr>
-        <tr><td>$D=0$</td><td>Linja berører parabelen (tangent)</td><td>Ett par</td></tr>
-        <tr><td>$D\lt 0$</td><td>Linja og parabelen møtes ikke</td><td>Ingen</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="brok-section" id="ils-hvorfor">
-  <div class="brok-section-head">
-    <div class="brok-num">5</div>
-    <h4>Hvorfor stemmer det?</h4>
-  </div>
-  <h5>Hvorfor kan det bli to løsninger?</h5>
-  <p>To rette linjer møtes høyst én gang, så et lineært sett har høyst én løsning (eller uendelig mange). En parabel bøyer seg. En linje kan derfor gå inn i parabelen og ut igjen, og da møtes de to ganger. I regningen ser du det ved at innsettingen gir en andregradslikning. Den kan ha to løsninger.</p>
-  <h5>Hvorfor kan vi bruke diskriminanten?</h5>
-  <p>Hver løsning av andregradslikningen er en $x$-verdi der grafene møtes. Antallet løsninger av andregradslikningen er derfor det samme som antallet skjæringspunkter. Det antallet styres av $D$, som du kjenner fra 3D.</p>
-</section>
-
-<section class="brok-section" id="ils-eksempler">
-  <div class="brok-section-head">
-    <div class="brok-num">6</div>
-    <h4>Gjennomgåtte eksempler</h4>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Løs settet $y=x^2-1$ og $y=x+1$.</p>
-    <p><em>Tenk slik:</em> Begge er løst for $y$. Sett høyresidene like.</p>
-    <div class="brok-math">$x^2-1=x+1\ \Rightarrow\ x^2-x-2=0$</div>
-    <p>Løs med abc-formelen: $x=\dfrac{1\pm\sqrt{1+8}}{2}$, altså $x=2$ og $x=-1$. Da er $x^2-x-2=(x-2)(x+1)$ (nullpunktfaktorisering).</p>
-    <p><em>Alternativ (ac-metoden):</em> To tall med produkt $-2$ og sum $-1$ er $-2$ og $1$. Det gir samme faktorisering.</p>
-    <p>$x=2$ gir $y=3$, og $x=-1$ gir $y=0$. Løsningene er $(2,3)$ og $(-1,0)$. Sjekk: $2^2-1=3$ og $(-1)^2-1=0$.</p>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs $x+y=7$ og $xy=12$.</p>
-    <p><em>Tenk slik:</em> Løs den første for $y$ og sett inn i den andre.</p>
-    <div class="brok-math">$y=7-x\qquad x(7-x)=12\ \Rightarrow\ x^2-7x+12=0$</div>
-    <p>Nullpunktene er $3$ og $4$, så $(x-3)(x-4)=0$. Det gir parene $(3,4)$ og $(4,3)$. Sjekk: $3+4=7$ og $3\cdot 4=12$.</p>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> For hvilke $k$ har settet $y=x^2$ og $y=2x+k$ to, én eller ingen løsninger?</p>
-    <p><em>Tenk slik:</em> Sett inn, og se på diskriminanten.</p>
-    <div class="brok-math">$x^2=2x+k\ \Rightarrow\ x^2-2x-k=0\qquad D=(-2)^2-4\cdot 1\cdot(-k)=4+4k$</div>
-    <p>$D>0$ når $k>-1$, som gir to løsninger. $D=0$ når $k=-1$. Da berører linja parabelen i $(1,1)$. $D\lt 0$ når $k\lt -1$. Da finnes ingen løsning.</p>
-  </div>
+  <h5>Hva er en løsning av et ikkelineært sett?</h5>
+  <p>Se på settet $y=x^2-1$ og $y=x+1$. En løsning er et <strong>tallpar</strong> $(x, y)$ som passer i begge likningene samtidig. Paret $(2, 3)$ er en løsning, fordi $2^2-1=3$ og $2+1=3$. Paret $(1, 0)$ passer i den første likningen, men ikke i den andre. Grafisk er hver likning en kurve, og løsningene er punktene der kurvene møtes.</p>
+  <h5>Innsetting: fra to ukjente til én</h5>
+  <p>Begynn med den lineære likningen, og løs den for den ukjente som gir enklest uttrykk. Sett uttrykket inn i den ikkelineære likningen. Da står du igjen med én likning med én ukjent. I settet over er begge likningene allerede løst for $y$, så du kan sette høyresidene like:</p>
+  <div class="brok-math">$x^2-1=x+1 \quad\Leftrightarrow\quad x^2-x-2=0 \quad\Leftrightarrow\quad (x-2)(x+1)=0$</div>
+  <p>Andregradslikningen gir $x=2$ eller $x=-1$. Nå mangler du $y$. Bruk den <em>lineære</em> likningen $y=x+1$, for den gir nøyaktig én $y$ til hver $x$. Da får du $(2, 3)$ og $(-1, 0)$. Hadde du brukt en likning med $y^2$, ville du fått to mulige $y$-verdier, og bare den ene ville passet i settet. Dette ser du nærmere på i feil 2.</p>
+  <h5>Hvor mange løsninger kan det bli?</h5>
+  <p>To rette linjer møtes høyst én gang. En parabel krummer, så en linje kan gå inn i parabelen og ut igjen. Figuren viser parabelen $y=x^2$ sammen med tre linjer $y=2x+k$. Den ene skjærer parabelen to ganger, den andre berører den i ett punkt, og den tredje bommer helt.</p>
   <figure class="fm-figur" id="fig-5E-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 396" role="img" aria-labelledby="t-5E-1-linje-mot-parabel d-5E-1-linje-mot-parabel" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-5E-1-linje-mot-parabel">Linja y = 2x + k mot parabelen y = x²</title>
@@ -173,40 +105,136 @@
 <text x="293" y="174" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Parabelen <tspan font-style="italic">y</tspan> = <tspan font-style="italic">x</tspan><tspan font-size="16" dy="-6.12">2</tspan></text>
 <text x="262" y="232" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Tangent: berører i (1, 1)</text>
 </svg>
-    <figcaption>Parabelen y = x² og linjer y = 2x + k for ulike k.</figcaption>
+    <figcaption>Parabelen $y=x^2$ og linjene $y=2x+k$ for $k=0$, $k=-1$ og $k=-3$. Antall skjæringspunkter er $2$, $1$ og $0$.</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Løs $y=x^2$ og $y=x+1$ eksakt.</p>
-    <p><em>Tenk slik:</em> Nullpunktene er ikke hele tall, så bruk abc-formelen.</p>
-    <div class="brok-math">$x^2-x-1=0\ \Rightarrow\ x=\dfrac{1\pm\sqrt{5}}{2}$</div>
-    <p>Da er $y=x+1=\dfrac{3\pm\sqrt{5}}{2}$. Parene er $\left(\dfrac{1+\sqrt{5}}{2},\dfrac{3+\sqrt{5}}{2}\right)$ og $\left(\dfrac{1-\sqrt{5}}{2},\dfrac{3-\sqrt{5}}{2}\right)$, omtrent $(1{,}62;\,2{,}62)$ og $(-0{,}62;\,0{,}38)$.</p>
+  <p>I regningen ser du det samme i diskriminanten. Innsetting gir $x^2-2x-k=0$ med $D=(-2)^2-4\cdot 1\cdot(-k)=4+4k$. For $k=0$ er $D=4\gt 0$, for $k=-1$ er $D=0$, og for $k=-3$ er $D=-8\lt 0$. En linje som berører kurven i ett punkt uten å krysse den, kalles en <strong>tangent</strong>.</p>
+  <h5>Når begge likningene er ikkelineære</h5>
+  <p>Sirkelen $x^2+y^2=25$ har sentrum i origo og radius $5$, fordi likningen sier at avstanden fra $(0, 0)$ til $(x, y)$ er $5$. Møter sirkelen en linje, setter du linjeuttrykket inn i sirkellikningen. Har du to parabler som begge er løst for $y$, setter du høyresidene like. Så lenge $x^2$-leddene ikke faller bort, får du igjen en andregradslikning. Er de like og faller bort, blir likningen lineær.</p>
+</section>
+
+<section class="brok-section" id="ils-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Metode og antall løsninger</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Innsettingsmetoden for ikkelineære sett</strong>
+    <p>Løs den lineære likningen for én ukjent. Sett uttrykket inn i den andre likningen, og løs likningen du får. Regn ut den andre ukjente i den lineære likningen for hver løsning. Svaret er tallpar.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Antall løsninger for linje og parabel</strong>
+    <p>Når innsettingen gir $ax^2+bx+c=0$ med $a\ne 0$, har settet like mange løsninger som denne likningen:</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>Diskriminanten</th><th>Grafene</th><th>Antall løsninger</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$D\gt 0$</td><td>Linja skjærer kurven to ganger</td><td>To par</td></tr>
+          <tr><td>$D=0$</td><td>Linja er tangent til kurven</td><td>Ett par</td></tr>
+          <tr><td>$D\lt 0$</td><td>Linja og kurven møtes ikke</td><td>Ingen</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="brok-section" id="ils-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Innsetting gir verken flere eller færre løsninger</h5>
+  <p>Se på et sett der den ene likningen er løst for $y$:</p>
+  <div class="brok-math">$\text{(I)}\ \ y=g(x) \qquad \text{(II)}\ \ F(x, y)=0$</div>
+  <p>Her er $g(x)$ et uttrykk i $x$, for eksempel $x+1$, og $F(x, y)=0$ er den ikkelineære likningen. Vi viser at settet har nøyaktig de samme løsningene som settet</p>
+  <div class="brok-math">$\text{(I)}\ \ y=g(x) \qquad \text{(III)}\ \ F(x, g(x))=0$</div>
+  <p>Anta først at $(x_0, y_0)$ passer i (I) og (II). Da er $y_0=g(x_0)$. Vi kan derfor bytte ut $y_0$ med $g(x_0)$ i (II), og får $F(x_0, g(x_0))=0$. Paret passer derfor i (III). Anta så at $(x_0, y_0)$ passer i (I) og (III). Igjen er $y_0=g(x_0)$, og vi kan bytte tilbake. Da står det $F(x_0, y_0)=0$, som er (II). Begge retninger holder, så de to settene er <strong>ekvivalente</strong>. Det er dette som gjør at innsetting er trygt.</p>
+  <p>Legg merke til at (I) er med i begge settene. Det er derfor $y$ skal regnes ut fra $y=g(x)$. Bruker du bare (II) til å finne $y$, har du kastet bort en av de to likningene, og du kan få par som ikke passer i (I).</p>
+  <h5>En linje og en parabel møtes høyst to ganger</h5>
+  <p>La parabelen være $y=ax^2+bx+c$ med $a\ne 0$, og la linja være $y=mx+d$. Innsetting gir</p>
+  <div class="brok-math">$ax^2+bx+c=mx+d \quad\Leftrightarrow\quad ax^2+(b-m)x+(c-d)=0$</div>
+  <p>Leddet $ax^2$ forsvinner ikke, fordi linja ikke har noe $x^2$-ledd. Likningen er derfor en ekte andregradslikning. En andregradslikning har høyst to løsninger. Hver løsning $x_0$ gir nøyaktig ett punkt $(x_0,\ mx_0+d)$, og to ulike $x$-verdier gir to ulike punkter. Antallet skjæringspunkter er derfor lik antallet løsninger av andregradslikningen.</p>
+  <h5>Hvorfor diskriminanten avgjør antallet</h5>
+  <p>Skriv $Ax^2+Bx+C=0$ for likningen etter innsetting. Fullfører vi kvadratet, som i 3D, får vi</p>
+  <div class="brok-math">$Ax^2+Bx+C=A\left[\left(x+\dfrac{B}{2A}\right)^2-\dfrac{D}{4A^2}\right] \qquad D=B^2-4AC$</div>
+  <p>Likningen er derfor oppfylt når $\left(x+\dfrac{B}{2A}\right)^2=\dfrac{D}{4A^2}$. Et kvadrat er aldri negativt. Er $D\lt 0$, er høyresiden negativ, og det finnes ingen løsning. Er $D=0$, må parentesen være $0$, og vi får én løsning. Er $D\gt 0$, kan parentesen være både $\dfrac{\sqrt D}{2A}$ og $-\dfrac{\sqrt D}{2A}$, og vi får to løsninger.</p>
+  <h5>Hvorfor $D=0$ betyr tangent</h5>
+  <p>Når $D=0$, er differansen mellom parabelen og linja lik $A\left(x+\dfrac{B}{2A}\right)^2$. Dette uttrykket er $0$ i ett punkt og har samme fortegn som $A$ ellers. Parabelen ligger derfor på samme side av linja på begge sider av møtepunktet. Linja berører kurven uten å krysse den, og det er nettopp en tangent.</p>
+</section>
+
+<section class="brok-section" id="ils-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Et rektangel har omkrets $28$ cm og diagonal $10$ cm. Finn sidene.</p>
-    <p><em>Tenk slik:</em> Omkretsen gir $x+y=14$. Pytagoras gir $x^2+y^2=100$.</p>
-    <div class="brok-math">$x^2+(14-x)^2=100\ \Rightarrow\ 2x^2-28x+96=0\ \Rightarrow\ x^2-14x+48=0$</div>
-    <p>Nullpunktene er $6$ og $8$. Sidene er $6$ cm og $8$ cm. Paret $(8,6)$ er det samme rektangelet. Sjekk: $36+64=100$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Løs settet $x+y=7$ og $xy=12$.</p>
+    <p><em>Tenk slik:</em> Løs den lineære likningen for $y$, og sett inn i $xy=12$.</p>
+    <div class="brok-math">$y=7-x \qquad x(7-x)=12 \quad\Leftrightarrow\quad 7x-x^2=12 \quad\Leftrightarrow\quad x^2-7x+12=0$</div>
+    <p>To tall med produkt $12$ og sum $-7$ er $-3$ og $-4$, så $(x-3)(x-4)=0$. Da er $x=3$ eller $x=4$.</p>
+    <div class="brok-math">$x=3:\ y=7-3=4 \qquad x=4:\ y=7-4=3$</div>
+    <p>Kontroll: $3+4=7$ og $3\cdot 4=12$.</p>
+    <p><strong>Svar:</strong> $(3, 4)$ og $(4, 3)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Hvor skjærer parablene $y=x^2-4$ og $y=-x^2+2x$ hverandre?</p>
-    <p><em>Tenk slik:</em> Sett høyresidene like og samle alt på én side.</p>
-    <div class="brok-math">$x^2-4=-x^2+2x\ \Rightarrow\ 2x^2-2x-4=0\ \Rightarrow\ x^2-x-2=0$</div>
-    <p>Som i eksempel 1 er $x=2$ eller $x=-1$. Det gir $(2,0)$ og $(-1,-3)$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+y^2=25$ og $y=x+1$.</p>
-    <p><em>Tenk slik:</em> Sett $y=x+1$ inn i den første likningen.</p>
-    <div class="brok-math">$x^2+(x+1)^2=25 \ \Rightarrow\ 2x^2+2x-24=0 \ \Rightarrow\ x^2+x-12=0$</div>
-    <div class="brok-math">$(x+4)(x-3)=0 \ \Rightarrow\ x=-4 \ \text{eller}\ x=3$</div>
-    <p>$x=-4$ gir $y=-3$, og $x=3$ gir $y=4$. Løsningene er $(-4,-3)$ og $(3,4)$. Grafisk er dette punktene der linja skjærer sirkelen med sentrum i origo og radius $5$.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Hvor skjærer parablene $y=x^2-4$ og $y=-x^2+2x$ hverandre?</p>
+    <p><em>Tenk slik:</em> Begge er løst for $y$. Sett høyresidene like, og samle alt på én side.</p>
+    <div class="brok-math">$x^2-4=-x^2+2x \quad\Leftrightarrow\quad 2x^2-2x-4=0 \quad\Leftrightarrow\quad x^2-x-2=0$</div>
+    <div class="brok-math">$(x-2)(x+1)=0 \quad\Rightarrow\quad x=2 \ \text{eller}\ x=-1$</div>
+    <div class="brok-math">$x=2:\ y=2^2-4=0 \qquad x=-1:\ y=(-1)^2-4=-3$</div>
+    <p>Kontroll i den andre parabelen: $-2^2+2\cdot 2=0$ og $-(-1)^2+2\cdot(-1)=-3$.</p>
+    <p><strong>Svar:</strong> $(2, 0)$ og $(-1, -3)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Et rektangel har areal $24$ cm² og omkrets $20$ cm. Finn sidene.</p>
-    <p><em>Tenk slik:</em> La sidene være $x$ og $y$. Arealet gir $xy=24$, omkretsen gir $2x+2y=20$.</p>
-    <div class="brok-math">$y=10-x,\qquad x(10-x)=24 \ \Rightarrow\ x^2-10x+24=0$</div>
-    <div class="brok-math">$(x-4)(x-6)=0 \ \Rightarrow\ x=4 \ \text{eller}\ x=6$</div>
-    <p>Begge løsningene gir det samme rektangelet: sidene er $4$ cm og $6$ cm. Kontroll: $4\cdot 6=24$ og $2\cdot 4+2\cdot 6=20$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $y=x^2$ og $y=x+1$ eksakt.</p>
+    <p><em>Tenk slik:</em> Andregradslikningen har ikke heltallige løsninger, så bruk abc-formelen.</p>
+    <div class="brok-math">$x^2=x+1 \quad\Leftrightarrow\quad x^2-x-1=0 \qquad D=(-1)^2-4\cdot 1\cdot(-1)=5$</div>
+    <div class="brok-math">$x=\dfrac{1\pm\sqrt5}{2} \qquad y=x+1=\dfrac{1\pm\sqrt5}{2}+\dfrac22=\dfrac{3\pm\sqrt5}{2}$</div>
+    <p>Med kalkulator er parene omtrent $(1{,}62;\ 2{,}62)$ og $(-0{,}62;\ 0{,}38)$. Vi bruker semikolon mellom koordinatene når tallene har desimalkomma.</p>
+    <p><strong>Svar:</strong> $\left(\dfrac{1+\sqrt5}{2}, \dfrac{3+\sqrt5}{2}\right)$ og $\left(\dfrac{1-\sqrt5}{2}, \dfrac{3-\sqrt5}{2}\right)$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> For hvilke $k$ har settet $y=x^2$ og $y=2x+k$ to, én eller ingen løsninger?</p>
+    <p><em>Tenk slik:</em> Sett inn, og undersøk fortegnet til diskriminanten. Dette er situasjonen i figuren i forklaringen.</p>
+    <div class="brok-math">$x^2=2x+k \quad\Leftrightarrow\quad x^2-2x-k=0 \qquad D=(-2)^2-4\cdot 1\cdot(-k)=4+4k$</div>
+    <p>$D\gt 0$ når $4+4k\gt 0$, altså når $k\gt -1$. $D=0$ når $k=-1$. Da er likningen $x^2-2x+1=(x-1)^2=0$, så $x=1$ og $y=1$. $D\lt 0$ når $k\lt -1$.</p>
+    <p><strong>Svar:</strong> To løsninger når $k\gt -1$, én løsning, $(1, 1)$, når $k=-1$, og ingen løsning når $k\lt -1$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $x^2+y^2=25$ og $y=x+1$. Tolk svaret grafisk.</p>
+    <p><em>Tenk slik:</em> Sett $y=x+1$ inn i sirkellikningen, og bruk første kvadratsetning.</p>
+    <div class="brok-math">$x^2+(x+1)^2=25 \quad\Leftrightarrow\quad x^2+x^2+2x+1=25 \quad\Leftrightarrow\quad 2x^2+2x-24=0$</div>
+    <div class="brok-math">$x^2+x-12=0 \quad\Leftrightarrow\quad (x+4)(x-3)=0 \quad\Rightarrow\quad x=-4 \ \text{eller}\ x=3$</div>
+    <div class="brok-math">$x=-4:\ y=-4+1=-3 \qquad x=3:\ y=3+1=4$</div>
+    <p>Kontroll: $(-4)^2+(-3)^2=16+9=25$ og $3^2+4^2=9+16=25$. Linja skjærer sirkelen med sentrum i origo og radius $5$ i to punkter.</p>
+    <p><strong>Svar:</strong> $(-4, -3)$ og $(3, 4)$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> I en rettvinklet trekant er hypotenusen $17$ cm og omkretsen $40$ cm. Finn lengdene av katetene.</p>
+    <p><em>Tenk slik:</em> Kall katetene $a$ og $b$. Omkretsen gir en lineær likning, og Pytagoras gir en likning med kvadrater.</p>
+    <div class="brok-math">$a+b+17=40 \quad\Leftrightarrow\quad a+b=23 \qquad a^2+b^2=17^2=289$</div>
+    <div class="brok-math">$a^2+(23-a)^2=289 \quad\Leftrightarrow\quad a^2+529-46a+a^2=289 \quad\Leftrightarrow\quad 2a^2-46a+240=0$</div>
+    <div class="brok-math">$a^2-23a+120=0 \quad\Leftrightarrow\quad (a-8)(a-15)=0 \quad\Rightarrow\quad a=8 \ \text{eller}\ a=15$</div>
+    <p>$a=8$ gir $b=15$, og $a=15$ gir $b=8$. Det er samme trekant med katetene byttet om. Kontroll: $8^2+15^2=64+225=289$ og $8+15+17=40$.</p>
+    <p><strong>Svar:</strong> Katetene er $8$ cm og $15$ cm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Linja $y=mx$ går gjennom origo. For hvilke verdier av $m$ har settet $y=x^2+1$ og $y=mx$ to, én eller ingen løsninger? Finn tangeringspunktene.</p>
+    <p><em>Tenk slik:</em> Sett inn og finn diskriminanten som funksjon av $m$. Tangent betyr $D=0$.</p>
+    <div class="brok-math">$x^2+1=mx \quad\Leftrightarrow\quad x^2-mx+1=0 \qquad D=(-m)^2-4\cdot 1\cdot 1=m^2-4$</div>
+    <p>$D=0$ gir $m^2=4$, altså $m=2$ eller $m=-2$. Uttrykket $m^2-4=(m-2)(m+2)$ er positivt når $m\lt -2$ eller $m\gt 2$, og negativt når $-2\lt m\lt 2$.</p>
+    <div class="brok-math">$m=2:\ x^2-2x+1=(x-1)^2=0 \ \Rightarrow\ x=1,\ y=2 \qquad m=-2:\ (x+1)^2=0 \ \Rightarrow\ x=-1,\ y=2$</div>
+    <p><strong>Svar:</strong> To løsninger når $m\lt -2$ eller $m\gt 2$. Én løsning når $m=\pm 2$, med tangeringspunkt $(1, 2)$ for $m=2$ og $(-1, 2)$ for $m=-2$. Ingen løsning når $-2\lt m\lt 2$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En ball sparkes fra bunnen av en bakke. Banen følger $y=-0{,}05x^2+x+1{,}5$, og bakken følger linja $y=0{,}2x$. Begge måles i meter, og $x$ er vannrett avstand fra sparkestedet. Hvor treffer ballen bakken?</p>
+    <p><em>Tenk slik:</em> Treffpunktet er et skjæringspunkt mellom parabelen og linja. Bare løsninger med $x\gt 0$ gir mening.</p>
+    <div class="brok-math">$-0{,}05x^2+x+1{,}5=0{,}2x \quad\Leftrightarrow\quad -0{,}05x^2+0{,}8x+1{,}5=0$</div>
+    <p>Gang med $-20$ for å få hele tall: $x^2-16x-30=0$. Her er $D=(-16)^2-4\cdot 1\cdot(-30)=256+120=376$.</p>
+    <div class="brok-math">$x=\dfrac{16\pm\sqrt{376}}{2}=8\pm\sqrt{94} \qquad x\approx 17{,}70 \ \text{eller}\ x\approx -1{,}70$</div>
+    <p>Den negative løsningen ligger bak sparkestedet og forkastes. Den positive gir $y=0{,}2\cdot 17{,}70\approx 3{,}54$.</p>
+    <p><strong>Svar:</strong> Ballen treffer bakken omtrent $17{,}7$ m ut og $3{,}5$ m over sparkestedet.</p>
   </div>
 </section>
 
@@ -215,30 +243,29 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å blande sammen parene.</strong></p>
-    <p>I eksempel 1 hører $y=3$ til $x=2$ og $y=0$ til $x=-1$. Paret $(2,0)$ passer ikke, fordi $2+1=3$.</p>
+    <p>I forklaringen hører $y=3$ til $x=2$, og $y=0$ hører til $x=-1$. Paret $(2, 0)$ er ingen løsning, fordi $2+1=3\ne 0$. Regn ut $y$ for hver $x$ for seg, og skriv parene rett etter hverandre.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å stoppe etter én løsning.</strong></p>
-    <p>En andregradslikning kan ha to løsninger. Skriv opp alle parene.</p>
+    <p><strong>Feil 2: å finne $y$ fra den ikkelineære likningen.</strong></p>
+    <p>I eksempel 5 gir $x=3$ innsatt i $x^2+y^2=25$ at $y^2=16$, så $y=4$ eller $y=-4$. Men $(3, -4)$ passer ikke i $y=x+1$. Regn ut $y$ i den lineære likningen, slik beviset i «Hvorfor stemmer det?» viser.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å kvadrere ledd for ledd.</strong></p>
-    <div class="brok-math">$(14-x)^2 \neq 196-x^2$</div>
-    <p>Kvadratsetningen gir $(14-x)^2=196-28x+x^2$. Prøv med $x=1$. Da er $13^2=169$, men $196-1=195$.</p>
+    <div class="brok-math">$(23-a)^2\ne 529-a^2$</div>
+    <p>Andre kvadratsetning gir $(23-a)^2=529-46a+a^2$. Prøv med $a=1$. Da er $22^2=484$, mens $529-1=528$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å forkaste negative løsninger uten grunn.</strong></p>
-    <p>I eksempel 6 er $(-1,-3)$ en helt gyldig løsning. Negative løsninger forkastes bare når situasjonen krever det, som for lengder.</p>
+    <p><strong>Feil 4: å dele på en ukjent.</strong></p>
+    <p>Fra $x^2=2x$ må du ikke dele på $x$, for da mister du løsningen $x=0$. Skriv $x^2-2x=0$ og faktoriser: $x(x-2)=0$ gir $x=0$ eller $x=2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å dele på en ukjent.</strong></p>
-    <p>Fra $x^2=2x$ må du ikke dele på $x$. Da mister du løsningen $x=0$. Skriv $x(x-2)=0$ i stedet.</p>
+    <p><strong>Feil 5: å forkaste negative løsninger uten grunn.</strong></p>
+    <p>I eksempel 2 er $(-1, -3)$ en helt gyldig løsning. Negative verdier forkastes bare når situasjonen krever det, som for lengder i eksempel 6 eller for avstanden bak sparkestedet i eksempel 8. Skriv alltid hvorfor du forkaster en løsning.</p>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett hvert par inn i begge de opprinnelige likningene.
+    <strong>Sjekk deg selv.</strong> Sett hvert par inn i begge de opprinnelige likningene. Et par som bare passer i den ene, er ingen løsning.
   </div>
 </section>
 
@@ -247,15 +274,30 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Tegn grafene for å se hvor mange løsninger du skal ha.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Tallene er valgt slik at andregradslikningen kan faktoriseres eller løses med abc-formelen for hånd. Vis innsettingen, likningen på formen $ax^2+bx+c=0$ og utregningen av $y$ for hver $x$. En skisse av grafene er en god kontroll av antallet løsninger.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
-    <li>Skriv <code>y=x^2-1</code> og <code>y=x+1</code>, og bruk <code>Skjæring</code>. Du får $(-1,0)$ og $(2,3)$.</li>
-    <li>I CAS gir <code>Løs({x+y=7, x*y=12},{x,y})</code> begge parene.</li>
-    <li>Lag en glider for $k$ i eksempel 3, og se linja $y=2x+k$ gå fra to skjæringer via én til ingen.</li>
+    <li>I CAS gir <code>Løs({x+y=7, x*y=12}, {x, y})</code> svaret $\{\{x=3, y=4\}, \{x=4, y=3\}\}$.</li>
+    <li>I grafikkfeltet skriver du <code>f(x)=-0.05x^2+x+1.5</code> og <code>g(x)=0.2x</code>. Kommandoen <code>Skjæring(f, g)</code> gir punktene $(-1{,}7;\ -0{,}34)$ og $(17{,}7;\ 3{,}54)$ fra eksempel 8.</li>
+    <li>Lag en glider $k$ og tegn <code>y=2x+k</code> sammen med <code>y=x^2</code>. Når du drar glideren, ser du linja gå fra to skjæringspunkter via tangenten i $k=-1$ til ingen skjæring.</li>
+    <li>Skriv opp settet og kommandoen du bruker. Da får du uttelling for framgangsmåten.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet prøver hele tall for $x$ i eksempel 2 og lager en liste med parene som passer.</p>
-  <pre><code>par = [(x, 7 - x) for x in range(8) if x * (7 - x) == 12]
-print(par)   # [(3, 4), (4, 3)]</code></pre>
+  <p><strong>Del 2: Python.</strong> Funksjonen under finner skjæringspunktene mellom parabelen $y=ax^2+bx+c$ og linja $y=mx+d$. Den regner ut diskriminanten først og returnerer en tom liste når $D\lt 0$. Mengden <code>{...}</code> sørger for at et tangeringspunkt bare telles én gang.</p>
+  <pre><code>import math
+
+def linje_parabel(a, b, c, m, d):
+    A, B, C = a, b - m, c - d
+    D = B**2 - 4*A*C
+    if D &lt; 0:
+        return []
+    xs = sorted({(-B - math.sqrt(D)) / (2*A), (-B + math.sqrt(D)) / (2*A)})
+    return [(round(x, 3), round(m*x + d, 3)) for x in xs]
+
+print(linje_parabel(1, 0, -1, 1, 1))          # [(-1.0, 0.0), (2.0, 3.0)]
+print(linje_parabel(1, 0, 1, 2, 0))           # [(1.0, 2.0)]
+print(linje_parabel(1, 0, 0, 2, -3))          # []
+print(linje_parabel(-0.05, 1, 1.5, 0.2, 0))   # [(-1.695, -0.339), (17.695, 3.539)]</code></pre>
+  <p>De tre første linjene er forklaringen, tangenten i eksempel 7 og linja $y=2x-3$ fra figuren. Den siste er ballen i eksempel 8. Python skriver desimalpunktum, mens vi skriver desimalkomma i svaret.</p>
 </section>
 
 <section class="brok-section" id="ils-sjekk">
@@ -265,20 +307,28 @@ print(par)   # [(3, 4), (4, 3)]</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange løsninger kan et sett med en parabel og en linje ha?</span></summary>
-    <div class="brok-sjekk-svar">$0$, $1$ eller $2$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange løsninger kan et sett med en parabel og en rett linje ha? Hvorfor ikke tre?</span></summary>
+    <div class="brok-sjekk-svar">$0$, $1$ eller $2$. Innsetting gir en andregradslikning, og den har høyst to løsninger.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva betyr $D=0$ etter innsetting?</span></summary>
-    <div class="brok-sjekk-svar">Linja er en tangent til parabelen. Settet har én løsning.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $x+y=5$ og $xy=6$.</span></summary>
+    <div class="brok-sjekk-svar">$y=5-x$ gir $x(5-x)=6$, som er $x^2-5x+6=(x-2)(x-3)=0$. Svaret er $(2, 3)$ og $(3, 2)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Du har funnet $x=2$ og $x=-1$. Er du ferdig?</span></summary>
-    <div class="brok-sjekk-svar">Nei. Finn $y$ til hver $x$ og skriv svaret som tallpar.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvor mange løsninger har settet $y=x^2$ og $y=4x-4$? Hva betyr svaret grafisk?</span></summary>
+    <div class="brok-sjekk-svar">$x^2-4x+4=0$ har $D=16-16=0$. Settet har én løsning, $(2, 4)$. Linja er tangent til parabelen.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvorfor bør du ikke dele på $x$ i $x^2=3x$?</span></summary>
-    <div class="brok-sjekk-svar">Du mister løsningen $x=0$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev løser $x^2+y^2=25$ og $y=x+1$, finner $x=3$ og skriver «$y^2=25-9=16$, så $y=\pm 4$. Løsningene er $(3, 4)$ og $(3, -4)$.»</span></summary>
+    <div class="brok-sjekk-svar">Eleven har regnet ut $y$ fra sirkellikningen. $(3, -4)$ passer ikke i $y=x+1$. Til $x=3$ hører bare $y=4$. Den andre løsningen av settet er $(-4, -3)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Du skal løse $2x+y=7$ og $x^2+y^2=13$. Hvilken ukjent bør du løse for først? Løs settet.</span></summary>
+    <div class="brok-sjekk-svar">Løs for $y$, for da slipper du brøker: $y=7-2x$. Innsetting gir $x^2+(7-2x)^2=13$, som gir $5x^2-28x+36=0$. Her er $D=784-720=64$, så $x=\dfrac{28\pm 8}{10}$, det vil si $x=2$ eller $x=3{,}6$. Svaret er $(2, 3)$ og $(3{,}6;\ -0{,}2)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">For hvilken verdi av $k$ er linja $y=2x$ tangent til parabelen $y=x^2+k$?</span></summary>
+    <div class="brok-sjekk-svar">$x^2+k=2x$ gir $x^2-2x+k=0$ med $D=4-4k$. Tangent betyr $D=0$, så $k=1$. Tangeringspunktet er $(1, 2)$.</div>
   </details>
 </section>
 
@@ -298,15 +348,17 @@ print(par)   # [(3, 4), (4, 3)]</code></pre>
         <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.31">Oppgave 5.31</a></td><td>Løs og oppgi alle par</td></tr>
         <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.32">Oppgave 5.32</a></td><td>Skjæringspunkter med irrasjonale koordinater</td></tr>
         <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.33">Oppgave 5.33</a></td><td>Rettvinklet trekant med Pytagoras</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.34">Oppgave 5.34</a></td><td>Antall løsninger avhengig av $a$</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.35">Oppgave 5.35</a></td><td>Parabel og linje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.34">Oppgave 5.34</a></td><td>Antall løsninger avhengig av en konstant</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.35">Oppgave 5.35</a></td><td>Parabel og linje, med graf</td></tr>
         <tr><td><a href="/oppgaver/kap5/5E#oppgave-5.36">Oppgave 5.36</a></td><td>Rektangel med areal og diagonal</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5E.9">Oppgave 5E.9</a></td><td>Løs to ikkelineære sett</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5E.10">Oppgave 5E.10</a></td><td>Tredjegradsfunksjon og linje, grafisk og med fortegnslinje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5E.9">Oppgave 5E.9</a></td><td>To ikkelineære sett</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5E#oppgave-5E.10">Oppgave 5E.10</a></td><td>Del 2: tredjegradsfunksjon og linje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP2">Øveprøve 5.OP2</a></td><td>Del 1: lineært og ikkelineært sett</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP4">Øveprøve 5.OP4</a></td><td>Del 1: parabel og linje, grafisk</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5E har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</p>
+  <p>Neste tema er <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</p>
 </section>
 
 <section class="brok-section" id="ils-oppsummering">
@@ -317,19 +369,20 @@ print(par)   # [(3, 4), (4, 3)]</code></pre>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Steg</th><th>Eksempel 2</th></tr>
+        <tr><th>Steg</th><th>Eksempel 1</th></tr>
       </thead>
       <tbody>
         <tr><td>Løs den lineære</td><td>$y=7-x$</td></tr>
         <tr><td>Sett inn</td><td>$x(7-x)=12$</td></tr>
         <tr><td>Løs andregradslikningen</td><td>$x=3$ eller $x=4$</td></tr>
-        <tr><td>Finn $y$ til hver $x$</td><td>$(3,4)$ og $(4,3)$</td></tr>
+        <tr><td>Finn $y$ i den lineære</td><td>$(3, 4)$ og $(4, 3)$</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Innsetting gir som regel en andregradslikning.</li>
-    <li>Når innsettingen gir en andregradslikning, avgjør diskriminanten om det er to, én eller ingen løsninger.</li>
-    <li>Hver $x$ har sin egen $y$. Skriv svaret som par.</li>
+    <li>Innsetting gir et ekvivalent sett, så du verken mister eller får nye løsninger.</li>
+    <li>For linje og parabel avgjør diskriminanten antallet: to, én (tangent) eller ingen.</li>
+    <li>Hver $x$ har sin egen $y$. Regn den ut i den lineære likningen, og skriv svaret som par.</li>
   </ul>
+  <p>I 5F går du fra likninger til ulikheter. Der er svaret ikke enkelte tall, men hele intervaller.</p>
 </section>

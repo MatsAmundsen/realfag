@@ -1,0 +1,659 @@
+<p class="brok-lead">Måledata ligger nesten aldri nøyaktig på en linje eller en kurve. Med regresjon finner vi den funksjonen av en valgt type som passer best til alle punktene samlet. I 6A laget vi modeller fra opplysninger i en tekst. Nå lager vi dem fra data, og vi lærer å vurdere hvor godt de passer.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#reg-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#reg-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#reg-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#reg-setninger" class="brok-nav-card"><span>4</span>Begrepene</a>
+  <a href="#reg-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#reg-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#reg-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#reg-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#reg-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#reg-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#reg-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="reg-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva regresjon er, og hva minste kvadraters metode går ut på</li>
+    <li>å finne lineære, eksponentielle, potens- og andregradsmodeller med <em>RegLin</em>, <em>RegEksp</em>, <em>RegPot</em> og <em>RegPoly</em></li>
+    <li>å velge modelltype ut fra hvordan punktene ligger og ut fra situasjonen</li>
+    <li>å regne ut og tolke avvik (residualer) og forklaringsgraden $R^2$</li>
+    <li>å bruke en regresjonsmodell til å interpolere og ekstrapolere, og å kommentere usikkerheten</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="reg-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Modelltypene, vekstfaktor og gyldighetsområde. Se <a href="/oppgaver/kap6/6A">6A Matematiske modeller</a>.</li>
+    <li>Stigningstall og konstantledd. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Toppunkt og bunnpunkt for andregradsfunksjoner, $x=-\frac{b}{2a}$. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+    <li>Gjennomsnitt av en liste med tall.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="reg-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Fra punkter til modell</h5>
+  <p>En klasse måler temperaturen på fem steder i en fjellside. Punktene ser ut til å ligge nær en rett linje, men ikke helt på den. Små målefeil, vind og sol gjør at hver måling avviker litt. Vi kan trekke mange linjer som ser omtrent riktige ut. Regresjon gir oss én bestemt linje, regnet ut etter en fast regel, slik at alle som bruker de samme dataene, får det samme svaret.</p>
+  <h5>Avvik og minste kvadraters metode</h5>
+  <p>For hvert punkt ser vi på den loddrette avstanden mellom målingen og modellen. Dette kaller vi <strong>avviket</strong> eller <strong>residualen</strong>: målt verdi minus modellverdi. Et positivt avvik betyr at punktet ligger over modellen. Et negativt avvik betyr at det ligger under.</p>
+  <p>Regresjonen velger den modellen som gjør summen av de <em>kvadrerte</em> avvikene så liten som mulig. Derfor kalles metoden <strong>minste kvadraters metode</strong>. Vi kvadrerer for at positive og negative avvik ikke skal oppheve hverandre, og for at store bom skal telle ekstra mye.</p>
+  <figure class="fm-figur" id="fig-6B-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-6B-2 d-6B-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6B-2">Residualer: de vertikale avvikene fra regresjonslinja</title>
+<desc id="d-6B-2">Seks punkter: (1, 1,7), (2, 3,6), (3, 3,2), (4, 5,5), (5, 6,5) og (6, 6,5), og regresjonslinja y = x + 1. Fra hvert punkt går en loddrett strek til linja. Streken viser avviket, residualen, mellom målt verdi og modellverdi: −0,3, 0,6, −0,8, 0,5, 0,5 og −0,5. Ved hvert punkt er det tegnet et lite kvadrat med side lik avviket. Minste kvadraters metode velger den linja som gjør summen av disse kvadratene, 1,84, så liten som mulig.</desc>
+<line x1="102.29" y1="290" x2="102.29" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="158.57" y1="290" x2="158.57" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="214.86" y1="290" x2="214.86" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="271.14" y1="290" x2="271.14" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="327.43" y1="290" x2="327.43" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="383.71" y1="290" x2="383.71" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="440" y1="290" x2="440" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="262.22" x2="440" y2="262.22" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="234.44" x2="440" y2="234.44" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="206.67" x2="440" y2="206.67" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="178.89" x2="440" y2="178.89" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="151.11" x2="440" y2="151.11" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="123.33" x2="440" y2="123.33" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="95.56" x2="440" y2="95.56" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="67.78" x2="440" y2="67.78" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="40" x2="440" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="42" y1="290" x2="447" y2="290" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M456 290 L446 285.5 L446 294.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="46" y1="294" x2="46" y2="33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M46 24 L41.5 34 L50.5 34 Z" fill="var(--fig-ink,#222)"/>
+<line x1="102.29" y1="286" x2="102.29" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="102.29" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="158.57" y1="286" x2="158.57" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="158.57" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="214.86" y1="286" x2="214.86" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="214.86" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="271.14" y1="286" x2="271.14" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="271.14" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="327.43" y1="286" x2="327.43" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="327.43" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="383.71" y1="286" x2="383.71" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="383.71" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="440" y1="286" x2="440" y2="294" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="440" y="312" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">7</text>
+<line x1="42" y1="262.22" x2="50" y2="262.22" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="267.72" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1</text>
+<line x1="42" y1="234.44" x2="50" y2="234.44" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="239.94" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<line x1="42" y1="206.67" x2="50" y2="206.67" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="212.17" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">3</text>
+<line x1="42" y1="178.89" x2="50" y2="178.89" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="184.39" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<line x1="42" y1="151.11" x2="50" y2="151.11" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="156.61" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">5</text>
+<line x1="42" y1="123.33" x2="50" y2="123.33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="128.83" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">6</text>
+<line x1="42" y1="95.56" x2="50" y2="95.56" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="101.06" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">7</text>
+<line x1="42" y1="67.78" x2="50" y2="67.78" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="73.28" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">8</text>
+<line x1="42" y1="40" x2="50" y2="40" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="45.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">9</text>
+<text x="458" y="312" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="56" y="32" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="46" y1="262.22" x2="440" y2="67.78" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="102.29" y="234.44" width="8.33" height="8.33" fill="#CC79A7" fill-opacity="0.15" stroke="#CC79A7" stroke-width="1"/>
+<line x1="102.29" y1="234.44" x2="102.29" y2="242.78" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="102.29" cy="242.78" r="5" fill="var(--fig-ink,#222)"/>
+<rect x="158.57" y="190" width="16.67" height="16.67" fill="#CC79A7" fill-opacity="0.15" stroke="#CC79A7" stroke-width="1"/>
+<line x1="158.57" y1="206.67" x2="158.57" y2="190" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="158.57" cy="190" r="5" fill="var(--fig-ink,#222)"/>
+<rect x="214.86" y="178.89" width="22.22" height="22.22" fill="#CC79A7" fill-opacity="0.15" stroke="#CC79A7" stroke-width="1"/>
+<line x1="214.86" y1="178.89" x2="214.86" y2="201.11" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="214.86" cy="201.11" r="5" fill="var(--fig-ink,#222)"/>
+<rect x="271.14" y="137.22" width="13.89" height="13.89" fill="#CC79A7" fill-opacity="0.15" stroke="#CC79A7" stroke-width="1"/>
+<line x1="271.14" y1="151.11" x2="271.14" y2="137.22" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="271.14" cy="137.22" r="5" fill="var(--fig-ink,#222)"/>
+<rect x="327.43" y="109.44" width="13.89" height="13.89" fill="#CC79A7" fill-opacity="0.15" stroke="#CC79A7" stroke-width="1"/>
+<line x1="327.43" y1="123.33" x2="327.43" y2="109.44" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="327.43" cy="109.44" r="5" fill="var(--fig-ink,#222)"/>
+<rect x="383.71" y="95.56" width="13.89" height="13.89" fill="#CC79A7" fill-opacity="0.15" stroke="#CC79A7" stroke-width="1"/>
+<line x1="383.71" y1="95.56" x2="383.71" y2="109.44" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="383.71" cy="109.44" r="5" fill="var(--fig-ink,#222)"/>
+<line x1="288.03" y1="224.72" x2="225.25" y2="196.84" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M218.86 194 L224.34 201.36 L228 193.13 Z" fill="var(--fig-ink,#222)"/>
+<text x="282.4" y="244.72" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">avvik: 3,2 − 4 = −0,8</text>
+<text x="389.34" y="64.22" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = <tspan font-style="italic">x</tspan> + 1</text>
+<text x="474" y="22" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">Summen av kvadratene er minst mulig: 1,84</text>
+</svg>
+    <figcaption>Residualene er de loddrette avvikene mellom målt verdi og regresjonslinja. Minste kvadraters metode gjør summen av kvadratene minst mulig.</figcaption>
+  </figure>
+  <h5>Velg modelltype først</h5>
+  <p>Regresjon finner de beste tallene innenfor én modelltype, men den velger ikke typen for oss. Det må vi gjøre selv. Tegn alltid punktene først. Ligger de langs en rett linje, prøver vi <em>RegLin</em>. Krummer de oppover med omtrent fast forhold mellom verdiene, prøver vi <em>RegEksp</em>. Har de et toppunkt eller bunnpunkt, prøver vi <em>RegPoly</em> med grad $2$. Går kurven gjennom origo og vokser som en potens, prøver vi <em>RegPot</em>. Vurder også situasjonen. Hva vet vi om hvordan størrelsen bør oppføre seg?</p>
+  <figure class="fm-figur" id="fig-6B-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img" aria-labelledby="t-6B-1 d-6B-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6B-1">Tre regresjonsmodeller for det samme datasettet</title>
+<desc id="d-6B-1">Et punktdiagram med åtte målinger: (1, 1,2), (2, 2,6), (3, 5,4), (4, 7,8), (5, 11,5), (6, 14,4), (7, 18,9) og (8, 22,4). Tre regresjonskurver er tegnet: den lineære y = 3,10 x − 3,44, den eksponentielle y = 1,22 · 1,494^x og potensmodellen y = 1,10 x^1,44. Potensmodellen følger punktene best. Den rette linja ligger under punktene i begge ender og over i midten, og den eksponentielle kurven ligger over punktene til slutt.</desc>
+<line x1="90.89" y1="266" x2="90.89" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="131.78" y1="266" x2="131.78" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="172.67" y1="266" x2="172.67" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="213.56" y1="266" x2="213.56" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="254.44" y1="266" x2="254.44" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="295.33" y1="266" x2="295.33" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="336.22" y1="266" x2="336.22" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="377.11" y1="266" x2="377.11" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="418" y1="266" x2="418" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="50" y1="226.67" x2="418" y2="226.67" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="50" y1="187.33" x2="418" y2="187.33" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="50" y1="148" x2="418" y2="148" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="50" y1="108.67" x2="418" y2="108.67" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="50" y1="69.33" x2="418" y2="69.33" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="50" y1="30" x2="418" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="266" x2="425" y2="266" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M434 266 L424 261.5 L424 270.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="50" y1="270" x2="50" y2="23" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M50 14 L45.5 24 L54.5 24 Z" fill="var(--fig-ink,#222)"/>
+<line x1="90.89" y1="262" x2="90.89" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="90.89" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="131.78" y1="262" x2="131.78" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="131.78" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="172.67" y1="262" x2="172.67" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="172.67" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="213.56" y1="262" x2="213.56" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="213.56" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="254.44" y1="262" x2="254.44" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="254.44" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="295.33" y1="262" x2="295.33" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="295.33" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="336.22" y1="262" x2="336.22" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="336.22" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">7</text>
+<line x1="377.11" y1="262" x2="377.11" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="377.11" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<line x1="418" y1="262" x2="418" y2="270" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="418" y="288" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<line x1="46" y1="226.67" x2="54" y2="226.67" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="42" y="232.17" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">5</text>
+<line x1="46" y1="187.33" x2="54" y2="187.33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="42" y="192.83" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">10</text>
+<line x1="46" y1="148" x2="54" y2="148" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="42" y="153.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">15</text>
+<line x1="46" y1="108.67" x2="54" y2="108.67" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="42" y="114.17" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">20</text>
+<line x1="46" y1="69.33" x2="54" y2="69.33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="42" y="74.83" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">25</text>
+<line x1="46" y1="30" x2="54" y2="30" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="42" y="35.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">30</text>
+<text x="436" y="288" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="60" y="22" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="95.28" y1="266" x2="418" y2="73.38" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M50 256.42 L50.82 256.34 L51.64 256.26 L52.45 256.18 L53.27 256.11 L54.09 256.03 L54.91 255.95 L55.72 255.86 L56.54 255.78 L57.36 255.7 L58.18 255.62 L58.99 255.53 L59.81 255.45 L60.63 255.36 L61.45 255.28 L62.26 255.19 L63.08 255.1 L63.9 255.02 L64.72 254.93 L65.53 254.84 L66.35 254.75 L67.17 254.66 L67.99 254.57 L68.8 254.47 L69.62 254.38 L70.44 254.29 L71.26 254.19 L72.07 254.1 L72.89 254 L73.71 253.91 L74.53 253.81 L75.34 253.71 L76.16 253.61 L76.98 253.51 L77.8 253.41 L78.61 253.31 L79.43 253.21 L80.25 253.1 L81.07 253 L81.88 252.89 L82.7 252.79 L83.52 252.68 L84.34 252.57 L85.15 252.47 L85.97 252.36 L86.79 252.25 L87.61 252.14 L88.42 252.02 L89.24 251.91 L90.06 251.8 L90.88 251.68 L91.69 251.57 L92.51 251.45 L93.33 251.34 L94.15 251.22 L94.96 251.1 L95.78 250.98 L96.6 250.86 L97.42 250.73 L98.23 250.61 L99.05 250.49 L99.87 250.36 L100.69 250.24 L101.5 250.11 L102.32 249.98 L103.14 249.85 L103.96 249.72 L104.77 249.59 L105.59 249.46 L106.41 249.32 L107.23 249.19 L108.04 249.05 L108.86 248.92 L109.68 248.78 L110.5 248.64 L111.31 248.5 L112.13 248.36 L112.95 248.22 L113.77 248.07 L114.59 247.93 L115.4 247.78 L116.22 247.64 L117.04 247.49 L117.86 247.34 L118.67 247.19 L119.49 247.04 L120.31 246.89 L121.13 246.73 L121.94 246.58 L122.76 246.42 L123.58 246.26 L124.4 246.1 L125.21 245.94 L126.03 245.78 L126.85 245.62 L127.67 245.45 L128.48 245.29 L129.3 245.12 L130.12 244.95 L130.94 244.78 L131.75 244.61 L132.57 244.44 L133.39 244.27 L134.21 244.09 L135.02 243.91 L135.84 243.74 L136.66 243.56 L137.48 243.37 L138.29 243.19 L139.11 243.01 L139.93 242.82 L140.75 242.64 L141.56 242.45 L142.38 242.26 L143.2 242.07 L144.02 241.87 L144.83 241.68 L145.65 241.48 L146.47 241.29 L147.29 241.09 L148.1 240.89 L148.92 240.68 L149.74 240.48 L150.56 240.27 L151.37 240.07 L152.19 239.86 L153.01 239.65 L153.83 239.43 L154.64 239.22 L155.46 239 L156.28 238.79 L157.1 238.57 L157.91 238.34 L158.73 238.12 L159.55 237.9 L160.37 237.67 L161.18 237.44 L162 237.21 L162.82 236.98 L163.64 236.75 L164.45 236.51 L165.27 236.27 L166.09 236.03 L166.91 235.79 L167.72 235.55 L168.54 235.3 L169.36 235.05 L170.18 234.8 L170.99 234.55 L171.81 234.3 L172.63 234.04 L173.45 233.79 L174.26 233.53 L175.08 233.26 L175.9 233 L176.72 232.73 L177.54 232.47 L178.35 232.2 L179.17 231.92 L179.99 231.65 L180.81 231.37 L181.62 231.09 L182.44 230.81 L183.26 230.53 L184.08 230.24 L184.89 229.95 L185.71 229.66 L186.53 229.37 L187.35 229.07 L188.16 228.78 L188.98 228.48 L189.8 228.17 L190.62 227.87 L191.43 227.56 L192.25 227.25 L193.07 226.94 L193.89 226.62 L194.7 226.31 L195.52 225.99 L196.34 225.66 L197.16 225.34 L197.97 225.01 L198.79 224.68 L199.61 224.35 L200.43 224.01 L201.24 223.67 L202.06 223.33 L202.88 222.99 L203.7 222.64 L204.51 222.29 L205.33 221.94 L206.15 221.58 L206.97 221.23 L207.78 220.87 L208.6 220.5 L209.42 220.13 L210.24 219.76 L211.05 219.39 L211.87 219.02 L212.69 218.64 L213.51 218.26 L214.32 217.87 L215.14 217.48 L215.96 217.09 L216.78 216.7 L217.59 216.3 L218.41 215.9 L219.23 215.5 L220.05 215.09 L220.86 214.68 L221.68 214.26 L222.5 213.85 L223.32 213.43 L224.13 213 L224.95 212.57 L225.77 212.14 L226.59 211.71 L227.4 211.27 L228.22 210.83 L229.04 210.39 L229.86 209.94 L230.67 209.49 L231.49 209.03 L232.31 208.57 L233.13 208.11 L233.94 207.64 L234.76 207.17 L235.58 206.7 L236.4 206.22 L237.21 205.74 L238.03 205.25 L238.85 204.76 L239.67 204.27 L240.49 203.77 L241.3 203.27 L242.12 202.76 L242.94 202.25 L243.76 201.74 L244.57 201.22 L245.39 200.7 L246.21 200.17 L247.03 199.64 L247.84 199.11 L248.66 198.57 L249.48 198.02 L250.3 197.47 L251.11 196.92 L251.93 196.36 L252.75 195.8 L253.57 195.24 L254.38 194.67 L255.2 194.09 L256.02 193.51 L256.84 192.93 L257.65 192.34 L258.47 191.74 L259.29 191.15 L260.11 190.54 L260.92 189.93 L261.74 189.32 L262.56 188.7 L263.38 188.08 L264.19 187.45 L265.01 186.82 L265.83 186.18 L266.65 185.54 L267.46 184.89 L268.28 184.23 L269.1 183.57 L269.92 182.91 L270.73 182.24 L271.55 181.56 L272.37 180.88 L273.19 180.2 L274 179.51 L274.82 178.81 L275.64 178.11 L276.46 177.4 L277.27 176.68 L278.09 175.96 L278.91 175.24 L279.73 174.5 L280.54 173.77 L281.36 173.02 L282.18 172.27 L283 171.52 L283.81 170.76 L284.63 169.99 L285.45 169.21 L286.27 168.43 L287.08 167.65 L287.9 166.85 L288.72 166.05 L289.54 165.25 L290.35 164.44 L291.17 163.62 L291.99 162.79 L292.81 161.96 L293.62 161.12 L294.44 160.28 L295.26 159.42 L296.08 158.56 L296.89 157.7 L297.71 156.83 L298.53 155.94 L299.35 155.06 L300.16 154.16 L300.98 153.26 L301.8 152.35 L302.62 151.44 L303.44 150.51 L304.25 149.58 L305.07 148.64 L305.89 147.7 L306.71 146.74 L307.52 145.78 L308.34 144.81 L309.16 143.84 L309.98 142.85 L310.79 141.86 L311.61 140.86 L312.43 139.85 L313.25 138.83 L314.06 137.81 L314.88 136.77 L315.7 135.73 L316.52 134.68 L317.33 133.62 L318.15 132.55 L318.97 131.48 L319.79 130.39 L320.6 129.3 L321.42 128.2 L322.24 127.09 L323.06 125.97 L323.87 124.84 L324.69 123.7 L325.51 122.55 L326.33 121.4 L327.14 120.23 L327.96 119.05 L328.78 117.87 L329.6 116.68 L330.41 115.47 L331.23 114.26 L332.05 113.03 L332.87 111.8 L333.68 110.56 L334.5 109.3 L335.32 108.04 L336.14 106.77 L336.95 105.48 L337.77 104.19 L338.59 102.89 L339.41 101.57 L340.22 100.24 L341.04 98.91 L341.86 97.56 L342.68 96.2 L343.49 94.83 L344.31 93.45 L345.13 92.06 L345.95 90.66 L346.76 89.25 L347.58 87.82 L348.4 86.39 L349.22 84.94 L350.03 83.48 L350.85 82.01 L351.67 80.52 L352.49 79.03 L353.3 77.52 L354.12 76 L354.94 74.47 L355.76 72.92 L356.57 71.37 L357.39 69.8 L358.21 68.22 L359.03 66.62 L359.84 65.01 L360.66 63.39 L361.48 61.76 L362.3 60.11 L363.11 58.45 L363.93 56.78 L364.75 55.09 L365.57 53.39 L366.39 51.68 L367.2 49.95 L368.02 48.21 L368.84 46.45 L369.66 44.68 L370.47 42.9 L371.29 41.1 L372.11 39.29 L372.93 37.46 L373.74 35.62 L374.56 33.76 L375.38 31.89 L376.2 30" fill="none" stroke="#D55E00" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 266 L50.92 265.96 L51.84 265.9 L52.77 265.82 L53.69 265.73 L54.61 265.63 L55.53 265.52 L56.46 265.4 L57.38 265.27 L58.3 265.14 L59.22 265 L60.15 264.85 L61.07 264.69 L61.99 264.53 L62.91 264.37 L63.83 264.2 L64.76 264.02 L65.68 263.84 L66.6 263.66 L67.52 263.46 L68.45 263.27 L69.37 263.07 L70.29 262.87 L71.21 262.66 L72.14 262.45 L73.06 262.23 L73.98 262.01 L74.9 261.79 L75.82 261.56 L76.75 261.33 L77.67 261.1 L78.59 260.86 L79.51 260.62 L80.44 260.37 L81.36 260.13 L82.28 259.88 L83.2 259.62 L84.13 259.36 L85.05 259.1 L85.97 258.84 L86.89 258.57 L87.81 258.3 L88.74 258.03 L89.66 257.76 L90.58 257.48 L91.5 257.2 L92.43 256.91 L93.35 256.63 L94.27 256.34 L95.19 256.05 L96.12 255.75 L97.04 255.45 L97.96 255.15 L98.88 254.85 L99.8 254.55 L100.73 254.24 L101.65 253.93 L102.57 253.62 L103.49 253.3 L104.42 252.98 L105.34 252.67 L106.26 252.34 L107.18 252.02 L108.11 251.69 L109.03 251.36 L109.95 251.03 L110.87 250.7 L111.79 250.36 L112.72 250.02 L113.64 249.68 L114.56 249.34 L115.48 249 L116.41 248.65 L117.33 248.3 L118.25 247.95 L119.17 247.6 L120.1 247.24 L121.02 246.88 L121.94 246.53 L122.86 246.16 L123.78 245.8 L124.71 245.43 L125.63 245.07 L126.55 244.7 L127.47 244.33 L128.4 243.95 L129.32 243.58 L130.24 243.2 L131.16 242.82 L132.09 242.44 L133.01 242.06 L133.93 241.67 L134.85 241.28 L135.77 240.9 L136.7 240.5 L137.62 240.11 L138.54 239.72 L139.46 239.32 L140.39 238.92 L141.31 238.52 L142.23 238.12 L143.15 237.72 L144.08 237.31 L145 236.91 L145.92 236.5 L146.84 236.09 L147.76 235.68 L148.69 235.26 L149.61 234.85 L150.53 234.43 L151.45 234.01 L152.38 233.59 L153.3 233.17 L154.22 232.74 L155.14 232.32 L156.07 231.89 L156.99 231.46 L157.91 231.03 L158.83 230.6 L159.75 230.16 L160.68 229.73 L161.6 229.29 L162.52 228.85 L163.44 228.41 L164.37 227.97 L165.29 227.53 L166.21 227.08 L167.13 226.64 L168.06 226.19 L168.98 225.74 L169.9 225.29 L170.82 224.83 L171.74 224.38 L172.67 223.92 L173.59 223.47 L174.51 223.01 L175.43 222.55 L176.36 222.08 L177.28 221.62 L178.2 221.16 L179.12 220.69 L180.05 220.22 L180.97 219.75 L181.89 219.28 L182.81 218.81 L183.73 218.33 L184.66 217.86 L185.58 217.38 L186.5 216.9 L187.42 216.42 L188.35 215.94 L189.27 215.46 L190.19 214.98 L191.11 214.49 L192.04 214.01 L192.96 213.52 L193.88 213.03 L194.8 212.54 L195.72 212.04 L196.65 211.55 L197.57 211.06 L198.49 210.56 L199.41 210.06 L200.34 209.56 L201.26 209.06 L202.18 208.56 L203.1 208.06 L204.03 207.55 L204.95 207.05 L205.87 206.54 L206.79 206.03 L207.71 205.52 L208.64 205.01 L209.56 204.5 L210.48 203.98 L211.4 203.47 L212.33 202.95 L213.25 202.43 L214.17 201.91 L215.09 201.39 L216.02 200.87 L216.94 200.35 L217.86 199.82 L218.78 199.3 L219.7 198.77 L220.63 198.24 L221.55 197.71 L222.47 197.18 L223.39 196.65 L224.32 196.12 L225.24 195.58 L226.16 195.05 L227.08 194.51 L228.01 193.97 L228.93 193.43 L229.85 192.89 L230.77 192.35 L231.69 191.81 L232.62 191.26 L233.54 190.72 L234.46 190.17 L235.38 189.62 L236.31 189.08 L237.23 188.53 L238.15 187.97 L239.07 187.42 L239.99 186.87 L240.92 186.31 L241.84 185.76 L242.76 185.2 L243.68 184.64 L244.61 184.08 L245.53 183.52 L246.45 182.96 L247.37 182.39 L248.3 181.83 L249.22 181.26 L250.14 180.7 L251.06 180.13 L251.98 179.56 L252.91 178.99 L253.83 178.42 L254.75 177.84 L255.67 177.27 L256.6 176.69 L257.52 176.12 L258.44 175.54 L259.36 174.96 L260.29 174.38 L261.21 173.8 L262.13 173.22 L263.05 172.64 L263.97 172.05 L264.9 171.47 L265.82 170.88 L266.74 170.3 L267.66 169.71 L268.59 169.12 L269.51 168.53 L270.43 167.93 L271.35 167.34 L272.28 166.75 L273.2 166.15 L274.12 165.56 L275.04 164.96 L275.96 164.36 L276.89 163.76 L277.81 163.16 L278.73 162.56 L279.65 161.96 L280.58 161.35 L281.5 160.75 L282.42 160.14 L283.34 159.54 L284.27 158.93 L285.19 158.32 L286.11 157.71 L287.03 157.1 L287.95 156.48 L288.88 155.87 L289.8 155.26 L290.72 154.64 L291.64 154.02 L292.57 153.41 L293.49 152.79 L294.41 152.17 L295.33 151.55 L296.26 150.93 L297.18 150.3 L298.1 149.68 L299.02 149.06 L299.94 148.43 L300.87 147.8 L301.79 147.18 L302.71 146.55 L303.63 145.92 L304.56 145.29 L305.48 144.65 L306.4 144.02 L307.32 143.39 L308.25 142.75 L309.17 142.12 L310.09 141.48 L311.01 140.84 L311.93 140.2 L312.86 139.56 L313.78 138.92 L314.7 138.28 L315.62 137.64 L316.55 136.99 L317.47 136.35 L318.39 135.7 L319.31 135.05 L320.24 134.41 L321.16 133.76 L322.08 133.11 L323 132.46 L323.92 131.81 L324.85 131.15 L325.77 130.5 L326.69 129.84 L327.61 129.19 L328.54 128.53 L329.46 127.87 L330.38 127.22 L331.3 126.56 L332.23 125.9 L333.15 125.23 L334.07 124.57 L334.99 123.91 L335.91 123.24 L336.84 122.58 L337.76 121.91 L338.68 121.25 L339.6 120.58 L340.53 119.91 L341.45 119.24 L342.37 118.57 L343.29 117.9 L344.22 117.22 L345.14 116.55 L346.06 115.87 L346.98 115.2 L347.9 114.52 L348.83 113.84 L349.75 113.17 L350.67 112.49 L351.59 111.81 L352.52 111.13 L353.44 110.44 L354.36 109.76 L355.28 109.08 L356.21 108.39 L357.13 107.71 L358.05 107.02 L358.97 106.33 L359.89 105.64 L360.82 104.95 L361.74 104.26 L362.66 103.57 L363.58 102.88 L364.51 102.19 L365.43 101.49 L366.35 100.8 L367.27 100.1 L368.2 99.41 L369.12 98.71 L370.04 98.01 L370.96 97.31 L371.88 96.61 L372.81 95.91 L373.73 95.21 L374.65 94.5 L375.57 93.8 L376.5 93.1 L377.42 92.39 L378.34 91.68 L379.26 90.98 L380.19 90.27 L381.11 89.56 L382.03 88.85 L382.95 88.14 L383.87 87.43 L384.8 86.71 L385.72 86 L386.64 85.29 L387.56 84.57 L388.49 83.85 L389.41 83.14 L390.33 82.42 L391.25 81.7 L392.18 80.98 L393.1 80.26 L394.02 79.54 L394.94 78.82 L395.86 78.1 L396.79 77.37 L397.71 76.65 L398.63 75.92 L399.55 75.19 L400.48 74.47 L401.4 73.74 L402.32 73.01 L403.24 72.28 L404.17 71.55 L405.09 70.82 L406.01 70.09 L406.93 69.35 L407.85 68.62 L408.78 67.88 L409.7 67.15 L410.62 66.41 L411.54 65.68 L412.47 64.94 L413.39 64.2 L414.31 63.46 L415.23 62.72 L416.16 61.98 L417.08 61.23 L418 60.49" fill="none" stroke="#009E73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.89" cy="256.56" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="131.78" cy="245.55" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="172.67" cy="223.52" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="213.56" cy="204.64" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="254.44" cy="175.53" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="295.33" cy="152.72" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="336.22" cy="117.32" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="377.11" cy="89.79" r="5" fill="var(--fig-ink,#222)"/>
+<text x="370.2" y="32" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">eksponentiell</text>
+<text x="424" y="56.49" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">potens</text>
+<text x="424" y="87.38" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">lineær</text>
+<line x1="14" y1="304" x2="40" y2="304" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="310" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">lineær: <tspan font-style="italic">y</tspan> = 3,10<tspan font-style="italic">x</tspan> − 3,44</text>
+<line x1="14" y1="334" x2="40" y2="334" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="340" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">eksponentiell: <tspan font-style="italic">y</tspan> = 1,22 · 1,494<tspan dy="-7.14" font-size="16"><tspan font-style="italic">x</tspan></tspan><tspan dy="7.14"> </tspan></text>
+<line x1="14" y1="364" x2="40" y2="364" stroke="#009E73" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="370" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">potens: <tspan font-style="italic">y</tspan> = 1,10<tspan font-style="italic">x</tspan><tspan dy="-7.14" font-size="16">1,44</tspan><tspan dy="7.14"> </tspan></text>
+</svg>
+    <figcaption>Samme datasett, tre regresjonsmodeller. Her følger potensmodellen punktene best.</figcaption>
+  </figure>
+  <h5>Hvor godt passer modellen?</h5>
+  <p>Vi vurderer modellen på tre måter. Først ser vi på grafen sammen med punktene. Deretter ser vi på avvikene. Er de små og spredt tilfeldig over og under, passer typen. Viser de et mønster, for eksempel pluss i endene og minus i midten, bommer modellen på formen. Til slutt kan vi se på forklaringsgraden $R^2$, som GeoGebra viser i regresjonsanalysen. Den ligger mellom $0$ og $1$, og jo nærmere $1$, jo mindre er avvikene sammenlignet med hvor mye dataene varierer.</p>
+  <h5>Velg en lur $x$-akse</h5>
+  <p>Når $x$ er tid, lar vi den nesten alltid starte i $0$, for eksempel antall år etter 2015. Da betyr konstantleddet modellens verdi i startåret, og tallene i modellen blir små og lette å tolke. Bruker vi selve årstallet, blir konstantleddet et stort og meningsløst tall, slik eksempel 6 viser.</p>
+  <h5>Interpolere og ekstrapolere</h5>
+  <p>En regresjonsmodell bygger på dataene i et bestemt område av $x$-aksen. Innenfor dette området interpolerer vi, og der har vi målinger på begge sider som støtter svaret. Utenfor ekstrapolerer vi. Da vet vi ikke om sammenhengen fortsetter, og usikkerheten øker jo lenger ut vi går. Skriv derfor alltid hvilken av delene du gjør når du bruker modellen.</p>
+  <figure class="fm-figur" id="fig-6B-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" role="img" aria-labelledby="t-6B-3 d-6B-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-6B-3">Interpolering og ekstrapolering</title>
+<desc id="d-6B-3">Fem målinger med x fra 2 til 6 og regresjonslinja y = 0,8x + 1,6. Området fra x = 2 til x = 6, der vi har data, er skravert. Inne i dette området er linja heltrukket, og punktet (4,5, 5,2) viser en interpolering. Utenfor dataområdet er linja stiplet. Punktet (10, 9,6) viser en ekstrapolering, der vi antar at mønsteret fortsetter uten å ha målinger som støtter det.</desc>
+<rect x="117.64" y="34" width="143.27" height="246" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15"/>
+<line x1="81.82" y1="280" x2="81.82" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="117.64" y1="280" x2="117.64" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="153.45" y1="280" x2="153.45" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="189.27" y1="280" x2="189.27" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="225.09" y1="280" x2="225.09" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="260.91" y1="280" x2="260.91" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="296.73" y1="280" x2="296.73" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="332.55" y1="280" x2="332.55" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="368.36" y1="280" x2="368.36" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="404.18" y1="280" x2="404.18" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="440" y1="280" x2="440" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="258.18" x2="440" y2="258.18" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="236.36" x2="440" y2="236.36" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="214.55" x2="440" y2="214.55" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="192.73" x2="440" y2="192.73" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="170.91" x2="440" y2="170.91" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="149.09" x2="440" y2="149.09" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="127.27" x2="440" y2="127.27" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="105.45" x2="440" y2="105.45" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="83.64" x2="440" y2="83.64" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="61.82" x2="440" y2="61.82" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="46" y1="40" x2="440" y2="40" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="42" y1="280" x2="447" y2="280" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M456 280 L446 275.5 L446 284.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="46" y1="284" x2="46" y2="33" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M46 24 L41.5 34 L50.5 34 Z" fill="var(--fig-ink,#222)"/>
+<line x1="81.82" y1="276" x2="81.82" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="81.82" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="117.64" y1="276" x2="117.64" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="117.64" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="153.45" y1="276" x2="153.45" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="153.45" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="189.27" y1="276" x2="189.27" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="189.27" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="225.09" y1="276" x2="225.09" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="225.09" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="260.91" y1="276" x2="260.91" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="260.91" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="296.73" y1="276" x2="296.73" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="296.73" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">7</text>
+<line x1="332.55" y1="276" x2="332.55" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="332.55" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<line x1="368.36" y1="276" x2="368.36" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="368.36" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<line x1="404.18" y1="276" x2="404.18" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="404.18" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">10</text>
+<line x1="440" y1="276" x2="440" y2="284" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="440" y="302" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">11</text>
+<line x1="42" y1="236.36" x2="50" y2="236.36" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="241.86" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<line x1="42" y1="192.73" x2="50" y2="192.73" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="198.23" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<line x1="42" y1="149.09" x2="50" y2="149.09" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="154.59" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">6</text>
+<line x1="42" y1="105.45" x2="50" y2="105.45" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="110.95" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">8</text>
+<line x1="42" y1="61.82" x2="50" y2="61.82" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="38" y="67.32" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">10</text>
+<text x="458" y="302" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="56" y="32" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="46" y1="245.09" x2="117.64" y2="210.18" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="260.91" y1="140.36" x2="440" y2="53.09" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="117.64" y1="210.18" x2="260.91" y2="140.36" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="117.64" cy="205.82" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="153.45" cy="199.27" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="189.27" cy="173.09" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="225.09" cy="160" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="260.91" cy="138.18" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="207.18" cy="166.55" r="6" fill="#009E73" stroke="var(--fig-ink,#222)" stroke-width="1.25"/>
+<circle cx="404.18" cy="70.55" r="6" fill="#D55E00" stroke="var(--fig-ink,#222)" stroke-width="1.25"/>
+<text x="189.27" y="54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">dataområde</text>
+<text x="207.18" y="212.55" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">interpolering</text>
+<line x1="207.18" y1="175.55" x2="207.18" y2="194.55" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="404.18" y="116.55" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">ekstrapolering</text>
+<line x1="404.18" y1="79.55" x2="404.18" y2="98.55" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="321.8" y="92.69" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = 0,8<tspan font-style="italic">x</tspan> + 1,6</text>
+</svg>
+    <figcaption>Innenfor dataområdet (x fra 2 til 6) interpolerer vi. Utenfor ekstrapolerer vi, og da er modellen mer usikker.</figcaption>
+  </figure>
+</section>
+
+<section class="brok-section" id="reg-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Begrepene og formlene</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Avvik (residual)</strong>
+    <p>For et punkt $(x_i,y_i)$ og en modell $f$ er avviket</p>
+    <div class="brok-math">$r_i=y_i-f(x_i)$ &nbsp;&nbsp; (målt verdi minus modellverdi)</div>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Lineær regresjon</strong>
+    <p>Med $n$ punkter og gjennomsnittene $\bar x$ og $\bar y$ er den beste linja $y=ax+b$ gitt ved</p>
+    <div class="brok-math">$a=\dfrac{\sum (x_i-\bar x)(y_i-\bar y)}{\sum (x_i-\bar x)^2}, \qquad b=\bar y-a\cdot\bar x$</div>
+    <p>Linja går alltid gjennom punktet $(\bar x,\bar y)$, og summen av avvikene er $0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Forklaringsgrad</strong>
+    <div class="brok-math">$R^2=1-\dfrac{\sum r_i^2}{\sum (y_i-\bar y)^2}$</div>
+    <p>$R^2=1$ betyr at alle punktene ligger på modellen. En høy $R^2$ betyr ikke alene at modelltypen er riktig.</p>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Kommando i GeoGebra</th><th>Modell</th><th>Krav til dataene</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><em>RegLin</em></td><td>$ax+b$</td><td>Ingen</td></tr>
+        <tr><td><em>RegEksp</em></td><td>$a\cdot b^x$</td><td>Alle $y\gt 0$</td></tr>
+        <tr><td><em>RegPot</em></td><td>$a\cdot x^b$</td><td>Alle $x\gt 0$ og $y\gt 0$</td></tr>
+        <tr><td><em>RegPoly</em>, grad $2$</td><td>$ax^2+bx+c$</td><td>Minst $3$ punkter</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="reg-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <p>Formlene for lineær regresjon kan vi utlede med noe du allerede kan: toppunktet til en andregradsfunksjon. Vi har punktene $(x_1,y_1),\ldots,(x_n,y_n)$ og leter etter tallene $a$ og $b$ som gjør</p>
+  <div class="brok-math">$Q=\sum \big(y_i-(ax_i+b)\big)^2$</div>
+  <p>så liten som mulig. Vi gjør det i to trinn.</p>
+  <h5>Trinn 1: den beste $b$</h5>
+  <p>Tenk deg at $a$ er bestemt. Skriv $d_i=y_i-ax_i$. Da er hvert avvik $d_i-b$, og</p>
+  <div class="brok-math">$Q(b)=\sum (d_i-b)^2=n\cdot b^2-2b\cdot\sum d_i+\sum d_i^2$</div>
+  <p>Dette er en andregradsfunksjon i $b$ med positivt andregradsledd $n$. Den har et bunnpunkt i</p>
+  <div class="brok-math">$b=-\dfrac{-2\sum d_i}{2n}=\dfrac{\sum d_i}{n}=\dfrac{\sum y_i}{n}-a\cdot\dfrac{\sum x_i}{n}=\bar y-a\cdot\bar x$</div>
+  <p>Altså er $\bar y=a\cdot\bar x+b$. Den beste linja går gjennom gjennomsnittspunktet $(\bar x,\bar y)$. Samtidig ser vi at summen av avvikene blir $\sum (d_i-b)=\sum d_i-n\cdot b=0$. Derfor kan ikke summen av avvikene måle hvor god modellen er. Den er alltid $0$ for regresjonslinja, og det er grunnen til at vi kvadrerer.</p>
+  <h5>Trinn 2: den beste $a$</h5>
+  <p>Sett inn $b=\bar y-a\bar x$ og skriv $u_i=x_i-\bar x$ og $v_i=y_i-\bar y$. Da blir hvert avvik</p>
+  <div class="brok-math">$y_i-ax_i-\bar y+a\bar x=v_i-a\cdot u_i$</div>
+  <div class="brok-math">$Q(a)=\sum (v_i-a u_i)^2=a^2\cdot\sum u_i^2-2a\cdot\sum u_iv_i+\sum v_i^2$</div>
+  <p>Igjen en andregradsfunksjon med positivt andregradsledd. Bunnpunktet er</p>
+  <div class="brok-math">$a=\dfrac{2\sum u_iv_i}{2\sum u_i^2}=\dfrac{\sum (x_i-\bar x)(y_i-\bar y)}{\sum (x_i-\bar x)^2}$</div>
+  <p>Det er formelen i rammen over. Eksempel 9 bruker den på tre punkter for hånd.</p>
+  <h5>Hvorfor betyr $R^2$ det den gjør?</h5>
+  <p>Den enkleste «modellen» vi kan lage, er en vannrett linje $y=\bar y$. Summen $\sum (y_i-\bar y)^2$ måler hvor mye punktene varierer rundt denne linja. Summen $\sum r_i^2$ måler hvor mye som er igjen når vi bruker vår modell. Brøken $\frac{\sum r_i^2}{\sum (y_i-\bar y)^2}$ er andelen variasjon modellen <em>ikke</em> forklarer. Derfor er $R^2$ andelen den forklarer.</p>
+  <h5>Eksponentiell regresjon og potensregresjon</h5>
+  <p>GeoGebra finner $a\cdot b^x$ og $a\cdot x^b$ ved å gjøre om dataene med logaritmer, slik at sammenhengen blir lineær, og bruker så lineær regresjon. Logaritmer møter du i R1. For oss er det nok å vite følgen: Logaritmen finnes bare for positive tall. Derfor krever <em>RegEksp</em> at alle $y$-verdiene er positive, og <em>RegPot</em> at både $x$ og $y$ er positive.</p>
+</section>
+
+<section class="brok-section" id="reg-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Antall besøkende på et museum (i tusen) $x$ år etter 2015 er modellert ved regresjon som $y=4{,}2x+95$ (tenkte data). Tolk tallene, og finn hva modellen sier om 2025.</p>
+    <p><em>Tenk slik:</em> Stigningstallet er endring per år. Konstantleddet er modellens verdi i startåret.</p>
+    <div class="brok-math">$2025-2015=10, \qquad y(10)=4{,}2\cdot 10+95=137$</div>
+    <p><strong>Svar:</strong> Ifølge modellen økte besøket med ca. $4200$ personer per år fra ca. $95\,000$ i 2015. For 2025 gir modellen ca. $137\,000$ besøkende.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> I 2020 hadde museet i eksempel 1 $112\,000$ besøkende. Finn avviket fra modellen, og forklar hva fortegnet betyr.</p>
+    <p><em>Tenk slik:</em> Avvik er målt verdi minus modellverdi, i samme enhet som $y$.</p>
+    <div class="brok-math">$y(5)=4{,}2\cdot 5+95=116, \qquad r=112-116=-4$</div>
+    <p><strong>Svar:</strong> Avviket er $-4$, altså $4000$ færre besøkende enn modellen gir. Målingen ligger under linja.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En klasse målte temperaturen $T$ i $^\circ$C ved ulik høyde $h$ km over havet (tenkte data).</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$h$ (km)</th><th>$0$</th><th>$0{,}5$</th><th>$1{,}0$</th><th>$1{,}5$</th><th>$2{,}0$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$T$ ($^\circ$C)</td><td>$15{,}2$</td><td>$12{,}1$</td><td>$8{,}8$</td><td>$5{,}9$</td><td>$2{,}6$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Finn en lineær modell, avvikene og $R^2$. Hva sier modellen om $1{,}2$ km og om $4$ km?</p>
+    <p><em>Tenk slik:</em> Punktene synker jevnt, omtrent $3$ grader per halve kilometer. Lineær regresjon passer.</p>
+    <div class="brok-math"><em>RegLin</em>: $T(h)=-6{,}28h+15{,}2$</div>
+    <div class="brok-math">Avvik: $0{,}00,\;\; 0{,}04,\;\; -0{,}12,\;\; 0{,}12,\;\; -0{,}04$ &nbsp;&nbsp; og &nbsp;&nbsp; $R^2\approx 0{,}9997$</div>
+    <div class="brok-math">$T(1{,}2)=-6{,}28\cdot 1{,}2+15{,}2\approx 7{,}7, \qquad T(4)=-6{,}28\cdot 4+15{,}2\approx -9{,}9$</div>
+    <p>Avvikene er små og skifter fortegn uten mønster. Verdien for $1{,}2$ km er interpolering og ganske sikker. Verdien for $4$ km er ekstrapolering til dobbelt så høyt som målingene, og vær og luftlag kan endre seg med høyden.</p>
+    <p><strong>Svar:</strong> $T(h)=-6{,}28h+15{,}2$. Temperaturen synker med ca. $6{,}3\,^\circ$C per km, altså ca. $0{,}6\,^\circ$C per $100$ m. Modellen gir ca. $7{,}7\,^\circ$C ved $1{,}2$ km og ca. $-9{,}9\,^\circ$C ved $4$ km, men det siste er usikkert.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Antall brukere $N$ av en ny app $x$ måneder etter lansering (tenkte data):</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$0$</th><th>$1$</th><th>$2$</th><th>$3$</th><th>$4$</th><th>$5$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$N$</td><td>$1200$</td><td>$1500$</td><td>$1850$</td><td>$2300$</td><td>$2900$</td><td>$3600$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Finn en eksponentiell modell, den månedlige veksten i prosent, og når antallet passerer $10\,000$.</p>
+    <p><em>Tenk slik:</em> Forholdene $1{,}25$, $1{,}23$, $1{,}24$, $1{,}26$, $1{,}24$ er nesten like. Det peker mot eksponentiell vekst.</p>
+    <div class="brok-math"><em>RegEksp</em>: $N(x)\approx 1198{,}5\cdot 1{,}2457^x$</div>
+    <div class="brok-math">$1{,}2457-1=0{,}2457 \;\Rightarrow\;$ ca. $24{,}6\,\%$ per måned</div>
+    <div class="brok-math">$1198{,}5\cdot 1{,}2457^x=10\,000 \;\Rightarrow\; x\approx 9{,}66$</div>
+    <p><strong>Svar:</strong> $N(x)\approx 1198{,}5\cdot 1{,}2457^x$. Veksten er ca. $24{,}6\,\%$ per måned, og ifølge modellen passeres $10\,000$ brukere i løpet av måned $10$. Det er ekstrapolering, og så rask vekst holder sjelden lenge.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En pizzeria tar disse prisene $p$ i kroner for pizza med diameter $d$ cm (tenkte data):</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$d$ (cm)</th><th>$20$</th><th>$25$</th><th>$30$</th><th>$35$</th><th>$40$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$p$ (kr)</td><td>$79$</td><td>$129$</td><td>$179$</td><td>$249$</td><td>$319$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Finn en potensmodell og tolk eksponenten. Hva bør en pizza på $45$ cm koste?</p>
+    <p><em>Tenk slik:</em> Mengden pizza avhenger av arealet, og arealet er proporsjonalt med $d^2$. Vi venter derfor en eksponent nær $2$.</p>
+    <div class="brok-math"><em>RegPot</em>: $p(d)\approx 0{,}197\cdot d^{2{,}006}$</div>
+    <div class="brok-math">$p(45)\approx 0{,}197\cdot 45^{2{,}006}\approx 408$</div>
+    <p><strong>Svar:</strong> $p(d)\approx 0{,}197\cdot d^{2{,}006}$. Eksponenten er nesten nøyaktig $2$, så prisen følger arealet: dobbel diameter gir omtrent firedobbel pris. En pizza på $45$ cm bør koste ca. $408$ kr.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et idrettslag hadde disse medlemstallene (tenkte data): $52$ i 2016, $55$ i 2017, $59$ i 2018, $61$ i 2019 og $65$ i 2020. Gjør lineær regresjon med $x$ som antall år etter 2016, og med $x$ som årstallet. Sammenlign.</p>
+    <p><em>Tenk slik:</em> Stigningstallet er det samme, fordi begge $x$-aksene har like store steg. Bare konstantleddet endrer seg.</p>
+    <div class="brok-math">$x$ = år etter 2016: &nbsp; $y=3{,}2x+52$</div>
+    <div class="brok-math">$x$ = årstall: &nbsp; $y=3{,}2x-6399{,}2$</div>
+    <div class="brok-math">2025: &nbsp; $3{,}2\cdot 9+52=80{,}8$ &nbsp; og &nbsp; $3{,}2\cdot 2025-6399{,}2=80{,}8$</div>
+    <p>Modellene gir de samme verdiene. Men $52$ er medlemstallet i 2016 ifølge modellen, mens $-6399{,}2$ ville vært «medlemstallet i år $0$». Det andre tallet kan ikke tolkes. Det er også sårbart: Runder vi $3{,}2$ til $3$ i den andre modellen, gir 2025 hele $-324{,}2$ medlemmer.</p>
+    <p><strong>Svar:</strong> Begge gir ca. $81$ medlemmer i 2025, men bare modellen med år etter 2016 har et konstantledd som betyr noe.</p>
+  </div>
+  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Tabellen viser antall solgte elsykler $y$ (i tusen) i en by $x$ år etter 2018 (tenkte data). Finn en lineær og en eksponentiell modell. Hvilken passer best? Hva sier modellene om 2028?</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$0$</th><th>$1$</th><th>$2$</th><th>$3$</th><th>$4$</th><th>$5$</th><th>$6$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$y$</td><td>$3{,}0$</td><td>$3{,}6$</td><td>$4{,}4$</td><td>$5{,}2$</td><td>$6{,}3$</td><td>$7{,}5$</td><td>$9{,}0$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><em>Tenk slik:</em> Se ikke bare på $R^2$. Se på mønsteret i avvikene.</p>
+    <div class="brok-math">Lineær: $y\approx 0{,}989x+2{,}60$, &nbsp; $R^2\approx 0{,}978$</div>
+    <div class="brok-math">Avvik: $0{,}40,\;\; 0{,}01,\;\; -0{,}18,\;\; -0{,}37,\;\; -0{,}26,\;\; -0{,}05,\;\; 0{,}46$</div>
+    <div class="brok-math">Eksponentiell: $y\approx 3{,}013\cdot 1{,}2008^x$, &nbsp; $R^2\approx 0{,}9998$</div>
+    <div class="brok-math">Avvik: $-0{,}01,\;\; -0{,}02,\;\; 0{,}06,\;\; -0{,}02,\;\; 0{,}04,\;\; -0{,}02,\;\; -0{,}03$</div>
+    <p>Den lineære modellen har også høy $R^2$, men avvikene er positive i endene og negative i midten. Punktene krummer bort fra linja. De eksponentielle avvikene er små og uten mønster.</p>
+    <div class="brok-math">2028 ($x=10$): &nbsp; lineær $\approx 12{,}5$, &nbsp; eksponentiell $\approx 18{,}8$</div>
+    <p><strong>Svar:</strong> Den eksponentielle modellen passer best, med ca. $20\,\%$ vekst per år. For 2028 gir den ca. $18\,800$ solgte elsykler, mot ca. $12\,500$ for den lineære. Begge er ekstrapolering, og markedet kan bli mettet.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Drivstofforbruket $f$ til en bil (liter per $100$ km) ved fart $v$ km/h ble målt (tenkte data). Finn en andregradsmodell, og finn farten som gir lavest forbruk.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$v$</th><th>$50$</th><th>$60$</th><th>$70$</th><th>$80$</th><th>$90$</th><th>$100$</th><th>$110$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$f$</td><td>$6{,}1$</td><td>$5{,}6$</td><td>$5{,}4$</td><td>$5{,}5$</td><td>$5{,}9$</td><td>$6{,}6$</td><td>$7{,}5$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><em>Tenk slik:</em> Forbruket synker og stiger igjen. En parabel med bunnpunkt passer.</p>
+    <div class="brok-math"><em>RegPoly</em> grad $2$: $f(v)\approx 0{,}001440v^2-0{,}2065v+12{,}81$, &nbsp; $R^2\approx 0{,}9993$</div>
+    <div class="brok-math">$v=-\dfrac{-0{,}2065}{2\cdot 0{,}001440}\approx 71{,}7, \qquad f(71{,}7)\approx 5{,}41$</div>
+    <p><strong>Svar:</strong> Lavest forbruk, ca. $5{,}4$ L per $100$ km, får bilen ved ca. $72$ km/h. Modellen bør bare brukes mellom $50$ og $110$ km/h. Ved $v=0$ gir parabelen nesten $13$ L, og det har ingen mening for en bil som står stille.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Finn regresjonslinja for punktene $(1,2)$, $(2,4)$ og $(3,5)$ med formlene i seksjon 4. Kontroller at summen av avvikene er $0$.</p>
+    <p><em>Tenk slik:</em> Regn ut gjennomsnittene først. Lag så tabeller over $x_i-\bar x$ og $y_i-\bar y$.</p>
+    <div class="brok-math">$\bar x=\dfrac{1+2+3}{3}=2, \qquad \bar y=\dfrac{2+4+5}{3}=\dfrac{11}{3}$</div>
+    <div class="brok-math">$x_i-\bar x$: $-1,\;0,\;1$ &nbsp;&nbsp; $y_i-\bar y$: $-\dfrac{5}{3},\;\dfrac{1}{3},\;\dfrac{4}{3}$</div>
+    <div class="brok-math">$a=\dfrac{(-1)\cdot(-\frac{5}{3})+0\cdot\frac{1}{3}+1\cdot\frac{4}{3}}{(-1)^2+0^2+1^2}=\dfrac{3}{2}, \qquad b=\dfrac{11}{3}-\dfrac{3}{2}\cdot 2=\dfrac{2}{3}$</div>
+    <div class="brok-math">Avvik: $2-\dfrac{13}{6}=-\dfrac{1}{6},\quad 4-\dfrac{11}{3}=\dfrac{1}{3},\quad 5-\dfrac{31}{6}=-\dfrac{1}{6}$, &nbsp; sum $0$</div>
+    <p><strong>Svar:</strong> $y=\dfrac{3}{2}x+\dfrac{2}{3}$, altså $y\approx 1{,}5x+0{,}67$. Avvikene $-\frac{1}{6}$, $\frac{1}{3}$ og $-\frac{1}{6}$ har sum $0$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="reg-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å velge modell bare etter høyest $R^2$.</strong></p>
+    <p>I eksempel 7 har den lineære modellen $R^2\approx 0{,}978$, som ser bra ut. Likevel viser avvikene et tydelig mønster. Velg modelltype ut fra punktene, avvikene og situasjonen. Bruk $R^2$ som en støtte, ikke som dommer.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å snu fortegnet på avviket.</strong></p>
+    <div class="brok-math">Avvik $=$ modellverdi $-$ målt verdi &nbsp; er feil.</div>
+    <p>Riktig er målt verdi minus modellverdi. I eksempel 2 er avviket $112-116=-4$, og minus betyr at målingen ligger under modellen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å runde av parameterne for tidlig.</strong></p>
+    <p>Bruker vi $1{,}25$ i stedet for $1{,}2457$ i eksempel 4, gir modellen ca. $11\,162$ brukere etter $10$ måneder i stedet for ca. $10\,784$. I en eksponentiell modell vokser en liten feil i vekstfaktoren for hver periode. Regn med uavrundede tall, og rund av bare i svaret.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å bruke <em>RegPot</em> eller <em>RegEksp</em> på data med null eller negative verdier.</strong></p>
+    <p>Har tabellen $x=0$, kan ikke <em>RegPot</em> brukes, og GeoGebra gir ingen modell. Er en $y$-verdi $0$ eller negativ, feiler begge. Flytt eventuelt $x$-aksen, for eksempel ved å la $x$ starte på $1$, eller velg en annen modelltype.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å tro at regresjonsmodellen skal gå gjennom alle punktene.</strong></p>
+    <p>En elev som får $y=-6{,}28h+15{,}2$, og ser at $T(1{,}0)=8{,}92$ mens målingen var $8{,}8$, tror kanskje at hun har regnet feil. Det har hun ikke. Regresjon gir den beste modellen samlet, ikke en modell gjennom hvert punkt.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="reg-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Regresjon er normalt et Del 2-tema. I Del 1 kan du likevel få en ferdig regresjonsmodell å tolke, et avvik å regne ut, eller tre enkle punkter som i eksempel 9. Du kan også bli bedt om å velge modelltype ut fra et punktdiagram.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra legger du $x$ og $y$ i to kolonner i regnearket, merker dem og velger <em>Regresjonsanalyse</em>. Der velger du modelltype og kan lese av $R^2$. Du kan også skrive en liste med punkter i algebrafeltet:</p>
+  <ul class="brok-list">
+    <li><code>l1={(0,15.2),(0.5,12.1),(1,8.8),(1.5,5.9),(2,2.6)}</code> og så <code>RegLin(l1)</code> gir $y=-6{,}28x+15{,}2$.</li>
+    <li><code>RegEksp({(0,1200),(1,1500),(2,1850),(3,2300),(4,2900),(5,3600)})</code> gir ca. $1198{,}5\cdot 1{,}2457^x$.</li>
+    <li><code>RegPot({(20,79),(25,129),(30,179),(35,249),(40,319)})</code> gir ca. $0{,}197\,x^{2{,}006}$.</li>
+    <li><code>RegPoly(l2, 2)</code>, der <code>l2</code> er punktene i eksempel 8, gir andregradsmodellen. <code>Ekstremalpunkt(f)</code> gir så bunnpunktet ca. $(71{,}7,\;5{,}41)$.</li>
+  </ul>
+  <p>Skriv alltid modellen i besvarelsen med rimelig antall desimaler, og si hvilken kommando du brukte.</p>
+  <p><strong>Python.</strong> Programmet regner ut regresjonslinja med formlene fra seksjon 4, og så avvikene og $R^2$ for dataene i eksempel 3.</p>
+  <pre><code>x = [0, 0.5, 1.0, 1.5, 2.0]
+y = [15.2, 12.1, 8.8, 5.9, 2.6]
+n = len(x)
+xm = sum(x) / n
+ym = sum(y) / n
+suv = sum((x[i] - xm) * (y[i] - ym) for i in range(n))
+suu = sum(pow(x[i] - xm, 2) for i in range(n))
+a = suv / suu
+b = ym - a * xm
+r = [y[i] - (a * x[i] + b) for i in range(n)]
+sst = sum(pow(y[i] - ym, 2) for i in range(n))
+R2 = 1 - sum(pow(ri, 2) for ri in r) / sst
+print(round(a, 2), round(b, 2))
+print([round(ri, 2) for ri in r])
+print(round(R2, 4))
+# -6.28 15.2
+# [0.0, 0.04, -0.12, 0.12, -0.04]
+# 0.9997</code></pre>
+  <p>Det neste programmet bruker modellen fra eksempel 4 og finner første hele måned med minst $10\,000$ brukere.</p>
+  <pre><code>N = 1198.5
+x = 0
+while N &lt; 10000:
+    N = N * 1.2457
+    x = x + 1
+print(x, round(N))
+# 10 10784</code></pre>
+</section>
+
+<section class="brok-section" id="reg-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er det minste kvadraters metode gjør så lite som mulig?</span></summary>
+    <div class="brok-sjekk-svar">Summen av de kvadrerte avvikene mellom målingene og modellen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Modellen er $y=-1{,}5x+40$, og et målt punkt er $(6,\;29)$. Finn avviket.</span></summary>
+    <div class="brok-sjekk-svar">Modellverdien er $-9+40=31$. Avviket er $29-31=-2$. Punktet ligger under linja.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: En elev har målinger for $x=0,1,2,3,4$ og bruker <em>RegPot</em>.</span></summary>
+    <div class="brok-sjekk-svar">$x=0$ er med, og $a\cdot x^b$ krever $x\gt 0$. Velg en annen modelltype, eller la $x$ starte på $1$ hvis det gir mening i situasjonen.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Dataene er $2$, $6$, $18$, $54$ for $x=0,1,2,3$. Hvilken regresjon prøver du, og hva venter du å få?</span></summary>
+    <div class="brok-sjekk-svar"><em>RegEksp</em>. Forholdet er $3$ hver gang, så du bør få $y=2\cdot 3^x$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Avvikene for en lineær modell er $+,\;-,\;-,\;-,\;+$ fra venstre. Hva gjør du?</span></summary>
+    <div class="brok-sjekk-svar">Mønsteret viser at punktene krummer oppover. Prøv en andregradsmodell eller en eksponentiell modell, og sammenlign avvikene.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q"><em>RegEksp</em> gir $y=250\cdot 0{,}92^x$. Hva forteller tallene?</span></summary>
+    <div class="brok-sjekk-svar">Startverdien er ca. $250$, og størrelsen synker med ca. $8\,\%$ per periode, fordi $1-0{,}92=0{,}08$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="reg-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap6/6B">6B Regresjon</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.9">Oppgave 6.9</a></td><td>Lineær regresjon og tolkning av stigningstallet</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.10">Oppgave 6.10</a></td><td>Eksponentiell regresjon og prosentvis vekst</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.11">Oppgave 6.11</a></td><td>Andregradsregresjon når lineær passer dårlig</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.12">Oppgave 6.12</a></td><td>Potensregresjon med pendeldata</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.13">Oppgave 6.13</a></td><td>Sammenligne lineær og eksponentiell modell</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.14">Oppgave 6.14</a></td><td>Reelle data og en modell som slutter å passe</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.15">Oppgave 6.15</a></td><td>Avvik og hva fortegnet betyr</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Til øveprøven: <a href="/oppgaver/kap6/6OP#oppgave-6.OP5">Oppgave 5</a>, <a href="/oppgaver/kap6/6OP#oppgave-6.OP7">Oppgave 7</a>, <a href="/oppgaver/kap6/6OP#oppgave-6.OP8">Oppgave 8</a> og <a href="/oppgaver/kap6/6OP#oppgave-6.OP9">Oppgave 9</a> er Del 2-oppgaver med de fire regresjonstypene. Neste tema er <a href="/oppgaver/kap6/6C">6C Modellering i praksis</a>.</p>
+</section>
+
+<section class="brok-section" id="reg-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Steg</th><th>Hva du gjør</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1. Se på dataene</td><td>Tegn punktene, velg $x$ med start i $0$</td><td>Linje, krumning eller toppunkt?</td></tr>
+        <tr><td>2. Velg type</td><td><em>RegLin</em>, <em>RegEksp</em>, <em>RegPot</em> eller <em>RegPoly</em></td><td>Begrunn ut fra situasjonen</td></tr>
+        <tr><td>3. Vurder</td><td>Graf, avvik og $R^2$</td><td>Mønster i avvikene betyr feil type</td></tr>
+        <tr><td>4. Bruk</td><td>Interpoler og ekstrapoler</td><td>Kommenter usikkerheten</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Avvik er målt verdi minus modellverdi.</li>
+    <li>Regresjonslinja går gjennom $(\bar x,\bar y)$, og avvikene har sum $0$.</li>
+    <li>Regn med uavrundede parametere, og rund av i svaret.</li>
+  </ul>
+  <p>Nå har du to måter å lage modeller på: fra opplysninger i en tekst og fra data. I <a href="/oppgaver/kap6/6C">6C Modellering i praksis</a> setter vi alt sammen i hele modelleringsoppgaver med optimering, sammenligning og vurdering.</p>
+</section>

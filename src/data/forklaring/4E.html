@@ -1,10 +1,10 @@
-<p class="brok-lead">En potensfunksjon har variabelen i grunntallet og et fast tall i eksponenten, som $f(x)=5x^{1{,}5}$. Slike funksjoner beskriver mye i fysikk, biologi og geometri. Her lærer du å regne med dem og å skille dem fra eksponentialfunksjoner. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En potensfunksjon har variabelen i grunntallet og et fast tall i eksponenten, som $f(x)=5x^{1{,}5}$ eller arealet $A(s)=s^2$. Slike funksjoner beskriver sammenhenger mellom lengde, areal, volum og masse. Her bygger du videre på potensreglene fra 1D og lærer hvordan eksponenten styrer formen på grafen.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#pot-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#pot-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#pot-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#pot-regler" class="brok-nav-card"><span>4</span>Egenskaper</a>
+  <a href="#pot-setninger" class="brok-nav-card"><span>4</span>Egenskaper</a>
   <a href="#pot-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#pot-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#pot-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -21,10 +21,10 @@
   </div>
   <ul class="brok-list">
     <li>å kjenne igjen en potensfunksjon $f(x)=a\cdot x^b$ og forklare hva $a$ og $b$ betyr</li>
-    <li>å regne ut funksjonsverdier og løse likninger som $a\cdot x^b=k$</li>
-    <li>å beskrive grafen ut fra fortegnet og størrelsen på $b$</li>
+    <li>å beskrive og begrunne formen på grafen ut fra eksponenten $b$</li>
+    <li>å regne ut funksjonsverdier og løse likninger av typen $a\cdot x^b=k$</li>
     <li>å regne ut hvor mange prosent $f(x)$ endres når $x$ endres med en fast prosent</li>
-    <li>å finne $a$ og $b$ fra to punkter</li>
+    <li>å finne $a$ og $b$ fra to punkter på grafen</li>
     <li>å skille potensfunksjoner fra eksponentialfunksjoner</li>
   </ul>
 </section>
@@ -35,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Potensregler, også med brøk og desimaltall i eksponenten. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Potensreglene, også med brøk og desimaltall i eksponenten. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
     <li>Kvadratrot. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
     <li>Funksjonsbegrepet og definisjonsmengde. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a>.</li>
-    <li>Prosent og vekstfaktor. Den kommer igjen i <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
+    <li>Grafene til $x^2$, $x^3$ og $\dfrac{1}{x}$. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> og <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</li>
   </ul>
 </section>
 
@@ -47,20 +47,13 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: formen</h5>
-  <p>En <strong>potensfunksjon</strong> kan skrives $f(x)=a\cdot x^b$, der $a$ og $b$ er faste tall. Variabelen $x$ står i grunntallet. I 1T regner vi med $x>0$, fordi $x^b$ ikke alltid er definert for negative $x$ når $b$ er et desimaltall. Hvis $b=2$, er funksjonen også en andregradsfunksjon. Hvis $b=-1$, er den også en rasjonal funksjon, fordi $x^{-1}=\dfrac{1}{x}$.</p>
-  <p>Når $b$ er et helt tall, kan du også sette inn negative $x$. For eksempel er $2\cdot(-1)^3=-2$. Med desimaltall i eksponenten holder vi oss til $x>0$. I oppgaver med sammenhenger fra virkeligheten er $x$ dessuten ofte en lengde, en masse eller en tid, og da er $x>0$ uansett.</p>
-  <h5>Steg 2: hva betyr $a$?</h5>
-  <p>Hvis du setter inn $x=1$, får du $f(1)=a\cdot 1^b=a$. Alle grafer av typen $a\cdot x^b$ går derfor gjennom punktet $(1,a)$.</p>
-  <h5>Steg 3: hva betyr $b$?</h5>
-  <p>Eksponenten $b$ bestemmer formen på grafen når $a>0$.</p>
-  <ul class="brok-list">
-    <li>$b>1$: grafen stiger og blir brattere og brattere.</li>
-    <li>$b=1$: grafen er en rett linje gjennom origo.</li>
-    <li>$0\lt b\lt 1$: grafen stiger, men flater ut. Et eksempel er $\sqrt{x}=x^{0{,}5}$.</li>
-    <li>$b<0$: grafen synker og nærmer seg $0$.</li>
-    <li>$b=0$: grafen er den vannrette linja $y=a$, fordi $x^0=1$.</li>
-  </ul>
+  <h5>Formen og definisjonsmengden</h5>
+  <p>En <strong>potensfunksjon</strong> kan skrives $f(x)=a\cdot x^b$, der $a\neq 0$ og $b$ er faste tall. Variabelen står i grunntallet, og eksponenten er et fast tall. Du kjenner allerede noen potensfunksjoner. Arealet av et kvadrat er $A(s)=s^2$, og volumet av en terning er $V(s)=s^3$. Funksjonen $\dfrac{1}{x}$ fra 4D er også en potensfunksjon, fordi $\dfrac{1}{x}=x^{-1}$.</p>
+  <p>Når $b$ er et helt tall, kan du sette inn negative $x$. For eksempel er $2\cdot(-1)^3=-2$. Med desimaltall i eksponenten holder vi oss til $x>0$. Grunnen er at $x^{0{,}5}=\sqrt{x}$, og kvadratroten av et negativt tall finnes ikke blant de reelle tallene. I praktiske oppgaver er $x$ dessuten ofte en lengde, en masse eller en tid, og da er $x>0$ uansett.</p>
+  <h5>Tallet $a$: grafen går gjennom $(1, a)$</h5>
+  <p>Setter du inn $x=1$, får du $f(1)=a\cdot 1^b=a$, fordi $1$ opphøyd i hva som helst er $1$. Alle grafer av typen $a\cdot x^b$ går derfor gjennom punktet $(1, a)$. Tallet $a$ strekker grafen loddrett, men endrer ikke formen.</p>
+  <h5>Tallet $b$: formen på grafen</h5>
+  <p>Eksponenten $b$ bestemmer formen. Vi ser på $a>0$ og $x>0$. Når $b>1$, stiger grafen og blir brattere og brattere, som $x^2$. Når $0\lt b\lt 1$, stiger grafen, men flater ut, som $\sqrt{x}=x^{0{,}5}$. Når $b\lt 0$, synker grafen og nærmer seg $x$-aksen, som $x^{-1}$. Grensetilfellene er $b=1$, som gir en rett linje gjennom origo, og $b=0$, som gir den vannrette linja $y=a$.</p>
   <figure class="fm-figur" id="fig-4E-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 372" role="img" aria-labelledby="t-4E-1-potensgrafer d-4E-1-potensgrafer" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4E-1-potensgrafer">Tre potensfunksjoner gjennom (1, 1)</title>
@@ -95,46 +88,100 @@
 <text x="404.8" y="171.8" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.2">0,5</tspan></text>
 <text x="78.2" y="43.8" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.2">−1</tspan></text>
 </svg>
-    <figcaption>Potensfunksjoner a·xᵇ for ulike verdier av b.</figcaption>
+    <figcaption>Tre potensfunksjoner gjennom (1, 1): x² blir brattere, x opphøyd i 0,5 flater ut, og x opphøyd i −1 synker mot x-aksen.</figcaption>
   </figure>
-  <h5>Steg 4: å løse $a\cdot x^b=k$</h5>
-  <p>Del først på $a$, slik at du får $x^b=\dfrac{k}{a}$. Opphøy så begge sider i $\dfrac{1}{b}$, eller løs likningen digitalt. For $b=2$ eller $b=3$ kan du bruke kvadratrot eller tredjerot.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: hvordan $b$ bestemmer formen på grafen</h5>
-  <p>For $x>0$ går alle grafene til $f(x)=a\cdot x^b$ gjennom $(1,a)$. Ellers avhenger formen av $b$:</p>
-  <ul class="brok-list">
-    <li>$b>1$: grafen stiger fortere og fortere (som $x^2$ og $x^3$).</li>
-    <li>$b=1$: en rett linje gjennom origo.</li>
-    <li>$0\lt b\lt 1$: grafen stiger, men saktere og saktere (som $\sqrt{x}=x^{0{,}5}$).</li>
-    <li>$b\lt 0$: grafen synker og nærmer seg $x$-aksen (som $\dfrac{1}{x}=x^{-1}$).</li>
-  </ul>
-  <p><strong>Ikke bland med eksponentialfunksjoner.</strong> I en potensfunksjon står $x$ i grunntallet: $x^2$. I en eksponentialfunksjon står $x$ i eksponenten: $2^x$. Potensfunksjonen gir fast prosentvis endring når $x$ endres med en fast <em>prosent</em>. Eksponentialfunksjonen gir fast prosentvis endring når $x$ øker med et fast <em>tall</em>.</p>
-  </div>
+  <p>Legger vi til linja $y=x$ som referanse, ser vi et mønster. Til høyre for $x=1$ ligger grafene med størst $b$ øverst. Til venstre for $x=1$, der $0\lt x\lt 1$, er rekkefølgen snudd. For $x=2$ er $2^2=4$ størst og $2^{-1}=0{,}5$ minst. For $x=0{,}5$ er $0{,}5^{-1}=2$ størst og $0{,}5^2=0{,}25$ minst. Et tall mellom $0$ og $1$ blir nemlig mindre når du ganger det med seg selv.</p>
+  <figure class="fm-figur" id="fig-4E-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 362" role="img" aria-labelledby="t-4E-2 d-4E-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4E-2">Potensfunksjoner med ulike eksponenter gjennom punktet (1, 1)</title>
+<desc id="d-4E-2">Grafene til x², x (stiplet referanse), x opphøyd i 0,5 og x opphøyd i −1 for x &gt; 0, med lik skala på aksene. Alle fire går gjennom (1, 1), fordi 1 opphøyd i b er 1. Punktet er markert med stiplede hjelpelinjer. For 0 &lt; x &lt; 1 er rekkefølgen x opphøyd i −1 over x opphøyd i 0,5 over x over x². For x &gt; 1 er rekkefølgen snudd: x² over x over x opphøyd i 0,5 over x opphøyd i −1. Når b &gt; 1 blir grafen brattere, når 0 &lt; b &lt; 1 flater den ut, og når b &lt; 0 synker den mot x-aksen.</desc>
+<line x1="94" y1="330" x2="94" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="144" y1="330" x2="144" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="194" y1="330" x2="194" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="244" y1="330" x2="244" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="44" y1="280" x2="274" y2="280" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="44" y1="230" x2="274" y2="230" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="44" y1="180" x2="274" y2="180" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="44" y1="130" x2="274" y2="130" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="44" y1="80" x2="274" y2="80" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="144" y1="330" x2="144" y2="230" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="44" y1="230" x2="144" y2="230" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="40" y1="330" x2="277" y2="330" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M286 330 L276 325.5 L276 334.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="44" y1="334" x2="44" y2="27" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M44 18 L39.5 28 L48.5 28 Z" fill="var(--fig-ink,#222)"/>
+<line x1="144" y1="326" x2="144" y2="334" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="144" y="352" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="244" y1="326" x2="244" y2="334" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="244" y="352" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="40" y1="230" x2="48" y2="230" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="36" y="235.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1</text>
+<line x1="40" y1="130" x2="48" y2="130" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="36" y="135.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<text x="288" y="352" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="54" y="26" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M44 330 L44.58 329.42 L45.15 328.85 L45.73 328.27 L46.31 327.69 L46.88 327.12 L47.46 326.54 L48.04 325.96 L48.61 325.39 L49.19 324.81 L49.76 324.24 L50.34 323.66 L50.92 323.08 L51.49 322.51 L52.07 321.93 L52.65 321.35 L53.22 320.78 L53.8 320.2 L54.38 319.62 L54.95 319.05 L55.53 318.47 L56.11 317.89 L56.68 317.32 L57.26 316.74 L57.83 316.17 L58.41 315.59 L58.99 315.01 L59.56 314.44 L60.14 313.86 L60.72 313.28 L61.29 312.71 L61.87 312.13 L62.45 311.55 L63.02 310.98 L63.6 310.4 L64.18 309.82 L64.75 309.25 L65.33 308.67 L65.9 308.1 L66.48 307.52 L67.06 306.94 L67.63 306.37 L68.21 305.79 L68.79 305.21 L69.36 304.64 L69.94 304.06 L70.52 303.48 L71.09 302.91 L71.67 302.33 L72.25 301.75 L72.82 301.18 L73.4 300.6 L73.97 300.03 L74.55 299.45 L75.13 298.87 L75.7 298.3 L76.28 297.72 L76.86 297.14 L77.43 296.57 L78.01 295.99 L78.59 295.41 L79.16 294.84 L79.74 294.26 L80.32 293.68 L80.89 293.11 L81.47 292.53 L82.05 291.95 L82.62 291.38 L83.2 290.8 L83.77 290.23 L84.35 289.65 L84.93 289.07 L85.5 288.5 L86.08 287.92 L86.66 287.34 L87.23 286.77 L87.81 286.19 L88.39 285.61 L88.96 285.04 L89.54 284.46 L90.12 283.88 L90.69 283.31 L91.27 282.73 L91.84 282.16 L92.42 281.58 L93 281 L93.57 280.43 L94.15 279.85 L94.73 279.27 L95.3 278.7 L95.88 278.12 L96.46 277.54 L97.03 276.97 L97.61 276.39 L98.19 275.81 L98.76 275.24 L99.34 274.66 L99.91 274.09 L100.49 273.51 L101.07 272.93 L101.64 272.36 L102.22 271.78 L102.8 271.2 L103.37 270.63 L103.95 270.05 L104.53 269.47 L105.1 268.9 L105.68 268.32 L106.26 267.74 L106.83 267.17 L107.41 266.59 L107.98 266.02 L108.56 265.44 L109.14 264.86 L109.71 264.29 L110.29 263.71 L110.87 263.13 L111.44 262.56 L112.02 261.98 L112.6 261.4 L113.17 260.83 L113.75 260.25 L114.33 259.67 L114.9 259.1 L115.48 258.52 L116.06 257.94 L116.63 257.37 L117.21 256.79 L117.78 256.22 L118.36 255.64 L118.94 255.06 L119.51 254.49 L120.09 253.91 L120.67 253.33 L121.24 252.76 L121.82 252.18 L122.4 251.6 L122.97 251.03 L123.55 250.45 L124.13 249.87 L124.7 249.3 L125.28 248.72 L125.85 248.15 L126.43 247.57 L127.01 246.99 L127.58 246.42 L128.16 245.84 L128.74 245.26 L129.31 244.69 L129.89 244.11 L130.47 243.53 L131.04 242.96 L131.62 242.38 L132.2 241.8 L132.77 241.23 L133.35 240.65 L133.92 240.08 L134.5 239.5 L135.08 238.92 L135.65 238.35 L136.23 237.77 L136.81 237.19 L137.38 236.62 L137.96 236.04 L138.54 235.46 L139.11 234.89 L139.69 234.31 L140.27 233.73 L140.84 233.16 L141.42 232.58 L141.99 232.01 L142.57 231.43 L143.15 230.85 L143.72 230.28 L144.3 229.7 L144.88 229.12 L145.45 228.55 L146.03 227.97 L146.61 227.39 L147.18 226.82 L147.76 226.24 L148.34 225.66 L148.91 225.09 L149.49 224.51 L150.07 223.93 L150.64 223.36 L151.22 222.78 L151.79 222.21 L152.37 221.63 L152.95 221.05 L153.52 220.48 L154.1 219.9 L154.68 219.32 L155.25 218.75 L155.83 218.17 L156.41 217.59 L156.98 217.02 L157.56 216.44 L158.14 215.86 L158.71 215.29 L159.29 214.71 L159.86 214.14 L160.44 213.56 L161.02 212.98 L161.59 212.41 L162.17 211.83 L162.75 211.25 L163.32 210.68 L163.9 210.1 L164.48 209.52 L165.05 208.95 L165.63 208.37 L166.21 207.79 L166.78 207.22 L167.36 206.64 L167.93 206.07 L168.51 205.49 L169.09 204.91 L169.66 204.34 L170.24 203.76 L170.82 203.18 L171.39 202.61 L171.97 202.03 L172.55 201.45 L173.12 200.88 L173.7 200.3 L174.28 199.72 L174.85 199.15 L175.43 198.57 L176.01 197.99 L176.58 197.42 L177.16 196.84 L177.73 196.27 L178.31 195.69 L178.89 195.11 L179.46 194.54 L180.04 193.96 L180.62 193.38 L181.19 192.81 L181.77 192.23 L182.35 191.65 L182.92 191.08 L183.5 190.5 L184.08 189.92 L184.65 189.35 L185.23 188.77 L185.8 188.2 L186.38 187.62 L186.96 187.04 L187.53 186.47 L188.11 185.89 L188.69 185.31 L189.26 184.74 L189.84 184.16 L190.42 183.58 L190.99 183.01 L191.57 182.43 L192.15 181.85 L192.72 181.28 L193.3 180.7 L193.87 180.13 L194.45 179.55 L195.03 178.97 L195.6 178.4 L196.18 177.82 L196.76 177.24 L197.33 176.67 L197.91 176.09 L198.49 175.51 L199.06 174.94 L199.64 174.36 L200.22 173.78 L200.79 173.21 L201.37 172.63 L201.94 172.06 L202.52 171.48 L203.1 170.9 L203.67 170.33 L204.25 169.75 L204.83 169.17 L205.4 168.6 L205.98 168.02 L206.56 167.44 L207.13 166.87 L207.71 166.29 L208.29 165.71 L208.86 165.14 L209.44 164.56 L210.02 163.98 L210.59 163.41 L211.17 162.83 L211.74 162.26 L212.32 161.68 L212.9 161.1 L213.47 160.53 L214.05 159.95 L214.63 159.37 L215.2 158.8 L215.78 158.22 L216.36 157.64 L216.93 157.07 L217.51 156.49 L218.09 155.91 L218.66 155.34 L219.24 154.76 L219.81 154.19 L220.39 153.61 L220.97 153.03 L221.54 152.46 L222.12 151.88 L222.7 151.3 L223.27 150.73 L223.85 150.15 L224.43 149.57 L225 149 L225.58 148.42 L226.16 147.84 L226.73 147.27 L227.31 146.69 L227.88 146.12 L228.46 145.54 L229.04 144.96 L229.61 144.39 L230.19 143.81 L230.77 143.23 L231.34 142.66 L231.92 142.08 L232.5 141.5 L233.07 140.93 L233.65 140.35 L234.23 139.77 L234.8 139.2 L235.38 138.62 L235.95 138.05 L236.53 137.47 L237.11 136.89 L237.68 136.32 L238.26 135.74 L238.84 135.16 L239.41 134.59 L239.99 134.01 L240.57 133.43 L241.14 132.86 L241.72 132.28 L242.3 131.7 L242.87 131.13 L243.45 130.55 L244.03 129.97 L244.6 129.4 L245.18 128.82 L245.75 128.25 L246.33 127.67 L246.91 127.09 L247.48 126.52 L248.06 125.94 L248.64 125.36 L249.21 124.79 L249.79 124.21 L250.37 123.63 L250.94 123.06 L251.52 122.48 L252.1 121.9 L252.67 121.33 L253.25 120.75 L253.82 120.18 L254.4 119.6 L254.98 119.02 L255.55 118.45 L256.13 117.87 L256.71 117.29 L257.28 116.72 L257.86 116.14 L258.44 115.56 L259.01 114.99 L259.59 114.41 L260.17 113.83 L260.74 113.26 L261.32 112.68 L261.89 112.11 L262.47 111.53 L263.05 110.95 L263.62 110.38 L264.2 109.8 L264.78 109.22 L265.35 108.65 L265.93 108.07 L266.51 107.49 L267.08 106.92 L267.66 106.34 L268.24 105.76 L268.81 105.19 L269.39 104.61 L269.96 104.04 L270.54 103.46 L271.12 102.88 L271.69 102.31 L272.27 101.73 L272.85 101.15 L273.42 100.58 L274 100" fill="none" stroke="var(--fig-guide,#888)" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M44 330 L44.43 330 L44.87 329.99 L45.3 329.98 L45.74 329.97 L46.17 329.95 L46.6 329.93 L47.04 329.91 L47.47 329.88 L47.91 329.85 L48.34 329.81 L48.78 329.77 L49.21 329.73 L49.64 329.68 L50.08 329.63 L50.51 329.58 L50.95 329.52 L51.38 329.46 L51.81 329.39 L52.25 329.32 L52.68 329.25 L53.12 329.17 L53.55 329.09 L53.98 329 L54.42 328.91 L54.85 328.82 L55.29 328.73 L55.72 328.63 L56.15 328.52 L56.59 328.42 L57.02 328.3 L57.46 328.19 L57.89 328.07 L58.33 327.95 L58.76 327.82 L59.19 327.69 L59.63 327.56 L60.06 327.42 L60.5 327.28 L60.93 327.13 L61.36 326.98 L61.8 326.83 L62.23 326.68 L62.67 326.52 L63.1 326.35 L63.53 326.18 L63.97 326.01 L64.4 325.84 L64.84 325.66 L65.27 325.48 L65.7 325.29 L66.14 325.1 L66.57 324.9 L67.01 324.71 L67.44 324.51 L67.88 324.3 L68.31 324.09 L68.74 323.88 L69.18 323.66 L69.61 323.44 L70.05 323.22 L70.48 322.99 L70.91 322.76 L71.35 322.52 L71.78 322.28 L72.22 322.04 L72.65 321.79 L73.08 321.54 L73.52 321.29 L73.95 321.03 L74.39 320.77 L74.82 320.5 L75.26 320.23 L75.69 319.96 L76.12 319.68 L76.56 319.4 L76.99 319.12 L77.43 318.83 L77.86 318.54 L78.29 318.24 L78.73 317.94 L79.16 317.64 L79.6 317.33 L80.03 317.02 L80.46 316.7 L80.9 316.39 L81.33 316.06 L81.77 315.74 L82.2 315.41 L82.63 315.07 L83.07 314.74 L83.5 314.4 L83.94 314.05 L84.37 313.7 L84.81 313.35 L85.24 312.99 L85.67 312.63 L86.11 312.27 L86.54 311.9 L86.98 311.53 L87.41 311.16 L87.84 310.78 L88.28 310.39 L88.71 310.01 L89.15 309.62 L89.58 309.22 L90.01 308.83 L90.45 308.43 L90.88 308.02 L91.32 307.61 L91.75 307.2 L92.18 306.78 L92.62 306.36 L93.05 305.94 L93.49 305.51 L93.92 305.08 L94.36 304.64 L94.79 304.2 L95.22 303.76 L95.66 303.31 L96.09 302.86 L96.53 302.41 L96.96 301.95 L97.39 301.49 L97.83 301.03 L98.26 300.56 L98.7 300.08 L99.13 299.61 L99.56 299.13 L100 298.64 L100.43 298.15 L100.87 297.66 L101.3 297.17 L101.74 296.67 L102.17 296.16 L102.6 295.66 L103.04 295.15 L103.47 294.63 L103.91 294.11 L104.34 293.59 L104.77 293.07 L105.21 292.54 L105.64 292 L106.08 291.47 L106.51 290.92 L106.94 290.38 L107.38 289.83 L107.81 289.28 L108.25 288.72 L108.68 288.16 L109.11 287.6 L109.55 287.03 L109.98 286.46 L110.42 285.89 L110.85 285.31 L111.29 284.73 L111.72 284.14 L112.15 283.55 L112.59 282.96 L113.02 282.36 L113.46 281.76 L113.89 281.15 L114.32 280.55 L114.76 279.93 L115.19 279.32 L115.63 278.7 L116.06 278.07 L116.49 277.45 L116.93 276.81 L117.36 276.18 L117.8 275.54 L118.23 274.9 L118.66 274.25 L119.1 273.6 L119.53 272.95 L119.97 272.29 L120.4 271.63 L120.84 270.96 L121.27 270.29 L121.7 269.62 L122.14 268.95 L122.57 268.26 L123.01 267.58 L123.44 266.89 L123.87 266.2 L124.31 265.51 L124.74 264.81 L125.18 264.1 L125.61 263.4 L126.04 262.69 L126.48 261.97 L126.91 261.25 L127.35 260.53 L127.78 259.81 L128.22 259.08 L128.65 258.35 L129.08 257.61 L129.52 256.87 L129.95 256.12 L130.39 255.38 L130.82 254.62 L131.25 253.87 L131.69 253.11 L132.12 252.35 L132.56 251.58 L132.99 250.81 L133.42 250.03 L133.86 249.25 L134.29 248.47 L134.73 247.69 L135.16 246.9 L135.59 246.1 L136.03 245.31 L136.46 244.51 L136.9 243.7 L137.33 242.89 L137.77 242.08 L138.2 241.27 L138.63 240.45 L139.07 239.62 L139.5 238.79 L139.94 237.96 L140.37 237.13 L140.8 236.29 L141.24 235.45 L141.67 234.6 L142.11 233.75 L142.54 232.9 L142.97 232.04 L143.41 231.18 L143.84 230.31 L144.28 229.45 L144.71 228.57 L145.14 227.7 L145.58 226.82 L146.01 225.93 L146.45 225.05 L146.88 224.15 L147.32 223.26 L147.75 222.36 L148.18 221.46 L148.62 220.55 L149.05 219.64 L149.49 218.73 L149.92 217.81 L150.35 216.89 L150.79 215.96 L151.22 215.03 L151.66 214.1 L152.09 213.16 L152.52 212.22 L152.96 211.28 L153.39 210.33 L153.83 209.38 L154.26 208.43 L154.69 207.47 L155.13 206.5 L155.56 205.54 L156 204.57 L156.43 203.59 L156.87 202.61 L157.3 201.63 L157.73 200.65 L158.17 199.66 L158.6 198.66 L159.04 197.67 L159.47 196.67 L159.9 195.66 L160.34 194.65 L160.77 193.64 L161.21 192.63 L161.64 191.61 L162.07 190.58 L162.51 189.56 L162.94 188.53 L163.38 187.49 L163.81 186.45 L164.25 185.41 L164.68 184.37 L165.11 183.32 L165.55 182.26 L165.98 181.21 L166.42 180.14 L166.85 179.08 L167.28 178.01 L167.72 176.94 L168.15 175.86 L168.59 174.78 L169.02 173.7 L169.45 172.61 L169.89 171.52 L170.32 170.43 L170.76 169.33 L171.19 168.23 L171.62 167.12 L172.06 166.01 L172.49 164.9 L172.93 163.78 L173.36 162.66 L173.8 161.53 L174.23 160.4 L174.66 159.27 L175.1 158.13 L175.53 156.99 L175.97 155.85 L176.4 154.7 L176.83 153.55 L177.27 152.4 L177.7 151.24 L178.14 150.07 L178.57 148.91 L179 147.74 L179.44 146.56 L179.87 145.39 L180.31 144.2 L180.74 143.02 L181.17 141.83 L181.61 140.64 L182.04 139.44 L182.48 138.24 L182.91 137.04 L183.35 135.83 L183.78 134.62 L184.21 133.4 L184.65 132.18 L185.08 130.96 L185.52 129.73 L185.95 128.5 L186.38 127.27 L186.82 126.03 L187.25 124.79 L187.69 123.54 L188.12 122.29 L188.55 121.04 L188.99 119.78 L189.42 118.52 L189.86 117.26 L190.29 115.99 L190.73 114.72 L191.16 113.44 L191.59 112.16 L192.03 110.88 L192.46 109.59 L192.9 108.3 L193.33 107.01 L193.76 105.71 L194.2 104.41 L194.63 103.1 L195.07 101.79 L195.5 100.48 L195.93 99.16 L196.37 97.84 L196.8 96.51 L197.24 95.19 L197.67 93.85 L198.1 92.52 L198.54 91.18 L198.97 89.83 L199.41 88.49 L199.84 87.14 L200.28 85.78 L200.71 84.42 L201.14 83.06 L201.58 81.69 L202.01 80.32 L202.45 78.95 L202.88 77.57 L203.31 76.19 L203.75 74.81 L204.18 73.42 L204.62 72.02 L205.05 70.63 L205.48 69.23 L205.92 67.82 L206.35 66.42 L206.79 65 L207.22 63.59 L207.65 62.17 L208.09 60.75 L208.52 59.32 L208.96 57.89 L209.39 56.46 L209.83 55.02 L210.26 53.58 L210.69 52.13 L211.13 50.68 L211.56 49.23 L212 47.77 L212.43 46.31 L212.86 44.85 L213.3 43.38 L213.73 41.91 L214.17 40.43 L214.6 38.95 L215.03 37.47 L215.47 35.98 L215.9 34.49 L216.34 33 L216.77 31.5 L217.21 30" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 330 L44.58 322.41 L45.15 319.26 L45.73 316.85 L46.31 314.82 L46.88 313.02 L47.46 311.4 L48.04 309.91 L48.61 308.53 L49.19 307.22 L49.76 305.99 L50.34 304.82 L50.92 303.7 L51.49 302.63 L52.07 301.59 L52.65 300.59 L53.22 299.63 L53.8 298.7 L54.38 297.79 L54.95 296.91 L55.53 296.05 L56.11 295.21 L56.68 294.39 L57.26 293.59 L57.83 292.81 L58.41 292.04 L58.99 291.29 L59.56 290.55 L60.14 289.82 L60.72 289.11 L61.29 288.41 L61.87 287.73 L62.45 287.05 L63.02 286.39 L63.6 285.73 L64.18 285.08 L64.75 284.45 L65.33 283.82 L65.9 283.2 L66.48 282.59 L67.06 281.98 L67.63 281.39 L68.21 280.8 L68.79 280.21 L69.36 279.64 L69.94 279.07 L70.52 278.51 L71.09 277.95 L71.67 277.4 L72.25 276.85 L72.82 276.31 L73.4 275.78 L73.97 275.25 L74.55 274.73 L75.13 274.21 L75.7 273.69 L76.28 273.18 L76.86 272.68 L77.43 272.18 L78.01 271.68 L78.59 271.19 L79.16 270.7 L79.74 270.22 L80.32 269.74 L80.89 269.26 L81.47 268.79 L82.05 268.32 L82.62 267.85 L83.2 267.39 L83.77 266.93 L84.35 266.48 L84.93 266.03 L85.5 265.58 L86.08 265.13 L86.66 264.69 L87.23 264.25 L87.81 263.81 L88.39 263.38 L88.96 262.95 L89.54 262.52 L90.12 262.09 L90.69 261.67 L91.27 261.25 L91.84 260.83 L92.42 260.41 L93 260 L93.57 259.59 L94.15 259.18 L94.73 258.78 L95.3 258.37 L95.88 257.97 L96.46 257.57 L97.03 257.18 L97.61 256.78 L98.19 256.39 L98.76 256 L99.34 255.61 L99.91 255.22 L100.49 254.84 L101.07 254.46 L101.64 254.08 L102.22 253.7 L102.8 253.32 L103.37 252.95 L103.95 252.57 L104.53 252.2 L105.1 251.83 L105.68 251.46 L106.26 251.1 L106.83 250.73 L107.41 250.37 L107.98 250.01 L108.56 249.65 L109.14 249.29 L109.71 248.94 L110.29 248.58 L110.87 248.23 L111.44 247.88 L112.02 247.53 L112.6 247.18 L113.17 246.83 L113.75 246.48 L114.33 246.14 L114.9 245.8 L115.48 245.45 L116.06 245.11 L116.63 244.78 L117.21 244.44 L117.78 244.1 L118.36 243.77 L118.94 243.43 L119.51 243.1 L120.09 242.77 L120.67 242.44 L121.24 242.11 L121.82 241.78 L122.4 241.46 L122.97 241.13 L123.55 240.81 L124.13 240.49 L124.7 240.17 L125.28 239.85 L125.85 239.53 L126.43 239.21 L127.01 238.89 L127.58 238.58 L128.16 238.26 L128.74 237.95 L129.31 237.63 L129.89 237.32 L130.47 237.01 L131.04 236.7 L131.62 236.39 L132.2 236.09 L132.77 235.78 L133.35 235.48 L133.92 235.17 L134.5 234.87 L135.08 234.57 L135.65 234.26 L136.23 233.96 L136.81 233.66 L137.38 233.36 L137.96 233.07 L138.54 232.77 L139.11 232.47 L139.69 232.18 L140.27 231.88 L140.84 231.59 L141.42 231.3 L141.99 231.01 L142.57 230.72 L143.15 230.43 L143.72 230.14 L144.3 229.85 L144.88 229.56 L145.45 229.28 L146.03 228.99 L146.61 228.71 L147.18 228.42 L147.76 228.14 L148.34 227.86 L148.91 227.57 L149.49 227.29 L150.07 227.01 L150.64 226.73 L151.22 226.45 L151.79 226.18 L152.37 225.9 L152.95 225.62 L153.52 225.35 L154.1 225.07 L154.68 224.8 L155.25 224.52 L155.83 224.25 L156.41 223.98 L156.98 223.71 L157.56 223.44 L158.14 223.17 L158.71 222.9 L159.29 222.63 L159.86 222.36 L160.44 222.09 L161.02 221.83 L161.59 221.56 L162.17 221.29 L162.75 221.03 L163.32 220.76 L163.9 220.5 L164.48 220.24 L165.05 219.98 L165.63 219.71 L166.21 219.45 L166.78 219.19 L167.36 218.93 L167.93 218.67 L168.51 218.42 L169.09 218.16 L169.66 217.9 L170.24 217.64 L170.82 217.39 L171.39 217.13 L171.97 216.88 L172.55 216.62 L173.12 216.37 L173.7 216.11 L174.28 215.86 L174.85 215.61 L175.43 215.36 L176.01 215.11 L176.58 214.86 L177.16 214.61 L177.73 214.36 L178.31 214.11 L178.89 213.86 L179.46 213.61 L180.04 213.36 L180.62 213.12 L181.19 212.87 L181.77 212.62 L182.35 212.38 L182.92 212.13 L183.5 211.89 L184.08 211.65 L184.65 211.4 L185.23 211.16 L185.8 210.92 L186.38 210.68 L186.96 210.44 L187.53 210.19 L188.11 209.95 L188.69 209.71 L189.26 209.47 L189.84 209.24 L190.42 209 L190.99 208.76 L191.57 208.52 L192.15 208.29 L192.72 208.05 L193.3 207.81 L193.87 207.58 L194.45 207.34 L195.03 207.11 L195.6 206.87 L196.18 206.64 L196.76 206.41 L197.33 206.17 L197.91 205.94 L198.49 205.71 L199.06 205.48 L199.64 205.24 L200.22 205.01 L200.79 204.78 L201.37 204.55 L201.94 204.32 L202.52 204.09 L203.1 203.87 L203.67 203.64 L204.25 203.41 L204.83 203.18 L205.4 202.96 L205.98 202.73 L206.56 202.5 L207.13 202.28 L207.71 202.05 L208.29 201.83 L208.86 201.6 L209.44 201.38 L210.02 201.15 L210.59 200.93 L211.17 200.71 L211.74 200.48 L212.32 200.26 L212.9 200.04 L213.47 199.82 L214.05 199.6 L214.63 199.38 L215.2 199.16 L215.78 198.94 L216.36 198.72 L216.93 198.5 L217.51 198.28 L218.09 198.06 L218.66 197.84 L219.24 197.62 L219.81 197.4 L220.39 197.19 L220.97 196.97 L221.54 196.75 L222.12 196.54 L222.7 196.32 L223.27 196.11 L223.85 195.89 L224.43 195.68 L225 195.46 L225.58 195.25 L226.16 195.04 L226.73 194.82 L227.31 194.61 L227.88 194.4 L228.46 194.18 L229.04 193.97 L229.61 193.76 L230.19 193.55 L230.77 193.34 L231.34 193.13 L231.92 192.92 L232.5 192.71 L233.07 192.5 L233.65 192.29 L234.23 192.08 L234.8 191.87 L235.38 191.66 L235.95 191.45 L236.53 191.24 L237.11 191.04 L237.68 190.83 L238.26 190.62 L238.84 190.42 L239.41 190.21 L239.99 190 L240.57 189.8 L241.14 189.59 L241.72 189.39 L242.3 189.18 L242.87 188.98 L243.45 188.77 L244.03 188.57 L244.6 188.37 L245.18 188.16 L245.75 187.96 L246.33 187.76 L246.91 187.55 L247.48 187.35 L248.06 187.15 L248.64 186.95 L249.21 186.75 L249.79 186.55 L250.37 186.35 L250.94 186.15 L251.52 185.94 L252.1 185.74 L252.67 185.55 L253.25 185.35 L253.82 185.15 L254.4 184.95 L254.98 184.75 L255.55 184.55 L256.13 184.35 L256.71 184.16 L257.28 183.96 L257.86 183.76 L258.44 183.56 L259.01 183.37 L259.59 183.17 L260.17 182.97 L260.74 182.78 L261.32 182.58 L261.89 182.39 L262.47 182.19 L263.05 182 L263.62 181.8 L264.2 181.61 L264.78 181.41 L265.35 181.22 L265.93 181.03 L266.51 180.83 L267.08 180.64 L267.66 180.45 L268.24 180.26 L268.81 180.06 L269.39 179.87 L269.96 179.68 L270.54 179.49 L271.12 179.3 L271.69 179.1 L272.27 178.91 L272.85 178.72 L273.42 178.53 L274 178.34" fill="none" stroke="#D55E00" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77.33 30 L77.83 34.37 L78.32 38.62 L78.81 42.74 L79.3 46.75 L79.8 50.65 L80.29 54.45 L80.78 58.14 L81.28 61.73 L81.77 65.24 L82.26 68.65 L82.76 71.97 L83.25 75.21 L83.74 78.37 L84.23 81.45 L84.73 84.46 L85.22 87.4 L85.71 90.26 L86.21 93.06 L86.7 95.8 L87.19 98.47 L87.68 101.08 L88.18 103.64 L88.67 106.14 L89.16 108.58 L89.66 110.97 L90.15 113.31 L90.64 115.6 L91.13 117.84 L91.63 120.04 L92.12 122.19 L92.61 124.29 L93.11 126.36 L93.6 128.38 L94.09 130.37 L94.58 132.31 L95.08 134.22 L95.57 136.09 L96.06 137.93 L96.56 139.73 L97.05 141.5 L97.54 143.23 L98.04 144.94 L98.53 146.61 L99.02 148.25 L99.51 149.86 L100.01 151.45 L100.5 153.01 L100.99 154.54 L101.49 156.04 L101.98 157.52 L102.47 158.98 L102.96 160.41 L103.46 161.81 L103.95 163.19 L104.44 164.55 L104.94 165.89 L105.43 167.21 L105.92 168.51 L106.41 169.78 L106.91 171.04 L107.4 172.27 L107.89 173.49 L108.39 174.69 L108.88 175.87 L109.37 177.03 L109.86 178.17 L110.36 179.3 L110.85 180.41 L111.34 181.51 L111.84 182.59 L112.33 183.65 L112.82 184.7 L113.31 185.73 L113.81 186.75 L114.3 187.75 L114.79 188.74 L115.29 189.72 L115.78 190.68 L116.27 191.63 L116.77 192.57 L117.26 193.5 L117.75 194.41 L118.24 195.31 L118.74 196.2 L119.23 197.07 L119.72 197.94 L120.22 198.79 L120.71 199.64 L121.2 200.47 L121.69 201.29 L122.19 202.1 L122.68 202.9 L123.17 203.69 L123.67 204.48 L124.16 205.25 L124.65 206.01 L125.14 206.76 L125.64 207.51 L126.13 208.24 L126.62 208.97 L127.12 209.69 L127.61 210.4 L128.1 211.1 L128.59 211.79 L129.09 212.47 L129.58 213.15 L130.07 213.82 L130.57 214.48 L131.06 215.14 L131.55 215.78 L132.05 216.42 L132.54 217.05 L133.03 217.68 L133.52 218.3 L134.02 218.91 L134.51 219.51 L135 220.11 L135.5 220.7 L135.99 221.29 L136.48 221.87 L136.97 222.44 L137.47 223.01 L137.96 223.57 L138.45 224.13 L138.95 224.68 L139.44 225.22 L139.93 225.76 L140.42 226.29 L140.92 226.82 L141.41 227.34 L141.9 227.86 L142.4 228.37 L142.89 228.88 L143.38 229.38 L143.87 229.87 L144.37 230.37 L144.86 230.85 L145.35 231.34 L145.85 231.81 L146.34 232.29 L146.83 232.75 L147.32 233.22 L147.82 233.68 L148.31 234.13 L148.8 234.58 L149.3 235.03 L149.79 235.47 L150.28 235.91 L150.78 236.35 L151.27 236.78 L151.76 237.2 L152.25 237.62 L152.75 238.04 L153.24 238.46 L153.73 238.87 L154.23 239.28 L154.72 239.68 L155.21 240.08 L155.7 240.48 L156.2 240.87 L156.69 241.26 L157.18 241.65 L157.68 242.03 L158.17 242.41 L158.66 242.79 L159.15 243.16 L159.65 243.53 L160.14 243.9 L160.63 244.26 L161.13 244.62 L161.62 244.98 L162.11 245.33 L162.6 245.69 L163.1 246.04 L163.59 246.38 L164.08 246.72 L164.58 247.07 L165.07 247.4 L165.56 247.74 L166.06 248.07 L166.55 248.4 L167.04 248.73 L167.53 249.05 L168.03 249.37 L168.52 249.69 L169.01 250.01 L169.51 250.32 L170 250.63 L170.49 250.94 L170.98 251.25 L171.48 251.55 L171.97 251.86 L172.46 252.16 L172.96 252.45 L173.45 252.75 L173.94 253.04 L174.43 253.33 L174.93 253.62 L175.42 253.91 L175.91 254.19 L176.41 254.47 L176.9 254.75 L177.39 255.03 L177.88 255.31 L178.38 255.58 L178.87 255.85 L179.36 256.12 L179.86 256.39 L180.35 256.66 L180.84 256.92 L181.34 257.19 L181.83 257.45 L182.32 257.7 L182.81 257.96 L183.31 258.22 L183.8 258.47 L184.29 258.72 L184.79 258.97 L185.28 259.22 L185.77 259.46 L186.26 259.71 L186.76 259.95 L187.25 260.19 L187.74 260.43 L188.24 260.67 L188.73 260.91 L189.22 261.14 L189.71 261.37 L190.21 261.6 L190.7 261.83 L191.19 262.06 L191.69 262.29 L192.18 262.51 L192.67 262.74 L193.16 262.96 L193.66 263.18 L194.15 263.4 L194.64 263.62 L195.14 263.83 L195.63 264.05 L196.12 264.26 L196.61 264.48 L197.11 264.69 L197.6 264.9 L198.09 265.1 L198.59 265.31 L199.08 265.52 L199.57 265.72 L200.07 265.92 L200.56 266.13 L201.05 266.33 L201.54 266.53 L202.04 266.72 L202.53 266.92 L203.02 267.12 L203.52 267.31 L204.01 267.5 L204.5 267.7 L204.99 267.89 L205.49 268.08 L205.98 268.26 L206.47 268.45 L206.97 268.64 L207.46 268.82 L207.95 269.01 L208.44 269.19 L208.94 269.37 L209.43 269.55 L209.92 269.73 L210.42 269.91 L210.91 270.09 L211.4 270.26 L211.89 270.44 L212.39 270.61 L212.88 270.79 L213.37 270.96 L213.87 271.13 L214.36 271.3 L214.85 271.47 L215.35 271.64 L215.84 271.81 L216.33 271.97 L216.82 272.14 L217.32 272.3 L217.81 272.47 L218.3 272.63 L218.8 272.79 L219.29 272.95 L219.78 273.11 L220.27 273.27 L220.77 273.43 L221.26 273.59 L221.75 273.74 L222.25 273.9 L222.74 274.05 L223.23 274.21 L223.72 274.36 L224.22 274.51 L224.71 274.66 L225.2 274.81 L225.7 274.96 L226.19 275.11 L226.68 275.26 L227.17 275.41 L227.67 275.55 L228.16 275.7 L228.65 275.84 L229.15 275.99 L229.64 276.13 L230.13 276.27 L230.62 276.42 L231.12 276.56 L231.61 276.7 L232.1 276.84 L232.6 276.98 L233.09 277.11 L233.58 277.25 L234.08 277.39 L234.57 277.53 L235.06 277.66 L235.55 277.8 L236.05 277.93 L236.54 278.06 L237.03 278.2 L237.53 278.33 L238.02 278.46 L238.51 278.59 L239 278.72 L239.5 278.85 L239.99 278.98 L240.48 279.1 L240.98 279.23 L241.47 279.36 L241.96 279.49 L242.45 279.61 L242.95 279.74 L243.44 279.86 L243.93 279.98 L244.43 280.11 L244.92 280.23 L245.41 280.35 L245.9 280.47 L246.4 280.59 L246.89 280.71 L247.38 280.83 L247.88 280.95 L248.37 281.07 L248.86 281.19 L249.36 281.3 L249.85 281.42 L250.34 281.54 L250.83 281.65 L251.33 281.77 L251.82 281.88 L252.31 282 L252.81 282.11 L253.3 282.22 L253.79 282.33 L254.28 282.45 L254.78 282.56 L255.27 282.67 L255.76 282.78 L256.26 282.89 L256.75 283 L257.24 283.1 L257.73 283.21 L258.23 283.32 L258.72 283.43 L259.21 283.53 L259.71 283.64 L260.2 283.75 L260.69 283.85 L261.18 283.96 L261.68 284.06 L262.17 284.16 L262.66 284.27 L263.16 284.37 L263.65 284.47 L264.14 284.57 L264.63 284.68 L265.13 284.78 L265.62 284.88 L266.11 284.98 L266.61 285.08 L267.1 285.18 L267.59 285.28 L268.09 285.37 L268.58 285.47 L269.07 285.57 L269.56 285.67 L270.06 285.76 L270.55 285.86 L271.04 285.96 L271.54 286.05 L272.03 286.15 L272.52 286.24 L273.01 286.33 L273.51 286.43 L274 286.52" fill="none" stroke="#009E73" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="144" cy="230" r="5" fill="var(--fig-ink,#222)"/>
+<text x="225.21" y="42" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-7.56" font-size="16">2</tspan><tspan dy="7.56"> </tspan></text>
+<text x="280" y="106" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="280" y="184.34" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-7.56" font-size="16">0,5</tspan><tspan dy="7.56"> </tspan></text>
+<text x="280" y="292.52" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-7.56" font-size="16">−1</tspan><tspan dy="7.56"> </tspan></text>
+<text x="330" y="48" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Alle går gjennom</text>
+<text x="330" y="74" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(1, 1), fordi 1<tspan dy="-6.72" font-size="16"><tspan font-style="italic">b</tspan></tspan><tspan dy="6.72"> </tspan> = 1.</text>
+<text x="330" y="124" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">0 &lt; <tspan font-style="italic">x</tspan> &lt; 1:</text>
+<text x="330" y="148" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">−1</tspan><tspan dy="6.72"> </tspan> &gt; <tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">0,5</tspan><tspan dy="6.72"> </tspan> &gt; <tspan font-style="italic">x</tspan> &gt; <tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan></text>
+<text x="330" y="200" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">x</tspan> &gt; 1:</text>
+<text x="330" y="224" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">2</tspan><tspan dy="6.72"> </tspan> &gt; <tspan font-style="italic">x</tspan> &gt; <tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">0,5</tspan><tspan dy="6.72"> </tspan> &gt; <tspan font-style="italic">x</tspan><tspan dy="-6.72" font-size="16">−1</tspan><tspan dy="6.72"> </tspan></text>
+<text x="330" y="272" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Rekkefølgen snur</text>
+<text x="330" y="292" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">i <tspan font-style="italic">x</tspan> = 1.</text>
+</svg>
+    <figcaption>Alle potensfunksjoner xᵇ går gjennom (1, 1). For x > 1 gir større b høyere graf, for 0 < x < 1 er det omvendt.</figcaption>
+  </figure>
+  <h5>Fast prosent inn gir fast prosent ut</h5>
+  <p>Den viktigste egenskapen til en potensfunksjon er hva som skjer når $x$ ganges med et tall $k$. Da ganges funksjonsverdien med $k^b$, uansett hvor du starter. Dobler du siden i et kvadrat, blir arealet $2^2=4$ ganger så stort. Øker $x$ med $10\,\%$, er $k=1{,}1$, og $f(x)$ ganges med $1{,}1^b$. Med $b=3$ blir faktoren $1{,}1^3=1{,}331$. Funksjonsverdien øker da med $33{,}1\,\%$, ikke med $30\,\%$.</p>
+  <h5>Å løse $a\cdot x^b=k$</h5>
+  <p>Del først på $a$, slik at potensen står alene: $x^b=\dfrac{k}{a}$. Opphøy deretter begge sider i $\dfrac{1}{b}$. Da får du $x=\left(\dfrac{k}{a}\right)^{\frac{1}{b}}$. For $b=2$ er det det samme som å ta kvadratroten, og for $b=0{,}5$ betyr det å kvadrere. Går tallene ikke opp, løser du likningen digitalt.</p>
+  <h5>Potensfunksjon eller eksponentialfunksjon?</h5>
+  <p>Se etter hvor variabelen står. I $x^3$ står $x$ i grunntallet, og det er en potensfunksjon. I $3^x$ står $x$ i eksponenten, og det er en eksponentialfunksjon, som du møter i 4F. De to typene oppfører seg ulikt. En potensfunksjon gir fast prosentvis endring når $x$ endres med en fast <em>prosent</em>. En eksponentialfunksjon gir fast prosentvis endring når $x$ øker med et fast <em>tall</em>.</p>
 </section>
 
-<section class="brok-section" id="pot-regler">
+<section class="brok-section" id="pot-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Potensfunksjoner og egenskapene deres</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Potensfunksjon</strong>
-    <p>$f(x)=a\cdot x^b$ med $x>0$. Grafen går gjennom $(1,a)$. Med $a>0$ stiger grafen når $b>0$ og synker når $b<0$.</p>
+    <p>$f(x)=a\cdot x^b$ med $a\neq 0$. Når $b$ ikke er et helt tall, er $x>0$. Grafen går alltid gjennom $(1, a)$.</p>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Fast prosent inn gir fast prosent ut</strong>
-    <p>Hvis $x$ ganges med $k$, ganges $f(x)$ med $k^b$: $f(kx)=k^b\cdot f(x)$. Hvis $x$ øker med $10\,\%$, er $k=1{,}1$. Da ganges $f(x)$ med $1{,}1^b$ uansett hvilken $x$ du starter med.</p>
+    <strong>Eksponenten bestemmer formen</strong>
+    <p>Med $a>0$ og $x>0$ gjelder:</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>Eksponent</th><th>Grafen</th><th>Eksempel</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$b>1$</td><td>Stiger, brattere og brattere</td><td>$x^2$</td></tr>
+          <tr><td>$b=1$</td><td>Rett linje gjennom origo</td><td>$x$</td></tr>
+          <tr><td>$0\lt b\lt 1$</td><td>Stiger, men flater ut</td><td>$x^{0{,}5}=\sqrt{x}$</td></tr>
+          <tr><td>$b=0$</td><td>Vannrett linje $y=a$</td><td>$x^0=1$</td></tr>
+          <tr><td>$b\lt 0$</td><td>Synker mot $x$-aksen</td><td>$x^{-1}=\dfrac{1}{x}$</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>Type</th><th>Form</th><th>Variabelen står</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Potensfunksjon</td><td>$a\cdot x^b$</td><td>I grunntallet</td></tr>
-        <tr><td>Eksponentialfunksjon</td><td>$a\cdot b^x$</td><td>I eksponenten</td></tr>
-      </tbody>
-    </table>
+  <div class="brok-box brok-box-ok">
+    <strong>Skaleringsregelen</strong>
+    <p>$f(k\cdot x)=k^b\cdot f(x)$. Ganges $x$ med $k$, ganges funksjonsverdien med $k^b$. Øker $x$ med $p\,\%$, er $k=1+\dfrac{p}{100}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Likning og to punkter</strong>
+    <p>$a\cdot x^b=k$ gir $x=\left(\dfrac{k}{a}\right)^{\frac{1}{b}}$. Går grafen gjennom $(x_1, y_1)$ og $(x_2, y_2)$, er $\dfrac{y_2}{y_1}=\left(\dfrac{x_2}{x_1}\right)^b$, og $a$ har forsvunnet.</p>
   </div>
 </section>
 
@@ -143,14 +190,29 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor gir fast prosent inn fast prosent ut?</h5>
-  <p>Bruk potensregelen $(k\cdot x)^b=k^b\cdot x^b$ fra 1D:</p>
-  <div class="brok-math">$f(kx)=a\cdot(kx)^b=a\cdot k^b\cdot x^b=k^b\cdot f(x)$</div>
-  <p>Faktoren $k^b$ avhenger ikke av $x$. Derfor blir arealet av et kvadrat alltid ganget med $2^2=4$ når siden dobles, uansett hvor stort kvadratet er.</p>
-  <h5>Hvorfor går grafen gjennom $(1,a)$?</h5>
-  <p>Fordi $1$ opphøyd i hva som helst er $1$. Derfor er $f(1)=a$ for alle verdier av $b$.</p>
-  <h5>Hvorfor kan vi opphøye i $\dfrac{1}{b}$?</h5>
-  <p>Potensregelen $(x^b)^c=x^{b\cdot c}$ gir $(x^b)^{\frac{1}{b}}=x^1=x$. Hvis du har $x^{0{,}4}=4$, opphøyer du begge sider i $\dfrac{1}{0{,}4}=2{,}5$. Det er samme idé som å ta kvadratroten når eksponenten er $2$.</p>
+  <h5>Skaleringsregelen</h5>
+  <p>Potensregelen $(k\cdot x)^b=k^b\cdot x^b$ fra 1D gir</p>
+  <div class="brok-math">$f(k\cdot x)=a\cdot (k\cdot x)^b=a\cdot k^b\cdot x^b=k^b\cdot a\cdot x^b=k^b\cdot f(x)$</div>
+  <p>Faktoren $k^b$ inneholder ikke $x$. Derfor er den prosentvise endringen den samme uansett hvor du starter. Med $k=2$ ser vi at en dobling av $x$ ganger funksjonsverdien med $2^b$.</p>
+  <h5>Hvordan $b$ styrer veksten og krumningen</h5>
+  <p>Vi ser på hva som skjer når $x$ dobles, fra $x$ til $2x$. Skaleringsregelen gir endringen i funksjonsverdi:</p>
+  <div class="brok-math">$f(2x)-f(x)=2^b\cdot f(x)-f(x)=\left(2^b-1\right)\cdot a\cdot x^b$</div>
+  <p>Intervallet fra $x$ til $2x$ har lengden $x$. Deler vi endringen på lengden, får vi hvor mye $f$ i snitt endrer seg per enhet i dette intervallet. Det kalles gjennomsnittlig vekstfart, og du lærer mer om det i 4G.</p>
+  <div class="brok-math">$\dfrac{f(2x)-f(x)}{2x-x}=\dfrac{\left(2^b-1\right)\cdot a\cdot x^b}{x}=\left(2^b-1\right)\cdot a\cdot x^{b-1}$</div>
+  <p>Nå kan vi lese av alle tilfellene. Vi har $a>0$ og $x>0$.</p>
+  <ul class="brok-list">
+    <li>$b>1$: Da er $2^b-1>0$, så grafen stiger. Eksponenten $b-1$ er positiv, så $x^{b-1}$ blir større når $x$ øker. Grafen stiger altså fortere og fortere lenger ut. Den krummer oppover.</li>
+    <li>$b=1$: Da er $x^{b-1}=x^0=1$, og vekstfarten er den samme overalt. Grafen er en rett linje.</li>
+    <li>$0\lt b\lt 1$: Da er $2^b-1>0$, så grafen stiger. Men $b-1$ er negativ, så $x^{b-1}$ blir mindre når $x$ øker. Grafen stiger saktere og saktere og flater ut.</li>
+    <li>$b\lt 0$: Da er $2^b\lt 1$, så $2^b-1\lt 0$, og grafen synker. Fordi $x^{b-1}$ blir mindre når $x$ øker, synker grafen saktere og saktere. Samtidig er $a\cdot x^b>0$, så grafen nærmer seg $x$-aksen uten å nå den.</li>
+  </ul>
+  <p>Rekkefølgen på hver side av $x=1$ følger av at $x^{b}=x^{c}\cdot x^{b-c}$. Er $b>c$ og $x>1$, er $x^{b-c}>1$, og da er $x^b>x^c$. Er $0\lt x\lt 1$, er $x^{b-c}\lt 1$, og da er $x^b\lt x^c$.</p>
+  <h5>Hvorfor vi trenger $x>0$</h5>
+  <p>Potensreglene for brøkeksponenter er bevist for positive grunntall. Med $b=0{,}5$ får vi $\sqrt{x}$, som ikke finnes for $x\lt 0$. Med negativ eksponent får vi $x^{-1}=\dfrac{1}{x}$, som ikke finnes for $x=0$. Med $x>0$ unngår vi begge problemene, og alle reglene over gjelder.</p>
+  <h5>Hvorfor det virker å opphøye i $\dfrac{1}{b}$</h5>
+  <p>Potensregelen $\left(x^b\right)^c=x^{b\cdot c}$ gir $\left(x^b\right)^{\frac{1}{b}}=x^{1}=x$. Får du $x^{0{,}4}=4$, opphøyer du begge sider i $\dfrac{1}{0{,}4}=2{,}5$ og får $x=4^{2{,}5}$. Det er samme idé som å ta kvadratroten av begge sider når eksponenten er $2$.</p>
+  <h5>Hvorfor $a$ forsvinner når vi deler</h5>
+  <p>To punkter gir $y_1=a\cdot x_1^b$ og $y_2=a\cdot x_2^b$. Deler vi den andre likningen på den første, får vi $\dfrac{y_2}{y_1}=\dfrac{a\cdot x_2^b}{a\cdot x_1^b}=\left(\dfrac{x_2}{x_1}\right)^b$. Da har vi én likning med bare $b$ som ukjent.</p>
 </section>
 
 <section class="brok-section" id="pot-eksempler">
@@ -159,59 +221,73 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Gitt $f(x)=5x^{1{,}5}$. Regn ut $f(1)$ og $f(4)$.</p>
-    <p><em>Tenk slik:</em> $x^{1{,}5}=x\cdot\sqrt{x}$, så $4^{1{,}5}=4\cdot 2=8$.</p>
-    <div class="brok-math">$f(1)=5\cdot 1=5\qquad f(4)=5\cdot 4^{1{,}5}=5\cdot 8=40$</div>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $f(x)=5x^{1{,}5}$. Regn ut $f(1)$ og $f(4)$.</p>
+    <p><em>Tenk slik:</em> $x^{1{,}5}=x^1\cdot x^{0{,}5}=x\cdot\sqrt{x}$. Da er $4^{1{,}5}=4\cdot 2=8$.</p>
+    <div class="brok-math">$f(1)=5\cdot 1^{1{,}5}=5\qquad f(4)=5\cdot 4^{1{,}5}=5\cdot 8=40$</div>
+    <p><strong>Svar:</strong> $f(1)=5$ og $f(4)=40$. Grafen går gjennom $(1, 5)$, slik den skal når $a=5$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs likningene $2x^3=250$ og $4x^{0{,}5}=10$.</p>
-    <p><em>Tenk slik:</em> Del på tallet foran, og fjern så eksponenten.</p>
-    <div class="brok-math">$2x^3=250\ \Rightarrow\ x^3=125\ \Rightarrow\ x=5$</div>
-    <div class="brok-math">$4x^{0{,}5}=10\ \Rightarrow\ \sqrt{x}=2{,}5\ \Rightarrow\ x=6{,}25$</div>
-    <p>Sjekk: $2\cdot 5^3=250$ og $4\cdot\sqrt{6{,}25}=4\cdot 2{,}5=10$.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Ordne $x^2$, $x$, $x^{0{,}5}$ og $x^{-1}$ etter størrelse for $x=0{,}5$ og for $x=2$.</p>
+    <p><em>Tenk slik:</em> Regn ut alle fire verdiene. Bruk $x^{0{,}5}=\sqrt{x}$ og $x^{-1}=\dfrac{1}{x}$.</p>
+    <div class="brok-math">$x=0{,}5:\quad 0{,}5^2=0{,}25\qquad 0{,}5\qquad \sqrt{0{,}5}\approx 0{,}707\qquad \dfrac{1}{0{,}5}=2$</div>
+    <div class="brok-math">$x=2:\quad 2^2=4\qquad 2\qquad \sqrt{2}\approx 1{,}414\qquad \dfrac{1}{2}=0{,}5$</div>
+    <p><strong>Svar:</strong> For $x=0{,}5$ er $x^{-1}>x^{0{,}5}>x>x^2$. For $x=2$ er rekkefølgen snudd: $x^2>x>x^{0{,}5}>x^{-1}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Et volum er $V(x)=0{,}5x^3$. Hvor mange prosent øker volumet når $x$ øker med $10\,\%$?</p>
-    <p><em>Tenk slik:</em> Ny $x$ er $1{,}1x$. Volumet ganges da med $1{,}1^3$.</p>
-    <div class="brok-math">$1{,}1^3=1{,}331$</div>
-    <p>Volumet øker med $33{,}1\,\%$. Svaret er det samme for alle $x$. Tallet $0{,}5$ spiller ingen rolle.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Løs likningene $2x^3=250$ og $4x^{0{,}5}=10$.</p>
+    <p><em>Tenk slik:</em> Del på tallet foran, slik at potensen står alene. Fjern så eksponenten med tredjerot eller kvadrering.</p>
+    <div class="brok-math">$2x^3=250\ \Rightarrow\ x^3=125\ \Rightarrow\ x=\sqrt[3]{125}=5$</div>
+    <div class="brok-math">$4x^{0{,}5}=10\ \Rightarrow\ \sqrt{x}=2{,}5\ \Rightarrow\ x=2{,}5^2=6{,}25$</div>
+    <p>Kontroll: $2\cdot 5^3=2\cdot 125=250$ og $4\cdot\sqrt{6{,}25}=4\cdot 2{,}5=10$.</p>
+    <p><strong>Svar:</strong> $x=5$ og $x=6{,}25$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> En potensfunksjon $f(x)=a\cdot x^b$ går gjennom $(1,4)$ og $(4,32)$. Finn $a$ og $b$.</p>
-    <p><em>Tenk slik:</em> Punktet med $x=1$ gir $a$ direkte.</p>
-    <div class="brok-math">$a=4\qquad 4\cdot 4^b=32\ \Rightarrow\ 4^b=8$</div>
-    <p>Siden $4^b=2^{2b}$ og $8=2^3$, må $2b=3$, altså $b=1{,}5$. Funksjonen er $f(x)=4x^{1{,}5}$. Sjekk: $4\cdot 4^{1{,}5}=4\cdot 8=32$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et volum er $V(x)=0{,}5x^3$. Hvor mange prosent øker volumet når $x$ øker med $10\,\%$?</p>
+    <p><em>Tenk slik:</em> Ny $x$ er $1{,}1x$. Skaleringsregelen sier at volumet da ganges med $1{,}1^3$.</p>
+    <div class="brok-math">$V(1{,}1x)=0{,}5\cdot(1{,}1x)^3=1{,}1^3\cdot 0{,}5x^3=1{,}331\cdot V(x)$</div>
+    <p>Tallet $0{,}5$ og startverdien av $x$ spiller ingen rolle.</p>
+    <p><strong>Svar:</strong> Volumet øker med $33{,}1\,\%$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Et pattedyr på $m$ kg trenger omtrent $E(m)=70\cdot m^{0{,}75}$ kilokalorier i døgnet i hvile. Hvor mye trenger en hund på $16$ kg? Hvor mange prosent mer trenger et dyr som veier dobbelt så mye?</p>
-    <p><em>Tenk slik:</em> $16^{0{,}75}$ er fjerderoten av $16$, opphøyd i tredje: $2^3=8$.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En potensfunksjon $f(x)=a\cdot x^b$ går gjennom $(1, 4)$ og $(4, 32)$. Finn $a$ og $b$.</p>
+    <p><em>Tenk slik:</em> Punktet med $x=1$ gir $a$ direkte. Skriv så begge sider som potenser av $2$.</p>
+    <div class="brok-math">$a=f(1)=4\qquad 4\cdot 4^b=32\ \Rightarrow\ 4^b=8$</div>
+    <div class="brok-math">$4^b=\left(2^2\right)^b=2^{2b}\qquad 8=2^3\ \Rightarrow\ 2b=3\ \Rightarrow\ b=1{,}5$</div>
+    <p>Kontroll: $4\cdot 4^{1{,}5}=4\cdot 8=32$.</p>
+    <p><strong>Svar:</strong> $a=4$ og $b=1{,}5$, altså $f(x)=4x^{1{,}5}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Et pattedyr på $m$ kg trenger omtrent $E(m)=70\cdot m^{0{,}75}$ kilokalorier i døgnet i hvile. a) Hvor mye trenger en hund på $16$ kg? b) Hvor mange prosent mer trenger et dyr som veier dobbelt så mye? c) Hvor tungt er et dyr som trenger $1000$ kilokalorier?</p>
+    <p><em>Tenk slik:</em> I a) er $16^{0{,}75}=\left(\sqrt[4]{16}\right)^3=2^3$. I b) bruker du skaleringsregelen med $k=2$. I c) løser du likningen ved å opphøye i $\dfrac{1}{0{,}75}=\dfrac{4}{3}$.</p>
     <div class="brok-math">$E(16)=70\cdot 16^{0{,}75}=70\cdot 8=560$</div>
-    <p>Hunden trenger omtrent $560$ kilokalorier. Dobbel masse gir faktoren $2^{0{,}75}\approx 1{,}682$, altså omtrent $68\,\%$ mer, ikke $100\,\%$ mer.</p>
+    <div class="brok-math">$2^{0{,}75}\approx 1{,}682$</div>
+    <div class="brok-math">$70\cdot m^{0{,}75}=1000\ \Rightarrow\ m^{0{,}75}=\dfrac{1000}{70}\ \Rightarrow\ m=\left(\dfrac{1000}{70}\right)^{\frac{4}{3}}\approx 34{,}7$</div>
+    <p><strong>Svar:</strong> a) $560$ kilokalorier. b) Omtrent $68\,\%$ mer, ikke $100\,\%$ mer. c) Omtrent $34{,}7$ kg.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Sammenlign $p(x)=x^3$ og $q(x)=3^x$ for $x=2$, $x=3$ og $x=4$.</p>
-    <p><em>Tenk slik:</em> Den ene har $x$ i grunntallet, den andre i eksponenten.</p>
-    <div class="brok-math">$p(2)=8\qquad q(2)=9\qquad p(3)=27\qquad q(3)=27\qquad p(4)=64\qquad q(4)=81$</div>
-    <p>$p$ er en potensfunksjon, og $q$ er en eksponentialfunksjon. For $x>3$ er $q$ størst, og forskjellen vokser raskt.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> En potensfunksjon $f(x)=a\cdot x^b$ går gjennom $(4, 24)$ og $(16, 192)$. Finn $a$ og $b$.</p>
+    <p><em>Tenk slik:</em> Ingen av punktene har $x=1$. Del likningene på hverandre, slik at $a$ forsvinner.</p>
+    <div class="brok-math">$\dfrac{a\cdot 16^b}{a\cdot 4^b}=\dfrac{192}{24}\ \Rightarrow\ \left(\dfrac{16}{4}\right)^b=8\ \Rightarrow\ 4^b=8\ \Rightarrow\ b=1{,}5$</div>
+    <div class="brok-math">$a\cdot 4^{1{,}5}=24\ \Rightarrow\ a\cdot 8=24\ \Rightarrow\ a=3$</div>
+    <p>Kontroll: $3\cdot 16^{1{,}5}=3\cdot 16\cdot 4=192$.</p>
+    <p><strong>Svar:</strong> $f(x)=3x^{1{,}5}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> Løs $3x^{0{,}4}=12$.</p>
-    <p><em>Tenk slik:</em> Del på $3$ og opphøy i $\dfrac{1}{0{,}4}=2{,}5$.</p>
-    <div class="brok-math">$x^{0{,}4}=4\ \Rightarrow\ x=4^{2{,}5}=\left(\sqrt{4}\right)^5=2^5=32$</div>
-    <p>Sjekk: $32^{0{,}4}=\left(\sqrt[5]{32}\right)^2=2^2=4$, og $3\cdot 4=12$. Hvis du får et tall som ikke går opp, bruker du kalkulator eller CAS.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Arealet av et kvadrat er $A(s)=s^2$. Hvor mange prosent øker arealet når siden øker med $20\ \%$?</p>
-    <p><em>Tenk slik:</em> Siden ganges med $1{,}2$. Da ganges arealet med $1{,}2^2$.</p>
-    <div class="brok-math">$A(1{,}2s)=(1{,}2s)^2=1{,}44s^2$</div>
-    <p>Arealet øker med $44\ \%$, ikke med $40\ \%$. Svaret er det samme uansett hvor stor siden er.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Keplers tredje lov sier at en planet med middelavstand $x$ fra solen (målt i astronomiske enheter, AE) har omløpstid $T(x)=x^{1{,}5}$ år. a) Mars har $x=1{,}52$. Finn omløpstiden. b) Hvor langt fra solen er et himmellegeme med omløpstid $8$ år? c) Hvor mange prosent øker omløpstiden når avstanden øker med $10\,\%$?</p>
+    <p><em>Tenk slik:</em> a) er innsetting. I b) opphøyer du i $\dfrac{1}{1{,}5}=\dfrac{2}{3}$. I c) er faktoren $1{,}1^{1{,}5}$.</p>
+    <div class="brok-math">$T(1{,}52)=1{,}52^{1{,}5}\approx 1{,}87$</div>
+    <div class="brok-math">$x^{1{,}5}=8\ \Rightarrow\ x=8^{\frac{2}{3}}=\left(\sqrt[3]{8}\right)^2=2^2=4$</div>
+    <div class="brok-math">$1{,}1^{1{,}5}\approx 1{,}154$</div>
+    <p><strong>Svar:</strong> a) Omtrent $1{,}87$ år. b) $4$ AE. c) Omtrent $15{,}4\,\%$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Pendeltiden er $T(L)=2{,}0\cdot L^{0{,}5}$ sekunder, der $L$ er lengden i meter. Hvor lang må pendelen være for at $T=3{,}0$ s?</p>
-    <p><em>Tenk slik:</em> Isoler potensen, og opphøy i $\dfrac{1}{0{,}5}=2$.</p>
-    <div class="brok-math">$2{,}0\cdot L^{0{,}5}=3{,}0 \ \Rightarrow\ L^{0{,}5}=1{,}5 \ \Rightarrow\ L=1{,}5^2=2{,}25$</div>
-    <p>Pendelen må være omtrent $2{,}3$ m lang.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Lysstyrken fra en lampe er $I(r)=900\cdot r^{-2}$, der $r$ er avstanden i meter. a) Finn $I(3)$. b) Hvor langt unna er lysstyrken $25$? c) Hvor mange prosent avtar lysstyrken når avstanden øker med $50\,\%$?</p>
+    <p><em>Tenk slik:</em> Negativ eksponent betyr at $r$ havner i nevneren: $r^{-2}=\dfrac{1}{r^2}$. Skaleringsregelen virker også her, med $k=1{,}5$ og $b=-2$.</p>
+    <div class="brok-math">$I(3)=\dfrac{900}{3^2}=\dfrac{900}{9}=100$</div>
+    <div class="brok-math">$\dfrac{900}{r^2}=25\ \Rightarrow\ r^2=36\ \Rightarrow\ r=6$</div>
+    <div class="brok-math">$1{,}5^{-2}=\dfrac{1}{2{,}25}=\dfrac{4}{9}\approx 0{,}444$</div>
+    <p>Ny lysstyrke er $\dfrac{4}{9}$ av den gamle. Nedgangen er $1-\dfrac{4}{9}=\dfrac{5}{9}\approx 0{,}556$. I b) bruker vi bare $r=6$, fordi avstanden er positiv.</p>
+    <p><strong>Svar:</strong> a) $100$. b) $6$ m. c) Omtrent $55{,}6\,\%$.</p>
   </div>
 </section>
 
@@ -220,32 +296,33 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å bytte om grunntall og eksponent.</strong></p>
     <div class="brok-math">$2^x \neq x^2$</div>
-    <p>Prøv med $x=3$. Da er $2^3=8$, men $3^2=9$. (For $x=2$ og $x=4$ er de tilfeldigvis like.) Den ene er en eksponentialfunksjon, den andre en potensfunksjon.</p>
+    <p>Prøv med $x=3$. Da er $2^3=8$, men $3^2=9$. Den ene er en eksponentialfunksjon, den andre en potensfunksjon.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å gange prosenten med eksponenten.</strong></p>
     <div class="brok-math">$1{,}1^3 \neq 1{,}3$</div>
-    <p>Hvis $x$ øker med $10\,\%$ og $b=3$, øker ikke $f(x)$ med $30\,\%$. Riktig faktor er $1{,}1^3=1{,}331$, altså $33{,}1\,\%$.</p>
+    <p>Øker $x$ med $10\,\%$ og $b=3$, øker ikke $f(x)$ med $30\,\%$. Riktig faktor er $1{,}1^3=1{,}331$, altså $33{,}1\,\%$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å dele på eksponenten.</strong></p>
-    <p>$x^{0{,}5}=3$ gir ikke $x=\dfrac{3}{0{,}5}=6$. Du må opphøye i $2$ på begge sider: $x=3^2=9$. Sjekk: $\sqrt{9}=3$, men $\sqrt{6}\approx 2{,}45$.</p>
+    <p>$x^{0{,}5}=3$ gir ikke $x=\dfrac{3}{0{,}5}=6$. Du må opphøye begge sider i $2$: $x=3^2=9$. Kontroll: $\sqrt{9}=3$, men $\sqrt{6}\approx 2{,}45$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 4: å glemme parentesen ved innsetting.</strong></p>
     <div class="brok-math">$(2x)^3 \neq 2x^3$</div>
-    <p>Prøv med $x=1$. Da er $(2\cdot 1)^3=8$, men $2\cdot 1^3=2$.</p>
+    <p>Prøv med $x=1$. Da er $(2\cdot 1)^3=8$, men $2\cdot 1^3=2$. Setter du inn $1{,}1x$ for $x$, må hele $1{,}1x$ stå i parentes.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 5: å tro at negativ eksponent gir negative verdier.</strong></p>
-    <p>$x^{-1}=\dfrac{1}{x}$ er positiv for $x>0$. Negativ eksponent betyr at grafen synker, ikke at verdiene er negative.</p>
+    <p>$x^{-1}=\dfrac{1}{x}$ er positiv for $x>0$. Negativ eksponent betyr at grafen synker, ikke at funksjonsverdiene er negative.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett svaret inn i den opprinnelige likningen. Sjekk at grafen går gjennom $(1,a)$.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å tro at dobbel $x$ gir dobbel $f(x)$.</strong></p>
+    <p>Det gjelder bare når $b=1$. Med $E(m)=70\cdot m^{0{,}75}$ gir dobbel masse faktoren $2^{0{,}75}\approx 1{,}68$, ikke $2$. Bruk alltid faktoren $k^b$.</p>
   </div>
 </section>
 
@@ -254,15 +331,23 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Potensfunksjoner med desimaltall i eksponenten løser du best digitalt.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Tallene er valgt slik at potensene går opp, som $4^{1{,}5}=8$ og $8^{\frac{2}{3}}=4$. Skriv om eksponenten til rot og potens, og vis kontrollen ved innsetting.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
     <li><code>f(x)=Funksjon(5x^1.5,0,10)</code> tegner funksjonen fra eksempel 1 for $0\leq x\leq 10$.</li>
-    <li>I CAS skal <code>Løs(4x^0.5=10)</code> gi $x=6{,}25$, eventuelt som brøken $\dfrac{25}{4}$.</li>
-    <li>For likninger som $2{,}5x^{0{,}6}=10$ kan du tegne linja $y=10$ og bruke <code>Skjæring</code>.</li>
-    <li>Potensmodeller fra målinger lager du med regresjon. Det kommer i 6B.</li>
+    <li>I CAS gir <code>Løs(4x^0.5=10)</code> svaret $x=\dfrac{25}{4}$, altså $6{,}25$.</li>
+    <li>I CAS gir <code>NLøs(70x^0.75=1000)</code> omtrent $x=34{,}66$, som i eksempel 6.</li>
+    <li>I CAS gir <code>Løs({a*4^b=24, a*16^b=192},{a,b})</code> svaret $a=3$ og $b=\dfrac{3}{2}$, som i eksempel 7.</li>
+    <li>Du kan også tegne linja $y=1000$ i grafikkfeltet og bruke <code>Skjæring</code>. Potensmodeller fra målinger lager du med regresjon i kapittel 6.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet regner ut $f(4)$ fra eksempel 1 og løsningen av $4x^{0{,}5}=10$.</p>
-  <pre><code>print(5 * 4**1.5, (10/4)**2)   # 40.0 6.25</code></pre>
+  <p><strong>Del 2: Python.</strong> Programmet regner ut eksempel 1, eksempel 3, eksempel 4 og eksempel 6 c). Legg merke til at Python skriver desimaltall med punktum.</p>
+  <pre><code>def f(x):
+    return 5 * x**1.5
+
+print(f(4))                              # 40.0
+print((10 / 4)**2)                       # 6.25
+print(round(1.1**3, 3))                  # 1.331
+print(round((1000 / 70)**(1 / 0.75), 1)) # 34.7</code></pre>
 </section>
 
 <section class="brok-section" id="pot-sjekk">
@@ -272,20 +357,28 @@
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er $f(1)$ når $f(x)=7x^{2{,}5}$?</span></summary>
-    <div class="brok-sjekk-svar">$7$, fordi $1$ opphøyd i hva som helst er $1$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvilke av funksjonene er potensfunksjoner: $f(x)=4x^{0{,}3}$, $g(x)=4\cdot 0{,}3^x$, $h(x)=\dfrac{2}{x^3}$?</span></summary>
+    <div class="brok-sjekk-svar">$f$ og $h$. Funksjonen $h$ kan skrives $2x^{-3}$. I $g$ står $x$ i eksponenten, så $g$ er en eksponentialfunksjon.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Er $f(x)=3\cdot 2^x$ en potensfunksjon?</span></summary>
-    <div class="brok-sjekk-svar">Nei, $x$ står i eksponenten. Det er en eksponentialfunksjon.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $5x^2=180$ for $x>0$.</span></summary>
+    <div class="brok-sjekk-svar">$x^2=36$, så $x=6$. Kontroll: $5\cdot 36=180$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Løs $x^3=64$.</span></summary>
-    <div class="brok-sjekk-svar">$x=4$.</div>
-  </details>
-  <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva skjer med volumet $V=s^3$ når $s$ dobles?</span></summary>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva skjer med volumet $V=s^3$ når $s$ dobles?</span></summary>
     <div class="brok-sjekk-svar">Volumet blir $2^3=8$ ganger så stort.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev løser $x^{0{,}25}=2$ og skriver $x=\dfrac{2}{0{,}25}=8$.</span></summary>
+    <div class="brok-sjekk-svar">Eleven har delt på eksponenten. Riktig er å opphøye i $\dfrac{1}{0{,}25}=4$: $x=2^4=16$. Kontroll: $16^{0{,}25}=\sqrt[4]{16}=2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Grafen til $f(x)=a\cdot x^b$ med $a>0$ stiger, men flater ut. Hva vet du om $b$?</span></summary>
+    <div class="brok-sjekk-svar">$0\lt b\lt 1$. Da er $2^b-1>0$, så grafen stiger, og $x^{b-1}$ blir mindre når $x$ øker, så veksten avtar.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Massen til fisk av samme art og form er omtrent proporsjonal med lengden i tredje. Hvilken modell passer for massen som funksjon av lengden, $a\cdot x^b$ eller $a\cdot b^x$?</span></summary>
+    <div class="brok-sjekk-svar">Potensmodellen $a\cdot x^3$. Når lengden ganges med et tall, ganges massen med det tallet i tredje. Det er skaleringsregelen for potensfunksjoner.</div>
   </details>
 </section>
 
@@ -294,7 +387,7 @@
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4E">4E Potensfunksjoner</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
@@ -303,7 +396,7 @@
       <tbody>
         <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.31">Oppgave 4.31</a></td><td>Formen $a\cdot x^b$, og når potensfunksjoner passer</td></tr>
         <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.32">Oppgave 4.32</a></td><td>Krystallvolum: løs en likning og finn prosentvis vekst</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.33">Oppgave 4.33</a></td><td>Steketid: les av og regn ut</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.33">Oppgave 4.33</a></td><td>Steketid: les av grafen og regn ut</td></tr>
         <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.34">Oppgave 4.34</a></td><td>Etterspørsel med negativ eksponent</td></tr>
         <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.35">Oppgave 4.35</a></td><td>Oljeutslipp: areal, radius og prosentvis økning</td></tr>
         <tr><td><a href="/oppgaver/kap4/4E#oppgave-4.36">Oppgave 4.36</a></td><td>Batterikapasitet: når gjelder modellen?</td></tr>
@@ -314,7 +407,7 @@
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4E har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</p>
+  <p>Begynn med 4.31 og 4E.7 hvis du vil repetere grunnlaget. Oppgave 4.34 og 4.36 trener negativ eksponent, og 4E.9 trener metoden fra eksempel 5 og 7.</p>
 </section>
 
 <section class="brok-section" id="pot-oppsummering">
@@ -328,17 +421,14 @@
         <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>Hva er $a$?</td><td>$f(1)=a$</td><td>Grafen går gjennom $(1,a)$</td></tr>
-        <tr><td>Stiger eller synker?</td><td>$b>0$ stiger, $b<0$ synker</td><td>Når $a>0$ og $x>0$</td></tr>
-        <tr><td>Løs $a\cdot x^b=k$</td><td>$4x^{0{,}5}=10$ gir $x=6{,}25$</td><td>Del på $a$ først</td></tr>
+        <tr><td>Hva er $a$?</td><td>$f(1)=a$</td><td>Grafen går gjennom $(1, a)$</td></tr>
+        <tr><td>Hva gjør $b$?</td><td>$b>1$, $0\lt b\lt 1$, $b\lt 0$</td><td>Brattere, flater ut, synker</td></tr>
+        <tr><td>Løs $a\cdot x^b=k$</td><td>$4x^{0{,}5}=10$ gir $x=6{,}25$</td><td>Del på $a$, opphøy i $\dfrac{1}{b}$</td></tr>
         <tr><td>Prosentvis endring</td><td>$1{,}1^3=1{,}331$</td><td>Faktoren er $k^b$</td></tr>
-        <tr><td>Type</td><td>$x^3$ mot $3^x$</td><td>Hvor står variabelen?</td></tr>
+        <tr><td>To punkter</td><td>$\dfrac{y_2}{y_1}=\left(\dfrac{x_2}{x_1}\right)^b$</td><td>$a$ forsvinner</td></tr>
+        <tr><td>Hvilken type?</td><td>$x^3$ mot $3^x$</td><td>Hvor står variabelen?</td></tr>
       </tbody>
     </table>
   </div>
-  <ul class="brok-list">
-    <li>Potensfunksjon: variabelen i grunntallet. Eksponentialfunksjon: variabelen i eksponenten.</li>
-    <li>Fast prosentvis endring i $x$ gir fast prosentvis endring i $f(x)$.</li>
-    <li>Sjekk alltid svaret ved å sette det inn.</li>
-  </ul>
+  <p>En potensfunksjon svarer på spørsmålet «hva skjer når $x$ ganges med et tall?». I <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a> flytter variabelen opp i eksponenten. Da blir spørsmålet «hva skjer når $x$ øker med $1$?», og svaret er at funksjonsverdien ganges med vekstfaktoren.</p>
 </section>

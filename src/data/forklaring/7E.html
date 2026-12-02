@@ -1,0 +1,362 @@
+<p class="brok-lead">Arealet av en trekant er grunnlinje ganger høyde delt på to. Ofte kjenner vi ikke høyden, men to sider og vinkelen mellom dem. Arealsetningen gir arealet direkte fra disse tre målene, og den bygger på at høyden kan skrives med sinus, slik du lærte i 7C og 7D.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#ars-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#ars-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#ars-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#ars-setninger" class="brok-nav-card"><span>4</span>Setningen</a>
+  <a href="#ars-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#ars-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#ars-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#ars-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#ars-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#ars-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#ars-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="ars-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å finne arealet av en trekant når du kjenner to sider og vinkelen mellom dem</li>
+    <li>å bevise arealsetningen for spisse, rette og stumpe vinkler</li>
+    <li>å finne en ukjent side når arealet er kjent</li>
+    <li>å finne en ukjent vinkel når arealet er kjent, og å se at det ofte gir to mulige vinkler</li>
+    <li>å dele sammensatte figurer i trekanter og finne det samlede arealet</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ars-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Arealet av en trekant: $T=\dfrac{g\cdot h}{2}$.</li>
+    <li>Sinus i en rettvinklet trekant: motstående katet delt på hypotenus. Se <a href="/oppgaver/kap7/7C">7C Tangens, sinus og cosinus</a>.</li>
+    <li>Sinus til stumpe vinkler og at $\sin(180^\circ-v)=\sin v$. Se <a href="/oppgaver/kap7/7D">7D Generell definisjon av sin v og cos v</a>.</li>
+    <li>Å løse $\sin v=k$ med to løsninger. Se også 7D.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="ars-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: navn på sider og vinkler</h5>
+  <p>I trekant $ABC$ kaller vi vinklene $A$, $B$ og $C$. Siden som ligger <em>motsatt</em> vinkel $A$, kaller vi $a$. På samme måte ligger $b$ motsatt $B$ og $c$ motsatt $C$. Da er vinkel $C$ vinkelen <em>mellom</em> sidene $a$ og $b$.</p>
+  <h5>Steg 2: høyden skrevet med sinus</h5>
+  <p>Velg siden $a=BC$ som grunnlinje. Høyden $h$ er avstanden fra hjørnet $A$ ned til linja gjennom $B$ og $C$. Sammen med siden $b=AC$ danner høyden en rettvinklet trekant der $b$ er hypotenus og $h$ er motstående katet til vinkel $C$. Derfor er $h=b\sin C$. Setter vi dette inn i $T=\dfrac{a\cdot h}{2}$, får vi arealsetningen.</p>
+  <figure class="fm-figur" id="fig-7E-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 348" role="img" aria-labelledby="t-7E-1 d-7E-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7E-1">Høyden h = b · sin C i en vilkårlig trekant</title>
+<desc id="d-7E-1">En trekant ABC med grunnlinja a = BC nederst og sida b = AC til venstre. Vinkel C ligger nede til venstre mellom sidene a og b. Fra hjørnet A går en stiplet høyde h loddrett ned på grunnlinja. Høyden deler trekanten i to rettvinklede trekanter. I den venstre er b hypotenus og h motstående katet til vinkel C, så sin C = h/b og h = b · sin C. Arealet er grunnlinje ganger høyde delt på 2: T = ½ · a · h = ½ab sin C.</desc>
+<path d="M96 226 L237.41 226 L237.41 57.47 Z" fill="#009E73" fill-opacity="0.18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237.41 226 L404 226 L237.41 57.47 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 226 L404 226 L237.41 57.47 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="96" y1="226" x2="237.41" y2="57.47" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<line x1="237.41" y1="57.47" x2="237.41" y2="226" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-dasharray="6 4" stroke-linecap="butt"/>
+<path d="M250.41 226 L250.41 213 L237.41 213" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M96 226 L126 226 A30 30 0 0 0 115.28 203.02 Z" fill="var(--fig-ink,#222)" fill-opacity="0.15" stroke="none"/>
+<path d="M126 226 A30 30 0 0 0 115.28 203.02" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="317.76" y="247.6" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="153.97" y="136.15" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="332.76" y="134.92" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<text x="249.52" y="146.84" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="81.07" y="235.58" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">C</tspan></text>
+<text x="418.82" y="235.55" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan></text>
+<text x="237.41" y="46.07" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="138.62" y="282" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">C</tspan> =</text>
+<text x="209.71" y="271.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="209.71" y="293.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<line x1="202.62" y1="276.6" x2="216.81" y2="276.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="218.31" y="282" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">, så <tspan font-style="italic">h</tspan> = <tspan font-style="italic">b</tspan> ⋅ sin <tspan font-style="italic">C</tspan></text>
+<text x="137.36" y="326" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">T</tspan> =</text>
+<text x="181.75" y="315.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="181.75" y="337.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="174.75" y1="320.6" x2="188.75" y2="320.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="194.75" y="326" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">⋅ <tspan font-style="italic">a</tspan> ⋅ <tspan font-style="italic">h</tspan> =</text>
+<text x="268.16" y="315.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="268.16" y="337.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="261.16" y1="320.6" x2="275.16" y2="320.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="281.16" y="326" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">ab</tspan> sin <tspan font-style="italic">C</tspan></text>
+</svg>
+    <figcaption>Høyden er $h=b\sin C$, så arealet blir $T=\tfrac12\,a\cdot h=\tfrac12 ab\sin C$.</figcaption>
+  </figure>
+  <h5>Steg 3: hvilke opplysninger trenger du?</h5>
+  <p>Du trenger to sider og vinkelen som ligger <em>mellom</em> dem. Vi kaller dette ofte SVS: side, vinkel, side. Det spiller ingen rolle hvilket par du velger. Arealet kan skrives på tre måter:</p>
+  <div class="brok-math">$T=\dfrac12 ab\sin C=\dfrac12 bc\sin A=\dfrac12 ac\sin B$</div>
+  <h5>Steg 4: regne baklengs</h5>
+  <p>Setningen inneholder fire størrelser: $T$, $a$, $b$ og $C$. Kjenner du tre av dem, kan du finne den fjerde. En ukjent side finner du ved å løse en førstegradslikning. En ukjent vinkel gir en likning av typen $\sin C=k$. Fra 7D vet du at den ofte har to løsninger, $C$ og $180^\circ-C$. Begge kan gi en trekant med samme areal, så du må lese oppgaven nøye for å se om vinkelen skal være spiss eller stump.</p>
+  <h5>Steg 5: sammensatte figurer</h5>
+  <p>En firkant eller en mangekant kan deles i trekanter med diagonaler. Finn arealet av hver trekant og legg sammen. Et parallellogram med sider $a$ og $b$ og vinkel $v$ deles av en diagonal i to like store trekanter. Derfor er arealet $2\cdot\dfrac12 ab\sin v=ab\sin v$.</p>
+</section>
+
+<section class="brok-section" id="ars-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Arealsetningen</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Arealsetningen</strong>
+    <p>Arealet $T$ av en trekant er halvparten av produktet av to sider ganget med sinus til vinkelen mellom dem:</p>
+    <div class="brok-math">$T=\dfrac12 ab\sin C$</div>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Ukjent</th><th>Formel</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Arealet $T$</td><td>$T=\dfrac12 ab\sin C$</td><td>$C$ må ligge mellom $a$ og $b$</td></tr>
+        <tr><td>En side $b$</td><td>$b=\dfrac{2T}{a\sin C}$</td><td>Ett svar</td></tr>
+        <tr><td>Vinkelen $C$</td><td>$\sin C=\dfrac{2T}{ab}$</td><td>Ofte to svar: $C$ og $180^\circ-C$</td></tr>
+        <tr><td>Parallellogram</td><td>$A=ab\sin v$</td><td>To like trekanter</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="ars-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <p>Vi skal vise at $T=\dfrac12 ab\sin C$ for <em>alle</em> trekanter. Vi bruker $a=BC$ som grunnlinje og trekker høyden $h$ fra $A$ ned på linja gjennom $B$ og $C$. Fotpunktet kaller vi $D$, slik at $AD=h$ og $AD$ står vinkelrett på linja $BC$. Arealet er da $T=\dfrac12 a\cdot h$. Det som gjenstår, er å vise at $h=b\sin C$. Vi må dele inn i tre tilfeller etter hvor $D$ havner.</p>
+  <h5>Tilfelle 1: $C$ er spiss</h5>
+  <p>Fotpunktet $D$ ligger på samme side av $C$ som $B$. Det kan ligge mellom $B$ og $C$, eller utenfor $B$ hvis vinkel $B$ er stump. I begge tilfeller er trekant $ADC$ rettvinklet i $D$, med hypotenus $AC=b$ og vinkelen $C$ i hjørnet $C$. Høyden $AD$ er motstående katet til $C$, så</p>
+  <div class="brok-math">$\sin C=\dfrac{h}{b}\quad\Rightarrow\quad h=b\sin C$</div>
+  <h5>Tilfelle 2: $C=90^\circ$</h5>
+  <p>Da står $b$ vinkelrett på $a$, og høyden fra $A$ er selve siden $b$. Siden $\sin 90^\circ=1$, er $h=b=b\sin C$.</p>
+  <h5>Tilfelle 3: $C$ er stump</h5>
+  <p>Nå faller høyden utenfor trekanten. Fotpunktet $D$ ligger på forlengelsen av $BC$ på den andre siden av $C$. Trekant $ADC$ er rettvinklet i $D$, men vinkelen ved $C$ i denne trekanten er nabovinkelen $180^\circ-C$. Da gir definisjonen av sinus i en rettvinklet trekant, og regelen for supplementvinkler fra 7D:</p>
+  <div class="brok-math">$h=b\sin(180^\circ-C)=b\sin C$</div>
+  <h5>Konklusjon</h5>
+  <p>I alle tre tilfellene er $h=b\sin C$. Dermed er</p>
+  <div class="brok-math">$T=\dfrac12 a\cdot h=\dfrac12 a\cdot b\sin C=\dfrac12 ab\sin C$</div>
+  <p>Legg merke til at tilfelle 3 bare fungerer fordi vi i 7D definerte $\sin C$ for stumpe vinkler slik at $\sin C=\sin(180^\circ-C)$. Uten den definisjonen måtte vi hatt én formel for spisse og en annen for stumpe vinkler.</p>
+  <p>Når vi velger en annen side som grunnlinje, får vi på samme måte $T=\dfrac12 bc\sin A$ og $T=\dfrac12 ac\sin B$. Alle tre uttrykkene er like fordi de er arealet av den samme trekanten. Det bruker vi til å bevise sinussetningen i 7F.</p>
+</section>
+
+<section class="brok-section" id="ars-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> To sider i en trekant er $10$ og $6$, og vinkelen mellom dem er $30^\circ$. Finn arealet.</p>
+    <p><em>Tenk slik:</em> Vinkelen ligger mellom de to sidene. Sett rett inn, og bruk $\sin 30^\circ=\dfrac12$.</p>
+    <div class="brok-math">$T=\dfrac12\cdot 10\cdot 6\cdot\sin 30^\circ=\dfrac12\cdot 10\cdot 6\cdot\dfrac12=15$</div>
+    <p><strong>Svar:</strong> $T=15$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> To sider er $5$ og $8$, og vinkelen mellom dem er $120^\circ$. Finn arealet eksakt.</p>
+    <p><em>Tenk slik:</em> Vinkelen er stump. Fra 7D er $\sin 120^\circ=\sin 60^\circ=\dfrac{\sqrt3}{2}$.</p>
+    <div class="brok-math">$T=\dfrac12\cdot 5\cdot 8\cdot\dfrac{\sqrt3}{2}=10\sqrt3$</div>
+    <p><strong>Svar:</strong> $T=10\sqrt3\approx 17{,}3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> I trekant $ABC$ er $AB=12$ cm, $AC=7$ cm og $\angle A=48^\circ$. Finn arealet.</p>
+    <p><em>Tenk slik:</em> Vinkel $A$ ligger mellom sidene $AB$ og $AC$. Bruk $T=\dfrac12 bc\sin A$.</p>
+    <div class="brok-math">$T=\dfrac12\cdot 12\cdot 7\cdot\sin 48^\circ=42\sin 48^\circ\approx 31{,}2$</div>
+    <p><strong>Svar:</strong> ca. $31{,}2$ cm²</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En trekant har areal $24$. Én side er $8$, og vinkelen mellom denne siden og siden $b$ er $150^\circ$. Finn $b$.</p>
+    <p><em>Tenk slik:</em> Sett inn det du vet, og løs førstegradslikningen for $b$. $\sin 150^\circ=\dfrac12$.</p>
+    <div class="brok-math">$\dfrac12\cdot 8\cdot b\cdot\dfrac12=24 \quad\Rightarrow\quad 2b=24 \quad\Rightarrow\quad b=12$</div>
+    <p><strong>Svar:</strong> $b=12$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En trekant har areal $15$. To av sidene er $6$ og $10$. Finn vinkelen mellom dem.</p>
+    <p><em>Tenk slik:</em> Løs for $\sin C$. Husk at $\sin C=k$ kan ha to løsninger.</p>
+    <div class="brok-math">$\dfrac12\cdot 6\cdot 10\cdot\sin C=15 \quad\Rightarrow\quad 30\sin C=15 \quad\Rightarrow\quad \sin C=\dfrac12$</div>
+    <div class="brok-math">$C=30^\circ \quad\text{eller}\quad C=180^\circ-30^\circ=150^\circ$</div>
+    <p>Begge vinklene gir en trekant med sidene $6$ og $10$ og arealet $15$. Trekantene er forskjellige, men like store.</p>
+    <p><strong>Svar:</strong> $C=30^\circ$ eller $C=150^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Et parallellogram har sider $5$ og $7$, og én av vinklene er $135^\circ$. Finn arealet eksakt.</p>
+    <p><em>Tenk slik:</em> Diagonalen deler parallellogrammet i to like trekanter. Arealet blir $ab\sin v$.</p>
+    <div class="brok-math">$A=5\cdot 7\cdot\sin 135^\circ=35\cdot\dfrac{\sqrt2}{2}=\dfrac{35\sqrt2}{2}$</div>
+    <p>Den andre vinkelen i parallellogrammet er $45^\circ$, og $\sin 45^\circ=\sin 135^\circ$. Du får samme svar uansett hvilken vinkel du bruker.</p>
+    <p><strong>Svar:</strong> $A=\dfrac{35\sqrt2}{2}\approx 24{,}7$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En trekant har areal $40$ cm². To av sidene er $9$ cm og $11$ cm. Finn de mulige vinklene mellom disse sidene.</p>
+    <p><em>Tenk slik:</em> Finn $\sin C$, bruk $\sin^{-1}$ og husk supplementvinkelen.</p>
+    <div class="brok-math">$\sin C=\dfrac{2T}{ab}=\dfrac{2\cdot 40}{9\cdot 11}=\dfrac{80}{99}\approx 0{,}8081$</div>
+    <div class="brok-math">$C_1=\sin^{-1}\left(\dfrac{80}{99}\right)\approx 53{,}9^\circ \qquad C_2=180^\circ-53{,}9^\circ=126{,}1^\circ$</div>
+    <p><strong>Svar:</strong> ca. $53{,}9^\circ$ eller ca. $126{,}1^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> I trekant $ABC$ er $a=6$, $b=8$ og arealet $18$. Vi vet at vinkel $C$ er stump. Finn $C$.</p>
+    <p><em>Tenk slik:</em> Arealsetningen gir to mulige vinkler. Opplysningen om at $C$ er stump, velger ut én av dem.</p>
+    <div class="brok-math">$\sin C=\dfrac{2\cdot 18}{6\cdot 8}=\dfrac{36}{48}=0{,}75$</div>
+    <div class="brok-math">$\sin^{-1}(0{,}75)\approx 48{,}6^\circ \quad\Rightarrow\quad C=180^\circ-48{,}6^\circ=131{,}4^\circ$</div>
+    <p><strong>Svar:</strong> $C\approx 131{,}4^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> En regulær sekskant er innskrevet i en sirkel med radius $4$. Finn arealet av sekskanten eksakt.</p>
+    <p><em>Tenk slik:</em> Trekk linjer fra sentrum til alle hjørnene. Da får du seks like trekanter. Hver har to sider lik radien og vinkelen $\dfrac{360^\circ}{6}=60^\circ$ mellom dem.</p>
+    <div class="brok-math">$T_{\text{trekant}}=\dfrac12\cdot 4\cdot 4\cdot\sin 60^\circ=8\cdot\dfrac{\sqrt3}{2}=4\sqrt3$</div>
+    <div class="brok-math">$A=6\cdot 4\sqrt3=24\sqrt3$</div>
+    <p><strong>Svar:</strong> $A=24\sqrt3\approx 41{,}6$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Firkanten $ABCD$ deles av diagonalen $AC$. Vi vet at $AB=7$, $BC=5$, $\angle B=110^\circ$, $AD=6$, $CD=8$ og $\angle D=75^\circ$. Finn arealet av firkanten.</p>
+    <p><em>Tenk slik:</em> Hver trekant har to kjente sider med en kjent vinkel mellom. Regn ut hver for seg og legg sammen. Vent med å runde av til slutt.</p>
+    <div class="brok-math">$T_{ABC}=\dfrac12\cdot 7\cdot 5\cdot\sin 110^\circ\approx 16{,}44$</div>
+    <div class="brok-math">$T_{ACD}=\dfrac12\cdot 6\cdot 8\cdot\sin 75^\circ\approx 23{,}18$</div>
+    <div class="brok-math">$A=T_{ABC}+T_{ACD}\approx 39{,}63$</div>
+    <p><strong>Svar:</strong> ca. $39{,}6$</p>
+  </div>
+</section>
+
+<section class="brok-section" id="ars-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å bruke en vinkel som ikke ligger mellom sidene.</strong></p>
+    <p>I trekant $ABC$ med $a=5$, $b=8$ og $\angle A=40^\circ$ kan du ikke skrive $T=\dfrac12\cdot 5\cdot 8\cdot\sin 40^\circ$. Vinkel $A$ ligger mellom $b$ og $c$, ikke mellom $a$ og $b$. Du må først finne $C$ eller $c$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å glemme halvparten.</strong></p>
+    <div class="brok-math">$T\neq ab\sin C$</div>
+    <p>$ab\sin C$ er arealet av et parallellogram. Trekanten er halvparten. I eksempel 1 ville du fått $30$ i stedet for $15$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å glemme den stumpe vinkelen når du løser for $C$.</strong></p>
+    <p>$\sin C=\dfrac12$ gir både $30^\circ$ og $150^\circ$. Kalkulatoren viser bare $30^\circ$. Les oppgaven og avgjør om begge er mulige, eller om en opplysning velger ut den ene.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: kalkulatoren i radianer.</strong></p>
+    <p>$\dfrac12\cdot 12\cdot 7\cdot\sin 48$ i radianer gir ca. $-32{,}3$. Et negativt areal er et sikkert tegn på at noe er galt. Sjekk at du regner i grader.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: cosinus i stedet for sinus.</strong></p>
+    <p>Arealsetningen bruker alltid sinus. Med cosinus ville en stump vinkel gitt negativt areal, og en rett vinkel ville gitt arealet $0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Arealet kan aldri bli større enn $\dfrac12 ab$, fordi $\sin C\le 1$. Er svaret ditt større, har du gjort en feil.
+  </div>
+</section>
+
+<section class="brok-section" id="ars-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Oppgavene bruker vinkler med eksakte sinusverdier, som $30^\circ$, $45^\circ$, $60^\circ$, $120^\circ$, $135^\circ$ og $150^\circ$. Svar eksakt, for eksempel $10\sqrt3$.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
+  <ul class="brok-list">
+    <li><code>1/2*5*8*sin(120°)</code> gir det eksakte svaret $10\sqrt3$.</li>
+    <li><code>Løs(1/2*8*b*sin(150°)=24, b)</code> gir $b=12$.</li>
+    <li><code>asind(80/99)</code> gir ca. $53{,}91^\circ$ med ≈. Den stumpe løsningen er $180^\circ-53{,}91^\circ=126{,}09^\circ$.</li>
+    <li>I Grafikkfeltet kan du tegne trekanten med verktøyet <code>Mangekant</code> og lese av arealet i Algebrafeltet. Det er en fin kontroll.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> Husk <code>math.radians</code>. Python skriver punktum som desimaltegn.</p>
+  <pre><code>import math
+
+def areal(a, b, C):
+    return 0.5 * a * b * math.sin(math.radians(C))
+
+print(round(areal(12, 7, 48), 2))     # 31.21
+print(round(areal(5, 8, 120), 4))     # 17.3205
+
+T, a, b = 40, 9, 11
+C1 = math.degrees(math.asin(2 * T / (a * b)))
+print(round(C1, 2), round(180 - C1, 2))   # 53.91 126.09
+
+firkant = areal(7, 5, 110) + areal(6, 8, 75)
+print(round(firkant, 2))              # 39.63</code></pre>
+</section>
+
+<section class="brok-section" id="ars-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvilke tre opplysninger trenger du for å bruke arealsetningen direkte?</span></summary>
+    <div class="brok-sjekk-svar">To sider og vinkelen som ligger mellom dem (SVS).</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn arealet eksakt når to sider er $4$ og $9$ og vinkelen mellom dem er $45^\circ$.</span></summary>
+    <div class="brok-sjekk-svar">$T=\dfrac12\cdot 4\cdot 9\cdot\dfrac{\sqrt2}{2}=9\sqrt2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">To trekanter har begge sidene $6$ og $10$. Den ene har vinkelen $40^\circ$ mellom dem, den andre $140^\circ$. Hvilken har størst areal?</span></summary>
+    <div class="brok-sjekk-svar">De har like stort areal, fordi $\sin 140^\circ=\sin 40^\circ$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «$T=\dfrac12\cdot 6\cdot 8\cdot\cos 60^\circ=12$.»</span></summary>
+    <div class="brok-sjekk-svar">Det skal være sinus. $T=\dfrac12\cdot 6\cdot 8\cdot\dfrac{\sqrt3}{2}=12\sqrt3$. At svaret ble $12$, er en tilfeldighet fordi $\cos 60^\circ=\dfrac12$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">En trekant har sidene $4$ og $5$. Hva er det største arealet den kan ha, og for hvilken vinkel?</span></summary>
+    <div class="brok-sjekk-svar">$\sin C$ er størst, lik $1$, når $C=90^\circ$. Da er $T=\dfrac12\cdot 4\cdot 5=10$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du kjenner alle tre sidene i en trekant, men ingen vinkler. Kan du bruke arealsetningen med en gang?</span></summary>
+    <div class="brok-sjekk-svar">Nei. Du må først finne en vinkel, for eksempel med cosinussetningen i 7G. Deretter kan du bruke arealsetningen.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="ars-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7E">7E Arealsetningen</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.31">Oppgave 7.31</a></td><td>Areal med spiss vinkel</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.32">Oppgave 7.32</a></td><td>Eksakt areal med $30^\circ$ og $150^\circ$</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.33">Oppgave 7.33</a></td><td>Areal med stump vinkel</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.34">Oppgave 7.34</a></td><td>Finne vinkelen, to løsninger</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.35">Oppgave 7.35</a></td><td>Finne en ukjent side</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.36">Oppgave 7.36</a></td><td>Areal av parallellogram</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7E#oppgave-7.37">Oppgave 7.37</a></td><td>Sammensatt figur: tomt delt av en diagonal</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7OP#oppgave-7.OP4">Kapitteltest 7.OP4</a></td><td>Del 1: areal med eksakt verdi</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7OP#oppgave-7.OP8">Kapitteltest 7.OP8</a></td><td>Del 2: tomt med areal, side og vinkel</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Neste tema er <a href="/oppgaver/kap7/7F">7F Sinussetningen</a>.</p>
+</section>
+
+<section class="brok-section" id="ars-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Du finner</th><th>Slik</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$a$, $b$ og $C$</td><td>Arealet</td><td>$T=\dfrac12 ab\sin C$</td></tr>
+        <tr><td>$T$, $a$ og $C$</td><td>Siden $b$</td><td>$b=\dfrac{2T}{a\sin C}$</td></tr>
+        <tr><td>$T$, $a$ og $b$</td><td>Vinkelen $C$</td><td>$\sin C=\dfrac{2T}{ab}$, sjekk $180^\circ-C$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Vinkelen må ligge mellom de to sidene du bruker.</li>
+    <li>Setningen gjelder for spisse, rette og stumpe vinkler, fordi høyden alltid er $b\sin C$.</li>
+    <li>Sammensatte figurer deler du i trekanter.</li>
+  </ul>
+  <p>Skriver vi arealet på tre måter og deler på $\dfrac12 abc$, får vi sinussetningen. Den er temaet i 7F.</p>
+</section>

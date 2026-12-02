@@ -1,0 +1,469 @@
+<p class="brok-lead">Sinussetningen krever at du kjenner en side og vinkelen motsatt den. Kjenner du i stedet to sider og vinkelen mellom dem, eller alle tre sidene, trenger du cosinussetningen. Den er Pytagoras med et korreksjonsledd for vinkler som ikke er rette. Til slutt i delkapitlet samler vi alle metodene fra kapittel 7, slik at du raskt ser hvilken du skal velge.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#cos-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#cos-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#cos-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#cos-setninger" class="brok-nav-card"><span>4</span>Setningen og metodevalg</a>
+  <a href="#cos-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#cos-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#cos-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#cos-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#cos-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#cos-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#cos-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="cos-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å bruke cosinussetningen til å finne en side når du kjenner to sider og vinkelen mellom dem (SVS)</li>
+    <li>å bruke cosinussetningen til å finne en vinkel når du kjenner alle tre sidene (SSS)</li>
+    <li>å bevise cosinussetningen for spisse, rette og stumpe vinkler</li>
+    <li>å forklare hvorfor cosinussetningen alltid gir én bestemt vinkel, og hvordan fortegnet avslører en stump vinkel</li>
+    <li>å velge riktig metode blant Pytagoras, sinus, cosinus og tangens, arealsetningen, sinussetningen og cosinussetningen</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="cos-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Pytagorassetningen. Se <a href="/oppgaver/kap7/7A">7A Pytagorassetningen</a>.</li>
+    <li>Cosinus til stumpe vinkler, $\cos(180^\circ-v)=-\cos v$, og at $\cos v=k$ har én løsning. Se <a href="/oppgaver/kap7/7D">7D Generell definisjon av sin v og cos v</a>.</li>
+    <li>Sinussetningen og arealsetningen. Se <a href="/oppgaver/kap7/7F">7F Sinussetningen</a> og <a href="/oppgaver/kap7/7E">7E Arealsetningen</a>.</li>
+    <li>Første kvadratsetning, $(a-x)^2=a^2-2ax+x^2$. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetningene</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="cos-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: Pytagoras med et korreksjonsledd</h5>
+  <p>I en rettvinklet trekant er $c^2=a^2+b^2$, der $c$ ligger motsatt den rette vinkelen. Hvis vinkelen $C$ mellom $a$ og $b$ er mindre enn $90^\circ$, klemmes sidene sammen, og $c$ blir kortere. Hvis $C$ er større enn $90^\circ$, åpnes trekanten, og $c$ blir lengre. Cosinussetningen sier nøyaktig hvor mye:</p>
+  <div class="brok-math">$c^2=a^2+b^2-2ab\cos C$</div>
+  <p>For en spiss vinkel er $\cos C\gt 0$, så vi trekker fra noe. For en stump vinkel er $\cos C\lt 0$, og leddet $-2ab\cos C$ blir positivt. For $C=90^\circ$ er $\cos C=0$, og vi får Pytagoras igjen.</p>
+  <figure class="fm-figur" id="fig-7G-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 412" role="img" aria-labelledby="t-7G-1 d-7G-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7G-1">Utledning av cosinussetningen med høyden h</title>
+<desc id="d-7G-1">En trekant ABC med grunnlinja c = AB. Høyden h fra C står vinkelrett på grunnlinja og deler den i to deler: x fra A til fotpunktet og c − x fra fotpunktet til B. Høyden deler trekanten i to rettvinklede trekanter. Den venstre har hypotenus b, og Pytagoras gir b² = x² + h². Den høyre har hypotenus a, og gir a² = (c − x)² + h². Når vi ganger ut og setter inn x² + h² = b² og x = b · cos A, får vi cosinussetningen a² = b² + c² − 2bc · cos A.</desc>
+<path d="M80 238 L217.66 238 L217.66 41.4 Z" fill="#009E73" fill-opacity="0.18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M217.66 238 L400 238 L217.66 41.4 Z" fill="#D55E00" fill-opacity="0.13" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 238 L400 238 L217.66 41.4 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="217.66" y1="41.4" x2="217.66" y2="238" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-dasharray="6 4" stroke-linecap="butt"/>
+<path d="M230.66 238 L230.66 225 L217.66 225" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M80 238 L110 238 A30 30 0 0 0 97.21 213.43 Z" fill="var(--fig-ink,#222)" fill-opacity="0.15" stroke="none"/>
+<path d="M110 238 A30 30 0 0 0 97.21 213.43" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="135.55" y="135.5" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="321.44" y="133.1" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="229.77" y="144.8" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="65.15" y="246.07" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="414.48" y="246" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan></text>
+<text x="217.66" y="30" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">C</tspan></text>
+<line x1="88" y1="258" x2="209.66" y2="258" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<path d="M216.66 258 L208.66 261.5 L208.66 254.5 Z" fill="var(--fig-ink,#222)"/>
+<path d="M81 258 L89 254.5 L89 261.5 Z" fill="var(--fig-ink,#222)"/>
+<text x="148.83" y="276.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<line x1="225.66" y1="258" x2="392" y2="258" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<path d="M399 258 L391 261.5 L391 254.5 Z" fill="var(--fig-ink,#222)"/>
+<path d="M218.66 258 L226.66 254.5 L226.66 261.5 Z" fill="var(--fig-ink,#222)"/>
+<text x="308.83" y="276.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan> − <tspan font-style="italic">x</tspan></text>
+<line x1="80" y1="246" x2="80" y2="265" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="217.66" y1="246" x2="217.66" y2="265" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="400" y1="246" x2="400" y2="265" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="130" y="314" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = </tspan><tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> + </tspan><tspan font-style="italic">h</tspan><tspan font-size="16" dy="-7.2">2</tspan></text>
+<text x="345" y="314" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = (</tspan><tspan font-style="italic">c</tspan> − <tspan font-style="italic">x</tspan>)<tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> + </tspan><tspan font-style="italic">h</tspan><tspan font-size="16" dy="-7.2">2</tspan></text>
+<text x="240" y="348" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> − 2</tspan><tspan font-style="italic">cx</tspan> + <tspan font-style="italic">x</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> + </tspan><tspan font-style="italic">h</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> − 2</tspan><tspan font-style="italic">cx</tspan> + <tspan font-style="italic">b</tspan><tspan font-size="16" dy="-7.2">2</tspan></text>
+<text x="240" y="382" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">Med <tspan font-style="italic">x</tspan> = <tspan font-style="italic">b</tspan> ⋅ cos <tspan font-style="italic">A</tspan> får vi  <tspan font-style="italic">a</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> = </tspan><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> + </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> − 2</tspan><tspan font-style="italic">bc</tspan> ⋅ cos <tspan font-style="italic">A</tspan></text>
+</svg>
+    <figcaption>Høyden $h$ deler trekanten i to rettvinklede trekanter. Pytagoras i begge og $x=b\cos A$ gir cosinussetningen.</figcaption>
+  </figure>
+  <h5>Steg 2: finne en side (SVS)</h5>
+  <p>Kjenner du to sider og vinkelen mellom dem, setter du rett inn og tar kvadratroten. Den ukjente siden er den som ligger motsatt den kjente vinkelen. Det finnes alltid nøyaktig én løsning.</p>
+  <h5>Steg 3: finne en vinkel (SSS)</h5>
+  <p>Kjenner du alle tre sidene, løser du setningen for $\cos C$:</p>
+  <div class="brok-math">$\cos C=\dfrac{a^2+b^2-c^2}{2ab}$</div>
+  <p>Her er det ingen tvetydighet. Fra 7D vet du at $\cos C=k$ har nøyaktig én løsning mellom $0^\circ$ og $180^\circ$. Er telleren negativ, er $C$ stump. Det er den store fordelen framfor sinussetningen når du skal finne den største vinkelen i en trekant.</p>
+  <h5>Steg 4: velge metode</h5>
+  <p>Start alltid med en skisse, og merk av hva du kjenner. Spør deg så:</p>
+  <ul class="brok-list">
+    <li>Er trekanten rettvinklet? Bruk Pytagoras og definisjonene av sinus, cosinus og tangens fra 7A og 7C.</li>
+    <li>Kjenner du et par med en side og den motstående vinkelen? Bruk sinussetningen. Hvis det er SSV og du skal finne en vinkel, sjekk om det finnes to trekanter.</li>
+    <li>Kjenner du to sider og vinkelen mellom (SVS), eller tre sider (SSS)? Bruk cosinussetningen.</li>
+    <li>Spør oppgaven etter arealet? Bruk arealsetningen når du kjenner to sider og vinkelen mellom dem. Ellers finner du først de målene som mangler.</li>
+  </ul>
+  <figure class="fm-figur" id="fig-7G-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 408" role="img" aria-labelledby="t-7G-2 d-7G-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7G-2">Flytskjema: hvilken setning skal du bruke i trekanten?</title>
+<desc id="d-7G-2">Et flytskjema med fire spørsmål under hverandre til venstre og svarene til høyre. 1: Er trekanten rettvinklet, og er bare sider med? Ja: bruk Pytagoras, a² + b² = c². Nei: gå videre. 2: Er trekanten rettvinklet, og er en vinkel med? Ja: bruk SOH CAH TOA, altså sinus, cosinus eller tangens. Nei: gå videre. 3: Skal du finne arealet? Ja: bruk arealsetningen, T = ½ab sin C. Nei: gå videre. 4: Kjenner du en side og vinkelen rett overfor den? Ja: bruk sinussetningen, a/sin A = b/sin B. Nei: bruk cosinussetningen, a² = b² + c² − 2bc cos A. Den passer når du kjenner to sider og vinkelen mellom dem, eller alle tre sidene.</desc>
+<rect x="8" y="6" width="224" height="56" rx="8" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="120" y="29" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Rettvinklet trekant,</text>
+<text x="120" y="51" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">og bare sider?</text>
+<rect x="278" y="5" width="194" height="58" rx="8" fill="#009E73" fill-opacity="0.12" stroke="#009E73" stroke-width="1.6"/>
+<text x="375" y="26" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Pytagoras</text>
+<text x="375" y="51" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> + </tspan><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> = </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-6.8">2</tspan></text>
+<line x1="232" y1="34" x2="269" y2="34" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M277 34 L268 38 L268 30 Z" fill="var(--fig-ink,#222)"/>
+<text x="255" y="25" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">ja</text>
+<line x1="120" y1="62" x2="120" y2="81" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M120 89 L116 80 L124 80 Z" fill="var(--fig-ink,#222)"/>
+<text x="130" y="81" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">nei</text>
+<rect x="8" y="90" width="224" height="56" rx="8" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="120" y="113" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Rettvinklet trekant,</text>
+<text x="120" y="135" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">og en vinkel er med?</text>
+<rect x="278" y="89" width="194" height="58" rx="8" fill="#009E73" fill-opacity="0.12" stroke="#009E73" stroke-width="1.6"/>
+<text x="375" y="110" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">SOH CAH TOA</text>
+<text x="375" y="135" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">sin, cos eller tan</text>
+<line x1="232" y1="118" x2="269" y2="118" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M277 118 L268 122 L268 114 Z" fill="var(--fig-ink,#222)"/>
+<text x="255" y="109" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">ja</text>
+<line x1="120" y1="146" x2="120" y2="165" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M120 173 L116 164 L124 164 Z" fill="var(--fig-ink,#222)"/>
+<text x="130" y="165" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">nei</text>
+<rect x="8" y="174" width="224" height="56" rx="8" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="120" y="197" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Skal du finne</text>
+<text x="120" y="219" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">arealet?</text>
+<rect x="278" y="165" width="194" height="74" rx="8" fill="#CC79A7" fill-opacity="0.12" stroke="#CC79A7" stroke-width="1.6"/>
+<text x="375" y="186" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Arealsetningen</text>
+<text x="321.73" y="219" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">T</tspan> =</text>
+<text x="361.63" y="209.4" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="361.63" y="228.92" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="355.13" y1="214.2" x2="368.13" y2="214.2" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="373.63" y="219" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">ab</tspan> sin <tspan font-style="italic">C</tspan></text>
+<line x1="232" y1="202" x2="269" y2="202" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M277 202 L268 206 L268 198 Z" fill="var(--fig-ink,#222)"/>
+<text x="255" y="193" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">ja</text>
+<line x1="120" y1="230" x2="120" y2="249" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M120 257 L116 248 L124 248 Z" fill="var(--fig-ink,#222)"/>
+<text x="130" y="249" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">nei</text>
+<rect x="8" y="258" width="224" height="56" rx="8" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="120" y="281" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Kjent side og vinkelen</text>
+<text x="120" y="303" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">rett overfor?</text>
+<rect x="278" y="249" width="194" height="74" rx="8" fill="#D55E00" fill-opacity="0.12" stroke="#D55E00" stroke-width="1.6"/>
+<text x="375" y="270" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Sinussetningen</text>
+<text x="343.32" y="293.4" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="343.32" y="312.92" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">A</tspan></text>
+<line x1="323.05" y1="298.2" x2="363.59" y2="298.2" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="369.09" y="303" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="406.99" y="293.4" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="406.99" y="312.92" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">B</tspan></text>
+<line x1="387.04" y1="298.2" x2="426.95" y2="298.2" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="232" y1="286" x2="269" y2="286" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M277 286 L268 290 L268 282 Z" fill="var(--fig-ink,#222)"/>
+<text x="255" y="277" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">ja</text>
+<line x1="120" y1="314" x2="120" y2="333" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M120 341 L116 332 L124 332 Z" fill="var(--fig-ink,#222)"/>
+<text x="130" y="333" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">nei</text>
+<rect x="8" y="342" width="464" height="64" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="19.28" y="365" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Cosinussetningen</text>
+<text x="162.11" y="365" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(to sider og vinkelen mellom, eller tre sider)</text>
+<text x="240" y="391" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> = </tspan><tspan font-style="italic">b</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> + </tspan><tspan font-style="italic">c</tspan><tspan font-size="16" dy="-6.8">2</tspan><tspan dy="6.8"> − 2</tspan><tspan font-style="italic">bc</tspan> ⋅ cos <tspan font-style="italic">A</tspan></text>
+</svg>
+    <figcaption>Hvilken setning skal du bruke? Følg spørsmålene ovenfra og ned.</figcaption>
+  </figure>
+</section>
+
+<section class="brok-section" id="cos-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Cosinussetningen og metodevalg</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Cosinussetningen</strong>
+    <p>I en trekant $ABC$ med sider $a$, $b$ og $c$ motsatt vinklene $A$, $B$ og $C$ er</p>
+    <div class="brok-math">$a^2=b^2+c^2-2bc\cos A$</div>
+    <div class="brok-math">$b^2=a^2+c^2-2ac\cos B$</div>
+    <div class="brok-math">$c^2=a^2+b^2-2ab\cos C$</div>
+    <p>Løst for vinkelen: $\cos C=\dfrac{a^2+b^2-c^2}{2ab}$, og tilsvarende for $A$ og $B$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Spiss, rett eller stump?</strong>
+    <p>La $c$ være den lengste siden. Fortegnet til $a^2+b^2-c^2$ bestemmer vinkelen $C$ og dermed typen trekant:</p>
+    <ul class="brok-list">
+      <li>$a^2+b^2\gt c^2$: $C$ er spiss, og trekanten er spissvinklet.</li>
+      <li>$a^2+b^2=c^2$: $C=90^\circ$.</li>
+      <li>$a^2+b^2\lt c^2$: $C$ er stump.</li>
+    </ul>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Metode</th><th>Merk deg</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Rettvinklet trekant</td><td>Pytagoras, $\sin$, $\cos$, $\tan$</td><td>Raskest når det går</td></tr>
+        <tr><td>VVS eller VSV</td><td>Sinussetningen</td><td>Finn den tredje vinkelen først</td></tr>
+        <tr><td>SSV, finn vinkel</td><td>Sinussetningen</td><td>$0$, $1$ eller $2$ trekanter</td></tr>
+        <tr><td>SVS</td><td>Cosinussetningen</td><td>Gir den tredje siden</td></tr>
+        <tr><td>SSS</td><td>Cosinussetningen</td><td>Gir vinkelen entydig</td></tr>
+        <tr><td>SVS, finn areal</td><td>Arealsetningen</td><td>Vinkelen mellom sidene</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="cos-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <p>Vi beviser $c^2=a^2+b^2-2ab\cos C$. Plasser trekanten slik at $a=BC$ ligger vannrett. Trekk høyden $h$ fra $A$ ned på linja gjennom $B$ og $C$, med fotpunkt $D$. Da er trekantene $ADC$ og $ADB$ rettvinklet i $D$, og vi kan bruke Pytagoras i begge. La $x=CD$ være avstanden fra $C$ til fotpunktet.</p>
+  <h5>Tilfelle 1: $C$ er spiss</h5>
+  <p>Fotpunktet $D$ ligger på samme side av $C$ som $B$. I trekant $ADC$ er $b$ hypotenus og $x$ hosliggende katet til $C$. Derfor er $x=b\cos C$. Pytagoras i trekant $ADC$ gir</p>
+  <div class="brok-math">$h^2=b^2-x^2$</div>
+  <p>Avstanden fra $D$ til $B$ er $a-x$ hvis $D$ ligger mellom $C$ og $B$, og $x-a$ hvis $D$ ligger forbi $B$. Kvadratet er det samme i begge tilfeller, $(a-x)^2$. Pytagoras i trekant $ADB$ gir</p>
+  <div class="brok-math">$c^2=h^2+(a-x)^2=b^2-x^2+a^2-2ax+x^2=a^2+b^2-2ax$</div>
+  <p>Setter vi inn $x=b\cos C$, får vi $c^2=a^2+b^2-2ab\cos C$.</p>
+  <h5>Tilfelle 2: $C=90^\circ$</h5>
+  <p>Da er $D=C$, og trekanten er rettvinklet. Pytagoras gir $c^2=a^2+b^2$. Siden $\cos 90^\circ=0$, er dette det samme som $c^2=a^2+b^2-2ab\cos C$.</p>
+  <h5>Tilfelle 3: $C$ er stump</h5>
+  <p>Nå ligger $D$ på forlengelsen av $BC$ på den andre siden av $C$. I trekant $ADC$ er vinkelen ved $C$ nabovinkelen $180^\circ-C$. Derfor er</p>
+  <div class="brok-math">$x=CD=b\cos(180^\circ-C)=-b\cos C$</div>
+  <p>Legg merke til at $x$ er positiv, fordi $\cos C\lt 0$. Avstanden fra $D$ til $B$ er nå $a+x$. Pytagoras i trekant $ADC$ og $ADB$ gir</p>
+  <div class="brok-math">$c^2=h^2+(a+x)^2=b^2-x^2+a^2+2ax+x^2=a^2+b^2+2ax$</div>
+  <p>Med $x=-b\cos C$ blir $2ax=-2ab\cos C$, og igjen er $c^2=a^2+b^2-2ab\cos C$.</p>
+  <h5>Et kortere bevis med enhetssirkelen</h5>
+  <p>Legg $C$ i origo og $B$ i punktet $(a,0)$. Siden $CA=b$ danner vinkelen $C$ med $x$-aksen, er $A=(b\cos C,\ b\sin C)$ etter definisjonen i 7D. Det gjelder også når $C$ er stump. Avstanden fra $A$ til $B$ er $c$:</p>
+  <div class="brok-math">$c^2=(b\cos C-a)^2+(b\sin C)^2=b^2\cos^2 C-2ab\cos C+a^2+b^2\sin^2 C$</div>
+  <div class="brok-math">$c^2=a^2+b^2(\sin^2 C+\cos^2 C)-2ab\cos C=a^2+b^2-2ab\cos C$</div>
+  <p>Her brukte vi enhetsformelen $\sin^2 C+\cos^2 C=1$. Dette beviset trenger ingen tilfeller, fordi definisjonen fra 7D allerede tar seg av stumpe vinkler.</p>
+  <h5>Hvorfor er vinkelen entydig?</h5>
+  <p>Når $C$ øker fra $0^\circ$ til $180^\circ$, avtar $\cos C$ hele veien fra $1$ til $-1$. Hver verdi av $\cos C$ hører derfor til nøyaktig én vinkel. Når tre sider er gitt, ligger trekanten fast, og cosinussetningen gir den ene vinkelen som passer.</p>
+</section>
+
+<section class="brok-section" id="cos-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> I trekant $ABC$ er $a=3$, $b=8$ og $\angle C=60^\circ$. Finn $c$.</p>
+    <p><em>Tenk slik:</em> Vinkelen ligger mellom de to kjente sidene (SVS). Bruk $\cos 60^\circ=\dfrac12$.</p>
+    <div class="brok-math">$c^2=3^2+8^2-2\cdot 3\cdot 8\cdot\dfrac12=9+64-24=49$</div>
+    <p><strong>Svar:</strong> $c=7$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> To sider i en trekant er $7$ og $10$, og vinkelen mellom dem er $42^\circ$. Finn den tredje siden.</p>
+    <p><em>Tenk slik:</em> SVS. Regn ut hele høyresiden før du tar kvadratroten.</p>
+    <div class="brok-math">$x^2=7^2+10^2-2\cdot 7\cdot 10\cdot\cos 42^\circ=149-140\cos 42^\circ\approx 44{,}96$</div>
+    <div class="brok-math">$x\approx\sqrt{44{,}96}\approx 6{,}71$</div>
+    <p><strong>Svar:</strong> ca. $6{,}71$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> I trekant $ABC$ er $a=5$, $b=6$ og $\angle C=130^\circ$. Finn $c$.</p>
+    <p><em>Tenk slik:</em> Vinkelen er stump, så $\cos C\lt 0$. Leddet $-2ab\cos C$ blir positivt, og $c$ blir lengre enn ved Pytagoras.</p>
+    <div class="brok-math">$c^2=25+36-60\cos 130^\circ\approx 61+38{,}57=99{,}57$</div>
+    <div class="brok-math">$c\approx 9{,}98$</div>
+    <p>Kontroll: $\sqrt{61}\approx 7{,}81$. Med en stump vinkel må $c$ være lengre enn dette, og det er det.</p>
+    <p><strong>Svar:</strong> $c\approx 9{,}98$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En trekant har sidene $7$, $8$ og $13$. Finn den største vinkelen.</p>
+    <p><em>Tenk slik:</em> Den største vinkelen ligger motsatt den lengste siden, $13$. Løs for cosinus.</p>
+    <div class="brok-math">$\cos C=\dfrac{7^2+8^2-13^2}{2\cdot 7\cdot 8}=\dfrac{49+64-169}{112}=\dfrac{-56}{112}=-\dfrac12$</div>
+    <p>Fra 7D: $\cos C=-\dfrac12=-\cos 60^\circ=\cos 120^\circ$.</p>
+    <p><strong>Svar:</strong> $C=120^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En trekant har sidene $a=6$, $b=9$ og $c=12$. Finn alle vinklene.</p>
+    <p><em>Tenk slik:</em> SSS. Bruk cosinussetningen to ganger, og vinkelsummen til slutt. Finn gjerne den største vinkelen med cosinussetningen, så slipper du å tenke på stumpe vinkler etterpå.</p>
+    <div class="brok-math">$\cos C=\dfrac{36+81-144}{2\cdot 6\cdot 9}=\dfrac{-27}{108}=-0{,}25 \quad\Rightarrow\quad C\approx 104{,}5^\circ$</div>
+    <div class="brok-math">$\cos A=\dfrac{81+144-36}{2\cdot 9\cdot 12}=\dfrac{189}{216}=0{,}875 \quad\Rightarrow\quad A\approx 29{,}0^\circ$</div>
+    <div class="brok-math">$B=180^\circ-104{,}5^\circ-29{,}0^\circ=46{,}5^\circ$</div>
+    <p>Kontroll med cosinussetningen: $\cos B=\dfrac{36+144-81}{2\cdot 6\cdot 12}=\dfrac{99}{144}$ gir $B\approx 46{,}6^\circ$. Avviket på $0{,}1^\circ$ kommer av avrunding.</p>
+    <p><strong>Svar:</strong> $A\approx 29{,}0^\circ$, $B\approx 46{,}6^\circ$ og $C\approx 104{,}5^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Er trekanten med sidene $7$, $9$ og $12$ spissvinklet, rettvinklet eller stumpvinklet?</p>
+    <p><em>Tenk slik:</em> Bare den største vinkelen kan være stump. Se på fortegnet til $a^2+b^2-c^2$ med $c=12$.</p>
+    <div class="brok-math">$7^2+9^2-12^2=49+81-144=-14\lt 0$</div>
+    <div class="brok-math">$\cos C=\dfrac{-14}{2\cdot 7\cdot 9}=-\dfrac{14}{126}=-\dfrac19$</div>
+    <p><strong>Svar:</strong> Trekanten er stumpvinklet, fordi $\cos C\lt 0$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> I trekant $ABC$ er $a=4$, $b=2\sqrt3$ og $\angle C=150^\circ$. Finn $c$ eksakt.</p>
+    <p><em>Tenk slik:</em> $\cos 150^\circ=-\dfrac{\sqrt3}{2}$. Pass på fortegnene: minus ganger minus blir pluss.</p>
+    <div class="brok-math">$c^2=4^2+(2\sqrt3)^2-2\cdot 4\cdot 2\sqrt3\cdot\left(-\dfrac{\sqrt3}{2}\right)$</div>
+    <div class="brok-math">$c^2=16+12+8\sqrt3\cdot\sqrt3=28+24=52$</div>
+    <div class="brok-math">$c=\sqrt{52}=\sqrt{4\cdot 13}=2\sqrt{13}$</div>
+    <p><strong>Svar:</strong> $c=2\sqrt{13}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> I trekant $ABC$ er $a=8$, $b=11$ og $\angle C=35^\circ$. Finn $c$, $\angle A$ og $\angle B$.</p>
+    <p><em>Tenk slik:</em> SVS, så start med cosinussetningen. Den største vinkelen ligger motsatt den lengste siden $b$, og den kan være stump. Finn derfor $A$ først, og $B$ med vinkelsummen.</p>
+    <div class="brok-math">$c^2=64+121-176\cos 35^\circ\approx 40{,}83 \quad\Rightarrow\quad c\approx 6{,}39$</div>
+    <div class="brok-math">$\cos A=\dfrac{b^2+c^2-a^2}{2bc}=\dfrac{121+40{,}83-64}{2\cdot 11\cdot 6{,}39}\approx 0{,}696 \quad\Rightarrow\quad A\approx 45{,}9^\circ$</div>
+    <div class="brok-math">$B=180^\circ-35^\circ-45{,}9^\circ=99{,}1^\circ$</div>
+    <p>Vinkel $B$ er stump. Hadde du funnet $B$ med sinussetningen, ville kalkulatoren gitt $80{,}9^\circ$, og du måtte selv sett at det riktige svaret er $180^\circ-80{,}9^\circ$.</p>
+    <p><strong>Svar:</strong> $c\approx 6{,}39$, $A\approx 45{,}9^\circ$ og $B\approx 99{,}1^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> I trekant $ABC$ er $\angle A=40^\circ$, $a=7$ og $b=10$. Finn $c$ med cosinussetningen, og sammenlign med det tvetydige tilfellet i 7F.</p>
+    <p><em>Tenk slik:</em> Skriv cosinussetningen for den kjente vinkelen $A$. Da blir $c$ den ukjente i en andregradslikning.</p>
+    <div class="brok-math">$a^2=b^2+c^2-2bc\cos A \quad\Rightarrow\quad 49=100+c^2-20c\cos 40^\circ$</div>
+    <div class="brok-math">$c^2-20\cos 40^\circ\cdot c+51=0 \quad\Rightarrow\quad c^2-15{,}32c+51=0$</div>
+    <div class="brok-math">$c=\dfrac{15{,}32\pm\sqrt{15{,}32^2-4\cdot 51}}{2} \quad\Rightarrow\quad c_1\approx 10{,}43,\quad c_2\approx 4{,}89$</div>
+    <p>Begge røttene er positive, så begge gir en trekant. Det er de samme to trekantene som i eksempel 7 i 7F. Det tvetydige tilfellet viser seg her som to positive løsninger av en andregradslikning.</p>
+    <p><strong>Svar:</strong> $c\approx 10{,}4$ eller $c\approx 4{,}89$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-2">Middels</span> Velg metode, og finn det oppgaven spør etter.</p>
+    <p>(a) En trekant har sidene $9$ og $12$ med vinkelen $90^\circ$ mellom. Finn den tredje siden. (b) $\angle A=35^\circ$, $\angle B=75^\circ$ og $a=6$. Finn $b$. (c) Sidene er $5$, $6$ og $9$. Finn den største vinkelen.</p>
+    <p><em>Tenk slik:</em> Rettvinklet? Kjent par? SVS eller SSS?</p>
+    <div class="brok-math">$\text{(a)}\ \text{Pytagoras:}\ \sqrt{81+144}=\sqrt{225}=15$</div>
+    <div class="brok-math">$\text{(b)}\ \text{Sinussetningen:}\ b=\dfrac{6\sin 75^\circ}{\sin 35^\circ}\approx 10{,}10$</div>
+    <div class="brok-math">$\text{(c)}\ \text{Cosinussetningen:}\ \cos C=\dfrac{25+36-81}{60}=-\dfrac13 \quad\Rightarrow\quad C\approx 109{,}5^\circ$</div>
+    <p><strong>Svar:</strong> (a) $15$ (b) ca. $10{,}1$ (c) ca. $109{,}5^\circ$</p>
+  </div>
+</section>
+
+<section class="brok-section" id="cos-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: feil regnerekkefølge.</strong></p>
+    <div class="brok-math">$7^2+10^2-2\cdot 7\cdot 10\cdot\cos 42^\circ\neq (49+100-140)\cdot\cos 42^\circ$</div>
+    <p>Multiplikasjon kommer før subtraksjon. Regn ut $140\cos 42^\circ\approx 104{,}04$ først, og trekk det fra $149$. Venstre side gir ca. $44{,}96$, høyre side ca. $6{,}69$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: fortegnsfeil med stump vinkel.</strong></p>
+    <p>Når $C=130^\circ$, er $\cos C\approx -0{,}643$. Da blir $-2ab\cos C$ <em>positivt</em>. Skriver du $c^2=61-38{,}57$, har du mistet et minustegn. Kontroll: med stump vinkel skal $c^2$ være større enn $a^2+b^2$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: feil vinkel i formelen.</strong></p>
+    <p>I $c^2=a^2+b^2-2ab\cos C$ må $C$ være vinkelen mellom $a$ og $b$, altså motsatt den siden du regner ut. Merk av i en skisse hvilken side som står alene på venstre side.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å finne den største vinkelen med sinussetningen.</strong></p>
+    <p>I eksempel 8 gir sinussetningen $\sin B\approx 0{,}987$ og $B\approx 80{,}9^\circ$, men riktig svar er $99{,}1^\circ$. Finn den største vinkelen med cosinussetningen, eller finn de minste vinklene først og den største med vinkelsummen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å glemme kvadratroten.</strong></p>
+    <p>$c^2=49$ betyr $c=7$, ikke $c=49$. Sjekk at svaret passer i trekanten: en side må være kortere enn summen av de to andre.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Den lengste siden skal ligge motsatt den største vinkelen, og vinkelsummen skal være $180^\circ$.
+  </div>
+</section>
+
+<section class="brok-section" id="cos-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Oppgavene bruker vinkler som $60^\circ$, $90^\circ$, $120^\circ$, $135^\circ$ og $150^\circ$, og sider der kvadratene går greit å regne ut. Vis innsettingen i formelen, og forenkle røtter, for eksempel $\sqrt{52}=2\sqrt{13}$.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
+  <ul class="brok-list">
+    <li><code>sqrt(3^2+8^2-2*3*8*cos(60°))</code> gir $7$.</li>
+    <li><code>acosd((7^2+8^2-13^2)/(2*7*8))</code> gir $120^\circ$.</li>
+    <li><code>Løs(7^2 = 10^2 + c^2 - 2*10*c*cos(40°), c)</code> og ≈ gir $c\approx 4{,}89$ og $c\approx 10{,}43$.</li>
+    <li>Skriv opp setningen og innsettingen i besvarelsen, ikke bare CAS-linja.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> Python skriver punktum som desimaltegn.</p>
+  <pre><code>import math
+
+def side(a, b, C):
+    return math.sqrt(a**2 + b**2 - 2*a*b*math.cos(math.radians(C)))
+
+def vinkel(a, b, c):
+    return math.degrees(math.acos((a**2 + b**2 - c**2) / (2*a*b)))
+
+print(round(side(7, 10, 42), 2))     # 6.71
+print(round(side(5, 6, 130), 2))     # 9.98
+print(round(vinkel(7, 8, 13), 2))    # 120.0
+print(round(vinkel(6, 9, 12), 2))    # 104.48</code></pre>
+  <p>Funksjonen <code>vinkel(a, b, c)</code> gir vinkelen motsatt den tredje siden $c$.</p>
+</section>
+
+<section class="brok-section" id="cos-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva blir cosinussetningen når $C=90^\circ$?</span></summary>
+    <div class="brok-sjekk-svar">$\cos 90^\circ=0$, så $c^2=a^2+b^2$. Det er Pytagoras.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn $c$ eksakt når $a=5$, $b=8$ og $\angle C=60^\circ$.</span></summary>
+    <div class="brok-sjekk-svar">$c^2=25+64-2\cdot 5\cdot 8\cdot\dfrac12=89-40=49$, så $c=7$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Uten å finne vinkelen: Er trekanten med sidene $5$, $12$ og $14$ stumpvinklet?</span></summary>
+    <div class="brok-sjekk-svar">Ja. $25+144=169\lt 196=14^2$, så vinkelen motsatt $14$ er stump.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «$c^2=4^2+5^2-2\cdot 4\cdot 5\cos 120^\circ=41-20=21$.»</span></summary>
+    <div class="brok-sjekk-svar">$\cos 120^\circ=-\dfrac12$, så $-40\cos 120^\circ=+20$. Riktig er $c^2=41+20=61$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hvorfor gir cosinussetningen aldri to mulige vinkler, slik sinussetningen kan gjøre?</span></summary>
+    <div class="brok-sjekk-svar">Fordi $\cos v$ avtar fra $1$ til $-1$ når $v$ går fra $0^\circ$ til $180^\circ$. Hver verdi treffes bare én gang.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du kjenner $\angle A=50^\circ$, $\angle C=70^\circ$ og $b=9$. Hvilken metode velger du for å finne $a$?</span></summary>
+    <div class="brok-sjekk-svar">Sinussetningen. Finn $B=60^\circ$ med vinkelsummen. Da har du paret $b$ og $B$, og $a=\dfrac{9\sin 50^\circ}{\sin 60^\circ}\approx 7{,}96$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="cos-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7G">7G Cosinussetningen</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.45">Oppgave 7.45</a></td><td>Eksakt side med $60^\circ$</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.46">Oppgave 7.46</a></td><td>Alle vinklene fra tre sider</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.47">Oppgave 7.47</a></td><td>Største vinkel eksakt</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.48">Oppgave 7.48</a></td><td>Avstand mellom to båter</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.49">Oppgave 7.49</a></td><td>Pytagoras som spesialtilfelle</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.50">Oppgave 7.50</a></td><td>Løs hele trekanten fra SVS</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7G#oppgave-7.51">Oppgave 7.51</a></td><td>Spiss-, rett- eller stumpvinklet</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7OP#oppgave-7.OP5">Kapitteltest 7.OP5</a></td><td>Del 1: vinkel fra tre sider</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7OP#oppgave-7.OP8">Kapitteltest 7.OP8</a></td><td>Del 2: side, areal og vinkel i en tomt</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7SM#oppgave-7.S4">Sammendrag 7.S4</a></td><td>Metodevalg mellom de tre setningene</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Hele kapitteltesten finner du i <a href="/oppgaver/kap7/7OP">Kapitteltest</a>.</p>
+</section>
+
+<section class="brok-section" id="cos-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Du finner</th><th>Formel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$a$, $b$ og $C$ (SVS)</td><td>Siden $c$</td><td>$c^2=a^2+b^2-2ab\cos C$</td></tr>
+        <tr><td>$a$, $b$ og $c$ (SSS)</td><td>Vinkelen $C$</td><td>$\cos C=\dfrac{a^2+b^2-c^2}{2ab}$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Cosinussetningen er Pytagoras med korreksjonsleddet $-2ab\cos C$.</li>
+    <li>Negativ $\cos C$ betyr stump vinkel. Vinkelen er alltid entydig.</li>
+    <li>Velg metode etter hva du kjenner: rettvinklet trekant, kjent par, SVS eller SSS.</li>
+  </ul>
+  <p>Med 7A–7G kan du nå løse enhver trekant som er bestemt av tre mål, der minst ett av målene er en side. Test deg selv i <a href="/oppgaver/kap7/7OP">kapitteltesten</a>.</p>
+</section>

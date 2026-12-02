@@ -1,10 +1,10 @@
-<p class="brok-lead">En andregradsfunksjon $ax^2+bx+c$ har tre ukjente tall. Tre punkter med ulike $x$-verdier, som ikke ligger på en rett linje, låser den. Her lærer du å finne funksjonen fra tre punkter med et likningssett, eller raskere fra nullpunktene med faktorform, og å bruke modellen til å svare på spørsmål. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En andregradsfunksjon $f(x)=ax^2+bx+c$ har tre tall vi ikke kjenner, $a$, $b$ og $c$. I 5C lærte vi å løse likningssett med tre ukjente, og nå bruker vi det til å finne funksjonen fra tre punkter. Vi ser også hvorfor tre punkter er akkurat nok, og hvordan nullpunkter eller toppunkt gjør jobben kortere.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#agm-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#agm-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#agm-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#agm-regler" class="brok-nav-card"><span>4</span>Tre punkter og faktorform</a>
+  <a href="#agm-setninger" class="brok-nav-card"><span>4</span>Tre former og tre punkter</a>
   <a href="#agm-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#agm-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#agm-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å sette opp og løse et likningssett for $a$, $b$ og $c$ fra tre punkter</li>
-    <li>å skrive en andregradsfunksjon på faktorform $a(x-x_1)(x-x_2)$ fra nullpunktene</li>
-    <li>å finne $p$ og $q$ i $x^2+px+q$ fra løsningene av likningen</li>
+    <li>å sette opp og løse et likningssett for $a$, $b$ og $c$ når du kjenner tre punkter på grafen</li>
+    <li>å begrunne at tre punkter med ulike $x$-verdier som ikke ligger på én rett linje, bestemmer nøyaktig én andregradsfunksjon</li>
+    <li>å bruke nullpunktsform $a(x-x_1)(x-x_2)$ og toppunktform $a(x-x_0)^2+y_0$ når du kjenner nullpunkter eller toppunkt</li>
+    <li>å finne $p$ og $q$ i $x^2+px+q$ fra løsningene av likningen $x^2+px+q=0$</li>
     <li>å finne en tredjegradsfunksjon fra tre nullpunkter og ett punkt til</li>
-    <li>å bruke modellen til å finne toppunkt, nullpunkter og funksjonsverdier</li>
-    <li>å løse likninger og ulikheter grafisk</li>
+    <li>å bruke og vurdere modellen: toppunkt, nullpunkter, gyldighetsområde og grafisk løsning av likninger og ulikheter</li>
   </ul>
 </section>
 
@@ -35,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Likningssett med tre ukjente. Se <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</li>
-    <li>abc-formelen. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</li>
-    <li>Nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
-    <li>Andregradsfunksjoner, symmetrilinje og toppunkt. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
+    <li>Likningssett med tre ukjente, særlig eliminasjon. Se <a href="/oppgaver/kap5/5C">5C Tre ukjente</a>.</li>
+    <li>Konjugatsetningen $(u-v)(u+v)=u^2-v^2$, som vi bruker i beviset. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+    <li>abc-formelen og nullpunktfaktorisering. Se <a href="/oppgaver/kap3/3D">3D ABC-formelen</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a>.</li>
+    <li>Stigningstallet mellom to punkter, og symmetrilinje og toppunkt for andregradsfunksjoner. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a> og <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a>.</li>
   </ul>
 </section>
 
@@ -47,49 +47,45 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: tre punkter gir tre likninger</h5>
-  <p>Hvis punktet $(1,3)$ ligger på grafen til $f(x)=ax^2+bx+c$, er $f(1)=3$, altså $a+b+c=3$. Hvert punkt gir en likning med $a$, $b$ og $c$. Tre punkter gir tre likninger. Settet løser du som i 5C. Et lurt første steg er å trekke likningene fra hverandre parvis. Da forsvinner $c$.</p>
-  <h5>Steg 2: et punkt med $x=0$ gir $c$ direkte</h5>
-  <p>$f(0)=a\cdot 0+b\cdot 0+c=c$. Hvis du kjenner skjæringen med $y$-aksen, kjenner du $c$. Da har du bare to ukjente igjen.</p>
-  <h5>Steg 3: nullpunkter gir faktorform</h5>
-  <p>Hvis $f$ har nullpunktene $x_1$ og $x_2$, kan den skrives $f(x)=a(x-x_1)(x-x_2)$. Det kalles <strong>faktorform</strong>. Det er nullpunktfaktorisering fra 3F lest baklengs. Tallet $a$ finner du med ett punkt til. For tredjegradsfunksjoner gjelder det samme: tre nullpunkter gir $a(x-x_1)(x-x_2)(x-x_3)$, og ett punkt til låser $a$.</p>
-  <h5>Steg 4: $p$ og $q$ fra løsningene</h5>
-  <p>Hvis $x^2+px+q=0$ har løsningene $r$ og $s$, er $x^2+px+q=(x-r)(x-s)=x^2-(r+s)x+rs$. Derfor er $p=-(r+s)$ og $q=r\cdot s$.</p>
-  <h5>Steg 5: grafisk løsning</h5>
-  <p>Likningen $f(x)=g(x)$ løses grafisk ved å lese av $x$-verdiene der grafene skjærer hverandre. Ulikheten $f(x)\leq g(x)$ er oppfylt der grafen til $f$ ligger under eller på grafen til $g$.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: velg utgangspunkt etter hva du vet</h5>
-  <ul class="brok-list">
-    <li><strong>Tre vilkårlige punkter:</strong> start med $f(x)=ax^2+bx+c$ og løs et likningssett med tre ukjente (5C).</li>
-    <li><strong>Nullpunktene og ett punkt til:</strong> start med faktorformen $f(x)=a(x-x_1)(x-x_2)$. Bare $a$ er ukjent.</li>
-    <li><strong>Toppunktet eller bunnpunktet og ett punkt til:</strong> start med toppunktformen $f(x)=a(x-p)^2+q$. Igjen er bare $a$ ukjent.</li>
-  </ul>
-  <p>Jo mer du vet om grafen, jo færre ukjente får du. Når du har funnet modellen, vurder om den er rimelig: Har $a$ riktig fortegn? Gir modellen fornuftige verdier innenfor området den skal brukes i? En modell for et kast gir negative høyder etter at ballen har landet, så den gjelder bare fram til nedslaget.</p>
-  </div>
+  <h5>Hvert punkt gir én likning</h5>
+  <p>Ligger punktet $(2,6)$ på grafen til $f(x)=ax^2+bx+c$, er $f(2)=6$. Vi setter inn $x=2$ og får $4a+2b+c=6$. Det er en likning der $a$, $b$ og $c$ er de ukjente. Legg merke til at likningen er lineær i $a$, $b$ og $c$, selv om funksjonen er av andre grad. Tallet $x^2=4$ er bare et tall foran $a$. Tre punkter gir derfor et vanlig likningssett med tre ukjente, slik vi løste i 5C.</p>
+  <p>Et godt første grep er å trekke likningene fra hverandre parvis. Da forsvinner $c$ i begge, og vi står igjen med to likninger i $a$ og $b$. Ligger et av punktene på $y$-aksen, er det enda enklere. Da er $f(0)=a\cdot 0^2+b\cdot 0+c=c$, og vi kan lese av $c$ direkte.</p>
+  <h5>Bruk det du vet om grafen</h5>
+  <p>Jo mer vi vet om grafen, desto færre ukjente får vi. Kjenner vi nullpunktene $x_1$ og $x_2$, starter vi med <strong>nullpunktsformen</strong> $f(x)=a(x-x_1)(x-x_2)$. Det er nullpunktfaktoriseringen fra 3F lest baklengs. Kjenner vi toppunktet eller bunnpunktet $(x_0,y_0)$, starter vi med <strong>toppunktformen</strong> $f(x)=a(x-x_0)^2+y_0$. I begge tilfellene er bare $a$ ukjent, og ett punkt til er nok til å finne den.</p>
+  <p>Den samme tankegangen gjelder for likningen $x^2+px+q=0$. Har den løsningene $r$ og $s$, er venstresiden lik $(x-r)(x-s)$. Ganger vi ut, ser vi at $p=-(r+s)$ og $q=r\cdot s$. For en tredjegradsfunksjon med nullpunktene $x_1$, $x_2$ og $x_3$ skriver vi $a(x-x_1)(x-x_2)(x-x_3)$, og igjen låser ett punkt til tallet $a$.</p>
+  <h5>Bruk modellen, og vurder den</h5>
+  <p>Når modellen er funnet, bruker vi den. Toppunktet finner vi med symmetrilinjen $x=-\dfrac{b}{2a}$ fra 4C, og nullpunktene med abc-formelen. Vi må også spørre om svaret er rimelig. Har $a$ riktig fortegn? En kastebane skal vende ned, så $a$ må være negativ. Gjelder modellen der vi bruker den? En modell for et kast gir negative høyder etter at ballen har landet, så den gjelder bare fram til nedslaget. Får vi et fjerde målepunkt, kan vi teste modellen: Ligger punktet nær grafen, er modellen trolig god.</p>
+  <p>Modellen kan også brukes grafisk. Likningen $f(x)=g(x)$ løser vi ved å lese av $x$-verdiene der grafene skjærer hverandre. Ulikheten $f(x)\leq g(x)$ gjelder der grafen til $f$ ligger under eller på grafen til $g$.</p>
 </section>
 
-<section class="brok-section" id="agm-regler">
+<section class="brok-section" id="agm-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Tre punkter, nullpunkter og faktorform</h4>
+    <h4>Tre former og tre punkter</h4>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Faktorform</strong>
-    <p>Nullpunkter $x_1$ og $x_2$: $f(x)=a(x-x_1)(x-x_2)$. Tallet $a$ er det samme som i $ax^2+bx+c$.</p>
+    <strong>Tre punkter bestemmer en andregradsfunksjon</strong>
+    <p>Gjennom tre punkter med ulike $x$-verdier som ikke ligger på én rett linje, går det nøyaktig én andregradsfunksjon $f(x)=ax^2+bx+c$. Ligger punktene på én rett linje, gir likningssettet $a=0$, og grafen er linjen.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Nullpunktsform og toppunktform</strong>
+    <p>Har $f$ nullpunktene $x_1$ og $x_2$, er $f(x)=a(x-x_1)(x-x_2)$. Har $f$ toppunktet eller bunnpunktet $(x_0,y_0)$, er $f(x)=a(x-x_0)^2+y_0$. Tallet $a$ er det samme som i $ax^2+bx+c$.</p>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Sum og produkt av løsningene</strong>
-    <p>$x^2+px+q=0$ med løsningene $r$ og $s$: $r+s=-p$ og $r\cdot s=q$.</p>
+    <p>Har $x^2+px+q=0$ løsningene $r$ og $s$, er $r+s=-p$ og $r\cdot s=q$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Du kjenner</th><th>Skriv</th><th>Ukjente igjen</th></tr>
+        <tr><th>Du kjenner</th><th>Start med</th><th>Ukjente</th><th>Se</th></tr>
       </thead>
       <tbody>
-        <tr><td>Tre punkter med ulike $x$-verdier</td><td>$ax^2+bx+c$</td><td>$a$, $b$, $c$</td></tr>
-        <tr><td>Skjæring med $y$-aksen og to punkter</td><td>$ax^2+bx+c$ med kjent $c$</td><td>$a$, $b$</td></tr>
-        <tr><td>To nullpunkter og ett punkt</td><td>$a(x-x_1)(x-x_2)$</td><td>$a$</td></tr>
+        <tr><td>Tre punkter med ulike $x$-verdier</td><td>$ax^2+bx+c$</td><td>$a$, $b$, $c$</td><td>Eksempel 1 og 8</td></tr>
+        <tr><td>Skjæringen med $y$-aksen og to punkter</td><td>$ax^2+bx+c$ med kjent $c$</td><td>$a$, $b$</td><td>Eksempel 5</td></tr>
+        <tr><td>To nullpunkter og ett punkt</td><td>$a(x-x_1)(x-x_2)$</td><td>$a$</td><td>Eksempel 2 og 9</td></tr>
+        <tr><td>Toppunktet og ett punkt</td><td>$a(x-x_0)^2+y_0$</td><td>$a$</td><td>Eksempel 4</td></tr>
+        <tr><td>Tre nullpunkter og ett punkt</td><td>$a(x-x_1)(x-x_2)(x-x_3)$</td><td>$a$</td><td>Eksempel 6</td></tr>
       </tbody>
     </table>
   </div>
@@ -100,10 +96,102 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor er tre punkter akkurat nok?</h5>
-  <p>Det er tre ukjente tall, $a$, $b$ og $c$. Med to punkter med ulike $x$-verdier får du to likninger og uendelig mange parabler som passer. Med tre punkter som har ulike $x$-verdier og ikke ligger på en rett linje, får du nøyaktig én parabel. Ligger de på en rett linje, blir $a=0$. Et fjerde punkt kan passe eller ikke. Hvis det ikke passer, er ikke en andregradsfunksjon en god modell.</p>
-  <h5>Hvorfor stemmer faktorformen?</h5>
-  <p>Hvis du setter $x=x_1$ inn i $a(x-x_1)(x-x_2)$, blir den første parentesen $0$. Da blir hele produktet $0$. Det samme skjer for $x=x_2$. Hvis du ganger ut, får du et andregradsuttrykk med $a$ foran $x^2$. Det er den samme funksjonen, bare skrevet på en annen måte.</p>
+  <h5>Tre punkter gir nøyaktig én parabel</h5>
+  <p>La punktene være $(x_1,y_1)$, $(x_2,y_2)$ og $(x_3,y_3)$, med tre ulike $x$-verdier. Skal grafen til $f(x)=ax^2+bx+c$ gå gjennom alle tre, må</p>
+  <div class="brok-math">$\text{(1)}\ \ ax_1^2+bx_1+c=y_1\qquad \text{(2)}\ \ ax_2^2+bx_2+c=y_2\qquad \text{(3)}\ \ ax_3^2+bx_3+c=y_3$</div>
+  <p>Vi trekker (1) fra (2). Da forsvinner $c$:</p>
+  <div class="brok-math">$a\left(x_2^2-x_1^2\right)+b\left(x_2-x_1\right)=y_2-y_1$</div>
+  <p>Konjugatsetningen gir $x_2^2-x_1^2=(x_2-x_1)(x_2+x_1)$. Fordi $x_2\neq x_1$, kan vi dele hele likningen på $x_2-x_1$:</p>
+  <div class="brok-math">$a\left(x_1+x_2\right)+b=\dfrac{y_2-y_1}{x_2-x_1}=k_{12}$</div>
+  <p>Brøken $k_{12}$ er stigningstallet til linjen gjennom de to første punktene, kjent fra 4B. På samme måte gir (3) minus (1) at $a\left(x_1+x_3\right)+b=k_{13}$, der $k_{13}$ er stigningstallet mellom det første og det tredje punktet. Vi trekker den første av disse fra den andre, og da forsvinner $b$:</p>
+  <div class="brok-math">$a\left(x_3-x_2\right)=k_{13}-k_{12}\quad\Rightarrow\quad a=\dfrac{k_{13}-k_{12}}{x_3-x_2}$</div>
+  <p>Så følger $b=k_{12}-a\left(x_1+x_2\right)$ og $c=y_1-ax_1^2-bx_1$. Hvert steg tvinger fram én bestemt verdi. Det kan altså ikke finnes to ulike løsninger. Fra 5C vet vi dessuten at slike omforminger ikke endrer løsningsmengden. Tallene vi fant, passer derfor i alle tre likningene. Settet har nøyaktig én løsning.</p>
+  <p>Formelen for $a$ viser også når grafen blir en parabel. Vi får $a=0$ nøyaktig når $k_{13}=k_{12}$. Det betyr at linjen fra det første punktet til det tredje er like bratt som linjen fra det første til det andre. Da ligger alle tre punktene på én rett linje, og «andregradsfunksjonen» er bare linjen $f(x)=bx+c$. Ligger punktene ikke på én linje, er $a\neq 0$, og grafen er en ekte parabel.</p>
+  <p>I eksempel 1 er $k_{12}=\dfrac{6-3}{2-1}=3$ og $k_{13}=\dfrac{13-3}{3-1}=5$. Formelen gir $a=\dfrac{5-3}{3-2}=2$, det samme som regningen i eksemplet.</p>
+  <figure class="fm-figur" id="fig-5D-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 384" role="img" aria-labelledby="t-5D-3 d-5D-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5D-3">Tre punkter bestemmer én parabel, men ikke når de ligger på en rett linje</title>
+<desc id="d-5D-3">To koordinatsystemer side om side med x fra 0 til 3,5 og y fra −3 til 18. Til venstre går mange stiplede parabler gjennom de to punktene (1, 3) og (2, 6). Bare én av dem, f(x) = 2x² − 3x + 4, går også gjennom det tredje punktet (3, 13). Den er tegnet heltrukket. Tre punkter gir tre likninger for a, b og c, og her er løsningen a = 2, b = −3 og c = 4. Til høyre ligger punktene (1, 3), (2, 6) og (3, 9) på den rette linja y = 3x. Likningssettet gir da a = 0, b = 3 og c = 0, så det finnes ingen andregradsfunksjon gjennom de tre punktene.</desc>
+<line x1="90.57" y1="290" x2="90.57" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="143.14" y1="290" x2="143.14" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="195.71" y1="290" x2="195.71" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="38" y1="190.95" x2="222" y2="190.95" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="38" y1="129.05" x2="222" y2="129.05" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="38" y1="67.14" x2="222" y2="67.14" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="34" y1="252.86" x2="223" y2="252.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M232 252.86 L222 248.36 L222 257.36 Z" fill="var(--fig-ink,#222)"/>
+<line x1="38" y1="294" x2="38" y2="29" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M38 20 L33.5 30 L42.5 30 Z" fill="var(--fig-ink,#222)"/>
+<line x1="90.57" y1="248.86" x2="90.57" y2="256.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="90.57" y="274.86" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="143.14" y1="248.86" x2="143.14" y2="256.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="143.14" y="274.86" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="195.71" y1="248.86" x2="195.71" y2="256.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="195.71" y="274.86" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="34" y1="190.95" x2="42" y2="190.95" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="30" y="196.45" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">5</text>
+<line x1="34" y1="129.05" x2="42" y2="129.05" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="30" y="134.55" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">10</text>
+<line x1="34" y1="67.14" x2="42" y2="67.14" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="30" y="72.64" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">15</text>
+<text x="234" y="244.86" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="48" y="28" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<path d="M38 277.62 L38.46 276.97 L38.92 276.32 L39.38 275.67 L39.84 275.03 L40.31 274.38 L40.77 273.74 L41.23 273.1 L41.69 272.47 L42.15 271.83 L42.61 271.2 L43.07 270.57 L43.53 269.94 L43.99 269.31 L44.46 268.68 L44.92 268.06 L45.38 267.44 L45.84 266.82 L46.3 266.2 L46.76 265.58 L47.22 264.97 L47.68 264.35 L48.15 263.74 L48.61 263.14 L49.07 262.53 L49.53 261.92 L49.99 261.32 L50.45 260.72 L50.91 260.12 L51.37 259.52 L51.83 258.93 L52.3 258.33 L52.76 257.74 L53.22 257.15 L53.68 256.56 L54.14 255.98 L54.6 255.4 L55.06 254.81 L55.52 254.23 L55.98 253.65 L56.45 253.08 L56.91 252.5 L57.37 251.93 L57.83 251.36 L58.29 250.79 L58.75 250.22 L59.21 249.66 L59.67 249.1 L60.14 248.54 L60.6 247.98 L61.06 247.42 L61.52 246.86 L61.98 246.31 L62.44 245.76 L62.9 245.21 L63.36 244.66 L63.82 244.12 L64.29 243.57 L64.75 243.03 L65.21 242.49 L65.67 241.95 L66.13 241.41 L66.59 240.88 L67.05 240.35 L67.51 239.82 L67.97 239.29 L68.44 238.76 L68.9 238.24 L69.36 237.71 L69.82 237.19 L70.28 236.67 L70.74 236.16 L71.2 235.64 L71.66 235.13 L72.13 234.62 L72.59 234.11 L73.05 233.6 L73.51 233.09 L73.97 232.59 L74.43 232.09 L74.89 231.59 L75.35 231.09 L75.81 230.59 L76.28 230.1 L76.74 229.6 L77.2 229.11 L77.66 228.62 L78.12 228.14 L78.58 227.65 L79.04 227.17 L79.5 226.69 L79.96 226.21 L80.43 225.73 L80.89 225.26 L81.35 224.78 L81.81 224.31 L82.27 223.84 L82.73 223.37 L83.19 222.91 L83.65 222.44 L84.12 221.98 L84.58 221.52 L85.04 221.06 L85.5 220.61 L85.96 220.15 L86.42 219.7 L86.88 219.25 L87.34 218.8 L87.8 218.36 L88.27 217.91 L88.73 217.47 L89.19 217.03 L89.65 216.59 L90.11 216.15 L90.57 215.71 L91.03 215.28 L91.49 214.85 L91.95 214.42 L92.42 213.99 L92.88 213.57 L93.34 213.14 L93.8 212.72 L94.26 212.3 L94.72 211.88 L95.18 211.47 L95.64 211.05 L96.11 210.64 L96.57 210.23 L97.03 209.82 L97.49 209.41 L97.95 209.01 L98.41 208.6 L98.87 208.2 L99.33 207.8 L99.79 207.41 L100.26 207.01 L100.72 206.62 L101.18 206.23 L101.64 205.84 L102.1 205.45 L102.56 205.06 L103.02 204.68 L103.48 204.3 L103.94 203.92 L104.41 203.54 L104.87 203.16 L105.33 202.79 L105.79 202.42 L106.25 202.05 L106.71 201.68 L107.17 201.31 L107.63 200.94 L108.1 200.58 L108.56 200.22 L109.02 199.86 L109.48 199.5 L109.94 199.15 L110.4 198.8 L110.86 198.44 L111.32 198.09 L111.78 197.75 L112.25 197.4 L112.71 197.06 L113.17 196.72 L113.63 196.38 L114.09 196.04 L114.55 195.7 L115.01 195.37 L115.47 195.03 L115.93 194.7 L116.4 194.37 L116.86 194.05 L117.32 193.72 L117.78 193.4 L118.24 193.08 L118.7 192.76 L119.16 192.44 L119.62 192.13 L120.09 191.81 L120.55 191.5 L121.01 191.19 L121.47 190.88 L121.93 190.58 L122.39 190.28 L122.85 189.97 L123.31 189.67 L123.77 189.37 L124.24 189.08 L124.7 188.78 L125.16 188.49 L125.62 188.2 L126.08 187.91 L126.54 187.63 L127 187.34 L127.46 187.06 L127.92 186.78 L128.39 186.5 L128.85 186.22 L129.31 185.95 L129.77 185.67 L130.23 185.4 L130.69 185.13 L131.15 184.86 L131.61 184.6 L132.08 184.33 L132.54 184.07 L133 183.81 L133.46 183.55 L133.92 183.3 L134.38 183.04 L134.84 182.79 L135.3 182.54 L135.76 182.29 L136.23 182.04 L136.69 181.8 L137.15 181.56 L137.61 181.32 L138.07 181.08 L138.53 180.84 L138.99 180.6 L139.45 180.37 L139.91 180.14 L140.38 179.91 L140.84 179.68 L141.3 179.46 L141.76 179.23 L142.22 179.01 L142.68 178.79 L143.14 178.57 L143.6 178.36 L144.07 178.14 L144.53 177.93 L144.99 177.72 L145.45 177.51 L145.91 177.3 L146.37 177.1 L146.83 176.89 L147.29 176.69 L147.75 176.49 L148.22 176.3 L148.68 176.1 L149.14 175.91 L149.6 175.72 L150.06 175.53 L150.52 175.34 L150.98 175.15 L151.44 174.97 L151.9 174.79 L152.37 174.61 L152.83 174.43 L153.29 174.25 L153.75 174.08 L154.21 173.91 L154.67 173.74 L155.13 173.57 L155.59 173.4 L156.06 173.24 L156.52 173.07 L156.98 172.91 L157.44 172.75 L157.9 172.6 L158.36 172.44 L158.82 172.29 L159.28 172.14 L159.74 171.99 L160.21 171.84 L160.67 171.69 L161.13 171.55 L161.59 171.41 L162.05 171.27 L162.51 171.13 L162.97 170.99 L163.43 170.86 L163.89 170.73 L164.36 170.6 L164.82 170.47 L165.28 170.34 L165.74 170.22 L166.2 170.09 L166.66 169.97 L167.12 169.85 L167.58 169.74 L168.05 169.62 L168.51 169.51 L168.97 169.4 L169.43 169.29 L169.89 169.18 L170.35 169.07 L170.81 168.97 L171.27 168.87 L171.73 168.77 L172.2 168.67 L172.66 168.57 L173.12 168.48 L173.58 168.39 L174.04 168.29 L174.5 168.21 L174.96 168.12 L175.42 168.03 L175.88 167.95 L176.35 167.87 L176.81 167.79 L177.27 167.71 L177.73 167.64 L178.19 167.57 L178.65 167.49 L179.11 167.43 L179.57 167.36 L180.04 167.29 L180.5 167.23 L180.96 167.17 L181.42 167.11 L181.88 167.05 L182.34 166.99 L182.8 166.94 L183.26 166.88 L183.72 166.83 L184.19 166.79 L184.65 166.74 L185.11 166.69 L185.57 166.65 L186.03 166.61 L186.49 166.57 L186.95 166.53 L187.41 166.5 L187.87 166.47 L188.34 166.43 L188.8 166.4 L189.26 166.38 L189.72 166.35 L190.18 166.33 L190.64 166.31 L191.1 166.29 L191.56 166.27 L192.03 166.25 L192.49 166.24 L192.95 166.22 L193.41 166.21 L193.87 166.21 L194.33 166.2 L194.79 166.19 L195.25 166.19 L195.71 166.19 L196.18 166.19 L196.64 166.19 L197.1 166.2 L197.56 166.21 L198.02 166.21 L198.48 166.22 L198.94 166.24 L199.4 166.25 L199.86 166.27 L200.33 166.29 L200.79 166.31 L201.25 166.33 L201.71 166.35 L202.17 166.38 L202.63 166.4 L203.09 166.43 L203.55 166.47 L204.02 166.5 L204.48 166.53 L204.94 166.57 L205.4 166.61 L205.86 166.65 L206.32 166.69 L206.78 166.74 L207.24 166.79 L207.7 166.83 L208.17 166.88 L208.63 166.94 L209.09 166.99 L209.55 167.05 L210.01 167.11 L210.47 167.17 L210.93 167.23 L211.39 167.29 L211.85 167.36 L212.32 167.43 L212.78 167.49 L213.24 167.57 L213.7 167.64 L214.16 167.71 L214.62 167.79 L215.08 167.87 L215.54 167.95 L216.01 168.03 L216.47 168.12 L216.93 168.21 L217.39 168.29 L217.85 168.39 L218.31 168.48 L218.77 168.57 L219.23 168.67 L219.69 168.77 L220.16 168.87 L220.62 168.97 L221.08 169.07 L221.54 169.18 L222 169.29" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M38 240.48 L38.46 240.31 L38.92 240.15 L39.38 239.98 L39.84 239.82 L40.31 239.65 L40.77 239.48 L41.23 239.31 L41.69 239.14 L42.15 238.97 L42.61 238.8 L43.07 238.63 L43.53 238.45 L43.99 238.28 L44.46 238.1 L44.92 237.93 L45.38 237.75 L45.84 237.57 L46.3 237.39 L46.76 237.21 L47.22 237.03 L47.68 236.85 L48.15 236.66 L48.61 236.48 L49.07 236.29 L49.53 236.11 L49.99 235.92 L50.45 235.73 L50.91 235.54 L51.37 235.35 L51.83 235.16 L52.3 234.97 L52.76 234.78 L53.22 234.58 L53.68 234.39 L54.14 234.19 L54.6 233.99 L55.06 233.8 L55.52 233.6 L55.98 233.4 L56.45 233.2 L56.91 233 L57.37 232.79 L57.83 232.59 L58.29 232.39 L58.75 232.18 L59.21 231.97 L59.67 231.77 L60.14 231.56 L60.6 231.35 L61.06 231.14 L61.52 230.93 L61.98 230.72 L62.44 230.5 L62.9 230.29 L63.36 230.08 L63.82 229.86 L64.29 229.64 L64.75 229.43 L65.21 229.21 L65.67 228.99 L66.13 228.77 L66.59 228.54 L67.05 228.32 L67.51 228.1 L67.97 227.87 L68.44 227.65 L68.9 227.42 L69.36 227.2 L69.82 226.97 L70.28 226.74 L70.74 226.51 L71.2 226.28 L71.66 226.05 L72.13 225.81 L72.59 225.58 L73.05 225.34 L73.51 225.11 L73.97 224.87 L74.43 224.63 L74.89 224.4 L75.35 224.16 L75.81 223.91 L76.28 223.67 L76.74 223.43 L77.2 223.19 L77.66 222.94 L78.12 222.7 L78.58 222.45 L79.04 222.2 L79.5 221.96 L79.96 221.71 L80.43 221.46 L80.89 221.21 L81.35 220.95 L81.81 220.7 L82.27 220.45 L82.73 220.19 L83.19 219.94 L83.65 219.68 L84.12 219.42 L84.58 219.16 L85.04 218.9 L85.5 218.64 L85.96 218.38 L86.42 218.12 L86.88 217.86 L87.34 217.59 L87.8 217.33 L88.27 217.06 L88.73 216.79 L89.19 216.52 L89.65 216.26 L90.11 215.99 L90.57 215.71 L91.03 215.44 L91.49 215.17 L91.95 214.9 L92.42 214.62 L92.88 214.34 L93.34 214.07 L93.8 213.79 L94.26 213.51 L94.72 213.23 L95.18 212.95 L95.64 212.67 L96.11 212.39 L96.57 212.1 L97.03 211.82 L97.49 211.53 L97.95 211.25 L98.41 210.96 L98.87 210.67 L99.33 210.38 L99.79 210.09 L100.26 209.8 L100.72 209.51 L101.18 209.22 L101.64 208.92 L102.1 208.63 L102.56 208.33 L103.02 208.04 L103.48 207.74 L103.94 207.44 L104.41 207.14 L104.87 206.84 L105.33 206.54 L105.79 206.24 L106.25 205.93 L106.71 205.63 L107.17 205.32 L107.63 205.02 L108.1 204.71 L108.56 204.4 L109.02 204.09 L109.48 203.78 L109.94 203.47 L110.4 203.16 L110.86 202.85 L111.32 202.53 L111.78 202.22 L112.25 201.9 L112.71 201.58 L113.17 201.27 L113.63 200.95 L114.09 200.63 L114.55 200.31 L115.01 199.99 L115.47 199.66 L115.93 199.34 L116.4 199.02 L116.86 198.69 L117.32 198.36 L117.78 198.04 L118.24 197.71 L118.7 197.38 L119.16 197.05 L119.62 196.72 L120.09 196.39 L120.55 196.05 L121.01 195.72 L121.47 195.38 L121.93 195.05 L122.39 194.71 L122.85 194.37 L123.31 194.04 L123.77 193.7 L124.24 193.36 L124.7 193.01 L125.16 192.67 L125.62 192.33 L126.08 191.98 L126.54 191.64 L127 191.29 L127.46 190.94 L127.92 190.6 L128.39 190.25 L128.85 189.9 L129.31 189.55 L129.77 189.19 L130.23 188.84 L130.69 188.49 L131.15 188.13 L131.61 187.78 L132.08 187.42 L132.54 187.06 L133 186.7 L133.46 186.34 L133.92 185.98 L134.38 185.62 L134.84 185.26 L135.3 184.9 L135.76 184.53 L136.23 184.17 L136.69 183.8 L137.15 183.43 L137.61 183.06 L138.07 182.7 L138.53 182.32 L138.99 181.95 L139.45 181.58 L139.91 181.21 L140.38 180.83 L140.84 180.46 L141.3 180.08 L141.76 179.71 L142.22 179.33 L142.68 178.95 L143.14 178.57 L143.6 178.19 L144.07 177.81 L144.53 177.43 L144.99 177.04 L145.45 176.66 L145.91 176.27 L146.37 175.89 L146.83 175.5 L147.29 175.11 L147.75 174.72 L148.22 174.33 L148.68 173.94 L149.14 173.55 L149.6 173.16 L150.06 172.76 L150.52 172.37 L150.98 171.97 L151.44 171.57 L151.9 171.18 L152.37 170.78 L152.83 170.38 L153.29 169.98 L153.75 169.58 L154.21 169.17 L154.67 168.77 L155.13 168.37 L155.59 167.96 L156.06 167.55 L156.52 167.15 L156.98 166.74 L157.44 166.33 L157.9 165.92 L158.36 165.51 L158.82 165.1 L159.28 164.68 L159.74 164.27 L160.21 163.85 L160.67 163.44 L161.13 163.02 L161.59 162.6 L162.05 162.19 L162.51 161.77 L162.97 161.35 L163.43 160.92 L163.89 160.5 L164.36 160.08 L164.82 159.65 L165.28 159.23 L165.74 158.8 L166.2 158.37 L166.66 157.95 L167.12 157.52 L167.58 157.09 L168.05 156.66 L168.51 156.22 L168.97 155.79 L169.43 155.36 L169.89 154.92 L170.35 154.49 L170.81 154.05 L171.27 153.61 L171.73 153.17 L172.2 152.73 L172.66 152.29 L173.12 151.85 L173.58 151.41 L174.04 150.97 L174.5 150.52 L174.96 150.08 L175.42 149.63 L175.88 149.18 L176.35 148.73 L176.81 148.28 L177.27 147.83 L177.73 147.38 L178.19 146.93 L178.65 146.48 L179.11 146.02 L179.57 145.57 L180.04 145.11 L180.5 144.66 L180.96 144.2 L181.42 143.74 L181.88 143.28 L182.34 142.82 L182.8 142.36 L183.26 141.9 L183.72 141.43 L184.19 140.97 L184.65 140.5 L185.11 140.04 L185.57 139.57 L186.03 139.1 L186.49 138.63 L186.95 138.16 L187.41 137.69 L187.87 137.22 L188.34 136.75 L188.8 136.27 L189.26 135.8 L189.72 135.32 L190.18 134.84 L190.64 134.37 L191.1 133.89 L191.56 133.41 L192.03 132.93 L192.49 132.45 L192.95 131.96 L193.41 131.48 L193.87 130.99 L194.33 130.51 L194.79 130.02 L195.25 129.54 L195.71 129.05 L196.18 128.56 L196.64 128.07 L197.1 127.58 L197.56 127.09 L198.02 126.59 L198.48 126.1 L198.94 125.6 L199.4 125.11 L199.86 124.61 L200.33 124.11 L200.79 123.61 L201.25 123.11 L201.71 122.61 L202.17 122.11 L202.63 121.61 L203.09 121.11 L203.55 120.6 L204.02 120.1 L204.48 119.59 L204.94 119.08 L205.4 118.57 L205.86 118.07 L206.32 117.56 L206.78 117.04 L207.24 116.53 L207.7 116.02 L208.17 115.5 L208.63 114.99 L209.09 114.47 L209.55 113.96 L210.01 113.44 L210.47 112.92 L210.93 112.4 L211.39 111.88 L211.85 111.36 L212.32 110.84 L212.78 110.31 L213.24 109.79 L213.7 109.26 L214.16 108.74 L214.62 108.21 L215.08 107.68 L215.54 107.15 L216.01 106.62 L216.47 106.09 L216.93 105.56 L217.39 105.03 L217.85 104.49 L218.31 103.96 L218.77 103.42 L219.23 102.88 L219.69 102.35 L220.16 101.81 L220.62 101.27 L221.08 100.73 L221.54 100.19 L222 99.64" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M38 228.1 L38.46 228.09 L38.92 228.09 L39.38 228.09 L39.84 228.08 L40.31 228.07 L40.77 228.06 L41.23 228.05 L41.69 228.03 L42.15 228.02 L42.61 228 L43.07 227.98 L43.53 227.96 L43.99 227.93 L44.46 227.91 L44.92 227.88 L45.38 227.85 L45.84 227.82 L46.3 227.79 L46.76 227.75 L47.22 227.71 L47.68 227.68 L48.15 227.63 L48.61 227.59 L49.07 227.55 L49.53 227.5 L49.99 227.45 L50.45 227.4 L50.91 227.35 L51.37 227.29 L51.83 227.24 L52.3 227.18 L52.76 227.12 L53.22 227.06 L53.68 226.99 L54.14 226.93 L54.6 226.86 L55.06 226.79 L55.52 226.72 L55.98 226.65 L56.45 226.57 L56.91 226.49 L57.37 226.41 L57.83 226.33 L58.29 226.25 L58.75 226.17 L59.21 226.08 L59.67 225.99 L60.14 225.9 L60.6 225.81 L61.06 225.71 L61.52 225.62 L61.98 225.52 L62.44 225.42 L62.9 225.32 L63.36 225.21 L63.82 225.11 L64.29 225 L64.75 224.89 L65.21 224.78 L65.67 224.67 L66.13 224.55 L66.59 224.43 L67.05 224.31 L67.51 224.19 L67.97 224.07 L68.44 223.95 L68.9 223.82 L69.36 223.69 L69.82 223.56 L70.28 223.43 L70.74 223.29 L71.2 223.16 L71.66 223.02 L72.13 222.88 L72.59 222.74 L73.05 222.59 L73.51 222.45 L73.97 222.3 L74.43 222.15 L74.89 222 L75.35 221.84 L75.81 221.69 L76.28 221.53 L76.74 221.37 L77.2 221.21 L77.66 221.05 L78.12 220.88 L78.58 220.72 L79.04 220.55 L79.5 220.38 L79.96 220.21 L80.43 220.03 L80.89 219.86 L81.35 219.68 L81.81 219.5 L82.27 219.32 L82.73 219.13 L83.19 218.95 L83.65 218.76 L84.12 218.57 L84.58 218.38 L85.04 218.18 L85.5 217.99 L85.96 217.79 L86.42 217.59 L86.88 217.39 L87.34 217.19 L87.8 216.98 L88.27 216.78 L88.73 216.57 L89.19 216.36 L89.65 216.14 L90.11 215.93 L90.57 215.71 L91.03 215.5 L91.49 215.28 L91.95 215.05 L92.42 214.83 L92.88 214.6 L93.34 214.38 L93.8 214.15 L94.26 213.92 L94.72 213.68 L95.18 213.45 L95.64 213.21 L96.11 212.97 L96.57 212.73 L97.03 212.49 L97.49 212.24 L97.95 212 L98.41 211.75 L98.87 211.5 L99.33 211.24 L99.79 210.99 L100.26 210.73 L100.72 210.47 L101.18 210.21 L101.64 209.95 L102.1 209.69 L102.56 209.42 L103.02 209.16 L103.48 208.89 L103.94 208.61 L104.41 208.34 L104.87 208.07 L105.33 207.79 L105.79 207.51 L106.25 207.23 L106.71 206.94 L107.17 206.66 L107.63 206.37 L108.1 206.08 L108.56 205.79 L109.02 205.5 L109.48 205.21 L109.94 204.91 L110.4 204.61 L110.86 204.31 L111.32 204.01 L111.78 203.71 L112.25 203.4 L112.71 203.09 L113.17 202.78 L113.63 202.47 L114.09 202.16 L114.55 201.84 L115.01 201.53 L115.47 201.21 L115.93 200.89 L116.4 200.56 L116.86 200.24 L117.32 199.91 L117.78 199.58 L118.24 199.25 L118.7 198.92 L119.16 198.59 L119.62 198.25 L120.09 197.91 L120.55 197.57 L121.01 197.23 L121.47 196.88 L121.93 196.54 L122.39 196.19 L122.85 195.84 L123.31 195.49 L123.77 195.14 L124.24 194.78 L124.7 194.42 L125.16 194.06 L125.62 193.7 L126.08 193.34 L126.54 192.98 L127 192.61 L127.46 192.24 L127.92 191.87 L128.39 191.5 L128.85 191.12 L129.31 190.75 L129.77 190.37 L130.23 189.99 L130.69 189.61 L131.15 189.22 L131.61 188.84 L132.08 188.45 L132.54 188.06 L133 187.67 L133.46 187.27 L133.92 186.88 L134.38 186.48 L134.84 186.08 L135.3 185.68 L135.76 185.28 L136.23 184.87 L136.69 184.47 L137.15 184.06 L137.61 183.65 L138.07 183.23 L138.53 182.82 L138.99 182.4 L139.45 181.99 L139.91 181.57 L140.38 181.14 L140.84 180.72 L141.3 180.29 L141.76 179.87 L142.22 179.44 L142.68 179 L143.14 178.57 L143.6 178.14 L144.07 177.7 L144.53 177.26 L144.99 176.82 L145.45 176.38 L145.91 175.93 L146.37 175.48 L146.83 175.04 L147.29 174.58 L147.75 174.13 L148.22 173.68 L148.68 173.22 L149.14 172.76 L149.6 172.3 L150.06 171.84 L150.52 171.38 L150.98 170.91 L151.44 170.44 L151.9 169.97 L152.37 169.5 L152.83 169.03 L153.29 168.55 L153.75 168.08 L154.21 167.6 L154.67 167.12 L155.13 166.63 L155.59 166.15 L156.06 165.66 L156.52 165.17 L156.98 164.68 L157.44 164.19 L157.9 163.69 L158.36 163.2 L158.82 162.7 L159.28 162.2 L159.74 161.7 L160.21 161.19 L160.67 160.69 L161.13 160.18 L161.59 159.67 L162.05 159.16 L162.51 158.65 L162.97 158.13 L163.43 157.61 L163.89 157.09 L164.36 156.57 L164.82 156.05 L165.28 155.52 L165.74 155 L166.2 154.47 L166.66 153.94 L167.12 153.41 L167.58 152.87 L168.05 152.33 L168.51 151.8 L168.97 151.26 L169.43 150.71 L169.89 150.17 L170.35 149.62 L170.81 149.08 L171.27 148.53 L171.73 147.98 L172.2 147.42 L172.66 146.87 L173.12 146.31 L173.58 145.75 L174.04 145.19 L174.5 144.63 L174.96 144.06 L175.42 143.49 L175.88 142.93 L176.35 142.35 L176.81 141.78 L177.27 141.21 L177.73 140.63 L178.19 140.05 L178.65 139.47 L179.11 138.89 L179.57 138.31 L180.04 137.72 L180.5 137.13 L180.96 136.54 L181.42 135.95 L181.88 135.36 L182.34 134.76 L182.8 134.17 L183.26 133.57 L183.72 132.97 L184.19 132.36 L184.65 131.76 L185.11 131.15 L185.57 130.54 L186.03 129.93 L186.49 129.32 L186.95 128.7 L187.41 128.09 L187.87 127.47 L188.34 126.85 L188.8 126.23 L189.26 125.6 L189.72 124.98 L190.18 124.35 L190.64 123.72 L191.1 123.09 L191.56 122.45 L192.03 121.82 L192.49 121.18 L192.95 120.54 L193.41 119.9 L193.87 119.26 L194.33 118.61 L194.79 117.97 L195.25 117.32 L195.71 116.67 L196.18 116.01 L196.64 115.36 L197.1 114.7 L197.56 114.04 L198.02 113.38 L198.48 112.72 L198.94 112.06 L199.4 111.39 L199.86 110.72 L200.33 110.06 L200.79 109.38 L201.25 108.71 L201.71 108.03 L202.17 107.36 L202.63 106.68 L203.09 106 L203.55 105.31 L204.02 104.63 L204.48 103.94 L204.94 103.25 L205.4 102.56 L205.86 101.87 L206.32 101.18 L206.78 100.48 L207.24 99.78 L207.7 99.08 L208.17 98.38 L208.63 97.67 L209.09 96.97 L209.55 96.26 L210.01 95.55 L210.47 94.84 L210.93 94.13 L211.39 93.41 L211.85 92.69 L212.32 91.97 L212.78 91.25 L213.24 90.53 L213.7 89.8 L214.16 89.08 L214.62 88.35 L215.08 87.62 L215.54 86.89 L216.01 86.15 L216.47 85.41 L216.93 84.68 L217.39 83.94 L217.85 83.19 L218.31 82.45 L218.77 81.7 L219.23 80.96 L219.69 80.21 L220.16 79.45 L220.62 78.7 L221.08 77.95 L221.54 77.19 L222 76.43" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M38 203.33 L38.42 203.63 L38.84 203.92 L39.25 204.2 L39.67 204.49 L40.09 204.77 L40.51 205.05 L40.92 205.32 L41.34 205.59 L41.76 205.86 L42.18 206.13 L42.59 206.39 L43.01 206.65 L43.43 206.91 L43.85 207.16 L44.27 207.41 L44.68 207.65 L45.1 207.9 L45.52 208.14 L45.94 208.38 L46.35 208.61 L46.77 208.84 L47.19 209.07 L47.61 209.29 L48.02 209.52 L48.44 209.73 L48.86 209.95 L49.28 210.16 L49.69 210.37 L50.11 210.58 L50.53 210.78 L50.95 210.98 L51.37 211.18 L51.78 211.37 L52.2 211.56 L52.62 211.75 L53.04 211.93 L53.45 212.11 L53.87 212.29 L54.29 212.46 L54.71 212.64 L55.12 212.8 L55.54 212.97 L55.96 213.13 L56.38 213.29 L56.8 213.45 L57.21 213.6 L57.63 213.75 L58.05 213.9 L58.47 214.04 L58.88 214.18 L59.3 214.32 L59.72 214.45 L60.14 214.58 L60.55 214.71 L60.97 214.84 L61.39 214.96 L61.81 215.08 L62.23 215.19 L62.64 215.3 L63.06 215.41 L63.48 215.52 L63.9 215.62 L64.31 215.72 L64.73 215.82 L65.15 215.91 L65.57 216 L65.98 216.09 L66.4 216.17 L66.82 216.25 L67.24 216.33 L67.65 216.41 L68.07 216.48 L68.49 216.55 L68.91 216.61 L69.33 216.67 L69.74 216.73 L70.16 216.79 L70.58 216.84 L71 216.89 L71.41 216.94 L71.83 216.98 L72.25 217.02 L72.67 217.06 L73.08 217.09 L73.5 217.12 L73.92 217.15 L74.34 217.18 L74.76 217.2 L75.17 217.22 L75.59 217.23 L76.01 217.24 L76.43 217.25 L76.84 217.26 L77.26 217.26 L77.68 217.26 L78.1 217.26 L78.51 217.25 L78.93 217.24 L79.35 217.23 L79.77 217.21 L80.18 217.19 L80.6 217.17 L81.02 217.15 L81.44 217.12 L81.86 217.09 L82.27 217.05 L82.69 217.01 L83.11 216.97 L83.53 216.93 L83.94 216.88 L84.36 216.83 L84.78 216.78 L85.2 216.72 L85.61 216.66 L86.03 216.6 L86.45 216.53 L86.87 216.46 L87.29 216.39 L87.7 216.32 L88.12 216.24 L88.54 216.16 L88.96 216.07 L89.37 215.98 L89.79 215.89 L90.21 215.8 L90.63 215.7 L91.04 215.6 L91.46 215.5 L91.88 215.39 L92.3 215.28 L92.72 215.17 L93.13 215.05 L93.55 214.93 L93.97 214.81 L94.39 214.69 L94.8 214.56 L95.22 214.43 L95.64 214.29 L96.06 214.15 L96.47 214.01 L96.89 213.87 L97.31 213.72 L97.73 213.57 L98.14 213.42 L98.56 213.26 L98.98 213.1 L99.4 212.94 L99.82 212.77 L100.23 212.6 L100.65 212.43 L101.07 212.25 L101.49 212.08 L101.9 211.89 L102.32 211.71 L102.74 211.52 L103.16 211.33 L103.57 211.14 L103.99 210.94 L104.41 210.74 L104.83 210.54 L105.25 210.33 L105.66 210.12 L106.08 209.91 L106.5 209.69 L106.92 209.47 L107.33 209.25 L107.75 209.02 L108.17 208.8 L108.59 208.56 L109 208.33 L109.42 208.09 L109.84 207.85 L110.26 207.61 L110.68 207.36 L111.09 207.11 L111.51 206.85 L111.93 206.6 L112.35 206.34 L112.76 206.08 L113.18 205.81 L113.6 205.54 L114.02 205.27 L114.43 204.99 L114.85 204.71 L115.27 204.43 L115.69 204.15 L116.1 203.86 L116.52 203.57 L116.94 203.27 L117.36 202.98 L117.78 202.68 L118.19 202.37 L118.61 202.07 L119.03 201.76 L119.45 201.44 L119.86 201.13 L120.28 200.81 L120.7 200.49 L121.12 200.16 L121.53 199.83 L121.95 199.5 L122.37 199.17 L122.79 198.83 L123.21 198.49 L123.62 198.14 L124.04 197.8 L124.46 197.45 L124.88 197.09 L125.29 196.74 L125.71 196.38 L126.13 196.01 L126.55 195.65 L126.96 195.28 L127.38 194.9 L127.8 194.53 L128.22 194.15 L128.63 193.77 L129.05 193.38 L129.47 193 L129.89 192.61 L130.31 192.21 L130.72 191.81 L131.14 191.41 L131.56 191.01 L131.98 190.6 L132.39 190.19 L132.81 189.78 L133.23 189.36 L133.65 188.95 L134.06 188.52 L134.48 188.1 L134.9 187.67 L135.32 187.24 L135.74 186.8 L136.15 186.36 L136.57 185.92 L136.99 185.48 L137.41 185.03 L137.82 184.58 L138.24 184.13 L138.66 183.67 L139.08 183.21 L139.49 182.75 L139.91 182.28 L140.33 181.81 L140.75 181.34 L141.17 180.87 L141.58 180.39 L142 179.9 L142.42 179.42 L142.84 178.93 L143.25 178.44 L143.67 177.95 L144.09 177.45 L144.51 176.95 L144.92 176.45 L145.34 175.94 L145.76 175.43 L146.18 174.92 L146.59 174.4 L147.01 173.88 L147.43 173.36 L147.85 172.83 L148.27 172.3 L148.68 171.77 L149.1 171.24 L149.52 170.7 L149.94 170.16 L150.35 169.61 L150.77 169.07 L151.19 168.52 L151.61 167.96 L152.02 167.41 L152.44 166.85 L152.86 166.28 L153.28 165.72 L153.7 165.15 L154.11 164.58 L154.53 164 L154.95 163.42 L155.37 162.84 L155.78 162.25 L156.2 161.67 L156.62 161.08 L157.04 160.48 L157.45 159.88 L157.87 159.28 L158.29 158.68 L158.71 158.07 L159.13 157.46 L159.54 156.85 L159.96 156.23 L160.38 155.61 L160.8 154.99 L161.21 154.37 L161.63 153.74 L162.05 153.11 L162.47 152.47 L162.88 151.83 L163.3 151.19 L163.72 150.55 L164.14 149.9 L164.55 149.25 L164.97 148.6 L165.39 147.94 L165.81 147.28 L166.23 146.62 L166.64 145.95 L167.06 145.28 L167.48 144.61 L167.9 143.93 L168.31 143.26 L168.73 142.57 L169.15 141.89 L169.57 141.2 L169.98 140.51 L170.4 139.81 L170.82 139.12 L171.24 138.42 L171.66 137.71 L172.07 137.01 L172.49 136.3 L172.91 135.58 L173.33 134.87 L173.74 134.15 L174.16 133.43 L174.58 132.7 L175 131.97 L175.41 131.24 L175.83 130.5 L176.25 129.77 L176.67 129.03 L177.09 128.28 L177.5 127.53 L177.92 126.78 L178.34 126.03 L178.76 125.27 L179.17 124.51 L179.59 123.75 L180.01 122.98 L180.43 122.21 L180.84 121.44 L181.26 120.67 L181.68 119.89 L182.1 119.11 L182.51 118.32 L182.93 117.53 L183.35 116.74 L183.77 115.95 L184.19 115.15 L184.6 114.35 L185.02 113.55 L185.44 112.74 L185.86 111.93 L186.27 111.12 L186.69 110.3 L187.11 109.48 L187.53 108.66 L187.94 107.83 L188.36 107 L188.78 106.17 L189.2 105.34 L189.62 104.5 L190.03 103.66 L190.45 102.81 L190.87 101.97 L191.29 101.12 L191.7 100.26 L192.12 99.4 L192.54 98.54 L192.96 97.68 L193.37 96.82 L193.79 95.95 L194.21 95.07 L194.63 94.2 L195.04 93.32 L195.46 92.44 L195.88 91.55 L196.3 90.66 L196.72 89.77 L197.13 88.88 L197.55 87.98 L197.97 87.08 L198.39 86.18 L198.8 85.27 L199.22 84.36 L199.64 83.45 L200.06 82.53 L200.47 81.61 L200.89 80.69 L201.31 79.76 L201.73 78.83 L202.15 77.9 L202.56 76.97 L202.98 76.03 L203.4 75.09 L203.82 74.14 L204.23 73.2 L204.65 72.25" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.57" cy="215.71" r="5.5" fill="#D55E00"/>
+<circle cx="143.14" cy="178.57" r="5.5" fill="#D55E00"/>
+<circle cx="195.71" cy="91.9" r="5.5" fill="#D55E00"/>
+<text x="183.71" y="83.9" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">(3, 13)</text>
+<text x="98.57" y="239.71" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(1, 3)</text>
+<text x="153.14" y="196.57" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(2, 6)</text>
+<line x1="330.57" y1="290" x2="330.57" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="379.14" y1="290" x2="379.14" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="427.71" y1="290" x2="427.71" y2="30" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="282" y1="190.95" x2="452" y2="190.95" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="282" y1="129.05" x2="452" y2="129.05" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="282" y1="67.14" x2="452" y2="67.14" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="278" y1="252.86" x2="453" y2="252.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M462 252.86 L452 248.36 L452 257.36 Z" fill="var(--fig-ink,#222)"/>
+<line x1="282" y1="294" x2="282" y2="29" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M282 20 L277.5 30 L286.5 30 Z" fill="var(--fig-ink,#222)"/>
+<line x1="330.57" y1="248.86" x2="330.57" y2="256.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="330.57" y="274.86" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="379.14" y1="248.86" x2="379.14" y2="256.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="379.14" y="274.86" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="427.71" y1="248.86" x2="427.71" y2="256.86" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="427.71" y="274.86" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="278" y1="190.95" x2="286" y2="190.95" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="274" y="196.45" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">5</text>
+<line x1="278" y1="129.05" x2="286" y2="129.05" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="274" y="134.55" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">10</text>
+<line x1="278" y1="67.14" x2="286" y2="67.14" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="274" y="72.64" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">15</text>
+<text x="464" y="244.86" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="292" y="28" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="282" y1="252.86" x2="452" y2="122.86" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<circle cx="330.57" cy="215.71" r="5.5" fill="#D55E00"/>
+<circle cx="379.14" cy="178.57" r="5.5" fill="#D55E00"/>
+<circle cx="427.71" cy="141.43" r="5.5" fill="#D55E00"/>
+<text x="340.57" y="233.71" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(1, 3)</text>
+<text x="389.14" y="196.57" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(2, 6)</text>
+<text x="437.71" y="159.43" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">(3, 9)</text>
+<text x="12" y="322" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Én parabel:</text>
+<text x="12" y="346" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) = 2<tspan font-style="italic">x</tspan><tspan dy="-7.14" font-size="16">2</tspan><tspan dy="7.14"> </tspan> − 3<tspan font-style="italic">x</tspan> + 4</text>
+<text x="12" y="370" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Stiplet: bare to av punktene</text>
+<text x="262" y="322" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">På linje: <tspan font-style="italic">a</tspan> = 0</text>
+<text x="262" y="346" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = 3<tspan font-style="italic">x</tspan> er ingen</text>
+<text x="262" y="370" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">andregradsfunksjon</text>
+</svg>
+    <figcaption>Tre punkter som ikke ligger på en rett linje, gir nøyaktig én parabel. Ligger de på en linje, blir a = 0.</figcaption>
+  </figure>
+  <h5>Hvorfor er ikke to punkter nok?</h5>
+  <p>Med to punkter får vi bare to likninger for tre ukjente. Gjennom $(0,0)$ og $(1,1)$ gir det $c=0$ og $a+b=1$. Alle funksjoner $f(x)=ax^2+(1-a)x$ passer, for eksempel $x^2$ og $2x^2-x$. Det er uendelig mange parabler. Et fjerde punkt er derimot for mye. Det kan ligge på parabelen, men det trenger ikke. Gjør det ikke det, finnes det ingen andregradsfunksjon gjennom alle fire.</p>
+  <h5>Hvorfor reduserer de andre formene antall ukjente?</h5>
+  <p>Ganger vi ut nullpunktsformen, får vi $a(x-x_1)(x-x_2)=ax^2-a\left(x_1+x_2\right)x+ax_1x_2$. Altså er $b=-a\left(x_1+x_2\right)$ og $c=ax_1x_2$. De to nullpunktene er to opplysninger, og de bestemmer $b$ og $c$ når $a$ er kjent. Setter vi inn $x=x_1$, blir den første parentesen $0$, så hele produktet blir $0$. Funksjonen har altså virkelig nullpunktene $x_1$ og $x_2$.</p>
+  <p>Toppunktformen gir $a(x-x_0)^2+y_0=ax^2-2ax_0x+ax_0^2+y_0$. Her er $b=-2ax_0$, så symmetrilinjen er $x=-\dfrac{b}{2a}=x_0$. Toppunktet $(x_0,y_0)$ er også to opplysninger: hvor grafen snur, og hvor høyt den ligger der. I alle formene trenger vi altså tre opplysninger til sammen. Det er tre ukjente uansett hvordan vi skriver funksjonen.</p>
+  <p>Regelen om sum og produkt får vi ved å gange ut: $(x-r)(x-s)=x^2-(r+s)x+rs$. Vi sammenligner med $x^2+px+q$ og får $p=-(r+s)$ og $q=rs$.</p>
 </section>
 
 <section class="brok-section" id="agm-eksempler">
@@ -112,14 +200,14 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Finn andregradsfunksjonen $f$ med $f(1)=3$, $f(2)=6$ og $f(3)=13$.</p>
-    <p><em>Tenk slik:</em> Tre likninger. Trekk fra parvis, så forsvinner $c$.</p>
-    <ul class="brok-list">
-      <li>(1) $a+b+c=3$</li>
-      <li>(2) $4a+2b+c=6$</li>
-      <li>(3) $9a+3b+c=13$</li>
-    </ul>
-    <p>(2) minus (1) gir $3a+b=3$. (3) minus (2) gir $5a+b=7$. Hvis vi trekker disse fra hverandre, får vi $2a=4$, så $a=2$. Da er $b=3-6=-3$ og $c=3-2+3=4$. Svaret er $f(x)=2x^2-3x+4$. Sjekk: $f(3)=18-9+4=13$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Finn andregradsfunksjonen $f$ med $f(1)=3$, $f(2)=6$ og $f(3)=13$.</p>
+    <p><em>Tenk slik:</em> Tre punkter gir tre likninger. Trekker vi dem fra hverandre parvis, forsvinner $c$.</p>
+    <div class="brok-math">$\text{(1)}\ \ a+b+c=3\qquad \text{(2)}\ \ 4a+2b+c=6\qquad \text{(3)}\ \ 9a+3b+c=13$</div>
+    <div class="brok-math">$\text{(2)}-\text{(1)}:\ 3a+b=3\qquad \text{(3)}-\text{(2)}:\ 5a+b=7$</div>
+    <div class="brok-math">$(5a+b)-(3a+b)=7-3\ \Rightarrow\ 2a=4\ \Rightarrow\ a=2$</div>
+    <div class="brok-math">$b=3-3\cdot 2=-3\qquad c=3-a-b=3-2+3=4$</div>
+    <p>Kontroll: $f(2)=8-6+4=6$ og $f(3)=18-9+4=13$.</p>
+    <p><strong>Svar:</strong> $f(x)=2x^2-3x+4$.</p>
   </div>
   <figure class="fm-figur" id="fig-5D-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 372" role="img" aria-labelledby="t-5D-1-parabel-tre-punkter d-5D-1-parabel-tre-punkter" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
@@ -155,29 +243,48 @@
     <figcaption>Parabelen gjennom tre punkter.</figcaption>
   </figure>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> En ball kastes. Høyden er $1$ m ved $t=0$, $6$ m ved $t=1$ og $1$ m ved $t=2$. Finn modellen $h(t)=at^2+bt+c$, den største høyden og når ballen treffer bakken.</p>
-    <p><em>Tenk slik:</em> $h(0)=1$ gir $c=1$ direkte.</p>
-    <div class="brok-math">$a+b+1=6\qquad 4a+2b+1=1$</div>
-    <p>Den første gir $a+b=5$, den andre $2a+b=0$. Subtraksjon gir $a=-5$, og da er $b=10$. Modellen er $h(t)=-5t^2+10t+1$. Symmetrilinja er $t=-\dfrac{10}{2\cdot(-5)}=1$, så den største høyden er $h(1)=6$ m.</p>
-    <p>Ballen treffer bakken når $h(t)=0$. abc-formelen gir $t=1\pm\dfrac{\sqrt{30}}{5}$. Bare den positive løsningen gir mening: $t\approx 2{,}10$ s.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> En parabel har nullpunktene $1$ og $5$ og går gjennom $(0,10)$. Finn uttrykket, og skriv det også på toppunktform.</p>
+    <p><em>Tenk slik:</em> Nullpunktene gir faktorene. Det tredje punktet gir $a$. Symmetrilinjen ligger midt mellom nullpunktene.</p>
+    <div class="brok-math">$f(x)=a(x-1)(x-5)\qquad f(0)=a\cdot(-1)\cdot(-5)=5a=10\ \Rightarrow\ a=2$</div>
+    <div class="brok-math">$f(x)=2(x-1)(x-5)=2\left(x^2-6x+5\right)=2x^2-12x+10$</div>
+    <div class="brok-math">$x_0=\dfrac{1+5}{2}=3\qquad f(3)=2\cdot 2\cdot(-2)=-8$</div>
+    <p>Bunnpunktet er $(3,-8)$, så toppunktformen er $2(x-3)^2-8$. Kontroll: $2(x-3)^2-8=2x^2-12x+18-8=2x^2-12x+10$.</p>
+    <p><strong>Svar:</strong> $f(x)=2x^2-12x+10=2(x-1)(x-5)=2(x-3)^2-8$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> En parabel har nullpunktene $1$ og $5$ og går gjennom $(0,10)$. Finn uttrykket.</p>
-    <p><em>Tenk slik:</em> Bruk faktorform og finn $a$ med det tredje punktet.</p>
-    <div class="brok-math">$f(x)=a(x-1)(x-5)\qquad f(0)=a\cdot(-1)\cdot(-5)=5a=10$</div>
-    <p>Altså $a=2$, og $f(x)=2(x-1)(x-5)=2x^2-12x+10$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Likningen $x^2+px+q=0$ har løsningene $3$ og $-2$. Finn $p$ og $q$.</p>
+    <p><em>Tenk slik:</em> Løsningen $3$ gir faktoren $x-3$, og løsningen $-2$ gir faktoren $x+2$. Vi ganger ut.</p>
+    <div class="brok-math">$(x-3)(x+2)=x^2+2x-3x-6=x^2-x-6$</div>
+    <p>Kontroll med sum og produkt: $3+(-2)=1=-p$ og $3\cdot(-2)=-6=q$.</p>
+    <p><strong>Svar:</strong> $p=-1$ og $q=-6$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Likningen $x^2+px+q=0$ har løsningene $3$ og $-2$. Finn $p$ og $q$.</p>
-    <p><em>Tenk slik:</em> Skriv venstresiden som produkt og gang ut.</p>
-    <div class="brok-math">$(x-3)(x+2)=x^2-x-6$</div>
-    <p>Altså er $p=-1$ og $q=-6$. Sjekk: $3+(-2)=1=-p$ og $3\cdot(-2)=-6=q$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En parabel har toppunkt i $(2,7)$ og går gjennom $(0,3)$. Finn uttrykket og de eksakte nullpunktene.</p>
+    <p><em>Tenk slik:</em> Toppunktet gir toppunktformen, og punktet $(0,3)$ gir $a$. Nullpunktene finner vi raskest fra toppunktformen.</p>
+    <div class="brok-math">$f(x)=a(x-2)^2+7\qquad f(0)=4a+7=3\ \Rightarrow\ 4a=-4\ \Rightarrow\ a=-1$</div>
+    <div class="brok-math">$f(x)=-(x-2)^2+7=-\left(x^2-4x+4\right)+7=-x^2+4x+3$</div>
+    <div class="brok-math">$-(x-2)^2+7=0\ \Rightarrow\ (x-2)^2=7\ \Rightarrow\ x-2=\pm\sqrt{7}\ \Rightarrow\ x=2\pm\sqrt{7}$</div>
+    <p>Tallet $a=-1$ er negativt, så parabelen vender ned. Det stemmer med at $(2,7)$ er et toppunkt.</p>
+    <p><strong>Svar:</strong> $f(x)=-x^2+4x+3$, med nullpunktene $x=2-\sqrt{7}$ og $x=2+\sqrt{7}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> En tredjegradsfunksjon har nullpunktene $-2$, $1$ og $3$, og $p(0)=12$. Finn $p(x)$ og $p(2)$.</p>
-    <p><em>Tenk slik:</em> Tre nullpunkter gir tre faktorer.</p>
-    <div class="brok-math">$p(x)=a(x+2)(x-1)(x-3)\qquad p(0)=a\cdot 2\cdot(-1)\cdot(-3)=6a=12$</div>
-    <p>Altså $a=2$. Da er $p(2)=2\cdot 4\cdot 1\cdot(-1)=-8$, så grafen ligger under $x$-aksen der.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> En ball kastes. Høyden er $1$ m ved $t=0$, $6$ m ved $t=1$ og $1$ m ved $t=2$, der $t$ er tiden i sekunder. Finn modellen $h(t)=at^2+bt+c$, den største høyden og når ballen treffer bakken.</p>
+    <p><em>Tenk slik:</em> Punktet med $t=0$ gir $c=1$ direkte. Da har vi to likninger med to ukjente.</p>
+    <div class="brok-math">$h(1)=a+b+1=6\ \Rightarrow\ a+b=5\qquad h(2)=4a+2b+1=1\ \Rightarrow\ 2a+b=0$</div>
+    <div class="brok-math">$(2a+b)-(a+b)=0-5\ \Rightarrow\ a=-5\qquad b=5-(-5)=10$</div>
+    <div class="brok-math">$h(t)=-5t^2+10t+1\qquad t=-\dfrac{10}{2\cdot(-5)}=1\qquad h(1)=6$</div>
+    <p>Ballen treffer bakken når $h(t)=0$. abc-formelen gir</p>
+    <div class="brok-math">$t=\dfrac{-10\pm\sqrt{10^2-4\cdot(-5)\cdot 1}}{2\cdot(-5)}=\dfrac{-10\pm\sqrt{120}}{-10}=1\mp\dfrac{\sqrt{30}}{5}$</div>
+    <p>Den negative løsningen, $t=1-\dfrac{\sqrt{30}}{5}\approx -0{,}10$, gir ikke mening, fordi ballen ble kastet ved $t=0$. Modellen gjelder bare fram til nedslaget.</p>
+    <p><strong>Svar:</strong> $h(t)=-5t^2+10t+1$. Ballen er høyest etter $1$ s, $6$ m over bakken, og treffer bakken etter $1+\dfrac{\sqrt{30}}{5}\approx 2{,}10$ s.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> En tredjegradsfunksjon $p$ har nullpunktene $-2$, $1$ og $3$, og $p(0)=12$. Finn $p(x)$ og $p(2)$.</p>
+    <p><em>Tenk slik:</em> Tre nullpunkter gir tre faktorer. Punktet $(0,12)$ gir $a$.</p>
+    <div class="brok-math">$p(x)=a(x+2)(x-1)(x-3)\qquad p(0)=a\cdot 2\cdot(-1)\cdot(-3)=6a=12\ \Rightarrow\ a=2$</div>
+    <div class="brok-math">$p(2)=2\cdot(2+2)\cdot(2-1)\cdot(2-3)=2\cdot 4\cdot 1\cdot(-1)=-8$</div>
+    <p>Mellom nullpunktene $1$ og $3$ ligger grafen derfor under $x$-aksen.</p>
+    <p><strong>Svar:</strong> $p(x)=2(x+2)(x-1)(x-3)$ og $p(2)=-8$.</p>
   </div>
   <figure class="fm-figur" id="fig-5D-2">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" role="img" aria-labelledby="t-5D-2-tredjegrad-faktorform d-5D-2-tredjegrad-faktorform" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
@@ -220,25 +327,35 @@
 </svg>
     <figcaption>Tredjegradsfunksjon på faktorform.</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Grafene til $f(x)=x^2$ og $g(x)=x+2$ skjærer hverandre i $x=-1$ og $x=2$. Løs $f(x)\leq g(x)$.</p>
-    <p><em>Tenk slik:</em> Hvor ligger parabelen under eller på linja?</p>
-    <p>Mellom skjæringspunktene ligger parabelen under linja. Prøv med $x=0$. Da stemmer $0\leq 2$. Løsningen er $x\in[-1,2]$. Sjekk ved regning: $x^2-x-2=(x-2)(x+1)$ har nullpunktene $2$ og $-1$.</p>
-  </div>
   <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> En parabel har toppunkt i $(2,7)$ og går gjennom $(0,3)$. Finn uttrykket.</p>
-    <p><em>Tenk slik:</em> Bruk toppunktformen. Sett inn $(0,3)$ for å finne $a$.</p>
-    <div class="brok-math">$f(x)=a(x-2)^2+7,\qquad f(0)=4a+7=3 \ \Rightarrow\ a=-1$</div>
-    <div class="brok-math">$f(x)=-(x-2)^2+7=-x^2+4x+3$</div>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Finn andregradsfunksjonen gjennom $(0,1)$, $(1,3)$ og $(2,5)$. Hva skjer hvis det siste punktet er $(2,7)$ i stedet?</p>
+    <p><em>Tenk slik:</em> Vi setter opp settet som vanlig. Får vi $a=0$, ligger punktene på en rett linje.</p>
+    <div class="brok-math">$f(0)=c=1\qquad f(1)=a+b+1=3\ \Rightarrow\ a+b=2\qquad f(2)=4a+2b+1=5\ \Rightarrow\ 2a+b=2$</div>
+    <div class="brok-math">$(2a+b)-(a+b)=2-2\ \Rightarrow\ a=0\qquad b=2$</div>
+    <p>Vi får $f(x)=2x+1$, som er en linje. Stigningstallene bekrefter det: $k_{12}=\dfrac{3-1}{1-0}=2$ og $k_{13}=\dfrac{5-1}{2-0}=2$. Det finnes ingen ekte parabel gjennom de tre punktene.</p>
+    <p>Med $(2,7)$ blir den siste likningen $4a+2b+1=7$, altså $2a+b=3$. Da er $a=3-2=1$ og $b=1$, så $f(x)=x^2+x+1$. Kontroll: $f(1)=3$ og $f(2)=4+2+1=7$.</p>
+    <p><strong>Svar:</strong> Gjennom $(0,1)$, $(1,3)$ og $(2,5)$ går bare linjen $y=2x+1$. Med $(2,7)$ blir funksjonen $f(x)=x^2+x+1$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En vannstråle fra en fontene starter $0{,}5$ m over bakken, er $2{,}5$ m høy $1$ m ut og treffer bakken $3$ m ut. Finn en andregradsmodell for høyden $h(x)$, og finn den største høyden.</p>
-    <p><em>Tenk slik:</em> Tre punkter: $(0;\,0{,}5)$, $(1;\,2{,}5)$ og $(3;\,0)$. Start med $h(x)=ax^2+bx+c$.</p>
-    <div class="brok-math">$c=0{,}5,\qquad a+b+0{,}5=2{,}5,\qquad 9a+3b+0{,}5=0$</div>
-    <div class="brok-math">$a+b=2 \ \text{og}\ 9a+3b=-0{,}5 \ \Rightarrow\ 6a=-6{,}5 \ \Rightarrow\ a=-\dfrac{13}{12},\quad b=\dfrac{37}{12}$</div>
-    <div class="brok-math">$x=-\dfrac{b}{2a}=\dfrac{37}{26}\approx 1{,}42,\qquad h(1{,}42)\approx 2{,}69$</div>
-    <p>Strålen er høyest omtrent $1{,}4$ m ut, ca. $2{,}7$ m over bakken. Modellen gjelder for $0\leq x\leq 3$.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En vannstråle fra en fontene starter $0{,}5$ m over bakken. Den er $2{,}5$ m over bakken $1$ m ut, og den treffer bakken $3$ m ut. Finn en andregradsmodell $h(x)$ for høyden, den største høyden og et gyldighetsområde.</p>
+    <p><em>Tenk slik:</em> Tre punkter: $(0;\,0{,}5)$, $(1;\,2{,}5)$ og $(3;\,0)$. Det første gir $c$ direkte. Resten kan vi løse for hånd eller med CAS.</p>
+    <div class="brok-math">$c=0{,}5\qquad a+b+0{,}5=2{,}5\qquad 9a+3b+0{,}5=0$</div>
+    <div class="brok-math">$a+b=2\ \text{og}\ 9a+3b=-0{,}5\ \Rightarrow\ (9a+3b)-3(a+b)=-0{,}5-6\ \Rightarrow\ 6a=-6{,}5$</div>
+    <div class="brok-math">$a=-\dfrac{13}{12}\qquad b=2-a=\dfrac{37}{12}$</div>
+    <p>I GeoGebra gir <code>h(x)=Polynom({(0,0.5),(1,2.5),(3,0)})</code> den samme funksjonen, og <code>Ekstremalpunkt(h)</code> gir toppunktet.</p>
+    <div class="brok-math">$x_0=-\dfrac{b}{2a}=\dfrac{37}{26}\approx 1{,}42\qquad h\left(\dfrac{37}{26}\right)\approx 2{,}69$</div>
+    <p>Det andre nullpunktet er $x=-\dfrac{2}{13}\approx -0{,}15$, bak fontenen. Den delen av grafen beskriver ikke strålen. Tallet $a$ er negativt, så parabelen vender ned, slik en stråle skal.</p>
+    <p><strong>Svar:</strong> $h(x)=-\dfrac{13}{12}x^2+\dfrac{37}{12}x+0{,}5$. Strålen er høyest omtrent $1{,}4$ m ut, ca. $2{,}7$ m over bakken. Modellen gjelder for $0\leq x\leq 3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Grafen til en andregradsfunksjon $f$ har symmetrilinjen $x=1$, et nullpunkt i $x=3$ og skjærer $y$-aksen i $(0,-6)$. Finn $f(x)$ og bunnpunktet.</p>
+    <p><em>Tenk slik:</em> Nullpunktene ligger symmetrisk om symmetrilinjen. Når vi kjenner begge, kan vi bruke nullpunktsformen.</p>
+    <div class="brok-math">$x_2=1-(3-1)=-1$</div>
+    <div class="brok-math">$f(x)=a(x+1)(x-3)\qquad f(0)=a\cdot 1\cdot(-3)=-3a=-6\ \Rightarrow\ a=2$</div>
+    <div class="brok-math">$f(x)=2(x+1)(x-3)=2\left(x^2-2x-3\right)=2x^2-4x-6\qquad f(1)=2\cdot 2\cdot(-2)=-8$</div>
+    <p>Kontroll: $-\dfrac{b}{2a}=-\dfrac{-4}{2\cdot 2}=1$, som er symmetrilinjen.</p>
+    <p><strong>Svar:</strong> $f(x)=2x^2-4x-6$, med bunnpunktet $(1,-8)$.</p>
   </div>
 </section>
 
@@ -247,30 +364,31 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall når vi vil vise at noe er galt.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: feil fortegn i faktoren.</strong></p>
-    <p>Nullpunktet $3$ gir faktoren $x-3$, ikke $x+3$. Sjekk: $x+3$ blir $6$ når $x=3$, ikke $0$.</p>
+    <p>Nullpunktet $3$ gir faktoren $x-3$, ikke $x+3$. Kontroll: $x+3$ blir $6$ når $x=3$, ikke $0$. Tilsvarende gir nullpunktet $-2$ faktoren $x+2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å glemme $a$ i faktorform.</strong></p>
-    <div class="brok-math">$(x-1)(x-5) \neq 2(x-1)(x-5)$</div>
-    <p>Begge har nullpunktene $1$ og $5$, men bare den ene går gjennom $(0,10)$. Prøv med $x=0$: $5$ mot $10$.</p>
+    <p><strong>Feil 2: å glemme $a$ i nullpunktsformen.</strong></p>
+    <div class="brok-math">$(x-1)(x-5)\neq 2(x-1)(x-5)$</div>
+    <p>Begge har nullpunktene $1$ og $5$, men bare den ene går gjennom $(0,10)$ i eksempel 2. Prøv med $x=0$: Den ene gir $5$, den andre $10$. Bruk alltid det siste punktet til å finne $a$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å trekke fra bare noen av leddene.</strong></p>
-    <p>Når du trekker (1) fra (2), skal hvert ledd trekkes fra: $4a-a$, $2b-b$, $c-c$ og $6-3$.</p>
+    <p><strong>Feil 3: feil fortegn i toppunktformen.</strong></p>
+    <p>Toppunktet $(2,7)$ gir $a(x-2)^2+7$, ikke $a(x+2)^2+7$. Den gale formen har symmetrilinjen $x=-2$. Bytt heller ikke om tallene: $y$-verdien $7$ står alene til slutt, den skal ikke inn i parentesen.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å tro at to punkter er nok.</strong></p>
-    <p>Både $x^2$ og $2x^2-x$ går gjennom $(0,0)$ og $(1,1)$. To punkter låser ikke en parabel.</p>
+    <p><strong>Feil 4: å trekke fra bare noen av leddene.</strong></p>
+    <p>Når du trekker (1) fra (2) i eksempel 1, skal hvert ledd trekkes fra: $4a-a$, $2b-b$, $c-c$ og $6-3$. Det gir $3a+b=3$. Glemmer du ett ledd, blir hele svaret galt. Sett derfor alle tre punktene inn i svaret til slutt.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å godta en løsning som ikke gir mening.</strong></p>
-    <p>I eksempel 2 gir abc-formelen også en negativ tid. Ballen ble kastet ved $t=0$, så den løsningen forkastes.</p>
+    <p><strong>Feil 5: å tro at to punkter er nok.</strong></p>
+    <p>Både $x^2$ og $2x^2-x$ går gjennom $(0,0)$ og $(1,1)$. To punkter låser ikke en parabel. Mangler du en opplysning, se etter en til i teksten: et nullpunkt, et toppunkt eller skjæringen med $y$-aksen.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett alle de gitte punktene inn i svaret ditt. Alle skal passe.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å bruke modellen utenfor gyldighetsområdet.</strong></p>
+    <p>I eksempel 5 gir abc-formelen også $t\approx -0{,}10$. Ballen ble kastet ved $t=0$, så den løsningen forkastes. På samme måte betyr $h(3)=-14$ ikke at ballen er $14$ m under bakken. Ballen har landet, og modellen gjelder ikke lenger.</p>
   </div>
 </section>
 
@@ -279,18 +397,40 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Du kan løse settet i CAS eller la GeoGebra finne polynomet direkte.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Her må du kunne sette opp likningene fra punktene og løse dem for hånd, som i eksempel 1, 4 og 9. Se etter snarveier: et punkt med $x=0$ gir $c$, og kjente nullpunkter eller et kjent toppunkt gir bare én ukjent.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Med rotete tall lar vi GeoGebra gjøre regningen. Du må fortsatt vurdere om modellen er rimelig.</p>
   <ul class="brok-list">
-    <li><code>Løs({a+b+c=3, 4a+2b+c=6, 9a+3b+c=13},{a,b,c})</code> gir $a=2$, $b=-3$ og $c=4$.</li>
-    <li><code>Polynom({(1,3),(2,6),(3,13)})</code> skal gi polynomet gjennom de tre punktene.</li>
-    <li>Grafisk løsning: tegn begge funksjonene og bruk <code>Skjæring</code>.</li>
+    <li><code>Løs({a+b+c=3, 4a+2b+c=6, 9a+3b+c=13},{a,b,c})</code> i CAS gir $\{\{a=2,\ b=-3,\ c=4\}\}$.</li>
+    <li><code>Polynom({(1,3),(2,6),(3,13)})</code> gir polynomet av lavest mulig grad gjennom punktene, her $2x^2-3x+4$.</li>
+    <li><code>h(x)=Polynom({(0,0.5),(1,2.5),(3,0)})</code> og deretter <code>Ekstremalpunkt(h)</code> gir toppunktet $(1{,}42;\;2{,}69)$ i eksempel 8.</li>
+    <li>Grafisk løsning: Skriv inn begge funksjonene og bruk <code>Skjæring(f,g)</code>. Les av $x$-verdiene.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet prøver alle hele tall fra $-5$ til $5$ for $a$, $b$ og $c$ og skriver ut kombinasjonen som passer med de tre punktene i eksempel 1.</p>
+  <p>Husk at GeoGebra bruker desimalpunktum i inntastingen. Skriv svaret med desimalkomma.</p>
+  <p><strong>Python.</strong> Det første programmet prøver alle hele tall fra $-5$ til $5$ for $a$, $b$ og $c$ og skriver ut kombinasjonen som passer med punktene i eksempel 1.</p>
   <pre><code>for a in range(-5, 6):
     for b in range(-5, 6):
         for c in range(-5, 6):
-            if a+b+c == 3 and 4*a+2*b+c == 6 and 9*a+3*b+c == 13:
-                print(a, b, c)   # 2 -3 4</code></pre>
+            if a + b + c == 3 and 4*a + 2*b + c == 6 and 9*a + 3*b + c == 13:
+                print(a, b, c)
+# 2 -3 4</code></pre>
+  <p>Det andre programmet bruker formlene fra «Hvorfor stemmer det?». Det fungerer for alle tre punkter med ulike $x$-verdier, også når svaret er brøker. Det siste kallet viser at tre punkter på én linje gir $a=0$.</p>
+  <pre><code>from fractions import Fraction
+
+def parabel(p1, p2, p3):
+    (x1, y1), (x2, y2), (x3, y3) = p1, p2, p3
+    k12 = Fraction(y2 - y1) / (x2 - x1)
+    k13 = Fraction(y3 - y1) / (x3 - x1)
+    a = (k13 - k12) / (x3 - x2)
+    b = k12 - a * (x1 + x2)
+    c = y1 - a * x1**2 - b * x1
+    return a, b, c
+
+print(*parabel((1, 3), (2, 6), (3, 13)))
+print(*parabel((0, Fraction(1, 2)), (1, Fraction(5, 2)), (3, 0)))
+print(*parabel((0, 1), (1, 3), (2, 5)))
+# 2 -3 4
+# -13/12 37/12 1/2
+# 0 2 1</code></pre>
 </section>
 
 <section class="brok-section" id="agm-sjekk">
@@ -300,20 +440,28 @@
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvor mange punkter trenger du for å bestemme en andregradsfunksjon?</span></summary>
-    <div class="brok-sjekk-svar">Tre punkter med ulike $x$-verdier som ikke ligger på en rett linje.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvilke krav må tre punkter oppfylle for at nøyaktig én andregradsfunksjon skal gå gjennom dem?</span></summary>
+    <div class="brok-sjekk-svar">Punktene må ha ulike $x$-verdier, og de kan ikke ligge på én rett linje.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En parabel har nullpunktene $-3$ og $1$. Hvilken form starter du med?</span></summary>
-    <div class="brok-sjekk-svar">Faktorformen $f(x)=a(x+3)(x-1)$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En parabel har nullpunktene $-3$ og $1$ og går gjennom $(0,6)$. Velg form og finn uttrykket.</span></summary>
+    <div class="brok-sjekk-svar">Nullpunktsformen $f(x)=a(x+3)(x-1)$. Da er $f(0)=-3a=6$, så $a=-2$ og $f(x)=-2(x+3)(x-1)=-2x^2-4x+6$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er $c$ når grafen går gjennom $(0,-4)$?</span></summary>
-    <div class="brok-sjekk-svar">$c=-4$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Likningen $x^2+px+q=0$ har løsningene $5$ og $-2$. Finn $p$ og $q$.</span></summary>
+    <div class="brok-sjekk-svar">$(x-5)(x+2)=x^2-3x-10$, så $p=-3$ og $q=-10$. Kontroll: $5+(-2)=3=-p$ og $5\cdot(-2)=-10=q$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">En modell for et kast gir $h(5)=-20$. Hva betyr det?</span></summary>
-    <div class="brok-sjekk-svar">Ballen har landet før $t=5$. Modellen gjelder ikke der.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «Toppunktet er $(-1,4)$, så $f(x)=a(x-1)^2+4$.»</span></summary>
+    <div class="brok-sjekk-svar">Toppunktet med $x_0=-1$ gir $(x-(-1))^2=(x+1)^2$. Riktig er $f(x)=a(x+1)^2+4$. Den gale formen har symmetrilinjen $x=1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Du setter opp settet for tre punkter og får $a=0$. Hva forteller det om punktene?</span></summary>
+    <div class="brok-sjekk-svar">Punktene ligger på én rett linje. Det finnes ingen ekte parabel gjennom dem, bare linjen $f(x)=bx+c$. Et eksempel er $(0,1)$, $(1,3)$ og $(2,5)$ på linjen $y=2x+1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Grafene til $f(x)=x^2$ og $g(x)=x+2$ skjærer hverandre i $x=-1$ og $x=2$. Løs $f(x)\geq g(x)$ grafisk.</span></summary>
+    <div class="brok-sjekk-svar">Parabelen ligger over eller på linjen utenfor skjæringspunktene. Løsningen er $x\leq -1$ eller $x\geq 2$, altså $x\in\langle-\infty,-1]\cup[2,\infty\rangle$. Prøv med $x=0$: $0\geq 2$ er usant, så midten er ikke med.</div>
   </details>
 </section>
 
@@ -329,18 +477,18 @@
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.23">Oppgave 5.23</a></td><td>Kostnadsmodell fra tre punkter</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.24">Oppgave 5.24</a></td><td>Finn $p$ og $q$ fra løsningene</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.25">Oppgave 5.25</a></td><td>Andregradsfunksjon fra tre punkter</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.26">Oppgave 5.26</a></td><td>Tredjegradsfunksjon fra nullpunkter og ett punkt</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.23">Oppgave 5.23</a></td><td>Kostnadsmodell fra tre punkter og tolkning av $K(0)$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.24">Oppgave 5.24</a></td><td>Finn $p$ og $q$ fra løsningene, som i eksempel 3</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.25">Oppgave 5.25</a></td><td>Andregradsfunksjon fra tre punkter, som i eksempel 1</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.26">Oppgave 5.26</a></td><td>Tredjegradsfunksjon fra nullpunkter og ett punkt, som i eksempel 6</td></tr>
         <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.27">Oppgave 5.27</a></td><td>Toppunkt og eksakte nullpunkter</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.28">Oppgave 5.28</a></td><td>Faktorform når du kjenner nullpunktene</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.28">Oppgave 5.28</a></td><td>Nullpunktsform når du kjenner nullpunktene</td></tr>
         <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.29">Oppgave 5.29</a></td><td>Hvorfor tre punkter er akkurat nok</td></tr>
         <tr><td><a href="/oppgaver/kap5/5D#oppgave-5D.7">Oppgave 5D.7</a></td><td>Løs likning og ulikheter grafisk</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5D har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5E">5E Ikkelineære likningssett</a>.</p>
+  <p>Quizen i 5D har $4$ spørsmål. Til øveprøven: <a href="/oppgaver/kap5/5OP#oppgave-5.OP4">Oppgave 4</a> i øveprøven er en Del 1-oppgave om grafisk løsning med en parabel og en linje.</p>
 </section>
 
 <section class="brok-section" id="agm-oppsummering">
@@ -351,19 +499,20 @@
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Spørsmål</th><th>Eksempel</th><th>Merk deg</th></tr>
+        <tr><th>Du kjenner</th><th>Eksempel</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>Tre punkter</td><td>$f(x)=2x^2-3x+4$</td><td>Trekk fra parvis, $c$ forsvinner</td></tr>
+        <tr><td>Tre punkter</td><td>$f(x)=2x^2-3x+4$</td><td>Trekk fra parvis, så forsvinner $c$</td></tr>
         <tr><td>Nullpunkter og ett punkt</td><td>$2(x-1)(x-5)$</td><td>Finn $a$ til slutt</td></tr>
-        <tr><td>$p$ og $q$</td><td>Løsningene $3$ og $-2$</td><td>$p=-(r+s)$, $q=rs$</td></tr>
-        <tr><td>Grafisk ulikhet</td><td>$x^2\leq x+2$</td><td>Under eller på den andre grafen</td></tr>
+        <tr><td>Toppunkt og ett punkt</td><td>$-(x-2)^2+7$</td><td>I parentesen står $x-x_0$, her $x-2$</td></tr>
+        <tr><td>Løsningene $r$ og $s$</td><td>$3$ og $-2$ gir $x^2-x-6$</td><td>$p=-(r+s)$ og $q=rs$</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Tre ukjente tall krever tre opplysninger.</li>
-    <li>Nullpunktene $x_1$ og $x_2$ gir faktorene $x-x_1$ og $x-x_2$.</li>
-    <li>Sjekk med alle punktene, og forkast løsninger som ikke gir mening.</li>
+    <li>Tre ukjente tall krever tre opplysninger, uansett hvilken form du starter med.</li>
+    <li>Tre punkter med ulike $x$-verdier som ikke ligger på én linje, gir nøyaktig én parabel. Punkter på én linje gir $a=0$.</li>
+    <li>Sett alle de gitte punktene inn i svaret, og vurder om modellen gir mening der den skal brukes.</li>
   </ul>
+  <p>Hittil har alle likningene i settene våre vært lineære i de ukjente. I neste delkapittel, <a href="/oppgaver/kap5/5E">5E Ikkelineære likningssett</a>, møter vi sett der en ukjent er kvadrert, for eksempel en parabel og en linje som skal skjære hverandre. Innsettingsmetoden fra 5A blir da det viktigste verktøyet.</p>
 </section>

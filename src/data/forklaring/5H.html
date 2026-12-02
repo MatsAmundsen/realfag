@@ -1,10 +1,10 @@
-<p class="brok-lead">En rasjonal ulikhet har $x$ i nevneren, som $\dfrac{x-2}{x+1}\geq 0$. Du kan ikke gange med nevneren, fordi du ikke vet om den er positiv eller negativ. I stedet lager du én brøk, faktoriserer og bruker fortegnslinja fra 5G. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En rasjonal ulikhet har $x$ i nevneren, for eksempel $\dfrac{x-2}{x+1}\ge 0$ eller $\dfrac{3}{x}\gt 1$. Fortegnslinja fra 5G virker fortsatt, men nå må du holde styr på to typer punkter: nullpunktene til telleren og nullpunktene til nevneren. Den viktigste regelen er at du aldri ganger med en nevner som kan være negativ eller null. I stedet samler du alt i én brøk og leser fortegnet av fortegnslinja.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#rau-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#rau-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#rau-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#rau-regler" class="brok-nav-card"><span>4</span>Metoden</a>
+  <a href="#rau-setninger" class="brok-nav-card"><span>4</span>Regler for brøker</a>
   <a href="#rau-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#rau-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#rau-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,11 +20,11 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å forklare hvorfor du ikke kan gange en ulikhet med en nevner som inneholder $x$</li>
-    <li>å flytte alt til én side og skrive uttrykket som én brøk</li>
-    <li>å finne nullpunktene i telleren og nullpunktene i nevneren</li>
-    <li>å lage fortegnslinje for en brøk og lese av løsningen</li>
-    <li>å vite at $x$-verdier der nevneren er $0$ aldri er med i løsningen</li>
+    <li>å skrive en rasjonal ulikhet om til formen $\dfrac{P(x)}{Q(x)}\ge 0$ med én brøk og $0$ på høyre side</li>
+    <li>å skille mellom nullpunkter i telleren og bruddpunkter (poler) i nevneren</li>
+    <li>å lage fortegnslinje for en brøk og lese av løsningen med riktige endepunkter</li>
+    <li>å forklare hvorfor du ikke får gange med en nevner som kan skifte fortegn eller bli null</li>
+    <li>å kjenne igjen når nevneren alltid er positiv, slik at du kan gange med den</li>
     <li>å bruke rasjonale ulikheter i praktiske situasjoner</li>
   </ul>
 </section>
@@ -35,8 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Fortegnslinje og andregradsulikheter. Se <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</li>
-    <li>Rasjonale likninger og felles nevner. Se <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a> og <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
+    <li>Fortegnslinje for produkter og dobbelte nullpunkter. Se <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</li>
+    <li>At tegnet snus ved multiplikasjon med negative tall. Se <a href="/oppgaver/kap5/5F">5F Førstegradsulikheter</a>.</li>
+    <li>Fellesnevner og algebraiske brøker. Se <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a>.</li>
     <li>Rasjonale funksjoner og loddrette asymptoter. Se <a href="/oppgaver/kap4/4D">4D Rasjonale funksjoner</a>.</li>
   </ul>
 </section>
@@ -46,72 +47,25 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: null på høyre side</h5>
-  <p>Trekk fra slik at høyresiden blir $0$. Hvis det står $\dfrac{4}{x-2}\leq 2$, skriver du $\dfrac{4}{x-2}-2\leq 0$.</p>
-  <h5>Steg 2: én brøk</h5>
-  <p>Skriv venstresiden som én brøk med felles nevner, som i 2E. Sett parentes rundt telleren når du trekker fra.</p>
-  <h5>Steg 3: nullpunkter i teller og nevner</h5>
-  <p>Faktoriser teller og nevner. Nullpunktene i telleren gjør brøken lik $0$ der nevneren ikke også er $0$. Nullpunktene i nevneren gjør brøken udefinert. Hvis telleren ikke også er $0$ der, har grafen en <strong>loddrett asymptote</strong>, som i 4D. Selve $x$-verdien der nevneren er $0$ og telleren ikke er $0$ kalles også en <strong>pol</strong>. Hvis telleren også er $0$ der, forkort først. Er nevneren fortsatt $0$ etter forkortingen, har grafen en loddrett asymptote (pol). Ellers får grafen et hull.</p>
-  <h5>Steg 4: fortegnslinje</h5>
-  <p>Lag én linje for hver faktor i telleren og hver faktor i nevneren. Fortegnet til en brøk følger samme regel som for et produkt. Et partall antall negative faktorer gir pluss, og et oddetall antall gir minus. Merk polene tydelig, for eksempel med et kryss.</p>
-  <h5>Steg 5: les av</h5>
-  <p>Ta med intervallene med riktig fortegn. Med $\geq$ eller $\leq$ er nullpunktene i telleren med, hvis de ikke også er nullpunkt i nevneren. Polene er aldri med, uansett tegn, fordi brøken ikke finnes der. Tall som gjør nevneren $0$, er aldri med, også om telleren er $0$ der (se Feil 4).</p>
-</section>
-
-<section class="brok-section" id="rau-regler">
-  <div class="brok-section-head">
-    <div class="brok-num">4</div>
-    <h4>Metoden for rasjonale ulikheter</h4>
-  </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Metode</strong>
-    <p>Null på høyre side, én brøk, faktoriser teller og nevner, fortegnslinje, les av. Gang aldri med en nevner som inneholder $x$.</p>
-  </div>
+  <p>Vi løser $\dfrac{x-2}{x+1}\ge 0$ og bruker den som gjennomgående eksempel.</p>
+  <h5>Steg 1: én brøk og $0$ på høyre side</h5>
+  <p>Fortegnslinja forteller når et uttrykk er positivt eller negativt. Derfor må det stå $0$ på den ene siden. Står det noe annet, trekker du det fra på begge sider og skriver venstresiden som én brøk med fellesnevner. Sett parentes rundt det du trekker fra. Eksempel 3 og 7 viser hvordan. I eksemplet vårt er dette allerede gjort.</p>
+  <h5>Steg 2: nullpunkter og bruddpunkter</h5>
+  <p>Faktoriser teller og nevner. En brøk er $0$ når telleren er $0$ og nevneren ikke er $0$. Her skjer det i $x=2$. En brøk er ikke definert der nevneren er $0$, her i $x=-1$. Et slikt punkt kaller vi et <strong>bruddpunkt</strong>. Er telleren ulik $0$ der, har grafen en loddrett asymptote, som i 4D, og punktet kalles også en <strong>pol</strong>. Et bruddpunkt er aldri med i løsningen.</p>
+  <h5>Steg 3: fortegnslinje</h5>
+  <p>Lag én linje for hver faktor i telleren og hver faktor i nevneren. Fortegnet til en brøk følger samme regel som et produkt: Et partall negative faktorer gir pluss, og et oddetall gir minus. Bruddpunktene markerer du med kryss, for eksempel ×, slik at du ikke tar dem med ved en feil.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Punkt</th><th>Brøken der</th><th>Med i løsningen?</th></tr>
+        <tr><th>$x$</th><th>$x\lt -1$</th><th>$-1$</th><th>$-1\lt x\lt 2$</th><th>$2$</th><th>$x\gt 2$</th></tr>
       </thead>
       <tbody>
-        <tr><td>Nullpunkt i telleren, som ikke også er nullpunkt i nevneren</td><td>$0$</td><td>Ja ved $\geq$ og $\leq$, nei ved $>$ og $\lt$</td></tr>
-        <tr><td>Loddrett asymptote (pol): nevneren er $0$ etter forkorting</td><td>Udefinert</td><td>Aldri</td></tr>
-        <tr><td>Hull: teller og nevner er begge $0$, og nevneren er ikke $0$ etter forkorting</td><td>Udefinert i selve punktet</td><td>Aldri</td></tr>
+        <tr><td>$x-2$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+        <tr><td>$x+1$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+        <tr><td>$\dfrac{x-2}{x+1}$</td><td>$+$</td><td>×</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
       </tbody>
     </table>
   </div>
-</section>
-
-<section class="brok-section" id="rau-hvorfor">
-  <div class="brok-section-head">
-    <div class="brok-num">5</div>
-    <h4>Hvorfor stemmer det?</h4>
-  </div>
-  <h5>Hvorfor kan vi ikke gange med nevneren?</h5>
-  <p>I 5F lærte du at tegnet snur når du ganger med et negativt tall. Nevneren $x+1$ er negativ for $x\lt -1$ og positiv for $x>-1$. Hvis du ganger med den, vet du ikke om tegnet skal snus. Derfor bruker vi fortegnslinja, som tar hensyn til begge tilfellene samtidig.</p>
-  <h5>Hvorfor kan fortegnet skifte i en loddrett asymptote (pol)?</h5>
-  <p>Når en faktor $(x-a)$ står én gang i nevneren, skifter nevneren fortegn i $x=a$, fordi den går gjennom $0$. Da kan hele brøken skifte fortegn der, selv om den ikke blir $0$. Står faktoren to ganger, som i $(x-a)^2$, skifter ikke fortegnet. Derfor må polene med på fortegnslinja.</p>
-</section>
-
-<section class="brok-section" id="rau-eksempler">
-  <div class="brok-section-head">
-    <div class="brok-num">6</div>
-    <h4>Gjennomgåtte eksempler</h4>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Løs $\dfrac{x-2}{x+1}\geq 0$.</p>
-    <p><em>Tenk slik:</em> Høyresiden er $0$. Nullpunkt i telleren er $2$, pol er $-1$.</p>
-    <div class="brok-table-wrap">
-      <table class="brok-table">
-        <thead>
-          <tr><th>$x$</th><th>$x\lt -1$</th><th>$-1$</th><th>$-1\lt x\lt 2$</th><th>$2$</th><th>$x>2$</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>$x-2$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
-          <tr><td>$x+1$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
-          <tr><td>Brøken</td><td>$+$</td><td>pol</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
-        </tbody>
-      </table>
-    </div>
   <figure class="fm-figur" id="fig-5H-2">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img" aria-labelledby="t-5H-2-fortegnslinje-pol d-5H-2-fortegnslinje-pol" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-5H-2-fortegnslinje-pol">Fortegnslinje for (x − 2)/(x + 1) med pol og nullpunkt</title>
@@ -159,10 +113,12 @@
 <text x="236.12" y="266" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">∞</text>
 <path d="M252.96 253.4 L258.96 261.68 L252.96 269.96" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linejoin="miter"/>
 </svg>
-    <figcaption>Fortegnslinje med pol og nullpunkt.</figcaption>
+    <figcaption>Fortegnslinje for $\dfrac{x-2}{x+1}$. Krysset i $-1$ viser bruddpunktet, og den fylte prikken i $2$ viser nullpunktet.</figcaption>
   </figure>
-    <p>Svaret er $x\in\langle -\infty,-1\rangle\cup[2,\infty\rangle$. Polen $-1$ er ikke med, nullpunktet $2$ er med.</p>
-  </div>
+  <h5>Steg 4: les av</h5>
+  <p>Vi skal ha $\ge 0$, altså der brøken er positiv eller null. Det gir $x\lt -1$ og $x\ge 2$. Nullpunktet $2$ er med, fordi brøken er $0$ der. Bruddpunktet $-1$ er ikke med, fordi brøken ikke finnes der.</p>
+  <div class="brok-math">$x\in\langle -\infty, -1\rangle\cup[2, \infty\rangle$</div>
+  <p>Grafen bekrefter dette. Til venstre for asymptoten $x=-1$ ligger grafen over $x$-aksen. Mellom asymptoten og nullpunktet ligger den under, og etter $x=2$ ligger den over igjen.</p>
   <figure class="fm-figur" id="fig-5H-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 396" role="img" aria-labelledby="t-5H-1-rasjonal-asymptote d-5H-1-rasjonal-asymptote" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-5H-1-rasjonal-asymptote">Graf med loddrett asymptote og nullpunkt</title>
@@ -201,38 +157,268 @@
 <circle cx="252" cy="196" r="4.5" fill="#CC79A7"/>
 <text x="154" y="334" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> = −1</text>
 </svg>
-    <figcaption>Grafen til den rasjonale funksjonen med asymptoter.</figcaption>
+    <figcaption>Grafen til $f(x)=\dfrac{x-2}{x+1}$ med den loddrette asymptoten $x=-1$ og nullpunktet $(2, 0)$.</figcaption>
   </figure>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs $\dfrac{4}{x-2}\leq 2$.</p>
-    <p><em>Tenk slik:</em> Flytt $2$ over og lag én brøk.</p>
-    <div class="brok-math">$\dfrac{4}{x-2}-2=\dfrac{4-2(x-2)}{x-2}=\dfrac{8-2x}{x-2}$</div>
-    <p>Telleren er $0$ i $x=4$, og polen er $x=2$. Test ett tall i hvert intervall: $x=0$ gir $\dfrac{8}{-2}\lt 0$, $x=3$ gir $\dfrac{2}{1}>0$, og $x=5$ gir $\dfrac{-2}{3}\lt 0$. Vi vil ha $\leq 0$: $x\in\langle -\infty,2\rangle\cup[4,\infty\rangle$.</p>
+  <p>Figuren under setter fortegnslinja for brøken $\dfrac{x-2}{x+1}$ ved siden av fortegnslinja for produktet $(x-2)(x+1)$. Fortegnene er de samme overalt, men løsningene er det ikke: I $x=-1$ er produktet $0$, mens brøken ikke er definert.</p>
+  <figure class="fm-figur" id="fig-5H-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 416" role="img" aria-labelledby="t-5H-3 d-5H-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5H-3">Bruddpunkt og nullpunkt: brøken (x − 2)/(x + 1) mot produktet (x − 2)(x + 1)</title>
+<desc id="d-5H-3">Øverst en fortegnslinje som gjelder både for brøken (x − 2)/(x + 1) og for produktet (x − 2)(x + 1): positiv før −1, negativ mellom −1 og 2, positiv etter 2. Heltrukket betyr positiv og stiplet betyr negativ. I x = −1 er nevneren 0, og brøken er ikke definert. Det er markert med kryss. I x = 2 er telleren 0, og brøken er 0. Det er markert med fylt punkt. Under følger tre løsninger på tallinje. (x − 2)(x + 1) ≥ 0 gir ⟨−∞, −1] ∪ [2, ∞⟩ med fylte punkter i −1 og 2. (x − 2)/(x + 1) ≥ 0 gir ⟨−∞, −1⟩ ∪ [2, ∞⟩ med åpen sirkel i −1 og fylt punkt i 2. (x − 2)/(x + 1) ≤ 0 gir ⟨−1, 2] med åpen sirkel i −1 og fylt punkt i 2. Bruddpunktet −1 er aldri med, mens nullpunktet 2 er med ved ≥ og ≤.</desc>
+<text x="163.33" y="22" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">nevner = 0</text>
+<text x="304.67" y="22" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">teller = 0</text>
+<line x1="304.67" y1="32" x2="304.67" y2="352" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="163.33" y1="32" x2="163.33" y2="71" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="163.33" y1="89" x2="163.33" y2="226" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="163.33" y1="242" x2="163.33" y2="310" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="163.33" y1="326" x2="163.33" y2="352" stroke="var(--fig-guide,#888)" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<text x="12" y="52" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">Fortegn</text>
+<line x1="22" y1="80" x2="154.33" y2="80" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<line x1="172.33" y1="80" x2="297.67" y2="80" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt" stroke-dasharray="7 5"/>
+<line x1="311.67" y1="80" x2="452" y2="80" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="butt"/>
+<line x1="156.83" y1="73.5" x2="169.83" y2="86.5" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="156.83" y1="86.5" x2="169.83" y2="73.5" stroke="#D55E00" stroke-width="2.75" stroke-linecap="round"/>
+<circle cx="304.67" cy="80" r="6.5" fill="var(--fig-ink,#222)"/>
+<text x="87.96" y="70" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">+</text>
+<text x="234" y="70" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">−</text>
+<text x="380.04" y="70" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">+</text>
+<text x="12" y="126" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">(<tspan font-style="italic">x</tspan> − 2)(<tspan font-style="italic">x</tspan> + 1) ≥ 0</text>
+<text x="468" y="126" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">⟨−∞, −1] ∪ [2, ∞⟩</text>
+<line x1="16" y1="150" x2="447" y2="150" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M456 150 L447 146 L447 154 Z" fill="var(--fig-ink,#222)"/>
+<line x1="32" y1="150" x2="163.33" y2="150" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M20 150 L32 157 L32 143 Z" fill="var(--fig-blue,#0072B2)"/>
+<line x1="304.67" y1="150" x2="428" y2="150" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M440 150 L428 143 L428 157 Z" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="163.33" cy="150" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="304.67" cy="150" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="48" y="183" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 2</text>
+<line x1="15" y1="190" x2="81" y2="190" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="48" y="208" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 1</text>
+<text x="88" y="196" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">≥ 0</text>
+<text x="468" y="196" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">⟨−∞, −1⟩ ∪ [2, ∞⟩</text>
+<line x1="16" y1="234" x2="156.33" y2="234" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="170.33" y1="234" x2="447" y2="234" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M456 234 L447 230 L447 238 Z" fill="var(--fig-ink,#222)"/>
+<line x1="32" y1="234" x2="156.27" y2="234" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M20 234 L32 241 L32 227 Z" fill="var(--fig-blue,#0072B2)"/>
+<line x1="304.67" y1="234" x2="428" y2="234" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M440 234 L428 227 L428 241 Z" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="163.33" cy="234" r="6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<circle cx="304.67" cy="234" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="48" y="267" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> − 2</text>
+<line x1="15" y1="274" x2="81" y2="274" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="48" y="292" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> + 1</text>
+<text x="88" y="280" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">≤ 0</text>
+<text x="468" y="280" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">⟨−1, 2]</text>
+<line x1="16" y1="318" x2="156.33" y2="318" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="170.33" y1="318" x2="447" y2="318" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M456 318 L447 314 L447 322 Z" fill="var(--fig-ink,#222)"/>
+<line x1="170.4" y1="318" x2="304.67" y2="318" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="163.33" cy="318" r="6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<circle cx="304.67" cy="318" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="163.33" y="372" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">−1</text>
+<text x="304.67" y="372" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="12" y="410" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Bruddpunktet −1 er aldri med. Nullpunktet 2 er med ved ≥ og ≤.</text>
+</svg>
+    <figcaption>Der nevneren er 0, er brøken ikke definert, så bruddpunktet er aldri med. Der telleren er 0, er brøken 0.</figcaption>
+  </figure>
+  <h5>Hvorfor ikke bare gange med nevneren?</h5>
+  <p>Fra 5F vet du at tegnet snus når du ganger med et negativt tall. Nevneren $x+1$ er negativ for $x\lt -1$ og positiv for $x\gt -1$. Ganger du med den, vet du ikke om tegnet skal snus. Fortegnslinja tar hensyn til begge tilfellene på en gang. Unntaket er når nevneren er positiv for alle $x$, for eksempel $x^2+4$. Da kan du gange med den uten å snu tegnet.</p>
+</section>
+
+<section class="brok-section" id="rau-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Regler for brøker</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Fortegnet til en brøk</strong>
+    <p>For $Q(x)\ne 0$ har $\dfrac{P(x)}{Q(x)}$ samme fortegn som produktet $P(x)\cdot Q(x)$. Derfor er</p>
+    <div class="brok-math">$\dfrac{P(x)}{Q(x)}\ge 0 \quad\Leftrightarrow\quad P(x)\cdot Q(x)\ge 0 \ \text{og}\ Q(x)\ne 0$</div>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Endepunkter</strong>
+    <ul class="brok-list">
+      <li>Nullpunkter i telleren er med ved $\le$ og $\ge$, og ikke med ved $\lt$ og $\gt$.</li>
+      <li>Nullpunkter i nevneren er aldri med, uansett tegn.</li>
+      <li>En faktor $(x-r)^n$ i nevneren gir fortegnsskifte i $r$ bare når $n$ er et oddetall.</li>
+    </ul>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Når kan du gange med nevneren?</strong>
+    <p>Bare når du vet fortegnet. Er $Q(x)\gt 0$ for alle aktuelle $x$, som $x^2+4$ eller $x$ når $x$ er et antall, kan du gange med $Q(x)$ og beholde tegnet.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="rau-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>En brøk har samme fortegn som produktet av teller og nevner</h5>
+  <p>La $Q\ne 0$. Vi utvider brøken med $Q$:</p>
+  <div class="brok-math">$\dfrac PQ=\dfrac{P\cdot Q}{Q^2}$</div>
+  <p>Nevneren $Q^2$ er et kvadrat av et tall som ikke er $0$, så $Q^2\gt 0$. Å dele på et positivt tall endrer ikke fortegnet. Derfor har $\dfrac PQ$ og $P\cdot Q$ samme fortegn, og $\dfrac PQ=0$ nøyaktig når $P=0$. Fortegnslinja for en brøk er dermed den samme som for produktet $P\cdot Q$ i 5G, bare med bruddpunktene tatt ut.</p>
+  <h5>Hvorfor du ikke får gange med en nevner som kan skifte fortegn</h5>
+  <p>Se på $\dfrac 3x\gt 1$. Ganger du med $x$ uten å tenke på fortegnet, får du $3\gt x$. Men regel 2 og 3 fra 5F gjelder bare når du vet fortegnet til tallet du ganger med. Vi må dele i to tilfeller:</p>
+  <ul class="brok-list">
+    <li>Hvis $x\gt 0$, beholder vi tegnet: $3\gt x$. Sammen med $x\gt 0$ gir det $0\lt x\lt 3$.</li>
+    <li>Hvis $x\lt 0$, må vi snu tegnet: $3\lt x$. Men ingen negative tall er større enn $3$, så her finnes ingen løsninger.</li>
+    <li>Hvis $x=0$, er brøken ikke definert.</li>
+  </ul>
+  <p>Løsningen er derfor $\langle 0, 3\rangle$. Svaret $x\lt 3$ tar med alle de negative tallene, som ikke er løsninger. For eksempel gir $x=-1$ at $-3\gt 1$, som er usant. Å gange med $x$ som om den var positiv, er bare riktig på den delen av tallinja der $x$ faktisk er positiv. Ganger du med en nevner som kan være $0$, kan du også få med tall der den opprinnelige brøken ikke finnes.</p>
+  <h5>To metoder som alltid er gyldige</h5>
+  <p>Den første er å flytte alt til én side og bruke fortegnslinje:</p>
+  <div class="brok-math">$\dfrac 3x\gt 1 \quad\Leftrightarrow\quad \dfrac 3x-1\gt 0 \quad\Leftrightarrow\quad \dfrac{3-x}{x}\gt 0$</div>
+  <p>Den andre er å gange med $x^2$, som er positiv for alle $x\ne 0$. Da beholder du tegnet med regel 2 fra 5F:</p>
+  <div class="brok-math">$\dfrac 3x\gt 1 \quad\Leftrightarrow\quad 3x\gt x^2 \ \text{og}\ x\ne 0 \quad\Leftrightarrow\quad x(3-x)\gt 0$</div>
+  <p>Begge gir $\langle 0, 3\rangle$. Den andre metoden er den samme som regelen om at $\dfrac PQ$ og $P\cdot Q$ har samme fortegn.</p>
+  <h5>Hvorfor flytting og fellesnevner bevarer løsningsmengden</h5>
+  <p>Å trekke fra det samme uttrykket på begge sider er regel 1 fra 5F, så ulikhetene er ekvivalente for hver $x$ der uttrykkene er definert. Å skrive $\dfrac{A}{B}-C$ som $\dfrac{A-C\cdot B}{B}$ er en omskriving som gjelder for alle $x$ med $B\ne 0$. Fellesnevneren er $0$ nøyaktig der en av de opprinnelige nevnerne er $0$. Derfor beholder du alle bruddpunktene, og du verken mister eller får nye løsninger. Hvis du forkorter bort en faktor, må du huske at nullpunktet til den faktoren fortsatt er utelukket. Se feil 4.</p>
+  <h5>Hvorfor fortegnet kan skifte i et bruddpunkt</h5>
+  <p>En faktor $x-r$ i nevneren er negativ til venstre for $r$ og positiv til høyre. Hele brøken kan derfor skifte fortegn i $r$, selv om den aldri blir $0$ der. Grafen hopper fra den ene siden av $x$-aksen til den andre langs en loddrett asymptote. Står faktoren som $(x-r)^2$, skifter den ikke fortegn, akkurat som et dobbelt nullpunkt i 5G. Mellom to nabopunkter av nullpunkter og bruddpunkter er ingen faktor $0$, så brøken har samme fortegn i hele intervallet.</p>
+</section>
+
+<section class="brok-section" id="rau-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Løs $\dfrac{x^2-1}{x-3}\lt 0$.</p>
-    <p><em>Tenk slik:</em> Faktoriser telleren med konjugatsetningen: $x^2-1=(x-1)(x+1)$.</p>
-    <p>Nullpunktene er $-1$ og $1$, og polen er $3$. Fortegnene på intervallene fra venstre er $-$, $+$, $-$ og $+$. Svaret er $x\in\langle -\infty,-1\rangle\cup\langle 1,3\rangle$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $\dfrac{x-3}{x+2}\lt 0$.</p>
+    <p><em>Tenk slik:</em> Høyresiden er $0$. Nullpunktet er $3$, og bruddpunktet er $-2$. Brøken er negativ der teller og nevner har ulikt fortegn.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -2$</th><th>$-2\lt x\lt 3$</th><th>$x\gt 3$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x-3$</td><td>$-$</td><td>$-$</td><td>$+$</td></tr>
+          <tr><td>$x+2$</td><td>$-$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>Brøken</td><td>$+$</td><td>$-$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Med $\lt$ er verken $3$ eller $-2$ med.</p>
+    <p><strong>Svar:</strong> $x\in\langle -2, 3\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Løs $\dfrac{x+2}{x^2+4}>0$.</p>
-    <p><em>Tenk slik:</em> $x^2+4\geq 4$, så nevneren er alltid positiv.</p>
-    <p>Brøken har samme fortegn som telleren. Svaret er $x>-2$, altså $x\in\langle -2,\infty\rangle$. Her finnes ingen pol.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $\dfrac{x+2}{x^2+4}\gt 0$.</p>
+    <p><em>Tenk slik:</em> Nevneren er $x^2+4\ge 4$, som er positiv for alle $x$. Da har brøken samme fortegn som telleren.</p>
+    <div class="brok-math">$\dfrac{x+2}{x^2+4}\gt 0 \quad\Leftrightarrow\quad x+2\gt 0 \quad\Leftrightarrow\quad x\gt -2$</div>
+    <p>Her er det lov å gange med nevneren, fordi den aldri er negativ eller $0$.</p>
+    <p><strong>Svar:</strong> $x\in\langle -2, \infty\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Å lage $x$ kopper koster $500$ kr i oppstart pluss $20$ kr per kopp. Gjennomsnittskostnaden er $G(x)=\dfrac{500+20x}{x}$. Hvor mange kopper må du lage for at den skal bli under $30$ kr?</p>
-    <p><em>Tenk slik:</em> Flytt $30$ over. Her er $x>0$, så nevneren er positiv.</p>
-    <div class="brok-math">$\dfrac{500+20x}{x}-30=\dfrac{500-10x}{x}$</div>
-    <p>Med $x>0$ er brøken negativ når $500-10x\lt 0$, altså $x>50$. Du må lage mer enn $50$ kopper. Ved $50$ kopper er $G(50)=30$ kr.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{4}{x-2}\le 2$.</p>
+    <p><em>Tenk slik:</em> Trekk fra $2$, og skriv venstresiden som én brøk. Sett parentes rundt $x-2$ når du ganger med $2$.</p>
+    <div class="brok-math">$\dfrac{4}{x-2}-2\le 0 \quad\Leftrightarrow\quad \dfrac{4-2(x-2)}{x-2}\le 0 \quad\Leftrightarrow\quad \dfrac{8-2x}{x-2}\le 0$</div>
+    <p>Telleren $8-2x$ er positiv for $x\lt 4$ og negativ for $x\gt 4$. Nevneren skifter fortegn i $2$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt 2$</th><th>$2$</th><th>$2\lt x\lt 4$</th><th>$4$</th><th>$x\gt 4$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$8-2x$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$0$</td><td>$-$</td></tr>
+          <tr><td>$x-2$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>Brøken</td><td>$-$</td><td>×</td><td>$+$</td><td>$0$</td><td>$-$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Test: $x=3$ gir $\dfrac41=4$, og $4\le 2$ er usant. $x=5$ gir $\dfrac43\le 2$, som er sant.</p>
+    <p><strong>Svar:</strong> $x\in\langle -\infty, 2\rangle\cup[4, \infty\rangle$</p>
   </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $\dfrac{2}{x-1}\geq\dfrac{1}{x+1}$.</p>
-    <p><em>Tenk slik:</em> Flytt alt over og lag én brøk. Ikke gang med nevnerne.</p>
-    <div class="brok-math">$\dfrac{2}{x-1}-\dfrac{1}{x+1}=\dfrac{2(x+1)-(x-1)}{(x-1)(x+1)}=\dfrac{x+3}{(x-1)(x+1)}\geq 0$</div>
-    <p>Nullpunkt i telleren: $x=-3$. Poler: $x=-1$ og $x=1$. Fortegnslinja for $x+3$, $x+1$ og $x-1$ gir at brøken er positiv for $-3\lt x\lt -1$ og for $x\gt 1$, og null i $x=-3$.</p>
-    <div class="brok-math">$x\in[-3,-1\rangle\cup\langle 1,\rightarrow\rangle$</div>
-    <p>Testtall: $x=0$ gir $-2\geq 1$, som er usant, og $0$ ligger heller ikke i svaret. $x=2$ gir $2\geq\dfrac{1}{3}$, som stemmer.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{2}{x}\lt 1$.</p>
+    <p><em>Tenk slik:</em> Ikke gang med $x$. Trekk fra $1$, og bruk fellesnevner $x$.</p>
+    <div class="brok-math">$\dfrac 2x-1\lt 0 \quad\Leftrightarrow\quad \dfrac{2-x}{x}\lt 0$</div>
+    <p>Telleren er positiv for $x\lt 2$, og nevneren er positiv for $x\gt 0$. Brøken er negativ når $x\lt 0$, positiv når $0\lt x\lt 2$ og negativ når $x\gt 2$.</p>
+    <p>Grafisk ligger hyperbelen $y=\dfrac 2x$ under linja $y=1$ for alle negative $x$ og for $x\gt 2$. Ganger du med $x$, får du $2\lt x$, og da mister du alle de negative løsningene.</p>
+    <p><strong>Svar:</strong> $x\in\langle -\infty, 0\rangle\cup\langle 2, \infty\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{x^2-1}{x-3}\lt 0$.</p>
+    <p><em>Tenk slik:</em> Faktoriser telleren med tredje kvadratsetning. Da har du tre lineære faktorer.</p>
+    <div class="brok-math">$\dfrac{x^2-1}{x-3}=\dfrac{(x+1)(x-1)}{x-3}$</div>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -1$</th><th>$-1\lt x\lt 1$</th><th>$1\lt x\lt 3$</th><th>$x\gt 3$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x+1$</td><td>$-$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-1$</td><td>$-$</td><td>$-$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-3$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$+$</td></tr>
+          <tr><td>Brøken</td><td>$-$</td><td>$+$</td><td>$-$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Svar:</strong> $x\in\langle -\infty, -1\rangle\cup\langle 1, 3\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Å lage $x$ kopper koster $500$ kr i oppstart pluss $20$ kr per kopp. Gjennomsnittskostnaden per kopp er $G(x)=\dfrac{500+20x}{x}$. Hvor mange kopper må du lage for at gjennomsnittskostnaden skal bli lavere enn $30$ kr?</p>
+    <p><em>Tenk slik:</em> Her er $x$ et antall kopper, så $x\gt 0$. Nevneren er positiv, og du kan gange med den uten å snu tegnet.</p>
+    <div class="brok-math">$\dfrac{500+20x}{x}\lt 30 \quad\Leftrightarrow\quad 500+20x\lt 30x \quad\Leftrightarrow\quad 500\lt 10x \quad\Leftrightarrow\quad x\gt 50$</div>
+    <p>Kontroll med fortegnslinje: $\dfrac{500+20x}{x}-30=\dfrac{500-10x}{x}$, som er negativ for $x\gt 50$ når $x\gt 0$. Ved $x=50$ er $G(50)=\dfrac{1500}{50}=30$.</p>
+    <p><strong>Svar:</strong> Du må lage mer enn $50$ kopper, altså minst $51$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $\dfrac{2}{x-1}\ge\dfrac{1}{x+1}$.</p>
+    <p><em>Tenk slik:</em> Ikke kryssmultipliser. Flytt over, bruk fellesnevneren $(x-1)(x+1)$, og lag fortegnslinje med to bruddpunkter.</p>
+    <div class="brok-math">$\dfrac{2}{x-1}-\dfrac{1}{x+1}\ge 0 \quad\Leftrightarrow\quad \dfrac{2(x+1)-(x-1)}{(x-1)(x+1)}\ge 0 \quad\Leftrightarrow\quad \dfrac{x+3}{(x-1)(x+1)}\ge 0$</div>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt -3$</th><th>$-3\lt x\lt -1$</th><th>$-1\lt x\lt 1$</th><th>$x\gt 1$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x+3$</td><td>$-$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x+1$</td><td>$-$</td><td>$-$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-1$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$+$</td></tr>
+          <tr><td>Brøken</td><td>$-$</td><td>$+$</td><td>$-$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Nullpunktet $-3$ er med. Bruddpunktene $-1$ og $1$ er ikke med. Test: $x=0$ gir $\dfrac{2}{-1}=-2$ og $\dfrac11=1$, og $-2\ge 1$ er usant.</p>
+    <p><strong>Svar:</strong> $x\in[-3, -1\rangle\cup\langle 1, \infty\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs $\dfrac{x+1}{(x-2)^2}\le 0$.</p>
+    <p><em>Tenk slik:</em> Nevneren er et kvadrat. Den er positiv for alle $x\ne 2$ og skifter ikke fortegn i $2$.</p>
+    <p>For $x\ne 2$ har brøken samme fortegn som telleren $x+1$. Ulikheten er derfor oppfylt når $x+1\le 0$, det vil si $x\le -1$, så lenge $x\ne 2$. Siden $2$ ikke ligger i $\langle -\infty, -1]$, trenger vi ikke ta bort noe.</p>
+    <div class="brok-math">$\dfrac{x+1}{(x-2)^2}\le 0 \quad\Leftrightarrow\quad x+1\le 0 \ \text{og}\ x\ne 2 \quad\Leftrightarrow\quad x\le -1$</div>
+    <p>Hadde ulikheten vært $\ge 0$, ville svaret blitt $[-1, 2\rangle\cup\langle 2, \infty\rangle$. Bruddpunktet $2$ må tas ut selv om fortegnet ikke skifter der.</p>
+    <p><strong>Svar:</strong> $x\in\langle -\infty, -1]$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $\dfrac{x}{x-1}\le x$.</p>
+    <p><em>Tenk slik:</em> Det er fristende å dele på $x$ eller gange med $x-1$. Ingen av delene er lov. Flytt $x$ over, og skriv som én brøk.</p>
+    <div class="brok-math">$\dfrac{x}{x-1}-x\le 0 \quad\Leftrightarrow\quad \dfrac{x-x(x-1)}{x-1}\le 0 \quad\Leftrightarrow\quad \dfrac{2x-x^2}{x-1}\le 0 \quad\Leftrightarrow\quad \dfrac{-x(x-2)}{x-1}\le 0$</div>
+    <p>Gang med $-1$ og snu tegnet: $\dfrac{x(x-2)}{x-1}\ge 0$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>$x$</th><th>$x\lt 0$</th><th>$0\lt x\lt 1$</th><th>$1\lt x\lt 2$</th><th>$x\gt 2$</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$x$</td><td>$-$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-1$</td><td>$-$</td><td>$-$</td><td>$+$</td><td>$+$</td></tr>
+          <tr><td>$x-2$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$+$</td></tr>
+          <tr><td>Brøken</td><td>$-$</td><td>$+$</td><td>$-$</td><td>$+$</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Nullpunktene $0$ og $2$ er med, bruddpunktet $1$ er ikke med. Test: $x=\dfrac12$ gir $\dfrac{1/2}{-1/2}=-1\le\dfrac12$, som er sant.</p>
+    <p><strong>Svar:</strong> $x\in[0, 1\rangle\cup[2, \infty\rangle$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Konsentrasjonen av et legemiddel i blodet er $C(t)=\dfrac{20t}{t^2+4}$ mg/L, der $t\ge 0$ er antall timer etter inntak. Legemiddelet virker når konsentrasjonen er minst $4$ mg/L. Når virker det?</p>
+    <p><em>Tenk slik:</em> Nevneren $t^2+4$ er alltid positiv. Da kan du gange med den uten å snu tegnet, og du får en andregradsulikhet som i 5G.</p>
+    <div class="brok-math">$\dfrac{20t}{t^2+4}\ge 4 \quad\Leftrightarrow\quad 20t\ge 4t^2+16 \quad\Leftrightarrow\quad 4t^2-20t+16\le 0 \quad\Leftrightarrow\quad t^2-5t+4\le 0$</div>
+    <div class="brok-math">$(t-1)(t-4)\le 0 \quad\Rightarrow\quad 1\le t\le 4$</div>
+    <p>Kontroll: $C(1)=\dfrac{20}{5}=4$ og $C(4)=\dfrac{80}{20}=4$. Mellom disse er konsentrasjonen høyere, for eksempel $C(2)=\dfrac{40}{8}=5$.</p>
+    <p><strong>Svar:</strong> Legemiddelet virker fra $1$ til $4$ timer etter inntak.</p>
   </div>
 </section>
 
@@ -241,30 +427,29 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: å gange med nevneren.</strong></p>
-    <p>Fra $\dfrac{3}{x}>1$ gir ganging med $x$ svaret $x\lt 3$. Men $x=-1$ gir $-3>1$, som er usant. Riktig svar er $\langle 0,3\rangle$.</p>
+    <p><strong>Feil 1: å gange med en nevner som kan være negativ.</strong></p>
+    <p>Fra $\dfrac 2x\lt 1$ ganger mange med $x$ og får $2\lt x$. Test $x=-1$: $\dfrac{2}{-1}=-2\lt 1$ er sant, men $-1$ er ikke med i svaret. Riktig svar står i eksempel 4.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å ta med polen.</strong></p>
-    <p>I eksempel 1 er $\langle -\infty,-1]\cup[2,\infty\rangle$ feil. I $x=-1$ finnes ikke brøken. Polen er aldri med, heller ikke ved $\geq$. Riktig svar er $\langle -\infty,-1\rangle\cup[2,\infty\rangle$.</p>
+    <p><strong>Feil 2: å ta med bruddpunktet.</strong></p>
+    <p>I eksempel 3 skriver noen $\langle -\infty, 2]\cup[4, \infty\rangle$. Men $\dfrac{4}{x-2}$ finnes ikke for $x=2$. Bruddpunkter får alltid vinkelparentes, også når det står $\le$ eller $\ge$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: fortegnsfeil når du lager én brøk.</strong></p>
-    <div class="brok-math">$\dfrac{4}{x-2}-2 \neq \dfrac{4-2x-2}{x-2}$</div>
-    <p>Minuset gjelder hele $2(x-2)=2x-4$. Riktig teller er $4-2x+4=8-2x$. Prøv med $x=0$. Venstre side er $-4$, og høyre side er $-1$.</p>
+    <p><strong>Feil 3: å glemme parentesen ved fellesnevner.</strong></p>
+    <div class="brok-math">$\dfrac{4}{x-2}-2\ne\dfrac{4-2x-2}{x-2}$</div>
+    <p>Du trekker fra $2\cdot(x-2)$, og da blir telleren $4-2(x-2)=4-2x+4=8-2x$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å forkorte bort en faktor.</strong></p>
-    <p>$\dfrac{(x-1)^2}{x-1}\geq 0$ er ikke det samme som $x-1\geq 0$. I $x=1$ er brøken udefinert. Svaret er $\langle 1,\infty\rangle$, ikke $[1,\infty\rangle$.</p>
+    <p><strong>Feil 4: å forkorte bort et bruddpunkt.</strong></p>
+    <p>I $\dfrac{(x-1)(x+2)}{x-1}\ge 0$ kan du forkorte til $x+2\ge 0$, men brøken finnes fortsatt ikke for $x=1$. Svaret er $[-2, 1\rangle\cup\langle 1, \infty\rangle$, ikke $[-2, \infty\rangle$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å lese fortegnet direkte uten å flytte over.</strong></p>
-    <p>At $\dfrac{4}{x-2}$ er positiv, betyr ikke at den er større enn $2$. Flytt alltid over til $0$ først.</p>
+    <p><strong>Feil 5: å kryssmultiplisere.</strong></p>
+    <p>I eksempel 7 gir $2(x+1)\ge x-1$ svaret $x\ge -3$. Men $x=0$ ligger i det intervallet og er ingen løsning, fordi $-2\ge 1$ er usant. Kryssmultiplisering er det samme som å gange med begge nevnerne, og de kan være negative.</p>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Test ett tall i hvert intervall i den opprinnelige ulikheten, og sjekk at ingen pol er med i svaret.
+    <strong>Sjekk deg selv.</strong> Har du fått et svar uten bruddpunkter tatt ut, eller et svar som inneholder et bruddpunkt, er noe galt. Test ett tall i hvert intervall i den opprinnelige ulikheten.
   </div>
 </section>
 
@@ -273,15 +458,21 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> CAS og graf kontrollerer svaret.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Vis omskrivingen til én brøk, faktoriseringen og fortegnslinja med kryss i bruddpunktene. Skriv tydelig hvilke endepunkter som er med.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
-    <li><code>Løs((x-2)/(x+1)&gt;=0)</code> gir $x\lt -1$ eller $x\geq 2$.</li>
-    <li>Tegn <code>f(x)=4/(x-2)</code> og <code>y=2</code>. Se hvor grafen ligger under eller på linja. Den loddrette asymptoten $x=2$ er polen.</li>
+    <li><code>Løs((x-2)/(x+1)&gt;=0)</code> gir $\{x\lt -1, x\ge 2\}$.</li>
+    <li><code>Løs(2/(x-1)&gt;=1/(x+1))</code> gir $\{-3\le x\lt -1, x\gt 1\}$, som i eksempel 7.</li>
+    <li>I grafikkfeltet tegner du <code>f(x)=4/(x-2)</code> og <code>y=2</code>. Grafen ligger under eller på linja for $x\lt 2$ og $x\ge 4$. Den loddrette asymptoten $x=2$ er bruddpunktet.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet tester hele tall fra $-4$ til $7$ i eksempel 2 og hopper over polen $x=2$.</p>
-  <pre><code>print([x for x in list(range(-4, 2)) + list(range(3, 8)) if 4/(x - 2) &lt;= 2])
-# [-4, -3, -2, -1, 0, 1, 4, 5, 6, 7]</code></pre>
-  <p>Tallet $3$ mangler, og $4$ er med. Det stemmer med $\langle -\infty,2\rangle\cup[4,\infty\rangle$.</p>
+  <p><strong>Del 2: Python.</strong> Med SymPy kan du samle brøkene, faktorisere og løse ulikheten i eksempel 7. Den siste linja tester hele tall og hopper over bruddpunktene $-1$ og $1$.</p>
+  <pre><code>from sympy import symbols, together, factor, solve_univariate_inequality
+
+x = symbols('x', real=True)
+print(factor(together(2/(x - 1) - 1/(x + 1))))   # (x + 3)/((x - 1)*(x + 1))
+print(solve_univariate_inequality(2/(x - 1) &gt;= 1/(x + 1), x, relational=False))   # Union(Interval.Ropen(-3, -1), Interval.open(1, oo))
+print([t for t in range(-5, 6) if t not in (-1, 1) and 2/(t - 1) &gt;= 1/(t + 1)])   # [-3, -2, 2, 3, 4, 5]</code></pre>
+  <p><code>Interval.Ropen(-3, -1)</code> betyr $[-3, -1\rangle$, åpent til høyre. Lista med hele tall stemmer: $-3$ og $-2$ ligger i $[-3, -1\rangle$, og $2$, $3$, $4$ og $5$ ligger i $\langle 1, \infty\rangle$.</p>
 </section>
 
 <section class="brok-section" id="rau-sjekk">
@@ -291,20 +482,28 @@
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor kan polen aldri være med i svaret?</span></summary>
-    <div class="brok-sjekk-svar">Brøken er ikke definert der, fordi nevneren er $0$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvorfor er et bruddpunkt aldri med i løsningen, selv om det står $\ge$?</span></summary>
+    <div class="brok-sjekk-svar">Brøken er ikke definert der nevneren er $0$. Da kan den verken være større enn eller lik $0$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $\dfrac{x-3}{x}\lt 0$.</span></summary>
-    <div class="brok-sjekk-svar">$0\lt x\lt 3$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $\dfrac{x+4}{x-1}\le 0$.</span></summary>
+    <div class="brok-sjekk-svar">Nullpunkt $-4$ (med) og bruddpunkt $1$ (ikke med). Brøken er negativ mellom dem. Svaret er $[-4, 1\rangle$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvorfor skal ikke $\dfrac{x+1}{x-2}\geq 1$ ganges med $x-2$?</span></summary>
-    <div class="brok-sjekk-svar">Fortegnet til $x-2$ er ukjent. Trekk fra $1$ og lag én brøk i stedet.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: «$\dfrac{1}{x}\gt 2$. Jeg ganger med $x$ og får $1\gt 2x$, altså $x\lt\dfrac12$.»</span></summary>
+    <div class="brok-sjekk-svar">$x$ kan være negativ, og da skal tegnet snus. $\dfrac1x-2=\dfrac{1-2x}{x}\gt 0$ gir $x\in\left\langle 0, \dfrac12\right\rangle$. For eksempel er $x=-1$ ingen løsning, fordi $-1\gt 2$ er usant.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Kan fortegnet til en brøk skifte der nevneren er null?</span></summary>
-    <div class="brok-sjekk-svar">Ja. Fortegnet kan skifte både i nullpunktene til telleren og i polene.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">I hvilken av ulikhetene kan du gange med nevneren uten å snu tegnet: $\dfrac{x}{x^2+1}\gt 1$ eller $\dfrac{x}{x+1}\gt 1$?</span></summary>
+    <div class="brok-sjekk-svar">I den første, fordi $x^2+1\gt 0$ for alle $x$. Nevneren $x+1$ kan være negativ.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Løs $\dfrac{x}{x+1}\gt 1$.</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{x}{x+1}-1=\dfrac{x-(x+1)}{x+1}=\dfrac{-1}{x+1}\gt 0$. Telleren er negativ, så nevneren må være negativ: $x+1\lt 0$. Svaret er $\langle -\infty, -1\rangle$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Løs $\dfrac{x-3}{(x+1)^2}\ge 0$.</span></summary>
+    <div class="brok-sjekk-svar">Nevneren er positiv for $x\ne -1$. Brøken har da samme fortegn som $x-3$, så $x\ge 3$. Bruddpunktet $-1$ ligger ikke i dette intervallet. Svaret er $[3, \infty\rangle$.</div>
   </details>
 </section>
 
@@ -320,19 +519,20 @@
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.53">Oppgave 5.53</a></td><td>Nullpunkt og pol, og løsning av en brøkulikhet</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.54">Oppgave 5.54</a></td><td>Flytt over og lag én brøk</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.55">Oppgave 5.55</a></td><td>Bestem $a$ fra pol, nullpunkt og ett punkt</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.56">Oppgave 5.56</a></td><td>Bestem $k$ fra løsningsmengden</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.57">Oppgave 5.57</a></td><td>Faktoriser et tredjegradspolynom og løs en ulikhet</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.58">Oppgave 5.58</a></td><td>Én nullpunkt og to poler</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.53">Oppgave 5.53</a></td><td>Nullpunkt og pol med graf</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.54">Oppgave 5.54</a></td><td>Flytt over og bruk fellesnevner</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.55">Oppgave 5.55</a></td><td>Fra fortegnslinje til uttrykk</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.56">Oppgave 5.56</a></td><td>Bestem en konstant ut fra løsningsmengden</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.57">Oppgave 5.57</a></td><td>Polynomdivisjon og ulikhet</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.58">Oppgave 5.58</a></td><td>To bruddpunkter</td></tr>
         <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.59">Oppgave 5.59</a></td><td>Nevner som alltid er positiv</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.60">Oppgave 5.60</a></td><td>To nullpunkter og to poler</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5H.9">Oppgave 5H.9</a></td><td>Finn feilen: ganget med $x$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5.60">Oppgave 5.60</a></td><td>Faktoriser både teller og nevner</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5H#oppgave-5H.9">Oppgave 5H.9</a></td><td>Finn feilen: å gange med $x$</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP3">Øveprøve 5.OP3</a></td><td>Del 1: c) er en rasjonal ulikhet</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5H har 6 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste kapittel starter med <a href="/oppgaver/kap6/6A">6A Matematiske modeller</a>.</p>
+  <p>Kapitlet avsluttes med <a href="/oppgaver/kap5/5OP">øveprøven</a>, der du får blandede oppgaver fra hele kapittel 5.</p>
 </section>
 
 <section class="brok-section" id="rau-oppsummering">
@@ -343,19 +543,20 @@
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Steg</th><th>Eksempel 2</th></tr>
+        <tr><th>Steg</th><th>Forklaringseksemplet</th></tr>
       </thead>
       <tbody>
-        <tr><td>Null på høyre side</td><td>$\dfrac{4}{x-2}-2\leq 0$</td></tr>
-        <tr><td>Én brøk</td><td>$\dfrac{8-2x}{x-2}\leq 0$</td></tr>
-        <tr><td>Nullpunkt og pol</td><td>Nullpunkt $4$, pol $2$</td></tr>
-        <tr><td>Les av</td><td>$\langle -\infty,2\rangle\cup[4,\infty\rangle$</td></tr>
+        <tr><td>Én brøk, $0$ på høyre side</td><td>$\dfrac{x-2}{x+1}\ge 0$</td></tr>
+        <tr><td>Nullpunkt og bruddpunkt</td><td>Nullpunkt $2$, bruddpunkt $-1$</td></tr>
+        <tr><td>Fortegnslinje</td><td>$+$, ×, $-$, $0$, $+$</td></tr>
+        <tr><td>Les av</td><td>$\langle -\infty, -1\rangle\cup[2, \infty\rangle$</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Gang aldri med en nevner som inneholder $x$.</li>
-    <li>Polene er med på fortegnslinja, men aldri i løsningen.</li>
-    <li>Nullpunkter i telleren som ikke også er nullpunkt i nevneren, er med ved $\geq$ og $\leq$.</li>
+    <li>$\dfrac PQ$ har samme fortegn som $P\cdot Q$. Derfor virker fortegnslinja for brøker.</li>
+    <li>Gang aldri med en nevner som kan være negativ eller $0$. Flytt over og bruk fellesnevner.</li>
+    <li>Bruddpunkter er aldri med. Nullpunkter i telleren er med ved $\le$ og $\ge$.</li>
   </ul>
+  <p>Med 5H har du verktøyene du trenger for alle ulikhetene i kapittel 5. Øveprøven blander likningssett og ulikheter, slik du møter dem på eksamen.</p>
 </section>

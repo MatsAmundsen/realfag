@@ -1,0 +1,471 @@
+<p class="brok-lead">Et kart, en modell og et fotografi viser virkeligheten i en annen størrelse, men med samme form. I geometrien kaller vi slike figurer formlike. Med formlike trekanter kan vi finne lengder vi ikke kan måle direkte, som høyden på et tre eller bredden av en elv, og ideen er selve grunnlaget for trigonometrien i <a href="/oppgaver/kap7/7C">7C</a>.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#frm-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#frm-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#frm-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#frm-setninger" class="brok-nav-card"><span>4</span>Setningene</a>
+  <a href="#frm-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#frm-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#frm-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#frm-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#frm-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#frm-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#frm-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="frm-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å forklare hva det betyr at to trekanter er formlike</li>
+    <li>å avgjøre om to trekanter er formlike ut fra vinkler eller sider</li>
+    <li>å finne samsvarende sider og sette opp riktig forhold</li>
+    <li>å regne ut ukjente sider med forholdstallet $k$</li>
+    <li>å bruke at arealet endres med faktoren $k^2$</li>
+    <li>å kjenne igjen formlike trekanter ved parallelle linjer, skygger og høyden i en rettvinklet trekant</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="frm-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Vinkelsummen i en trekant er $180^\circ$, og samsvarende vinkler ved parallelle linjer er like store.</li>
+    <li>Brøker og forhold, for eksempel at $\dfrac{6}{4}=\dfrac{9}{6}=1{,}5$. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+    <li>Proporsjoner og kryssmultiplikasjon. Se <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</li>
+    <li>Pytagorassetningen og navnene katet og hypotenus. Se <a href="/oppgaver/kap7/7A">7A Pytagorassetningen</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="frm-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Samme form, ulik størrelse</h5>
+  <p>To trekanter er <strong>formlike</strong> når den ene er en forstørrelse eller forminskelse av den andre. Vinklene er de samme, og alle sidene er ganget med det samme tallet. Dette tallet kaller vi <strong>forholdstallet</strong> eller målestokken $k$. Er $k=2$, er hver side dobbelt så lang i den store trekanten. Vi skriver $\triangle ABC\sim\triangle DEF$ og leser det «trekant $ABC$ er formlik med trekant $DEF$».</p>
+  <figure class="fm-figur" id="fig-7B-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 276" role="img" aria-labelledby="t-7B-1 d-7B-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7B-1">To formlike trekanter med forholdstall 1,5</title>
+<desc id="d-7B-1">To trekanter ved siden av hverandre. Den lille trekanten ABC har sidene AB = 6, AC = 4 og BC = 5. Den store trekanten DEF har sidene DE = 9, DF = 6 og EF = 7,5. Vinklene er like parvis: vinkel A = vinkel D er merket med to buer, vinkel B = vinkel E med én bue og vinkel C = vinkel F med tre buer. Sider som svarer til hverandre, har samme farge. Under står forholdstallet: 9/6 = 6/4 = 7,5/5 = 1,5, så den store trekanten er en forstørrelse av den lille med faktor 1,5.</desc>
+<path d="M32 168 L176 168 L86 88.63 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="32" y1="168" x2="176" y2="168" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="butt"/>
+<line x1="32" y1="168" x2="86" y2="88.63" stroke="#D55E00" stroke-width="3" stroke-linecap="butt"/>
+<line x1="176" y1="168" x2="86" y2="88.63" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<path d="M56 168 A24 24 0 0 0 45.5 148.16" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M60.5 168 A28.5 28.5 0 0 0 48.03 144.44" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M158 152.13 A24 24 0 0 0 152 168" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M74.75 105.16 A20 20 0 0 0 101 101.86" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M72.22 108.88 A24.5 24.5 0 0 0 104.38 104.83" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M69.69 112.6 A29 29 0 0 0 107.75 107.81" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="104" y="188.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="46.16" y="124.17" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<text x="141.84" y="120.61" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<text x="18.18" y="177.68" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="189.49" y="177.57" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan></text>
+<text x="86" y="78.45" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">C</tspan></text>
+<path d="M230 168 L446 168 L311 48.94 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="230" y1="168" x2="446" y2="168" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="butt"/>
+<line x1="230" y1="168" x2="311" y2="48.94" stroke="#D55E00" stroke-width="3" stroke-linecap="butt"/>
+<line x1="446" y1="168" x2="311" y2="48.94" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<path d="M254 168 A24 24 0 0 0 243.5 148.16" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M258.5 168 A28.5 28.5 0 0 0 246.03 144.44" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M428 152.13 A24 24 0 0 0 422 168" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M299.75 65.48 A20 20 0 0 0 326 62.17" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M297.22 69.2 A24.5 24.5 0 0 0 329.38 65.15" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M294.69 72.92 A29 29 0 0 0 332.75 68.12" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="338" y="188.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<text x="257.66" y="104.32" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="392.4" y="97.3" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">7,5</text>
+<text x="216.08" y="177.72" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan></text>
+<text x="459.27" y="177.49" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">E</tspan></text>
+<text x="311" y="38.76" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">F</tspan></text>
+<text x="107.02" y="244" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">Forholdstall:</text>
+<text x="224.46" y="233.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<text x="224.46" y="255.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<line x1="217.46" y1="238.6" x2="231.46" y2="238.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="237.46" y="244" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="264.46" y="233.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="264.46" y="255.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="257.46" y1="238.6" x2="271.46" y2="238.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="277.46" y="244" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="311.47" y="233.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">7,5</text>
+<text x="311.47" y="255.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="297.47" y1="238.6" x2="325.47" y2="238.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="331.47" y="244" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= 1,5</text>
+</svg>
+    <figcaption>Formlike trekanter har like vinkler, og alle sidene er forstørret med samme forholdstall, her $1{,}5$.</figcaption>
+  </figure>
+  <h5>Hvilke sider hører sammen?</h5>
+  <p>Sidene som hører sammen, kaller vi <strong>samsvarende sider</strong>. De ligger overfor like store vinkler. Rekkefølgen av bokstavene i $\triangle ABC\sim\triangle DEF$ forteller hvilke hjørner som svarer til hverandre: $A$ til $D$, $B$ til $E$ og $C$ til $F$. Da svarer $AB$ til $DE$, $BC$ til $EF$ og $AC$ til $DF$. Når trekantene er tegnet i ulike stillinger, er det lurt å tegne dem på nytt med like vinkler på samme sted.</p>
+  <h5>Når vet vi at trekanter er formlike?</h5>
+  <p>Vi trenger ikke sjekke både alle vinklene og alle sidene. Det holder å vise at to og to vinkler er like store. Den tredje vinkelen blir da automatisk lik, fordi vinkelsummen er $180^\circ$ i begge. Kjenner vi bare sidene, sorterer vi dem etter lengde og regner ut forholdet mellom minst og minst, mellomste og mellomste og størst og størst. Er alle tre forholdene like, er trekantene formlike.</p>
+  <h5>Å regne med forholdstallet</h5>
+  <p>Når vi vet at trekantene er formlike, finner vi $k$ fra ett par samsvarende sider der begge lengdene er kjent. Går vi fra liten til stor trekant, ganger vi med $k$. Går vi fra stor til liten, deler vi med $k$. En kontroll er at den største trekanten skal få de lengste sidene.</p>
+  <h5>Arealet vokser raskere enn sidene</h5>
+  <p>Dobler vi alle sidene i en trekant, blir både grunnlinjen og høyden dobbelt så lange. Arealet blir da $2\cdot 2=4$ ganger så stort. Generelt blir arealet $k^2$ ganger så stort når lengdene blir $k$ ganger så store. Dette gjelder alle formlike figurer, også kart og tegninger.</p>
+  <h5>Der formlike trekanter dukker opp</h5>
+  <p>Tre situasjoner går igjen. Når en linje i en trekant er parallell med en av sidene, skjærer den av en mindre trekant som er formlik med den store. Når solen skinner, danner en loddrett stang og skyggen dens en trekant som er formlik med trekanten fra et tre og skyggen av treet. Og når vi trekker høyden fra den rette vinkelen i en rettvinklet trekant, får vi tre trekanter som alle er formlike.</p>
+</section>
+
+<section class="brok-section" id="frm-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Setningene</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Formlike trekanter</strong>
+    <p>Hvis $\triangle ABC\sim\triangle DEF$, er $\angle A=\angle D$, $\angle B=\angle E$, $\angle C=\angle F$ og</p>
+    <div class="brok-math">$\dfrac{DE}{AB}=\dfrac{EF}{BC}=\dfrac{DF}{AC}=k$</div>
+    <strong>Kriterier for formlikhet</strong>
+    <p>To trekanter er formlike hvis minst én av disse gjelder:</p>
+    <ul class="brok-list">
+      <li>To og to vinkler er like store.</li>
+      <li>Forholdet mellom samsvarende sider er det samme for alle tre sidene.</li>
+      <li>Én vinkel er lik, og forholdet mellom sidene som danner vinkelen, er det samme.</li>
+    </ul>
+    <strong>Areal i formlike figurer</strong>
+    <div class="brok-math">$\dfrac{\text{areal av stor figur}}{\text{areal av liten figur}}=k^2$</div>
+  </div>
+</section>
+
+<section class="brok-section" id="frm-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Hvorfor gir like vinkler like forhold?</h5>
+  <p>Anta at $\triangle ADE$ og $\triangle ABC$ har like vinkler. Vi legger den lille trekanten oppå den store slik at vinkel $A$ er felles, med $D$ på $AB$ og $E$ på $AC$. Figuren under viser situasjonen. Siden $\angle ADE=\angle ABC$, er $DE$ parallell med $BC$. Nå viser vi at $\dfrac{AD}{DB}=\dfrac{AE}{EC}$ ved å sammenligne arealer. Ideen er over 2000 år gammel og står hos Euklid.</p>
+  <figure class="fm-figur" id="fig-7B-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 348" role="img" aria-labelledby="t-7B-3 d-7B-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7B-3">Parallell linje i en trekant: DE er parallell med BC</title>
+<desc id="d-7B-3">Trekant ABC med D på sida AB og E på sida AC, slik at linja DE er parallell med grunnlinja BC. Det er merket med like pilmerker på DE og BC. Den lille trekanten ADE og den store trekanten ABC har like vinkler: vinkel A er felles og merket med én bue, vinkel ADE er merket med to buer lik vinkel ABC, og vinkel AED er merket med tre buer lik vinkel ACB. Lengdene er som i eksempel 5: AD = 6, DB = 4, AE = 9, EC = 6, DE = 7,2 og BC = 12. Under står forholdet AD/AB = DE/BC = 6/10 = 7,2/12 = 0,6, så trekant ADE er formlik med trekant ABC med forholdstall 0,6.</desc>
+<path d="M109.42 30.69 L92 250 L356 250 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.08" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109.42 30.69 L98.97 162.28 L257.37 162.28 Z" fill="#D55E00" fill-opacity="0.16" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="109.42" y1="30.69" x2="92" y2="250" stroke="var(--fig-ink,#222)" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="109.42" y1="30.69" x2="356" y2="250" stroke="var(--fig-ink,#222)" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="92" y1="250" x2="356" y2="250" stroke="#D55E00" stroke-width="3.0" stroke-linecap="butt"/>
+<line x1="98.97" y1="162.28" x2="257.37" y2="162.28" stroke="#D55E00" stroke-width="3.0" stroke-linecap="butt"/>
+<path d="M107.2 58.6 A28 28 0 0 0 130.34 49.3" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M120.97 162.28 A22 22 0 0 0 100.71 140.35" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M125.47 162.28 A26.5 26.5 0 0 0 101.06 135.86" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M114 250 A22 22 0 0 0 93.74 228.07" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M118.5 250 A26.5 26.5 0 0 0 94.1 223.58" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M243.92 150.31 A18 18 0 0 0 239.37 162.28" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M240.55 147.32 A22.5 22.5 0 0 0 234.87 162.28" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M237.19 144.33 A27 27 0 0 0 230.37 162.28" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M339.56 235.38 A22 22 0 0 0 334 250" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M336.2 232.39 A26.5 26.5 0 0 0 329.5 250" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M332.84 229.4 A31 31 0 0 0 325 250" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M163.45 167.08 L169.85 162.28 L163.45 157.48" fill="none" stroke="#D55E00" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M171.45 167.08 L177.85 162.28 L171.45 157.48" fill="none" stroke="#D55E00" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M204 254.8 L210.4 250 L204 245.2" fill="none" stroke="#D55E00" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M212 254.8 L218.4 250 L212 245.2" fill="none" stroke="#D55E00" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<circle cx="98.97" cy="162.28" r="4" fill="var(--fig-ink,#222)"/>
+<circle cx="257.37" cy="162.28" r="4" fill="var(--fig-ink,#222)"/>
+<text x="92.07" y="100.11" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="82.01" y="214.07" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<text x="183.11" y="77.56" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<text x="322.5" y="202.88" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="162.33" y="146.32" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">7,2</text>
+<text x="282.08" y="270.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">12</text>
+<text x="109.42" y="20.29" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="78.27" y="265.78" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan></text>
+<text x="369.8" y="265.83" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">C</tspan></text>
+<text x="80.3" y="170.18" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">D</tspan></text>
+<text x="276.53" y="158.36" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">E</tspan></text>
+<text x="41.55" y="306" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">△<tspan font-style="italic">ADE</tspan> ∼ △<tspan font-style="italic">ABC</tspan>,</text>
+<text x="215.15" y="295.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">AD</tspan></text>
+<text x="215.15" y="317.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">AB</tspan></text>
+<line x1="199.17" y1="300.6" x2="231.13" y2="300.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="237.13" y="306" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="272.53" y="295.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">DE</tspan></text>
+<text x="272.53" y="317.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">BC</tspan></text>
+<line x1="257.14" y1="300.6" x2="287.93" y2="300.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="293.93" y="306" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="325.43" y="295.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">6</text>
+<text x="325.43" y="317.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">10</text>
+<line x1="313.93" y1="300.6" x2="336.93" y2="300.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="342.93" y="306" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="376.94" y="295.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">7,2</text>
+<text x="376.94" y="317.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">12</text>
+<line x1="362.94" y1="300.6" x2="390.94" y2="300.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="396.94" y="306" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= 0,6</text>
+</svg>
+    <figcaption>I $\triangle ABC$ er $DE\parallel BC$. Da er $\triangle ADE\sim\triangle ABC$, og $\tfrac{AD}{AB}=\tfrac{DE}{BC}=\tfrac{6}{10}=\tfrac{7{,}2}{12}=0{,}6$. Tallene er de samme som i eksempel 5.</figcaption>
+  </figure>
+  <p><strong>Steg 1.</strong> Trekantene $ADE$ og $DBE$ har grunnlinjene $AD$ og $DB$ på samme linje og samme høyde fra $E$ ned på $AB$. Arealene står derfor i samme forhold som grunnlinjene:</p>
+  <div class="brok-math">$\dfrac{T_{ADE}}{T_{DBE}}=\dfrac{AD}{DB}$</div>
+  <p><strong>Steg 2.</strong> På samme måte har $ADE$ og $DEC$ grunnlinjene $AE$ og $EC$ på linjen $AC$ og samme høyde fra $D$:</p>
+  <div class="brok-math">$\dfrac{T_{ADE}}{T_{DEC}}=\dfrac{AE}{EC}$</div>
+  <p><strong>Steg 3.</strong> Trekantene $DBE$ og $DEC$ har felles grunnlinje $DE$. Spissene $B$ og $C$ ligger på en linje som er parallell med $DE$, så de har samme høyde over $DE$. Da er $T_{DBE}=T_{DEC}$. De to brøkene i steg 1 og 2 har altså samme teller og samme nevner, og vi får</p>
+  <div class="brok-math">$\dfrac{AD}{DB}=\dfrac{AE}{EC}$</div>
+  <p><strong>Steg 4.</strong> Vi snur brøkene og legger til $1$ på begge sider:</p>
+  <div class="brok-math">$\dfrac{DB}{AD}+1=\dfrac{EC}{AE}+1\quad\Rightarrow\quad \dfrac{DB+AD}{AD}=\dfrac{EC+AE}{AE}\quad\Rightarrow\quad \dfrac{AB}{AD}=\dfrac{AC}{AE}$</div>
+  <p>Forholdet er altså det samme langs begge sidene ut fra $A$. Trekker vi en linje gjennom $E$ parallell med $AB$, gir det samme resonnementet at også $\dfrac{BC}{DE}$ har denne verdien. Alle tre sideforholdene er like.</p>
+  <h5>Hvorfor blir arealet $k^2$ ganger så stort?</h5>
+  <p>La den lille trekanten ha grunnlinje $g$ og høyde $h$. Høyden deler trekanten i rettvinklede deltrekanter som også er formlike med de tilsvarende i den store trekanten. Derfor blir både grunnlinjen og høyden ganget med $k$:</p>
+  <div class="brok-math">$T_{\text{stor}}=\dfrac{(k\cdot g)\cdot(k\cdot h)}{2}=k^2\cdot\dfrac{g\cdot h}{2}=k^2\cdot T_{\text{liten}}$</div>
+  <h5>Et nytt bevis for Pytagorassetningen</h5>
+  <p>La $\triangle ABC$ være rettvinklet i $C$, med $a=BC$, $b=AC$ og $c=AB$. Høyden $CD$ treffer hypotenusen i $D$. Trekantene $ACD$ og $ABC$ har begge en rett vinkel og har vinkel $A$ felles. De er derfor formlike, og samsvarende sider gir</p>
+  <div class="brok-math">$\dfrac{AD}{b}=\dfrac{b}{c}\quad\Rightarrow\quad b^2=c\cdot AD$</div>
+  <p>Med samme argument for $\triangle BCD$ og $\triangle BAC$, som har vinkel $B$ felles, får vi $a^2=c\cdot DB$. Vi legger sammen:</p>
+  <div class="brok-math">$a^2+b^2=c\cdot AD+c\cdot DB=c\cdot(AD+DB)=c\cdot c=c^2$</div>
+</section>
+
+<section class="brok-section" id="frm-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Trekant 1 har vinklene $40^\circ$ og $75^\circ$. Trekant 2 har vinklene $40^\circ$ og $65^\circ$. Er trekantene formlike?</p>
+    <p><em>Tenk slik:</em> Regn ut den tredje vinkelen i hver trekant og sammenlign.</p>
+    <div class="brok-math">$180^\circ-40^\circ-75^\circ=65^\circ\qquad 180^\circ-40^\circ-65^\circ=75^\circ$</div>
+    <p>Begge trekantene har vinklene $40^\circ$, $65^\circ$ og $75^\circ$.</p>
+    <p><strong>Svar:</strong> Ja, trekantene er formlike.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> En trekant har sidene $3$, $5$ og $6$. En annen trekant har sidene $4{,}5$, $7{,}5$ og $9$. Er trekantene formlike?</p>
+    <p><em>Tenk slik:</em> Sorter sidene etter lengde og regn ut forholdet mellom samsvarende sider.</p>
+    <div class="brok-math">$\dfrac{4{,}5}{3}=1{,}5\qquad \dfrac{7{,}5}{5}=1{,}5\qquad \dfrac{9}{6}=1{,}5$</div>
+    <p><strong>Svar:</strong> Ja. Alle forholdene er $1{,}5$, så trekantene er formlike med $k=1{,}5$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> $\triangle ABC\sim\triangle DEF$ med $AB=6$, $DE=9$, $AC=4$ og $EF=7{,}5$. Finn $DF$ og $BC$. Trekantene er tegnet i figur 7B-1.</p>
+    <p><em>Tenk slik:</em> $AB$ og $DE$ er begge kjent, så de gir forholdstallet. Fra liten til stor ganger vi med $k$, fra stor til liten deler vi.</p>
+    <div class="brok-math">$k=\dfrac{DE}{AB}=\dfrac{9}{6}=1{,}5$</div>
+    <div class="brok-math">$DF=1{,}5\cdot 4=6\qquad BC=\dfrac{7{,}5}{1{,}5}=5$</div>
+    <p><strong>Svar:</strong> $DF=6$ og $BC=5$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> En pinne som er $1{,}8$ m høy, kaster en skygge på $2{,}4$ m. Samtidig kaster en flaggstang en skygge på $12$ m. Hvor høy er flaggstangen?</p>
+    <p><em>Tenk slik:</em> Solstrålene er parallelle, så de treffer bakken under samme vinkel. Pinnen og flaggstangen står loddrett. Trekantene har to like vinkler og er formlike.</p>
+  <figure class="fm-figur" id="fig-7B-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" role="img" aria-labelledby="t-7B-2 d-7B-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7B-2">Flaggstang og pinne med skygger i samme sollys</title>
+<desc id="d-7B-2">En flaggstang med ukjent høyde h kaster en skygge på 12 m. Ved siden av står en pinne på 1,8 m som kaster en skygge på 2,4 m. Solstrålene er parallelle, så de to strålene som går fra toppene ned til skyggenes ytterpunkter, danner samme vinkel med bakken. Begge trekantene har en rett vinkel ved bakken. Trekantene er derfor formlike, og h/12 = 1,8/2,4. Det gir h = 9 m.</desc>
+<line x1="14" y1="234" x2="466" y2="234" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M76 234 L76 45 L328 234 Z" fill="#D55E00" fill-opacity="0.12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 234 L380 196.2 L430.4 234 Z" fill="#D55E00" fill-opacity="0.12" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="52" y1="27" x2="76" y2="45" stroke="#D55E00" stroke-width="1.6" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<line x1="76" y1="45" x2="328" y2="234" stroke="#D55E00" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="260" y1="106.2" x2="380" y2="196.2" stroke="#D55E00" stroke-width="1.6" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<line x1="380" y1="196.2" x2="430.4" y2="234" stroke="#D55E00" stroke-width="2.2" stroke-linecap="butt"/>
+<path d="M214.6 148.95 L203.9 146.55 L209.3 139.35 Z" fill="#D55E00"/>
+<path d="M411.25 219.64 L401.65 217.44 L406.45 211.04 Z" fill="#D55E00"/>
+<line x1="76" y1="234" x2="76" y2="43" stroke="var(--fig-ink,#222)" stroke-width="3.5" stroke-linecap="butt"/>
+<path d="M74.25 49 L36 60 L74.25 71 Z" fill="#CC79A7" fill-opacity="0.5" stroke="#CC79A7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="380" y1="234" x2="380" y2="196.2" stroke="var(--fig-ink,#222)" stroke-width="3.5" stroke-linecap="butt"/>
+<path d="M76 222 L88 222 L88 234" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M304 216 A30 30 0 0 0 298 234" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<path d="M380 222 L392 222 L392 234" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M412.8 220.8 A22 22 0 0 0 408.4 234" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="202" y="255.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">12 m</text>
+<text x="405.2" y="255.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2,4 m</text>
+<text x="89.11" y="144.6" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="351.75" y="219.69" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1,8 m</text>
+<text x="88.1" y="283.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="88.1" y="305.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">12</text>
+<line x1="76.6" y1="288.6" x2="99.6" y2="288.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="105.6" y="294" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="139.6" y="283.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1,8</text>
+<text x="139.6" y="305.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2,4</text>
+<line x1="125.6" y1="288.6" x2="153.6" y2="288.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="159.6" y="294" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">= 0,75,   så   <tspan font-style="italic">h</tspan> = 12 ⋅ 0,75 = 9 m</text>
+</svg>
+    <figcaption>Solstrålene er parallelle, så trekantene er formlike: $\tfrac{h}{12}=\tfrac{1{,}8}{2{,}4}$, og det gir $h=9\text{ m}$.</figcaption>
+  </figure>
+    <div class="brok-math">$\dfrac{h}{12}=\dfrac{1{,}8}{2{,}4}$</div>
+    <div class="brok-math">$h=12\cdot\dfrac{1{,}8}{2{,}4}=12\cdot\dfrac{3}{4}=9$</div>
+    <p><strong>Svar:</strong> Flaggstangen er $9$ m høy.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> I $\triangle ABC$ ligger $D$ på $AB$ og $E$ på $AC$, og $DE$ er parallell med $BC$. Vi vet at $AD=6$, $DB=4$, $AE=9$ og $BC=12$. Finn $EC$ og $DE$.</p>
+    <p><em>Tenk slik:</em> $\triangle ADE\sim\triangle ABC$. Samsvarende sider er hele sider ut fra $A$, så vi bruker $AB=6+4=10$, ikke $DB$.</p>
+    <div class="brok-math">$\dfrac{AD}{AB}=\dfrac{6}{10}=0{,}6$</div>
+    <div class="brok-math">$AC=\dfrac{AE}{0{,}6}=\dfrac{9}{0{,}6}=15\quad\Rightarrow\quad EC=15-9=6$</div>
+    <div class="brok-math">$DE=0{,}6\cdot BC=0{,}6\cdot 12=7{,}2$</div>
+    <p>Kontroll med beviset over: $\dfrac{AD}{DB}=\dfrac{6}{4}=1{,}5$ og $\dfrac{AE}{EC}=\dfrac{9}{6}=1{,}5$.</p>
+    <p><strong>Svar:</strong> $EC=6$ og $DE=7{,}2$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et kart har målestokk $1:50\,000$. Et vann dekker $4$ cm² på kartet. Hvor stort er vannet i virkeligheten, målt i km²?</p>
+    <p><em>Tenk slik:</em> Lengdene skal ganges med $k=50\,000$. Arealet skal da ganges med $k^2$, ikke med $k$.</p>
+    <div class="brok-math">$4\cdot 50\,000^2=4\cdot 2\,500\,000\,000=10\,000\,000\,000\ \text{cm}^2$</div>
+    <div class="brok-math">$1\ \text{km}=100\,000\ \text{cm}\quad\Rightarrow\quad 1\ \text{km}^2=100\,000^2\ \text{cm}^2=10\,000\,000\,000\ \text{cm}^2$</div>
+    <p><strong>Svar:</strong> Vannet dekker $1$ km².</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> To formlike trekanter har arealene $20$ cm² og $45$ cm². En side i den minste trekanten er $6$ cm. Hvor lang er den samsvarende siden i den største?</p>
+    <p><em>Tenk slik:</em> Forholdet mellom arealene er $k^2$. Vi finner $k^2$ først og tar så roten.</p>
+    <div class="brok-math">$k^2=\dfrac{45}{20}=\dfrac{9}{4}\quad\Rightarrow\quad k=\dfrac{3}{2}$</div>
+    <div class="brok-math">$\dfrac{3}{2}\cdot 6=9$</div>
+    <p><strong>Svar:</strong> Siden er $9$ cm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> $\triangle ABC$ er rettvinklet i $C$ med $AC=9$, $BC=12$ og $AB=15$. Høyden $CD$ står vinkelrett på $AB$. Finn $AD$, $DB$ og $CD$.</p>
+    <p><em>Tenk slik:</em> Alle tre trekantene $ABC$, $ACD$ og $CBD$ er formlike. Vi bruker formlikheten fra beviset for Pytagoras over.</p>
+    <div class="brok-math">$AD=\dfrac{AC^2}{AB}=\dfrac{81}{15}=5{,}4\qquad DB=\dfrac{BC^2}{AB}=\dfrac{144}{15}=9{,}6$</div>
+    <p>For $CD$ bruker vi $\triangle ACD\sim\triangle ABC$, der $CD$ svarer til $BC$ og $AC$ svarer til $AB$:</p>
+    <div class="brok-math">$\dfrac{CD}{BC}=\dfrac{AC}{AB}\quad\Rightarrow\quad CD=\dfrac{9\cdot 12}{15}=7{,}2$</div>
+    <p>Kontroll: $5{,}4+9{,}6=15$, og $5{,}4^2+7{,}2^2=29{,}16+51{,}84=81=9^2$.</p>
+    <p><strong>Svar:</strong> $AD=5{,}4$, $DB=9{,}6$ og $CD=7{,}2$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> I $\triangle ABC$ er $DE$ parallell med $BC$, der $D$ ligger på $AB$ og $E$ på $AC$. Vi vet at $DB=4$, $DE=6$ og $BC=10$. Finn $AD$.</p>
+    <p><em>Tenk slik:</em> Kall $AD$ for $x$. Da er $AB=x+4$. Samsvarende sider gir en likning.</p>
+    <div class="brok-math">$\dfrac{x}{x+4}=\dfrac{6}{10}$</div>
+    <div class="brok-math">$10x=6(x+4)\quad\Rightarrow\quad 10x=6x+24\quad\Rightarrow\quad 4x=24\quad\Rightarrow\quad x=6$</div>
+    <p>Kontroll: $\dfrac{AD}{AB}=\dfrac{6}{6+4}=\dfrac{6}{10}$ og $\dfrac{DE}{BC}=\dfrac{6}{10}$. Forholdene er like.</p>
+    <p><strong>Svar:</strong> $AD=6$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Du vil finne bredden av en elv. Rett overfor punktet $A$ på din side står et tre $T$ på den andre siden. Du går $42{,}0$ m langs elvebredden til punktet $C$ og setter ned en pinne. Så går du $12{,}5$ m videre til $D$ og deretter $7{,}8$ m vinkelrett bort fra elva til $E$. Fra $E$ ser du pinnen i $C$ og treet $T$ på linje. Hvor bred er elva?</p>
+    <p><em>Tenk slik:</em> Trekantene $TAC$ og $EDC$ har en rett vinkel i $A$ og i $D$. Vinklene i $C$ er toppvinkler og dermed like. Trekantene er formlike, og $AT$ svarer til $DE$, mens $AC$ svarer til $DC$.</p>
+    <div class="brok-math">$\dfrac{AT}{DE}=\dfrac{AC}{DC}\quad\Rightarrow\quad AT=\dfrac{42{,}0\cdot 7{,}8}{12{,}5}=\dfrac{327{,}6}{12{,}5}=26{,}208$</div>
+    <p><strong>Svar:</strong> Elva er omtrent $26{,}2$ m bred.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="frm-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å pare sider i den rekkefølgen de står i oppgaven.</strong></p>
+    <p>Samsvarende sider ligger overfor like vinkler. Står sidene $3$, $5$ og $6$ i den ene trekanten og $9$, $4{,}5$ og $7{,}5$ i den andre, gir parvis deling $3$, $0{,}9$ og $1{,}25$. Sorterer vi først, får vi $1{,}5$ hver gang.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å bruke en del av siden ved parallelle linjer.</strong></p>
+    <div class="brok-math">$\dfrac{DE}{BC}\neq\dfrac{AD}{DB}$</div>
+    <p>I eksempel 5 ville det gitt $DE=12\cdot\dfrac{6}{4}=18$, som er lengre enn $BC$. Den lille trekanten $ADE$ skal sammenlignes med hele trekanten $ABC$, altså med $AB=10$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å gange arealet med $k$.</strong></p>
+    <p>Når sidene blir $3$ ganger så lange, blir et areal på $12$ cm² ikke $36$ cm², men $12\cdot 3^2=108$ cm².</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å gange når du skal dele.</strong></p>
+    <p>Med $k=1{,}5$ fra liten til stor trekant blir en side på $7{,}5$ i den store trekanten $\dfrac{7{,}5}{1{,}5}=5$ i den lille, ikke $7{,}5\cdot 1{,}5\approx 11{,}3$. Sjekk at den lille trekanten får de korteste sidene.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å tro at like forskjeller gir formlikhet.</strong></p>
+    <p>Sidene $4$, $6$, $8$ og $6$, $8$, $10$ er alle $2$ lengre, men forholdene $\dfrac{6}{4}=1{,}5$, $\dfrac{8}{6}\approx 1{,}33$ og $\dfrac{10}{8}=1{,}25$ er ulike. Formlikhet handler om å gange, ikke om å legge til.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="frm-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1, uten hjelpemidler.</strong> Forholdene blir ofte enkle brøker. Forkort før du ganger, for eksempel $12\cdot\dfrac{1{,}8}{2{,}4}=12\cdot\dfrac{3}{4}=9$. Ved arealer regner du med $k^2$ som en brøk og tar roten til slutt, som $\sqrt{\dfrac{9}{4}}=\dfrac{3}{2}$.</p>
+  <p><strong>Del 2, GeoGebra.</strong> Sett opp forholdet selv, og la CAS løse likningen.</p>
+  <ul class="brok-list">
+    <li><code>Løs(x/(x+4) = 6/10, x)</code> gir $\{x=6\}$, som i eksempel 9.</li>
+    <li><code>Løs(x/7.8 = 42/12.5, x)</code> gir $x=\dfrac{3276}{125}$. Med knappen ≈ får du $26{,}21$, som i eksempel 10.</li>
+    <li><code>sqrt(45/20)</code> gir $\dfrac{3}{2}$. Det er forholdstallet $k$ når arealene er $20$ og $45$, som i eksempel 7.</li>
+  </ul>
+  <p><strong>Python.</strong> Programmet sorterer sidene, regner ut forholdene som eksakte brøker og sjekker om de er like. Til slutt regner det ut det nye arealet i eksempel 7 baklengs.</p>
+  <pre><code>from fractions import Fraction as F
+
+sider1 = [3, 5, 6]
+sider2 = [F(9, 2), F(15, 2), F(9)]
+forhold = [s2 / s1 for s1, s2 in zip(sorted(sider1), sorted(sider2))]
+print(forhold)                   # [Fraction(3, 2), Fraction(3, 2), Fraction(3, 2)]
+print(len(set(forhold)) == 1)    # True
+
+k = F(3, 2)
+print(20 * k**2)                 # 45</code></pre>
+  <p>Brøkregning med <code>Fraction</code> unngår avrundingsfeil, slik at to like forhold faktisk blir registrert som like.</p>
+</section>
+
+<section class="brok-section" id="frm-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er alle likesidede trekanter formlike? Er alle rettvinklede trekanter formlike?</span></summary>
+    <div class="brok-sjekk-svar">Alle likesidede trekanter er formlike, fordi alle vinklene er $60^\circ$. Rettvinklede trekanter er ikke nødvendigvis formlike. De har bare én vinkel felles.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Alle sidene i en figur blir $4$ ganger så lange. Hvor mange ganger større blir arealet?</span></summary>
+    <div class="brok-sjekk-svar">$4^2=16$ ganger så stort.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">$\triangle PQR\sim\triangle STU$ med $PQ=4$, $ST=6$ og $QR=5$. Finn $TU$.</span></summary>
+    <div class="brok-sjekk-svar">$k=\dfrac{6}{4}=1{,}5$, så $TU=1{,}5\cdot 5=7{,}5$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «Trekantene med sider $4$, $6$, $8$ og $6$, $8$, $10$ er formlike, fordi hver side er blitt $2$ lengre.»</span></summary>
+    <div class="brok-sjekk-svar">Formlikhet krever samme forhold, ikke samme forskjell. Forholdene er $1{,}5$, ca. $1{,}33$ og $1{,}25$, så trekantene er ikke formlike.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">I $\triangle ABC$ er $DE$ parallell med $BC$, med $AD=2$, $DB=3$ og $DE=4$. Hvilket forhold bruker du, og hva er $BC$?</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{BC}{DE}=\dfrac{AB}{AD}=\dfrac{5}{2}$, så $BC=4\cdot\dfrac{5}{2}=10$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du har bare en meterstokk og vil finne høyden av et tre en solskinnsdag. Hvordan gjør du det?</span></summary>
+    <div class="brok-sjekk-svar">Hold meterstokken loddrett og mål skyggen av den og av treet samtidig. Trekantene er formlike, så $\text{høyde av tre}=1\ \text{m}\cdot\dfrac{\text{skygge av tre}}{\text{skygge av stokk}}$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="frm-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7B">7B Formlikhet</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.9">Oppgave 7.9</a></td><td>Avgjør formlikhet ut fra sidene og finn forholdet</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.10">Oppgave 7.10</a></td><td>Finn ukjente sider med forholdstallet</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.11">Oppgave 7.11</a></td><td>Høyden av et tre fra skygger</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.12">Oppgave 7.12</a></td><td>Parallell linje i en trekant</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.13">Oppgave 7.13</a></td><td>Areal ved forstørrelse</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.14">Oppgave 7.14</a></td><td>Avgjør formlikhet ut fra vinklene</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7B#oppgave-7.15">Oppgave 7.15</a></td><td>Høyden i en rettvinklet trekant</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>På kapitteltesten øver du på formlikhet i <a href="/oppgaver/kap7/7OP#oppgave-7.OP2">7.OP2</a> (Del 1, skygger).</p>
+</section>
+
+<section class="brok-section" id="frm-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Spørsmål</th><th>Slik gjør du</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Er trekantene formlike?</td><td>Vis to like vinkler, eller like forhold for alle tre sorterte sidepar</td></tr>
+        <tr><td>Hvilke sider hører sammen?</td><td>Sidene overfor like vinkler</td></tr>
+        <tr><td>Ukjent side?</td><td>Finn $k$ fra et kjent sidepar, gang eller del</td></tr>
+        <tr><td>Ukjent areal?</td><td>Gang med $k^2$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Formlike trekanter har like vinkler og samme forhold mellom alle samsvarende sider.</li>
+    <li>Ved parallelle linjer sammenligner vi hele sider ut fra det felles hjørnet.</li>
+    <li>Lengder endres med $k$, arealer med $k^2$.</li>
+  </ul>
+  <p>Alle rettvinklede trekanter med en vinkel på for eksempel $35^\circ$ er formlike. Forholdet mellom to sider er derfor det samme i dem alle. I <a href="/oppgaver/kap7/7C">7C Tangens, sinus og cosinus</a> gir vi disse forholdene navn og bruker dem til å regne ut sider og vinkler.</p>
+</section>

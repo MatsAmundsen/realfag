@@ -1,0 +1,430 @@
+<p class="brok-lead">Med Pytagoras finner vi en side når vi kjenner to andre sider. Men ofte kjenner vi en vinkel og bare én side, eller vi vil finne en vinkel. Da trenger vi tangens, sinus og cosinus. De bygger direkte på formlikheten fra <a href="/oppgaver/kap7/7B">7B</a> og gjør det mulig å måle høyder, stigninger og avstander vi ikke kommer til.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#tsc-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#tsc-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#tsc-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#tsc-setninger" class="brok-nav-card"><span>4</span>Definisjonene</a>
+  <a href="#tsc-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#tsc-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#tsc-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#tsc-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#tsc-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#tsc-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#tsc-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="tsc-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å navngi motstående katet, hosliggende katet og hypotenus ut fra en gitt vinkel</li>
+    <li>å definere $\sin v$, $\cos v$ og $\tan v$ i en rettvinklet trekant</li>
+    <li>å regne ut en ukjent side når du kjenner en vinkel og en side</li>
+    <li>å finne en vinkel med $\sin^{-1}$, $\cos^{-1}$ og $\tan^{-1}$</li>
+    <li>å utlede og bruke eksakte verdier for $30^\circ$, $45^\circ$ og $60^\circ$</li>
+    <li>å forklare hvorfor forholdene bare avhenger av vinkelen</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tsc-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Pytagorassetningen og forenkling av kvadratrøtter. Se <a href="/oppgaver/kap7/7A">7A Pytagorassetningen</a>.</li>
+    <li>At rettvinklede trekanter med en felles spiss vinkel er formlike, og at samsvarende sider da har samme forhold. Se <a href="/oppgaver/kap7/7B">7B Formlikhet</a>.</li>
+    <li>Å løse likninger som $\dfrac{x}{12}=0{,}64$ og $\dfrac{12}{x}=0{,}64$. Se <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</li>
+    <li>Prosent, for eksempel at $12$ prosent er $0{,}12$.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="tsc-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Sidene får navn etter vinkelen</h5>
+  <p>Vi ser på en rettvinklet trekant og velger en av de spisse vinklene. Den kaller vi $v$. Hypotenusen ligger fortsatt overfor den rette vinkelen. Kateten som ligger rett overfor $v$, er <strong>motstående katet</strong>. Kateten som er med på å danne $v$, er <strong>hosliggende katet</strong>. Bytter vi til den andre spisse vinkelen, bytter katetene navn. Navnene gir bare mening når vi har sagt hvilken vinkel vi ser fra.</p>
+  <figure class="fm-figur" id="fig-7C-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" role="img" aria-labelledby="t-7C-1 d-7C-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7C-1">Motstående katet, hosliggende katet og hypotenus sett fra vinkelen v</title>
+<desc id="d-7C-1">En rettvinklet trekant med vinkelen v nede til venstre og den rette vinkelen nede til høyre. Hypotenusen er den lengste sida, mot den rette vinkelen. Den hosliggende kateten ligger langs bakken og er med på å danne vinkelen v. Den motstående kateten står loddrett til høyre, rett overfor v. Under trekanten står definisjonene: sin v er motstående katet delt på hypotenusen, cos v er hosliggende katet delt på hypotenusen, og tan v er motstående katet delt på hosliggende katet.</desc>
+<path d="M70 206 L332 206 L332 22.55 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="70" y1="206" x2="332" y2="22.55" stroke="var(--fig-blue,#0072B2)" stroke-width="3" stroke-linecap="butt"/>
+<line x1="70" y1="206" x2="332" y2="206" stroke="#009E73" stroke-width="3" stroke-linecap="butt"/>
+<line x1="332" y1="206" x2="332" y2="22.55" stroke="#D55E00" stroke-width="3" stroke-linecap="butt"/>
+<path d="M317 206 L317 191 L332 191" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M70 206 L116 206 A46 46 0 0 0 107.68 179.62 Z" fill="var(--fig-ink,#222)" fill-opacity="0.15" stroke="none"/>
+<path d="M116 206 A46 46 0 0 0 107.68 179.62" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="133.13" y="193.36" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">v</tspan></text>
+<text x="179.71" y="88.45" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">hypotenus</text>
+<text x="201" y="226.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">hosliggende katet</text>
+<text x="341" y="110.27" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">motstående</text>
+<text x="341" y="132.27" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">katet</text>
+<text x="16.51" y="274" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">v</tspan> =</text>
+<text x="111.56" y="264.4" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">motstående</text>
+<text x="111.56" y="283.92" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">hypotenus</text>
+<line x1="69.47" y1="269.2" x2="153.65" y2="269.2" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="167.15" y="274" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">cos <tspan font-style="italic">v</tspan> =</text>
+<text x="264.42" y="264.4" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">hosliggende</text>
+<text x="264.42" y="283.92" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">hypotenus</text>
+<line x1="221.87" y1="269.2" x2="306.96" y2="269.2" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="320.46" y="274" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">tan <tspan font-style="italic">v</tspan> =</text>
+<text x="419.44" y="264.4" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">motstående</text>
+<text x="419.44" y="283.92" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">hosliggende</text>
+<line x1="376.89" y1="269.2" x2="461.99" y2="269.2" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+</svg>
+    <figcaption>Sett fra vinkelen $v$: motstående katet, hosliggende katet og hypotenus. Det gir SOH CAH TOA.</figcaption>
+  </figure>
+  <h5>Tre forhold</h5>
+  <p>I en rettvinklet trekant med vinkelen $v$ kan vi dele sidene på hverandre på tre naturlige måter. Motstående delt på hypotenus kaller vi <strong>sinus</strong> til $v$, skrevet $\sin v$. Hosliggende delt på hypotenus er <strong>cosinus</strong>, $\cos v$. Motstående delt på hosliggende er <strong>tangens</strong>, $\tan v$. I trekanten med sidene $3$, $4$ og $5$ er vinkelen overfor kateten $3$ slik at $\sin v=0{,}6$, $\cos v=0{,}8$ og $\tan v=0{,}75$. Tangens er det samme som stigningstallet til hypotenusen når den hosliggende kateten ligger vannrett.</p>
+  <h5>Finne en side</h5>
+  <p>Kjenner vi $v$ og én side, velger vi det forholdet som inneholder den kjente siden og den vi leter etter. Så setter vi inn og løser likningen. Står den ukjente i telleren, ganger vi. Er hypotenusen $10$ og $v=28^\circ$, er motstående katet $10\cdot\sin 28^\circ$. Står den ukjente i nevneren, deler vi. Er hosliggende katet $12$ og $v=50^\circ$, er hypotenusen $\dfrac{12}{\cos 50^\circ}$.</p>
+  <h5>Finne en vinkel</h5>
+  <p>Kjenner vi to sider, regner vi ut forholdet og spør baklengs: hvilken vinkel har dette forholdet? Det svarer de omvendte funksjonene $\sin^{-1}$, $\cos^{-1}$ og $\tan^{-1}$ på. Er $\tan v=\dfrac{6}{9}$, er $v=\tan^{-1}\left(\dfrac{6}{9}\right)\approx 33{,}7^\circ$. På kalkulatoren heter knappene ofte <em>sin⁻¹</em> eller <em>asin</em>. Pass på at kalkulatoren regner i grader.</p>
+  <h5>Høydevinkel</h5>
+  <p>Når vi ser opp mot toppen av noe, kaller vi vinkelen mellom det vannrette og siktelinjen for <strong>høydevinkelen</strong>. Står vi $25$ m fra foten av et tre og ser toppen under høydevinkelen $38^\circ$, danner treet, bakken og siktelinjen en rettvinklet trekant. Høyden $h$ er motstående katet og avstanden $25$ m hosliggende katet. Da er $\tan 38^\circ=\dfrac{h}{25}$, og $h=25\cdot\tan 38^\circ\approx 19{,}5$ m. Dette er oppgave 7.19, så prøv gjerne selv før du leser videre.</p>
+  <figure class="fm-figur" id="fig-7C-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 346" role="img" aria-labelledby="t-7C-3 d-7C-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7C-3">Høyden av et tre med høydevinkel 38°</title>
+<desc id="d-7C-3">Et grantre står 25 m fra et punkt på bakken. Fra punktet går en siktelinje opp til toppen av treet, og vinkelen mellom bakken og siktelinjen, høydevinkelen, er 38°. Treet, bakken og siktelinjen danner en rettvinklet trekant med den rette vinkelen ved foten av treet. Høyden h er motstående katet og 25 m er hosliggende katet. Derfor er tan 38° = h/25, og h = 25 · tan 38° ≈ 19,5 m.</desc>
+<line x1="14" y1="258" x2="466" y2="258" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="332" y1="258" x2="332" y2="189.24" stroke="var(--fig-guide,#888)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M332 39.24 L368 217.24 L296 217.24 Z" fill="#009E73" fill-opacity="0.3" stroke="#009E73" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52 258 L332 258 L332 39.24 Z" fill="#D55E00" fill-opacity="0.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="52" y1="258" x2="332" y2="39.24" stroke="#D55E00" stroke-width="2.2" stroke-dasharray="7 5" stroke-linecap="butt"/>
+<path d="M319 258 L319 245 L332 245" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M92 258 A40 40 0 0 0 83.52 233.37" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="110.84" y="245.12" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">38<tspan dx="-1.98">°</tspan></text>
+<circle cx="52" cy="258" r="4.5" fill="var(--fig-ink,#222)"/>
+<text x="192" y="279.14" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">25 m</text>
+<line x1="384" y1="248" x2="384" y2="47.24" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<path d="M384 39.24 L388 48.24 L380 48.24 Z" fill="var(--fig-ink,#222)"/>
+<path d="M384 256 L380 247 L388 247 Z" fill="var(--fig-ink,#222)"/>
+<line x1="338" y1="39.24" x2="392" y2="39.24" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-dasharray="4 3" stroke-linecap="butt"/>
+<text x="396.11" y="153.72" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="65.09" y="318" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">tan 38<tspan dx="-1.98">°</tspan> =</text>
+<text x="156.63" y="307.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">h</tspan></text>
+<text x="156.63" y="329.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">25</text>
+<line x1="145.13" y1="312.6" x2="168.13" y2="312.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="169.63" y="318" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">,   så   <tspan font-style="italic">h</tspan> = 25 ⋅ tan 38<tspan dx="-1.98">°</tspan> ≈ 19,5 m</text>
+</svg>
+    <figcaption>Høydevinkelen er $38^\circ$ og avstanden til treet er $25\text{ m}$, så $h=25\cdot\tan 38^\circ\approx 19{,}5\text{ m}$.</figcaption>
+  </figure>
+  <h5>Tre vinkler du skal kunne utenat</h5>
+  <p>For $30^\circ$, $45^\circ$ og $60^\circ$ har sinus, cosinus og tangens eksakte verdier med røtter. De brukes mye i Del 1, der du ikke har kalkulator. Du trenger ikke pugge dem løsrevet. De kommer fra to trekanter som du lett kan tegne selv, og som vi utleder i avsnittet <em>Hvorfor stemmer det?</em> nedenfor.</p>
+</section>
+
+<section class="brok-section" id="tsc-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Definisjonene</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sinus, cosinus og tangens</strong>
+    <p>I en rettvinklet trekant med en spiss vinkel $v$ er</p>
+    <div class="brok-math">$\sin v=\dfrac{\text{motstående katet}}{\text{hypotenus}}\qquad \cos v=\dfrac{\text{hosliggende katet}}{\text{hypotenus}}\qquad \tan v=\dfrac{\text{motstående katet}}{\text{hosliggende katet}}$</div>
+    <strong>Omvendte funksjoner</strong>
+    <p>Hvis $\sin v=s$, er $v=\sin^{-1}s$. Tilsvarende for $\cos^{-1}$ og $\tan^{-1}$.</p>
+    <strong>Sammenhenger</strong>
+    <div class="brok-math">$\tan v=\dfrac{\sin v}{\cos v}\qquad (\sin v)^2+(\cos v)^2=1\qquad \sin v=\cos(90^\circ-v)$</div>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>$v$</th><th>$\sin v$</th><th>$\cos v$</th><th>$\tan v$</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$30^\circ$</td><td>$\dfrac{1}{2}$</td><td>$\dfrac{\sqrt3}{2}$</td><td>$\dfrac{\sqrt3}{3}$</td></tr>
+        <tr><td>$45^\circ$</td><td>$\dfrac{\sqrt2}{2}$</td><td>$\dfrac{\sqrt2}{2}$</td><td>$1$</td></tr>
+        <tr><td>$60^\circ$</td><td>$\dfrac{\sqrt3}{2}$</td><td>$\dfrac{1}{2}$</td><td>$\sqrt3$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="tsc-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Forholdene avhenger bare av vinkelen</h5>
+  <p>Definisjonen sier ingenting om hvor stor trekanten er. Likevel påstår vi at $\sin 28^\circ$ er ett bestemt tall. Det kan bare stemme hvis alle rettvinklede trekanter med vinkelen $28^\circ$ gir samme forhold. Vi viser nå at de gjør det.</p>
+  <p>Ta to rettvinklede trekanter som begge har en spiss vinkel $v$. Begge har også en vinkel på $90^\circ$. De har altså to like vinkler, og etter <a href="/oppgaver/kap7/7B">7B</a> er de formlike. Da er hver side i den store trekanten $k$ ganger den samsvarende siden i den lille. Med motstående katet $m$ og hypotenus $h$ i den lille trekanten får vi</p>
+  <div class="brok-math">$\dfrac{k\cdot m}{k\cdot h}=\dfrac{m}{h}$</div>
+  <p>Faktoren $k$ forkortes bort. Forholdet er det samme i begge trekantene, og det samme gjelder de to andre forholdene. Sinus, cosinus og tangens er derfor funksjoner av vinkelen alene.</p>
+  <h5>De eksakte verdiene</h5>
+  <p><strong>Vinkelen $45^\circ$.</strong> En rettvinklet trekant med en vinkel på $45^\circ$ har også den tredje vinkelen lik $45^\circ$. Den er likebeint. Vi velger katetene lik $1$. Pytagoras gir hypotenusen $\sqrt{1^2+1^2}=\sqrt2$. Dermed er</p>
+  <div class="brok-math">$\sin 45^\circ=\cos 45^\circ=\dfrac{1}{\sqrt2}=\dfrac{\sqrt2}{2},\qquad \tan 45^\circ=\dfrac{1}{1}=1$</div>
+  <p><strong>Vinklene $30^\circ$ og $60^\circ$.</strong> Vi starter med en likesidet trekant med side $2$. Alle vinklene er $60^\circ$. Høyden fra toppen deler den i to like rettvinklede trekanter. Hver av dem har hypotenus $2$, en kort katet $1$ og vinklene $30^\circ$, $60^\circ$ og $90^\circ$. Den lange kateten er høyden:</p>
+  <div class="brok-math">$h=\sqrt{2^2-1^2}=\sqrt3$</div>
+  <figure class="fm-figur" id="fig-7C-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t-7C-2 d-7C-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7C-2">Trekantene 30°–60°–90° og 45°–45°–90° med eksakte sider</title>
+<desc id="d-7C-2">Til venstre er en likesidet trekant med side 2 delt i to av høyden. Den venstre halvdelen er en rettvinklet trekant med vinklene 30°, 60° og 90°. Den har hypotenus 2, kortest katet 1 og lengst katet, høyden, lik kvadratroten av 3. Til høyre er en likebeint rettvinklet trekant med vinklene 45°, 45° og 90°. Katetene er 1 og 1, og hypotenusen er kvadratroten av 2. Begge trekantene er tegnet i samme målestokk.</desc>
+<line x1="144" y1="220" x2="262" y2="220" stroke="var(--fig-guide,#888)" stroke-width="1.6" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<line x1="262" y1="220" x2="144" y2="15.62" stroke="var(--fig-guide,#888)" stroke-width="1.6" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<path d="M26 220 L144 220 L144 15.62 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26 220 L144 220 L144 15.62 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M131 220 L131 207 L144 207" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M52 220 A26 26 0 0 0 39 197.48" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="70.11" y="204" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">60<tspan dx="-1.87">°</tspan></text>
+<path d="M118 60.65 A52 52 0 0 0 144 67.62" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="122.78" y="100.82" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">30<tspan dx="-1.87">°</tspan></text>
+<text x="71.47" y="114.84" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="85" y="239.87" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="164.66" y="143.09" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">√3</text>
+<text x="203" y="239.87" font-size="19" text-anchor="middle" fill="var(--fig-guide,#888)">1</text>
+<text x="144" y="276" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">halv likesidet trekant</text>
+<path d="M318 220 L436 220 L436 102 Z" fill="#009E73" fill-opacity="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 220 L436 220 L436 102 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423 220 L423 207 L436 207" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M348 220 A30 30 0 0 0 339.21 198.79" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="365.35" y="207.63" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">45<tspan dx="-1.87">°</tspan></text>
+<path d="M414.79 123.21 A30 30 0 0 0 436 132" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.5"/>
+<text x="413.1" y="159.04" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">45<tspan dx="-1.87">°</tspan></text>
+<text x="361.21" y="150.05" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">√2</text>
+<text x="377" y="239.87" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="447.75" y="165.84" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="381" y="276" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">halvt kvadrat</text>
+</svg>
+    <figcaption>En halv likesidet trekant og et halvt kvadrat gir de eksakte verdiene for $30^\circ$, $45^\circ$ og $60^\circ$.</figcaption>
+  </figure>
+  <p>Sett fra $30^\circ$ er den korte kateten motstående og høyden hosliggende. Sett fra $60^\circ$ er det omvendt:</p>
+  <div class="brok-math">$\sin 30^\circ=\dfrac{1}{2},\quad \cos 30^\circ=\dfrac{\sqrt3}{2},\quad \tan 30^\circ=\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$</div>
+  <div class="brok-math">$\sin 60^\circ=\dfrac{\sqrt3}{2},\quad \cos 60^\circ=\dfrac{1}{2},\quad \tan 60^\circ=\dfrac{\sqrt3}{1}=\sqrt3$</div>
+  <h5>Sammenhengene</h5>
+  <p>Kall motstående katet $m$, hosliggende katet $n$ og hypotenusen $h$. Da er</p>
+  <div class="brok-math">$\dfrac{\sin v}{\cos v}=\dfrac{m/h}{n/h}=\dfrac{m}{n}=\tan v$</div>
+  <p>Pytagoras sier at $m^2+n^2=h^2$. Deler vi med $h^2$, får vi</p>
+  <div class="brok-math">$\left(\dfrac{m}{h}\right)^2+\left(\dfrac{n}{h}\right)^2=1\quad\Rightarrow\quad (\sin v)^2+(\cos v)^2=1$</div>
+  <p>Den andre spisse vinkelen i trekanten er $90^\circ-v$. Sett fra den vinkelen er $m$ hosliggende katet. Derfor er $\sin v=\dfrac{m}{h}=\cos(90^\circ-v)$. Det forklarer hvorfor tabellen over er speilvendt mellom $30^\circ$ og $60^\circ$.</p>
+</section>
+
+<section class="brok-section" id="tsc-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> En rettvinklet trekant har katetene $8$ og $15$ og hypotenusen $17$. Vinkelen $v$ ligger overfor kateten $8$. Finn $\sin v$, $\cos v$ og $\tan v$.</p>
+    <p><em>Tenk slik:</em> Sett fra $v$ er $8$ motstående og $15$ hosliggende katet.</p>
+    <div class="brok-math">$\sin v=\dfrac{8}{17}\approx 0{,}471\qquad \cos v=\dfrac{15}{17}\approx 0{,}882\qquad \tan v=\dfrac{8}{15}\approx 0{,}533$</div>
+    <p>Kontroll: $\left(\dfrac{8}{17}\right)^2+\left(\dfrac{15}{17}\right)^2=\dfrac{64+225}{289}=1$.</p>
+    <p><strong>Svar:</strong> $\sin v=\dfrac{8}{17}$, $\cos v=\dfrac{15}{17}$ og $\tan v=\dfrac{8}{15}$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Hypotenusen i en rettvinklet trekant er $10$ cm, og den ene spisse vinkelen er $28^\circ$. Finn katetene.</p>
+    <p><em>Tenk slik:</em> Hypotenusen er kjent. Sinus kobler den til motstående katet, cosinus til hosliggende. Den ukjente står i telleren, så vi ganger.</p>
+    <div class="brok-math">$\sin 28^\circ=\dfrac{m}{10}\quad\Rightarrow\quad m=10\cdot\sin 28^\circ\approx 4{,}69$</div>
+    <div class="brok-math">$\cos 28^\circ=\dfrac{n}{10}\quad\Rightarrow\quad n=10\cdot\cos 28^\circ\approx 8{,}83$</div>
+    <p><strong>Svar:</strong> Katetene er omtrent $4{,}69$ cm og $8{,}83$ cm.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Katetene i en rettvinklet trekant er $6$ og $9$. Finn vinkelen $v$ som ligger overfor kateten $6$.</p>
+    <p><em>Tenk slik:</em> Vi kjenner begge katetene, men ikke hypotenusen. Tangens bruker akkurat de to katetene.</p>
+    <div class="brok-math">$\tan v=\dfrac{6}{9}\quad\Rightarrow\quad v=\tan^{-1}\left(\dfrac{6}{9}\right)\approx 33{,}7^\circ$</div>
+    <p><strong>Svar:</strong> $v\approx 33{,}7^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> I en rettvinklet trekant er den ene kateten $12$, og vinkelen mellom denne kateten og hypotenusen er $50^\circ$. Finn hypotenusen og den andre kateten.</p>
+    <p><em>Tenk slik:</em> Kateten $12$ er med på å danne vinkelen, så den er hosliggende. Hypotenusen havner i nevneren, og da må vi dele.</p>
+    <div class="brok-math">$\cos 50^\circ=\dfrac{12}{c}\quad\Rightarrow\quad c=\dfrac{12}{\cos 50^\circ}\approx 18{,}7$</div>
+    <div class="brok-math">$\tan 50^\circ=\dfrac{b}{12}\quad\Rightarrow\quad b=12\cdot\tan 50^\circ\approx 14{,}3$</div>
+    <p>Kontroll med Pytagoras: $\sqrt{12^2+14{,}3^2}\approx 18{,}7$.</p>
+    <p><strong>Svar:</strong> Hypotenusen er omtrent $18{,}7$, og den andre kateten er omtrent $14{,}3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> I en rettvinklet trekant er hypotenusen $8$, og den ene spisse vinkelen er $30^\circ$. Finn katetene eksakt.</p>
+    <p><em>Tenk slik:</em> Vi bruker de eksakte verdiene $\sin 30^\circ=\dfrac12$ og $\cos 30^\circ=\dfrac{\sqrt3}{2}$.</p>
+    <div class="brok-math">$m=8\cdot\sin 30^\circ=8\cdot\dfrac{1}{2}=4$</div>
+    <div class="brok-math">$n=8\cdot\cos 30^\circ=8\cdot\dfrac{\sqrt3}{2}=4\sqrt3$</div>
+    <p>Kontroll: $4^2+(4\sqrt3)^2=16+48=64=8^2$.</p>
+    <p><strong>Svar:</strong> Katetene er $4$ og $4\sqrt3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Et veiskilt viser at veien stiger $12$ prosent. Det betyr at veien stiger $12$ m for hver $100$ m målt vannrett. (a) Hvor stor er stigningsvinkelen? (b) Hvor mange meter høyere kommer du når du har kjørt $500$ m langs veien?</p>
+    <p><em>Tenk slik:</em> Prosenten gir forholdet mellom loddrett og vannrett, altså tangens. Strekningen langs veien er hypotenusen, så i (b) bruker vi sinus.</p>
+    <div class="brok-math">$\text{(a)}\quad \tan v=\dfrac{12}{100}=0{,}12\quad\Rightarrow\quad v=\tan^{-1}(0{,}12)\approx 6{,}84^\circ$</div>
+    <div class="brok-math">$\text{(b)}\quad h=500\cdot\sin v\approx 59{,}6$</div>
+    <p>Her bruker vi den uavrundede vinkelen fra kalkulatoren. Med den avrundede verdien $6{,}84^\circ$ blir svaret $59{,}5$, altså litt feil i siste siffer.</p>
+    <p>Svaret i (b) er litt mindre enn $0{,}12\cdot 500=60$, fordi $500$ m langs veien er litt mindre enn $500$ m vannrett.</p>
+    <p><strong>Svar:</strong> (a) ca. $6{,}8^\circ$ (b) ca. $59{,}6$ m</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> En drage henger i en stram snor som er $60$ m lang. Snoren danner vinkelen $52^\circ$ med det vannrette, og du holder den $1{,}5$ m over bakken. Hvor høyt over bakken er dragen?</p>
+    <p><em>Tenk slik:</em> Snoren er hypotenusen. Den loddrette kateten er motstående katet til $52^\circ$. Til slutt legger vi til høyden på hånden.</p>
+    <div class="brok-math">$60\cdot\sin 52^\circ\approx 47{,}28$</div>
+    <div class="brok-math">$h\approx 47{,}28+1{,}5=48{,}78$</div>
+    <p><strong>Svar:</strong> Dragen er omtrent $48{,}8$ m over bakken.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> En likebeint trekant har to sider på $6$, og vinkelen mellom dem er $120^\circ$. Finn grunnlinjen og arealet eksakt.</p>
+    <p><em>Tenk slik:</em> Høyden fra toppunktet deler trekanten i to like rettvinklede trekanter. Hver av dem har hypotenus $6$ og vinkelen $60^\circ$ ved toppen, så vinkelen ved grunnlinjen er $30^\circ$.</p>
+    <div class="brok-math">$h=6\cdot\sin 30^\circ=6\cdot\dfrac12=3$</div>
+    <div class="brok-math">$\dfrac{g}{2}=6\cdot\cos 30^\circ=6\cdot\dfrac{\sqrt3}{2}=3\sqrt3\quad\Rightarrow\quad g=6\sqrt3$</div>
+    <div class="brok-math">$A=\dfrac{g\cdot h}{2}=\dfrac{6\sqrt3\cdot 3}{2}=9\sqrt3$</div>
+    <p><strong>Svar:</strong> Grunnlinjen er $6\sqrt3$, og arealet er $9\sqrt3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Fra punktet $A$ på flat mark ser du toppen av et tårn under vinkelen $32^\circ$. Du går $20$ m rett mot tårnet til punktet $B$. Derfra ser du toppen under vinkelen $45^\circ$. Hvor høyt er tårnet?</p>
+    <p><em>Tenk slik:</em> Kall avstanden fra $B$ til foten av tårnet $x$ og høyden $h$. Vi får to rettvinklede trekanter med samme høyde. Hver av dem gir en likning med tangens.</p>
+    <div class="brok-math">$\tan 45^\circ=\dfrac{h}{x}\quad\Rightarrow\quad h=x$</div>
+    <div class="brok-math">$\tan 32^\circ=\dfrac{h}{x+20}\quad\Rightarrow\quad h=(x+20)\cdot\tan 32^\circ$</div>
+    <p>Vi setter $h=x$ inn i den andre likningen og løser:</p>
+    <div class="brok-math">$x=x\cdot\tan 32^\circ+20\cdot\tan 32^\circ\quad\Rightarrow\quad x\cdot(1-\tan 32^\circ)=20\cdot\tan 32^\circ$</div>
+    <div class="brok-math">$x=\dfrac{20\cdot\tan 32^\circ}{1-\tan 32^\circ}\approx\dfrac{12{,}497}{0{,}375}\approx 33{,}3$</div>
+    <p><strong>Svar:</strong> Tårnet er omtrent $33{,}3$ m høyt.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> En eske er $12$ cm lang, $4$ cm bred og $3$ cm høy. Romdiagonalen er $13$ cm (se <a href="/oppgaver/kap7/7A#oppgave-7.8">oppgave 7.8</a>). Hvor stor vinkel danner romdiagonalen med bunnen av esken?</p>
+    <p><em>Tenk slik:</em> Romdiagonalen, høyden og bunndiagonalen danner en rettvinklet trekant. Vinkelen vi leter etter, ligger mellom romdiagonalen og bunndiagonalen. Høyden $3$ er motstående katet, og romdiagonalen $13$ er hypotenusen.</p>
+    <div class="brok-math">$\sin v=\dfrac{3}{13}\quad\Rightarrow\quad v=\sin^{-1}\left(\dfrac{3}{13}\right)\approx 13{,}3^\circ$</div>
+    <p>Kontroll med tangens: bunndiagonalen er $\sqrt{12^2+4^2}=\sqrt{160}$, og $\tan^{-1}\left(\dfrac{3}{\sqrt{160}}\right)\approx 13{,}3^\circ$.</p>
+    <p><strong>Svar:</strong> Vinkelen er omtrent $13{,}3^\circ$.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tsc-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: kalkulatoren står i radianer.</strong></p>
+    <p>Gir kalkulatoren $\sin 30\approx -0{,}988$ i stedet for $0{,}5$, regner den i en annen vinkelenhet. Still den om til grader (DEG). En rask test er alltid $\sin 30^\circ=0{,}5$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å blande motstående og hosliggende katet.</strong></p>
+    <p>Navnene avhenger av vinkelen. I eksempel 1 er $\sin v=\dfrac{8}{17}$, men for den andre spisse vinkelen er $\dfrac{8}{17}$ cosinus. Marker vinkelen på figuren før du skriver noe.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å gange når den ukjente står i nevneren.</strong></p>
+    <p>Med hosliggende katet $12$ og $v=50^\circ$ skriver noen $c=12\cdot\cos 50^\circ\approx 7{,}71$. Hypotenusen kan ikke være kortere enn en katet. Riktig er $c=\dfrac{12}{\cos 50^\circ}\approx 18{,}7$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å lese $\sin^{-1}$ som én delt på sinus.</strong></p>
+    <div class="brok-math">$\sin^{-1}(0{,}5)\neq\dfrac{1}{\sin 0{,}5}$</div>
+    <p>$\sin^{-1}(0{,}5)=30^\circ$ er vinkelen som har sinusverdien $0{,}5$. Eksponenten $-1$ betyr her «den omvendte funksjonen».</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å bruke definisjonene i en trekant uten rett vinkel.</strong></p>
+    <p>Forholdene i denne seksjonen gjelder bare i rettvinklede trekanter, og bare for de spisse vinklene. I andre trekanter trenger du sinussetningen og cosinussetningen, som kommer i <a href="/oppgaver/kap7/7F">7F</a> og <a href="/oppgaver/kap7/7G">7G</a>.</p>
+  </div>
+</section>
+
+<section class="brok-section" id="tsc-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1, uten hjelpemidler.</strong> Bruk bare vinklene $30^\circ$, $45^\circ$ og $60^\circ$. Tegn hjelpetrekantene i margen hvis du er usikker: en halv likesidet trekant med sidene $1$, $\sqrt3$ og $2$, og en likebeint rettvinklet trekant med sidene $1$, $1$ og $\sqrt2$.</p>
+  <p><strong>Del 2, GeoGebra.</strong> Gradtegnet skriver du med Alt+o eller fra symbolmenyen. Uten gradtegn tolker GeoGebra tallet som radianer.</p>
+  <ul class="brok-list">
+    <li><code>10 sin(28°)</code> gir $4{,}69$ med knappen ≈, som i eksempel 2.</li>
+    <li><code>12 / cos(50°)</code> gir $18{,}67$, som i eksempel 4.</li>
+    <li><code>atand(6/9)</code> gir vinkelen i grader, $33{,}69^\circ$, som i eksempel 3. Tilsvarende finnes <code>asind</code> og <code>acosd</code>.</li>
+    <li><code>NLøs((x + 20) tan(32°) = x, x)</code> gir $x\approx 33{,}31$, som i eksempel 9.</li>
+  </ul>
+  <p><strong>Python.</strong> Funksjonene i <code>math</code> regner i radianer. Vi gjør derfor om med <code>math.radians</code> før vi bruker sinus og tilbake med <code>math.degrees</code> etter en omvendt funksjon. Siste linje viser hva som skjer om vi glemmer det.</p>
+  <pre><code>import math
+
+v = math.radians(28)
+print(round(10 * math.sin(v), 2))                  # 4.69
+print(round(10 * math.cos(v), 2))                  # 8.83
+print(round(math.degrees(math.atan(6 / 9)), 1))    # 33.7
+
+t = math.tan(math.radians(32))
+x = 20 * t / (1 - t)
+print(round(x, 1))                                 # 33.3
+
+print(math.sin(30))                                # -0.9880316240928618</code></pre>
+</section>
+
+<section class="brok-section" id="tsc-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Trekant $ABC$ er rettvinklet i $C$. Forklar hvorfor $\sin A=\cos B$.</span></summary>
+    <div class="brok-sjekk-svar">Begge er $\dfrac{BC}{AB}$, fordi $BC$ er motstående katet til $A$ og hosliggende katet til $B$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hypotenusen er $20$ og en spiss vinkel er $30^\circ$. Finn den motstående kateten uten kalkulator.</span></summary>
+    <div class="brok-sjekk-svar">$20\cdot\sin 30^\circ=20\cdot\dfrac12=10$</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: «Hosliggende katet er $12$ og $v=50^\circ$, så hypotenusen er $12\cdot\cos 50^\circ\approx 7{,}71$.»</span></summary>
+    <div class="brok-sjekk-svar">Hypotenusen står i nevneren: $\cos 50^\circ=\dfrac{12}{c}$ gir $c=\dfrac{12}{\cos 50^\circ}\approx 18{,}7$. Et svar kortere enn kateten er umulig.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Du kjenner motstående og hosliggende katet og skal finne vinkelen. Hvilken funksjon bruker du?</span></summary>
+    <div class="brok-sjekk-svar">$\tan^{-1}$, fordi tangens er forholdet mellom nettopp de to katetene.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">I en rettvinklet trekant er katetene like lange. Hvor store er de spisse vinklene, og hva er $\tan v$?</span></summary>
+    <div class="brok-sjekk-svar">Begge er $45^\circ$, og $\tan 45^\circ=1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Kalkulatoren din viser $\cos 60\approx -0{,}952$. Hva er galt, og hva skulle svaret vært?</span></summary>
+    <div class="brok-sjekk-svar">Kalkulatoren regner i radianer. I grader er $\cos 60^\circ=0{,}5$.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="tsc-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7C">7C Tangens, sinus og cosinus</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.16">Oppgave 7.16</a></td><td>Sinus, cosinus og tangens fra tre kjente sider</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.17">Oppgave 7.17</a></td><td>Finn katetene fra hypotenus og vinkel</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.18">Oppgave 7.18</a></td><td>Finn en vinkel med $\tan^{-1}$</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.19">Oppgave 7.19</a></td><td>Høyden av et tre</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.20">Oppgave 7.20</a></td><td>Eksakte verdier fra $30^\circ$–$60^\circ$–$90^\circ$-trekanten</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.21">Oppgave 7.21</a></td><td>Rullestolrampe og stigning</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.22">Oppgave 7.22</a></td><td>Ukjent hypotenus i nevneren</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7C#oppgave-7.23">Oppgave 7.23</a></td><td>Flaggstang på et tak, to vinkler</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>På kapitteltesten bruker du tangens i <a href="/oppgaver/kap7/7OP#oppgave-7.OP6">7.OP6</a> (Del 2, høyden av et tårn).</p>
+</section>
+
+<section class="brok-section" id="tsc-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Du skal finne</th><th>Bruk</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Hypotenus og vinkel</td><td>En katet</td><td>Gang med $\sin v$ eller $\cos v$</td></tr>
+        <tr><td>En katet og vinkel</td><td>Den andre kateten</td><td>$\tan v$</td></tr>
+        <tr><td>En katet og vinkel</td><td>Hypotenusen</td><td>Del på $\sin v$ eller $\cos v$</td></tr>
+        <tr><td>To sider</td><td>En vinkel</td><td>$\sin^{-1}$, $\cos^{-1}$ eller $\tan^{-1}$</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>Marker vinkelen først. Navnene på katetene avhenger av den.</li>
+    <li>Forholdene avhenger bare av vinkelen, fordi trekantene er formlike.</li>
+    <li>Lær deg de eksakte verdiene for $30^\circ$, $45^\circ$ og $60^\circ$, og still kalkulatoren i grader.</li>
+  </ul>
+  <p>Definisjonene her krever en rettvinklet trekant, og da må $v$ ligge mellom $0^\circ$ og $90^\circ$. I <a href="/oppgaver/kap7/7D">7D Generell definisjon av sin v og cos v</a> flytter vi trekanten inn i enhetssirkelen. Da gir sinus og cosinus mening også for stumpe vinkler.</p>
+</section>

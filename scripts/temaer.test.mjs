@@ -177,7 +177,7 @@ describe("videoregisteret", () => {
       for (const v of liste) assert.ok(videoIder.has(v.id));
     }
     assert.equal(Object.values(m.VIDEO_BY_SUB).flat().length, 69);
-    assert.equal(Object.values(m.FORKLARING_VIDEOER).flat().length, 100);
+    assert.equal(Object.values(m.FORKLARING_VIDEOER).flat().length, 122);
   });
 
   it("hvert delkapittel 1A–7G har minst én video", () => {

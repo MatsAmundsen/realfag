@@ -1,10 +1,10 @@
-<p class="brok-lead">En ulikhet sier at én side er større eller mindre enn den andre, for eksempel $3x-4>x+6$. Løsningen er ikke ett tall, men et helt intervall av tall. Her lærer du å løse førstegradsulikheter, når du må snu ulikhetstegnet, og hvordan du skriver svaret. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">En ulikhet sier at to uttrykk ikke er like, men at det ene er større enn det andre. Du løser en førstegradsulikhet nesten som en førstegradslikning fra 3A, med én viktig forskjell: Ganger eller deler du med et negativt tall, må ulikhetstegnet snus. Svaret er ikke ett tall, men et helt intervall, og det skriver du med intervallnotasjon.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#fgu-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#fgu-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#fgu-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#fgu-regler" class="brok-nav-card"><span>4</span>Regler og intervaller</a>
+  <a href="#fgu-setninger" class="brok-nav-card"><span>4</span>Regler og intervaller</a>
   <a href="#fgu-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#fgu-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fgu-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å lese og bruke tegnene $\lt$, $>$, $\leq$ og $\geq$</li>
-    <li>å løse førstegradsulikheter med de samme stegene som for likninger</li>
-    <li>å snu ulikhetstegnet når du ganger eller deler med et negativt tall</li>
-    <li>å skrive svaret som ulikhet og som intervall, med åpne og lukkede endepunkter</li>
-    <li>å løse doble ulikheter</li>
-    <li>å løse ulikheter grafisk og tolke svaret i praktiske situasjoner</li>
+    <li>å lese og bruke tegnene $\lt$, $\le$, $\gt$ og $\ge$</li>
+    <li>å løse førstegradsulikheter, også med brøker og parenteser</li>
+    <li>å forklare og bevise hvorfor ulikhetstegnet snus når du ganger eller deler med et negativt tall</li>
+    <li>å løse doble ulikheter som $-1\le 2x+3\lt 7$</li>
+    <li>å skrive løsningen som intervall med riktige endepunkter, og å vise den på tallinja</li>
+    <li>å løse $f(x)\gt g(x)$ grafisk og å bruke ulikheter i praktiske situasjoner</li>
   </ul>
 </section>
 
@@ -35,9 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Førstegradslikninger og å gange med fellesnevner. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
-    <li>Lineære funksjoner og skjæringspunkt. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
-    <li>Tallinja og tallmengder. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Førstegradslikninger, også med brøker. Se <a href="/oppgaver/kap3/3A">3A Førstegradslikninger</a>.</li>
+    <li>Å gange ut parenteser og forenkle uttrykk. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Hva det betyr at to likninger er ekvivalente. Se <a href="/oppgaver/kap3/3E">3E Rasjonale likninger, ekvivalens og proporsjoner</a>.</li>
+    <li>Lineære funksjoner og stigningstall. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
   </ul>
 </section>
 
@@ -46,14 +47,14 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: tegnene</h5>
-  <p>$x>5$ betyr at $x$ er større enn $5$. $x\geq 5$ betyr at $x$ er større enn eller lik $5$. Tilsvarende for $\lt$ og $\leq$. Spissen peker alltid mot den minste siden.</p>
-  <h5>Steg 2: løs som en likning</h5>
-  <p>Du kan legge til og trekke fra det samme på begge sider. Du kan også gange og dele begge sider med det samme positive tallet. Ulikhetstegnet blir stående som det er. Målet er det samme som i 3A: få $x$ alene på én side.</p>
-  <h5>Steg 3: negativt tall snur tegnet</h5>
-  <p>Hvis du ganger eller deler begge sider med et negativt tall, må du snu ulikhetstegnet. $-3x\geq 6$ blir $x\leq -2$ når du deler på $-3$.</p>
-  <h5>Steg 4: skriv svaret som intervall</h5>
-  <p>Vi bruker vinkelparentes $\langle\ \rangle$ for et åpent endepunkt (tallet er ikke med) og hakeparentes $[\ ]$ for et lukket endepunkt (tallet er med). Mot uendelig er parentesen alltid åpen, for $\infty$ er ikke et tall.</p>
+  <h5>Tegnene og hva en løsning er</h5>
+  <p>$x\gt 5$ betyr at $x$ er større enn $5$, og $x\ge 5$ betyr at $x$ er større enn eller lik $5$. Tilsvarende leser du $\lt$ og $\le$. Spissen på tegnet peker mot den minste siden. En løsning av ulikheten $3x-4\gt x+6$ er et tall som gjør påstanden sann. Tallet $6$ er en løsning, fordi $14\gt 12$. Tallet $5$ er ikke en løsning, fordi $11\gt 11$ er usant. Alle løsningene sammen kalles <strong>løsningsmengden</strong>.</p>
+  <h5>Løs som en likning, men pass på fortegnet</h5>
+  <p>Du kan legge til eller trekke fra det samme tallet eller uttrykket på begge sider. Du kan også gange eller dele begge sider med det samme <em>positive</em> tallet. Da beholder du ulikhetstegnet. Ganger eller deler du med et <em>negativt</em> tall, må du snu tegnet. Prøv selv med $2\lt 5$. Ganger du begge sider med $-1$, får du $-2$ og $-5$, og $-2$ er størst. Derfor er $-2\gt -5$. Beviset kommer i «Hvorfor stemmer det?».</p>
+  <div class="brok-math">$5-3x\ge 11 \quad\Leftrightarrow\quad -3x\ge 6 \quad\Leftrightarrow\quad x\le -2$</div>
+  <p>I det siste steget deler vi på $-3$, og derfor snus $\ge$ til $\le$. Et triks for å slippe dette er å flytte $x$-leddene til den siden der koeffisienten blir positiv. Fra $5-3x\ge 11$ får du da $5-11\ge 3x$, og dermed $-2\ge x$. Det er det samme svaret.</p>
+  <h5>Intervaller og tallinja</h5>
+  <p>Løsningsmengden er et <strong>intervall</strong>. Vinkelparentes $\langle\ \rangle$ betyr at endepunktet <em>ikke</em> er med, og hakeparentes $[\ ]$ betyr at endepunktet er med. På tallinja tegner vi åpen sirkel for et endepunkt som ikke er med, og fylt sirkel for et som er med. Mot $\infty$ eller $-\infty$ er parentesen alltid åpen, fordi uendelig ikke er et tall.</p>
   <figure class="fm-figur" id="fig-5F-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 358" role="img" aria-labelledby="t-5F-1-tallinjer d-5F-1-tallinjer" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-5F-1-tallinjer">Tallinjer med åpent og lukket endepunkt</title>
@@ -167,25 +168,112 @@
 <circle cx="268" cy="333" r="6" fill="var(--fig-blue,#0072B2)"/>
 <text x="282" y="338" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">fylt sirkel: tallet er med</text>
 </svg>
-    <figcaption>Intervallene fra eksemplene på tallinja.</figcaption>
+    <figcaption>Tre intervaller på tallinja: $x\gt 5$ er $\langle 5, \infty\rangle$, $x\le -2$ er $\langle -\infty, -2]$, og $-2\le x\lt 2$ er $[-2, 2\rangle$.</figcaption>
   </figure>
-  <h5>Steg 5: sjekk med et testtall</h5>
-  <p>Velg et tall i løsningen og et tall utenfor. Sett dem inn i den opprinnelige ulikheten. Tallet i løsningen skal gi en sann påstand, tallet utenfor en usann.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: hva du har lov til med en ulikhet</h5>
-  <p>Du kan legge til og trekke fra det samme på begge sider, og du kan gange eller dele med et positivt tall. Da beholder du tegnet. Ganger eller deler du med et negativt tall, må du snu tegnet. Ganger du med et uttrykk der du ikke vet fortegnet, som $x$ eller $x-2$, vet du ikke om tegnet skal snus. Det er derfor rasjonale ulikheter løses med fortegnslinje i 5H.</p>
-  <p>Akkurat som likninger kan en ulikhet ha ingen løsning eller alle tall som løsning. Ender du med en påstand uten $x$, som $0\lt 5$, er den sann for alle $x$. Ender du med $0>5$, er den aldri sann.</p>
-  </div>
+  <h5>Doble ulikheter</h5>
+  <p>En dobbel ulikhet som $-1\le 2x+3\lt 7$ sier at $2x+3$ ligger mellom $-1$ og $7$. Du gjør det samme med alle tre delene samtidig, til $x$ står alene i midten. Ganger du med et negativt tall, snur du begge tegnene. Skriv det gjerne om slik at det minste tallet står til venstre. Figuren under viser $-3\lt 2x+1\le 7$ øverst. Nederst ser du hva «eller» gjør: Da er det nok at ett av kravene er oppfylt, og løsningen blir to intervaller som vi setter sammen med unionstegnet $\cup$.</p>
+  <figure class="fm-figur" id="fig-5F-3">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-labelledby="t-5F-3 d-5F-3" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-5F-3">Dobbel ulikhet og sammensatt løsningsmengde på tallinja</title>
+<desc id="d-5F-3">Øverst løses den doble ulikheten −3 &lt; 2x + 1 ≤ 7. Trekk fra 1 i alle tre deler: −4 &lt; 2x ≤ 6. Del på 2: −2 &lt; x ≤ 3. På tallinja vises de to kravene x &gt; −2 og x ≤ 3 som tynne streker, og løsningen er der begge gjelder: en tykk strek fra −2 til 3 med åpen sirkel i −2 og fylt sirkel i 3, skrevet x ∈ ⟨−2, 3]. Nederst er løsningen x &lt; −1 eller x ≥ 2: en tykk strek mot venstre fra −1 med åpen sirkel i −1, og en tykk strek mot høyre fra 2 med fylt sirkel i 2, skrevet x ∈ ⟨−∞, −1⟩ ∪ [2, ∞⟩. Åpen sirkel betyr at tallet ikke er med (&lt; og &gt;). Fylt sirkel betyr at tallet er med (≤ og ≥).</desc>
+<text x="12" y="24" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold">−3 &lt; 2<tspan font-style="italic">x</tspan> + 1 ≤ 7</text>
+<text x="12" y="50" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">−4 &lt; 2<tspan font-style="italic">x</tspan> ≤ 6</text>
+<text x="468" y="50" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">trekk fra 1 i alle tre deler</text>
+<text x="12" y="76" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">−2 &lt; <tspan font-style="italic">x</tspan> ≤ 3</text>
+<text x="468" y="76" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">del alle tre deler på 2</text>
+<line x1="133.94" y1="104" x2="428" y2="104" stroke="#D55E00" stroke-width="2.5" stroke-linecap="butt"/>
+<path d="M440 104 L428 97 L428 111 Z" fill="#D55E00"/>
+<circle cx="128" cy="104" r="6" fill="none" stroke="#D55E00" stroke-width="2.5"/>
+<text x="114" y="110" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> &gt; −2</text>
+<line x1="32" y1="126" x2="340" y2="126" stroke="#009E73" stroke-width="2.5" stroke-linecap="butt"/>
+<path d="M20 126 L32 133 L32 119 Z" fill="#009E73"/>
+<circle cx="340" cy="126" r="6.5" fill="#009E73"/>
+<text x="354" y="132" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan> ≤ 3</text>
+<line x1="16" y1="158" x2="121" y2="158" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="135" y1="158" x2="447" y2="158" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M456 158 L447 154 L447 162 Z" fill="var(--fig-ink,#222)"/>
+<line x1="43.2" y1="154" x2="43.2" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="85.6" y1="154" x2="85.6" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="170.4" y1="154" x2="170.4" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="212.8" y1="154" x2="212.8" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="255.2" y1="154" x2="255.2" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="297.6" y1="154" x2="297.6" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="340" y1="154" x2="340" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="382.4" y1="154" x2="382.4" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="424.8" y1="154" x2="424.8" y2="162" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="43.2" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−4</text>
+<text x="85.6" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−3</text>
+<text x="128" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−2</text>
+<text x="170.4" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−1</text>
+<text x="212.8" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="255.2" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="297.6" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="340" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="382.4" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<text x="424.8" y="180" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="133.94" y1="158" x2="340" y2="158" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="128" cy="158" r="6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<circle cx="340" cy="158" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="12" y="214" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">x</tspan> ∈ ⟨−2, 3]</text>
+<text x="468" y="214" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">«og»: begge må gjelde</text>
+<line x1="10" y1="232" x2="470" y2="232" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<text x="12" y="262" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">x</tspan> &lt; −1 eller <tspan font-style="italic">x</tspan> ≥ 2</text>
+<line x1="16" y1="300" x2="163.4" y2="300" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="177.4" y1="300" x2="447" y2="300" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<path d="M456 300 L447 296 L447 304 Z" fill="var(--fig-ink,#222)"/>
+<line x1="43.2" y1="296" x2="43.2" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="85.6" y1="296" x2="85.6" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="128" y1="296" x2="128" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="212.8" y1="296" x2="212.8" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="255.2" y1="296" x2="255.2" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="297.6" y1="296" x2="297.6" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="340" y1="296" x2="340" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="382.4" y1="296" x2="382.4" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<line x1="424.8" y1="296" x2="424.8" y2="304" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="43.2" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−4</text>
+<text x="85.6" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−3</text>
+<text x="128" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−2</text>
+<text x="170.4" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">−1</text>
+<text x="212.8" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="255.2" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="297.6" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="340" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="382.4" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<text x="424.8" y="322" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<line x1="32" y1="300" x2="164.46" y2="300" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M20 300 L32 307 L32 293 Z" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="170.4" cy="300" r="6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<line x1="297.6" y1="300" x2="428" y2="300" stroke="var(--fig-blue,#0072B2)" stroke-width="5" stroke-linecap="butt"/>
+<path d="M440 300 L428 293 L428 307 Z" fill="var(--fig-blue,#0072B2)"/>
+<circle cx="297.6" cy="300" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="12" y="356" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)" font-weight="bold"><tspan font-style="italic">x</tspan> ∈ ⟨−∞, −1⟩ ∪ [2, ∞⟩</text>
+<text x="468" y="356" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">«eller»: minst én må gjelde</text>
+<circle cx="22" cy="391" r="6" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/>
+<text x="36" y="397" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">ikke med: &lt; og &gt;</text>
+<circle cx="262" cy="391" r="6.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="276" y="397" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">med: ≤ og ≥</text>
+</svg>
+    <figcaption>En dobbel ulikhet gir ett intervall der begge kravene gjelder. Med «eller» blir løsningen en union av to intervaller.</figcaption>
+  </figure>
+  <h5>Kontroller med testtall</h5>
+  <p>Velg ett tall inne i løsningen og ett utenfor, og sett dem inn i den <em>opprinnelige</em> ulikheten. Tallet inne i løsningen skal gi en sann påstand, og tallet utenfor skal gi en usann. For $5-3x\ge 11$ gir $x=-3$ at $14\ge 11$, som er sant, mens $x=0$ gir $5\ge 11$, som er usant.</p>
+  <p>Av og til forsvinner $x$ helt. Ender du med en sann påstand som $4\gt -3$, er alle tall løsninger. Ender du med en usann påstand som $-6\ge -1$, har ulikheten ingen løsning.</p>
 </section>
 
-<section class="brok-section" id="fgu-regler">
+<section class="brok-section" id="fgu-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Regler og intervaller</h4>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Regelen for ulikheter</strong>
-    <p>Samme regler som for likninger, med ett unntak. Hvis du ganger eller deler med et negativt tall, snur du ulikhetstegnet.</p>
+    <strong>Regnereglene for ulikheter</strong>
+    <p>For alle tall $a$, $b$ og $c$ gjelder:</p>
+    <ul class="brok-list">
+      <li>$a\lt b \ \Leftrightarrow\ a+c\lt b+c$</li>
+      <li>Hvis $c\gt 0$: $a\lt b \ \Leftrightarrow\ ac\lt bc$ og $\dfrac ac\lt\dfrac bc$</li>
+      <li>Hvis $c\lt 0$: $a\lt b \ \Leftrightarrow\ ac\gt bc$ og $\dfrac ac\gt\dfrac bc$</li>
+    </ul>
+    <p>Det samme gjelder for $\le$, $\gt$ og $\ge$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -193,9 +281,12 @@
         <tr><th>Ulikhet</th><th>Intervall</th><th>Endepunkt</th></tr>
       </thead>
       <tbody>
-        <tr><td>$x>5$</td><td>$\langle 5,\infty\rangle$</td><td>$5$ er ikke med</td></tr>
-        <tr><td>$x\leq -2$</td><td>$\langle -\infty,-2]$</td><td>$-2$ er med</td></tr>
-        <tr><td>$-2\leq x\lt 2$</td><td>$[-2,2\rangle$</td><td>$-2$ med, $2$ ikke med</td></tr>
+        <tr><td>$x\gt a$</td><td>$\langle a, \infty\rangle$</td><td>$a$ er ikke med</td></tr>
+        <tr><td>$x\ge a$</td><td>$[a, \infty\rangle$</td><td>$a$ er med</td></tr>
+        <tr><td>$x\lt b$</td><td>$\langle -\infty, b\rangle$</td><td>$b$ er ikke med</td></tr>
+        <tr><td>$x\le b$</td><td>$\langle -\infty, b]$</td><td>$b$ er med</td></tr>
+        <tr><td>$a\le x\lt b$</td><td>$[a, b\rangle$</td><td>$a$ er med, $b$ er ikke med</td></tr>
+        <tr><td>Alle tall</td><td>$\mathbb R=\langle -\infty, \infty\rangle$</td><td>Ingen endepunkter</td></tr>
       </tbody>
     </table>
   </div>
@@ -206,10 +297,31 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor snur tegnet?</h5>
-  <p>Vi vet at $2\lt 5$. Hvis vi ganger begge sider med $-1$, får vi $-2$ og $-5$. På tallinja ligger $-2$ til høyre for $-5$, så $-2>-5$. Å gange med $-1$ speiler tallinja om $0$, og da bytter tallene rekkefølge. Å gange med et annet negativt tall speiler tallinja om $0$ og bytter rekkefølgen på samme måte. Er den absolutte verdien større enn $1$, for eksempel $-3$, blir avstandene også strukket. Er den mindre enn $1$, for eksempel $-\dfrac{1}{2}$, blir avstandene krympet. Derfor må tegnet snus for at påstanden fortsatt skal være sann.</p>
-  <h5>Hvorfor er grafisk løsning det samme?</h5>
-  <p>$f(x)>g(x)$ betyr at grafen til $f$ ligger over grafen til $g$. For to rette linjer med ulikt stigningstall skjærer grafene hverandre i ett punkt. På den ene siden av dette punktet ligger $f$ over $g$, og på den andre siden under. Hvilken side som er hvilken, ser du av hvilken linje som stiger raskest.</p>
+  <h5>Hva betyr $a\lt b$?</h5>
+  <p>At $a$ er mindre enn $b$, betyr at differansen $b-a$ er positiv:</p>
+  <div class="brok-math">$a\lt b \quad\Leftrightarrow\quad b-a\gt 0$</div>
+  <p>Vi bruker to egenskaper ved positive tall som du kjenner fra før. Summen av to positive tall er positiv, og produktet av to positive tall er positivt.</p>
+  <h5>Regel 1: å legge til det samme på begge sider</h5>
+  <p>Anta at $a\lt b$, og la $c$ være et hvilket som helst tall. Da er</p>
+  <div class="brok-math">$(b+c)-(a+c)=b-a\gt 0$</div>
+  <p>Derfor er $a+c\lt b+c$. Siden $c$ kan være negativ, gjelder regelen også for subtraksjon.</p>
+  <h5>Regel 2: å gange med et positivt tall</h5>
+  <p>Anta at $a\lt b$ og $c\gt 0$. Da er $b-a\gt 0$, og produktet av to positive tall er positivt:</p>
+  <div class="brok-math">$bc-ac=(b-a)\cdot c\gt 0 \quad\Rightarrow\quad ac\lt bc$</div>
+  <h5>Regel 3: å gange med et negativt tall snur tegnet</h5>
+  <p>Anta at $a\lt b$ og $c\lt 0$. Da er $-c\gt 0$, og vi kan bruke regel 2 med det positive tallet $-c$:</p>
+  <div class="brok-math">$a\cdot(-c)\lt b\cdot(-c) \quad\Leftrightarrow\quad -ac\lt -bc$</div>
+  <p>Legg til $ac+bc$ på begge sider med regel 1. Da står det $bc\lt ac$, altså $ac\gt bc$. Tegnet har snudd. Det enkleste tilfellet er $c=-1$:</p>
+  <div class="brok-math">$a\lt b \quad\Leftrightarrow\quad 0\lt b-a \quad\Leftrightarrow\quad -b\lt -a$</div>
+  <p>Her har vi trukket fra $a$ og så trukket fra $b$ på begge sider. Geometrisk speiler multiplikasjon med $-1$ tallinja om $0$. Et tall som lå til venstre, havner til høyre, og rekkefølgen snus.</p>
+  <h5>Å dele er å gange med det omvendte tallet</h5>
+  <p>Å dele på $c$ er det samme som å gange med $\dfrac1c$. Siden $c\cdot\dfrac1c=1\gt 0$, har $c$ og $\dfrac1c$ samme fortegn. Deler du med et positivt tall, beholder du tegnet. Deler du med et negativt tall, snur du det.</p>
+  <h5>Hvorfor vi ikke mister eller får nye løsninger</h5>
+  <p>Hver av reglene går begge veier. Har du lagt til $c$, kan du trekke fra $c$ igjen. Har du ganget med $c\ne 0$, kan du gange med $\dfrac1c$, som har samme fortegn. Derfor er hver ny ulikhet <strong>ekvivalent</strong> med den forrige. Den har nøyaktig samme løsningsmengde, og svaret du ender med, er løsningsmengden til den opprinnelige ulikheten. Å gange med $0$ er ikke lov, for $0\lt 0$ er usant uansett hva $x$ er.</p>
+  <h5>Hvorfor doble ulikheter løses del for del</h5>
+  <p>Den doble ulikheten $p\lt q\le r$ betyr at både $p\lt q$ og $q\le r$ er sanne. Når du legger til eller ganger med det samme tallet i alle tre delene, bruker du regel 1, 2 eller 3 på hver av de to ulikhetene. Ganger du med et negativt tall, snur begge tegnene. Da får du $-p\gt -q\ge -r$, som er det samme som $-r\le -q\lt -p$.</p>
+  <h5>Hvorfor grafisk løsning gir samme svar</h5>
+  <p>$f(x)\gt g(x)$ betyr at grafen til $f$ ligger over grafen til $g$. Er $f(x)=ax+b$ og $g(x)=cx+d$, er ulikheten ekvivalent med $(a-c)x+(b-d)\gt 0$. Er $a\ne c$, er venstresiden en lineær funksjon som er $0$ bare i skjæringspunktet. Den skifter fortegn der og bare der. På den ene siden av skjæringspunktet ligger $f$ over $g$, og på den andre siden under.</p>
 </section>
 
 <section class="brok-section" id="fgu-eksempler">
@@ -218,42 +330,45 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Løs $3x-4>x+6$.</p>
-    <p><em>Tenk slik:</em> Samle $x$ på venstre side og tallene på høyre.</p>
-    <div class="brok-math">$3x-x>6+4\ \Rightarrow\ 2x>10\ \Rightarrow\ x>5$</div>
-    <p>Svaret er $x\in\langle 5,\infty\rangle$. Test: $x=6$ gir $14>12$, som er sant. $x=5$ gir $11>11$, som er usant, så $5$ er ikke med.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $3x-4\gt x+6$. Skriv svaret som intervall.</p>
+    <p><em>Tenk slik:</em> Samle $x$-leddene på venstre side og tallene på høyre side. Koeffisienten blir positiv, så tegnet blir stående.</p>
+    <div class="brok-math">$3x-x\gt 6+4 \quad\Leftrightarrow\quad 2x\gt 10 \quad\Leftrightarrow\quad x\gt 5$</div>
+    <p>Test: $x=6$ gir $14\gt 12$, som er sant. $x=0$ gir $-4\gt 6$, som er usant.</p>
+    <p><strong>Svar:</strong> $x\in\langle 5, \infty\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Løs $5-3x\geq 11$.</p>
-    <p><em>Tenk slik:</em> Du må dele på $-3$. Da snur tegnet.</p>
-    <div class="brok-math">$-3x\geq 6\ \Rightarrow\ x\leq -2$</div>
-    <p>Svaret er $x\in\langle -\infty,-2]$. Test: $x=-3$ gir $14\geq 11$, sant. $x=0$ gir $5\geq 11$, usant.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Løs $7-4x\le 2x+19$.</p>
+    <p><em>Tenk slik:</em> Flytt $x$-leddene til høyre side, der koeffisienten blir positiv. Da slipper du å snu tegnet.</p>
+    <div class="brok-math">$7-19\le 2x+4x \quad\Leftrightarrow\quad -12\le 6x \quad\Leftrightarrow\quad -2\le x$</div>
+    <p>Med $x$-leddene til venstre ville du fått $-6x\le 12$. Deling på $-6$ gir da $x\ge -2$, som er det samme.</p>
+    <p><strong>Svar:</strong> $x\in[-2, \infty\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Løs $\dfrac{x-1}{3}\lt\dfrac{x+2}{4}$.</p>
-    <p><em>Tenk slik:</em> Gang med fellesnevneren $12$, som er positiv.</p>
-    <div class="brok-math">$4(x-1)\lt 3(x+2)\ \Rightarrow\ 4x-4\lt 3x+6\ \Rightarrow\ x\lt 10$</div>
-    <p>Svaret er $x\in\langle -\infty,10\rangle$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $\dfrac{x-1}{3}\lt\dfrac{x+2}{4}$.</p>
+    <p><em>Tenk slik:</em> Gang med fellesnevneren $12$, som er positiv. Da forsvinner brøkene, og tegnet blir stående.</p>
+    <div class="brok-math">$12\cdot\dfrac{x-1}{3}\lt 12\cdot\dfrac{x+2}{4} \quad\Leftrightarrow\quad 4(x-1)\lt 3(x+2)$</div>
+    <div class="brok-math">$4x-4\lt 3x+6 \quad\Leftrightarrow\quad x\lt 10$</div>
+    <p><strong>Svar:</strong> $x\in\langle -\infty, 10\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Løs den doble ulikheten $-1\leq 2x+3\lt 7$.</p>
-    <p><em>Tenk slik:</em> Gjør det samme med alle tre delene.</p>
-    <div class="brok-math">$-4\leq 2x\lt 4\ \Rightarrow\ -2\leq x\lt 2$</div>
-    <p>Svaret er $x\in[-2,2\rangle$. $x=-2$ er med fordi $2\cdot(-2)+3=-1$, og $-1\leq -1$ er sant.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs den doble ulikheten $-1\le 2x+3\lt 7$.</p>
+    <p><em>Tenk slik:</em> Trekk fra $3$ i alle tre delene, og del så alle på $2$.</p>
+    <div class="brok-math">$-1-3\le 2x\lt 7-3 \quad\Leftrightarrow\quad -4\le 2x\lt 4 \quad\Leftrightarrow\quad -2\le x\lt 2$</div>
+    <p>Endepunktet $-2$ er med, fordi det står $\le$. Endepunktet $2$ er ikke med. Du ser intervallet nederst i figuren i forklaringen.</p>
+    <p><strong>Svar:</strong> $x\in[-2, 2\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Et kinokort koster $300$ kr i året, og da koster hver film $60$ kr. Uten kort koster en film $110$ kr. Hvor mange filmer må du se for at kortet skal lønne seg?</p>
-    <p><em>Tenk slik:</em> Kortet lønner seg når totalprisen med kort er lavest.</p>
-    <div class="brok-math">$300+60x\lt 110x\ \Rightarrow\ 300\lt 50x\ \Rightarrow\ x>6$</div>
-    <p>Ved $6$ filmer koster begge $660$ kr. Kortet lønner seg fra og med $7$ filmer, fordi du bare kan se hele filmer.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $-3\lt 4-x\le 5$.</p>
+    <p><em>Tenk slik:</em> Trekk fra $4$ i alle delene. Gang så med $-1$, og snu begge tegnene.</p>
+    <div class="brok-math">$-3-4\lt -x\le 5-4 \quad\Leftrightarrow\quad -7\lt -x\le 1$</div>
+    <div class="brok-math">$7\gt x\ge -1 \quad\Leftrightarrow\quad -1\le x\lt 7$</div>
+    <p>Test: $x=0$ gir $-3\lt 4\le 5$, som er sant. $x=7$ gir $-3\lt -3$, som er usant.</p>
+    <p><strong>Svar:</strong> $x\in[-1, 7\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Løs $2x-1>-x+5$ grafisk.</p>
-    <p><em>Tenk slik:</em> Tegn $f(x)=2x-1$ og $g(x)=-x+5$. Finn skjæringspunktet.</p>
-    <div class="brok-math">$2x-1=-x+5\ \Rightarrow\ x=2$</div>
-    <p>Grafene skjærer hverandre i $(2,3)$. Til høyre for $x=2$ ligger $f$ over $g$, fordi $f$ stiger og $g$ synker. Svaret er $x\in\langle 2,\infty\rangle$.</p>
-  </div>
-  <figure class="fm-figur" id="fig-5F-2">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $2x-1\gt -x+5$ grafisk, og kontroller ved regning.</p>
+    <p><em>Tenk slik:</em> Tegn $f(x)=2x-1$ og $g(x)=-x+5$. Finn skjæringspunktet, og se hvor $f$ ligger over $g$.</p>
+    <figure class="fm-figur" id="fig-5F-2">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 392" role="img" aria-labelledby="t-5F-2-grafisk-ulikhet d-5F-2-grafisk-ulikhet" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-5F-2-grafisk-ulikhet">Grafisk løsning av ulikheten 2x − 1 &gt; −x + 5</title>
 <desc id="d-5F-2-grafisk-ulikhet">Linjene f(x) = 2x − 1 og g(x) = −x + 5 skjærer hverandre i (2, 3). Til høyre for x = 2 ligger f over g. Løsningen x ∈ ⟨2, ∞⟩ er markert på x-aksen med åpen sirkel i 2 og en tykk strek mot høyre.</desc>
@@ -307,22 +422,44 @@
 <text x="381.47" y="308" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">∞</text>
 <path d="M397.59 296.1 L403.59 303.92 L397.59 311.74" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linejoin="miter"/>
 </svg>
-    <figcaption>Grafene til f og g; f ligger over g til høyre for x = 2.</figcaption>
+    <figcaption>Grafene til $f(x)=2x-1$ og $g(x)=-x+5$ skjærer hverandre i $(2, 3)$. Til høyre for $x=2$ ligger $f$ over $g$.</figcaption>
   </figure>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $2(x-3)\geq 2x-1$ og $3x+4\gt 3(x-1)$.</p>
-    <p><em>Tenk slik:</em> Gang ut parentesene. Se hva som blir igjen når $x$-leddene faller bort.</p>
-    <div class="brok-math">$2x-6\geq 2x-1 \ \Rightarrow\ -6\geq -1$</div>
-    <p>Det er usant, så den første ulikheten har ingen løsning.</p>
-    <div class="brok-math">$3x+4\gt 3x-3 \ \Rightarrow\ 4\gt -3$</div>
-    <p>Det er alltid sant, så den andre ulikheten gjelder for alle $x\in\mathbb{R}$.</p>
+    <p>Linjene skjærer hverandre i $(2, 3)$. Linja $f$ stiger og $g$ synker, så $f$ ligger over $g$ til høyre for $x=2$.</p>
+    <div class="brok-math">$2x+x\gt 5+1 \quad\Leftrightarrow\quad 3x\gt 6 \quad\Leftrightarrow\quad x\gt 2$</div>
+    <p><strong>Svar:</strong> $x\in\langle 2, \infty\rangle$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Mobilabonnement A koster $199$ kr i måneden og $0{,}49$ kr per MB. Abonnement B koster $299$ kr og $0{,}19$ kr per MB. For hvilket forbruk er B billigst?</p>
-    <p><em>Tenk slik:</em> La $x$ være antall MB. Sett opp ulikheten «B koster mindre enn A».</p>
-    <div class="brok-math">$299+0{,}19x\lt 199+0{,}49x \ \Rightarrow\ 100\lt 0{,}30x \ \Rightarrow\ x\gt 333{,}3\ldots$</div>
-    <p>B er billigst når du bruker mer enn ca. $333$ MB i måneden, altså fra $334$ MB hvis du regner i hele MB.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Løs $2(x-3)\ge 2x-1$ og $3x+4\gt 3(x-1)$.</p>
+    <p><em>Tenk slik:</em> Gang ut parentesene. Når $x$-leddene forsvinner, avgjør påstanden som står igjen om alle tall eller ingen tall er løsninger.</p>
+    <div class="brok-math">$2x-6\ge 2x-1 \quad\Leftrightarrow\quad -6\ge -1$</div>
+    <p>Påstanden $-6\ge -1$ er usann, og den avhenger ikke av $x$. Ingen tall er løsninger.</p>
+    <div class="brok-math">$3x+4\gt 3x-3 \quad\Leftrightarrow\quad 4\gt -3$</div>
+    <p>Påstanden $4\gt -3$ er sann for alle $x$.</p>
+    <p><strong>Svar:</strong> Den første har ingen løsning. Den andre har løsningsmengden $\mathbb R$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Løs $\dfrac{2-x}{3}-\dfrac{x+1}{2}\ge 1$.</p>
+    <p><em>Tenk slik:</em> Gang <em>alle</em> ledd med fellesnevneren $6$, også tallet $1$ på høyre side. Sett parentes rundt tellerne.</p>
+    <div class="brok-math">$6\cdot\dfrac{2-x}{3}-6\cdot\dfrac{x+1}{2}\ge 6\cdot 1 \quad\Leftrightarrow\quad 2(2-x)-3(x+1)\ge 6$</div>
+    <div class="brok-math">$4-2x-3x-3\ge 6 \quad\Leftrightarrow\quad 1-5x\ge 6 \quad\Leftrightarrow\quad -5x\ge 5 \quad\Leftrightarrow\quad x\le -1$</div>
+    <p>I det siste steget deler vi på $-5$ og snur tegnet. Test: $x=-1$ gir $\dfrac33-\dfrac02=1\ge 1$, som er sant. $x=0$ gir $\dfrac23-\dfrac12=\dfrac16$, og $\dfrac16\ge 1$ er usant.</p>
+    <p><strong>Svar:</strong> $x\in\langle -\infty, -1]$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Mobilabonnement A koster $199$ kr i måneden pluss $0{,}49$ kr per MB. Abonnement B koster $299$ kr i måneden pluss $0{,}19$ kr per MB. For hvilket forbruk er B billigst?</p>
+    <p><em>Tenk slik:</em> La $x$ være antall MB. Sett opp prisene som uttrykk, og løs ulikheten «B koster mindre enn A».</p>
+    <div class="brok-math">$299+0{,}19x\lt 199+0{,}49x \quad\Leftrightarrow\quad 299-199\lt 0{,}49x-0{,}19x \quad\Leftrightarrow\quad 100\lt 0{,}30x$</div>
+    <div class="brok-math">$x\gt\dfrac{100}{0{,}30}=\dfrac{1000}{3}\approx 333{,}3$</div>
+    <p>Ved $x=\dfrac{1000}{3}$ koster de to abonnementene like mye. Forbruket måles i hele MB, så den minste verdien som gjør B billigst, er $334$ MB.</p>
+    <p><strong>Svar:</strong> B er billigst når forbruket er mer enn $333{,}3$ MB, altså fra $334$ MB i måneden.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En drosjetur koster $49$ kr i startpris pluss $14{,}50$ kr per kilometer. Turen skal koste minst $200$ kr og høyst $300$ kr. Hvor lang kan turen være?</p>
+    <p><em>Tenk slik:</em> La $x$ være antall kilometer. «Minst» og «høyst» gir en dobbel ulikhet med $\le$ på begge sider.</p>
+    <div class="brok-math">$200\le 49+14{,}5x\le 300 \quad\Leftrightarrow\quad 151\le 14{,}5x\le 251$</div>
+    <div class="brok-math">$\dfrac{151}{14{,}5}\le x\le\dfrac{251}{14{,}5} \quad\Leftrightarrow\quad 10{,}41\le x\le 17{,}31$</div>
+    <p>Vi deler med det positive tallet $14{,}5$, så tegnene blir stående.</p>
+    <p><strong>Svar:</strong> Turen kan være fra omtrent $10{,}4$ km til $17{,}3$ km lang.</p>
   </div>
 </section>
 
@@ -331,30 +468,28 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å glemme å snu tegnet.</strong></p>
-    <p>Fra $-3x\geq 6$ er $x\geq -2$ feil. Test $x=0$: $-3\cdot 0\geq 6$ er usant, men $0\geq -2$ er sant. Svarene passer ikke sammen.</p>
+    <p>Fra $-3x\ge 6$ skriver mange $x\ge -2$. Test med $x=0$: Da står det $0\ge 6$ i linja over, som er usant, men $0\ge -2$ er sant. Riktig er $x\le -2$, fordi du deler på $-3$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å snu tegnet når tallet er negativt, men du ikke deler på det.</strong></p>
-    <p>I $2x>-6$ deler du på $2$, som er positivt. Svaret er $x>-3$. At høyresiden er negativ, betyr ingenting.</p>
+    <p><strong>Feil 2: å snu tegnet når det ikke skal snus.</strong></p>
+    <p>I $3x\gt -6$ står det et negativt tall på høyre side, men du deler på $3$, som er positivt. Svaret er $x\gt -2$. Tegnet snus bare når tallet du ganger eller deler <em>med</em>, er negativt.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: feil parentes.</strong></p>
-    <div class="brok-math">$\langle -\infty,-2\rangle \neq \langle -\infty,-2]$</div>
-    <p>$x\leq -2$ skal ha hakeparentes ved $-2$: $\langle -\infty,-2]$. Med vinkelparentes ville $-2$ falle ut.</p>
+    <p><strong>Feil 3: feil parentes ved endepunktene.</strong></p>
+    <p>$x\ge -2$ skal skrives $[-2, \infty\rangle$. Skrivemåtene $\langle -2, \infty\rangle$ og $[-2, \infty]$ er begge feil. Den første utelater $-2$, og den andre later som om $\infty$ er et tall.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: lukket parentes ved uendelig.</strong></p>
-    <p>$[5,\infty]$ er feil. Uendelig er ikke et tall som kan være med, så det skal være $[5,\infty\rangle$.</p>
+    <p><strong>Feil 4: å gange bare noen av leddene med fellesnevneren.</strong></p>
+    <p>I eksempel 8 er det lett å skrive $2(2-x)-3(x+1)\ge 1$. Da har du glemt å gange høyresiden med $6$, og du får $x\le 0$ i stedet for $x\le -1$. Hvert ledd på begge sider skal ganges med $6$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å glemme at svaret skal være et helt tall.</strong></p>
-    <p>Hvis regningen gir $x>6{,}4$ filmer, er svaret «fra og med $7$ filmer», ikke $6{,}4$.</p>
+    <p><strong>Feil 5: å snu bare ett av tegnene i en dobbel ulikhet.</strong></p>
+    <p>I eksempel 5 gir $-7\lt -x\le 1$ ganget med $-1$ at $7\gt x\ge -1$. Skriver du $7\gt x\le -1$, sier ulikheten noe helt annet. Begge tegnene snus, og så skriver du den om til $-1\le x\lt 7$.</p>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Test ett tall i løsningen og ett utenfor i den opprinnelige ulikheten.
+    <strong>Sjekk deg selv.</strong> Test ett tall inne i løsningen og ett utenfor i den opprinnelige ulikheten. Gir begge sanne påstander, har du glemt å snu tegnet eller tatt med for mye.
   </div>
 </section>
 
@@ -363,17 +498,29 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> CAS løser ulikheter direkte.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Vis hvert steg, og skriv tydelig når du snur tegnet, for eksempel «deler på $-3$ og snur tegnet». Avslutt med intervallnotasjon og gjerne en test med et tall.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
-    <li><code>Løs(5-3x&gt;=11)</code> gir $x\leq -2$.</li>
-    <li>Grafisk: skriv <code>f(x)=2x-1</code> og <code>g(x)=-x+5</code>, og bruk <code>Skjæring</code>. Les av hvor $f$ ligger over $g$.</li>
-    <li>Hvis du skriver <code>2x-1&gt;-x+5</code> i algebrafeltet, kan GeoGebra skravere den delen av planet der $x$ oppfyller ulikheten.</li>
+    <li><code>Løs(3x-4&gt;x+6)</code> gir $\{x\gt 5\}$.</li>
+    <li><code>Løs((2-x)/3-(x+1)/2&gt;=1)</code> gir $\{x\le -1\}$, som i eksempel 8.</li>
+    <li>En dobbel ulikhet kan du løse som to ulikheter. <code>Løs(2x+3&gt;=-1)</code> gir $\{x\ge -2\}$, og <code>Løs(2x+3&lt;7)</code> gir $\{x\lt 2\}$. Løsningen er tallene som oppfyller begge.</li>
+    <li>I grafikkfeltet gir <code>f(x)=2x-1</code>, <code>g(x)=-x+5</code> og <code>Skjæring(f, g)</code> punktet $(2, 3)$ fra eksempel 6.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet finner det minste hele antallet filmer der kinokortet i eksempel 5 lønner seg.</p>
-  <pre><code>x = 0
-while not (300 + 60*x &lt; 110*x):
+  <p><strong>Del 2: Python.</strong> Programmet finner det minste hele antallet MB der abonnement B er billigst i eksempel 9. Deretter regner det ut grensene i eksempel 10 og tester hele tall i eksempel 5.</p>
+  <pre><code>def A(x):
+    return 199 + 0.49*x
+
+def B(x):
+    return 299 + 0.19*x
+
+x = 0
+while B(x) &gt;= A(x):
     x = x + 1
-print(x)   # 7</code></pre>
+print(x)                                               # 334
+print(round(100 / 0.30, 2))                            # 333.33
+print(round(151 / 14.5, 2), round(251 / 14.5, 2))      # 10.41 17.31
+print([x for x in range(-3, 10) if -3 &lt; 4 - x &lt;= 5])   # [-1, 0, 1, 2, 3, 4, 5, 6]</code></pre>
+  <p>Python tillater doble ulikheter som <code>-3 &lt; 4 - x &lt;= 5</code>. Lista viser hele tall fra og med $-1$ til og med $6$, som stemmer med $[-1, 7\rangle$.</p>
 </section>
 
 <section class="brok-section" id="fgu-sjekk">
@@ -383,20 +530,28 @@ print(x)   # 7</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Løs $-2x\lt 8$.</span></summary>
-    <div class="brok-sjekk-svar">Del på $-2$ og snu tegnet: $x\gt -4$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Forklar med $a\lt b \Leftrightarrow b-a\gt 0$ hvorfor $a\lt b$ gir $-a\gt -b$.</span></summary>
+    <div class="brok-sjekk-svar">$(-a)-(-b)=b-a\gt 0$. Differansen mellom $-a$ og $-b$ er positiv, så $-a\gt -b$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Skriv $x\leq 3$ som et intervall.</span></summary>
-    <div class="brok-sjekk-svar">$\langle\leftarrow,3]$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Løs $-4x\le 12$, og skriv svaret som intervall.</span></summary>
+    <div class="brok-sjekk-svar">Del på $-4$ og snu tegnet: $x\ge -3$. Svaret er $[-3, \infty\rangle$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Er $x=2$ en løsning av $5-x\geq 3$?</span></summary>
-    <div class="brok-sjekk-svar">Ja, $5-2=3\geq 3$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Skriv $-1\lt x\le 4$ som intervall, og skriv $x\in[0, \infty\rangle$ som ulikhet.</span></summary>
+    <div class="brok-sjekk-svar">$\langle -1, 4]$ og $x\ge 0$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvorfor kan du ikke gange med $x$ på begge sider av en ulikhet?</span></summary>
-    <div class="brok-sjekk-svar">Du vet ikke om $x$ er positiv eller negativ, og dermed ikke om tegnet skal snus.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: «$2-3x\ge 11$ gir $-3x\ge 9$, altså $x\ge -3$.»</span></summary>
+    <div class="brok-sjekk-svar">Eleven har delt på $-3$ uten å snu tegnet. Riktig er $x\le -3$. Test: $x=0$ gir $2\ge 11$, som er usant, men $0$ ligger i elevens svar.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Løs $1\le 3-2x\lt 7$.</span></summary>
+    <div class="brok-sjekk-svar">Trekk fra $3$: $-2\le -2x\lt 4$. Del på $-2$ og snu begge tegnene: $1\ge x\gt -2$. Svaret er $-2\lt x\le 1$, altså $\langle -2, 1]$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Et mobilselskap tar $150$ kr i fastpris og $2$ kr per minutt. Et annet tar $4$ kr per minutt uten fastpris. Hvilken modell setter du opp for å finne når det første er billigst, og hva blir svaret?</span></summary>
+    <div class="brok-sjekk-svar">La $x$ være antall minutter. Ulikheten $150+2x\lt 4x$ gir $150\lt 2x$, så $x\gt 75$. Det første er billigst når du ringer mer enn $75$ minutter.</div>
   </details>
 </section>
 
@@ -412,20 +567,21 @@ print(x)   # 7</code></pre>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.37">Oppgave 5.37</a></td><td>Løs og skriv som intervall</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.38">Oppgave 5.38</a></td><td>Ulikheter med brøk og parentes</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.37">Oppgave 5.37</a></td><td>Ulikheter med parenteser og brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.38">Oppgave 5.38</a></td><td>Brøker og negative koeffisienter</td></tr>
         <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.39">Oppgave 5.39</a></td><td>Når lønner månedskortet seg?</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.40">Oppgave 5.40</a></td><td>Temperaturen i en suppe</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.41">Oppgave 5.41</a></td><td>Sesongkort mot enkeltturer</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.42">Oppgave 5.42</a></td><td>Grafisk ulikhet med skjæringspunkt</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.43">Oppgave 5.43</a></td><td>Løs ved regning og grafisk</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.44">Oppgave 5.44</a></td><td>Fra intervall til ulikhet og tilbake</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.40">Oppgave 5.40</a></td><td>Temperatur som avtar lineært</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.41">Oppgave 5.41</a></td><td>Sesongkort, grafisk og ved regning</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.42">Oppgave 5.42</a></td><td>$f(x)\ge g(x)$ fra figur</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.43">Oppgave 5.43</a></td><td>Grafisk løsning og regning</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5.44">Oppgave 5.44</a></td><td>Mellom intervall og ulikhet</td></tr>
         <tr><td><a href="/oppgaver/kap5/5F#oppgave-5F.9">Oppgave 5F.9</a></td><td>Dobbel ulikhet</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5F.10">Oppgave 5F.10</a></td><td>Finn feilen: glemt å snu tegnet</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5F#oppgave-5F.10">Oppgave 5F.10</a></td><td>Finn feilen: tegnet som ikke ble snudd</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP1">Øveprøve 5.OP1</a></td><td>Del 1: ulikhet som intervall</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 5F har 4 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</p>
+  <p>Neste tema er <a href="/oppgaver/kap5/5G">5G Fortegnslinje og andregradsulikheter</a>.</p>
 </section>
 
 <section class="brok-section" id="fgu-oppsummering">
@@ -436,19 +592,19 @@ print(x)   # 7</code></pre>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Steg</th><th>Eksempel 2</th></tr>
+        <tr><th>Du gjør dette med begge sider</th><th>Tegnet</th></tr>
       </thead>
       <tbody>
-        <tr><td>Samle $x$ på én side</td><td>$-3x\geq 6$</td></tr>
-        <tr><td>Del på tallet foran $x$</td><td>Del på $-3$ og snu: $x\leq -2$</td></tr>
-        <tr><td>Skriv som intervall</td><td>$\langle -\infty,-2]$</td></tr>
-        <tr><td>Test</td><td>$x=-3$ sant, $x=0$ usant</td></tr>
+        <tr><td>Legger til eller trekker fra det samme</td><td>Blir stående</td></tr>
+        <tr><td>Ganger eller deler med et positivt tall</td><td>Blir stående</td></tr>
+        <tr><td>Ganger eller deler med et negativt tall</td><td>Snus</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Negativt tall ganget eller delt på begge sider snur tegnet.</li>
-    <li>Vinkelparentes: ikke med. Hakeparentes: med. Alltid åpent mot uendelig.</li>
-    <li>Tolk svaret i situasjonen, for eksempel som hele antall.</li>
+    <li>Tegnet snus fordi $a\lt b$ betyr $b-a\gt 0$, og multiplikasjon med et negativt tall gjør differansen negativ.</li>
+    <li>I en dobbel ulikhet gjør du det samme med alle tre delene.</li>
+    <li>Hakeparentes betyr at endepunktet er med. Mot $\pm\infty$ er parentesen alltid åpen.</li>
   </ul>
+  <p>I 5G møter du ulikheter med $x^2$. Der kan du ikke bare isolere $x$, og du trenger et nytt verktøy, fortegnslinja.</p>
 </section>

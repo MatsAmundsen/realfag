@@ -1,0 +1,429 @@
+<p class="brok-lead">Sinussetningen knytter hver side i en trekant til sinus av vinkelen som ligger motsatt. Med den kan du løse trekanter som ikke er rettvinklede, så lenge du kjenner ett par med en side og den motstående vinkelen. Setningen følger rett fra arealsetningen i 7E. Når du bruker den til å finne en vinkel, kan det finnes null, én eller to trekanter, og det må du kunne avgjøre.</p>
+
+<nav class="brok-overview" aria-label="Hoppe til tema">
+  <a href="#sin-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
+  <a href="#sin-for" class="brok-nav-card"><span>2</span>Fra før</a>
+  <a href="#sin-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
+  <a href="#sin-setninger" class="brok-nav-card"><span>4</span>Setningen</a>
+  <a href="#sin-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#sin-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
+  <a href="#sin-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
+  <a href="#sin-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
+  <a href="#sin-sjekk" class="brok-nav-card"><span>?</span>Sjekk deg selv</a>
+  <a href="#sin-ov" class="brok-nav-card"><span>9</span>Øv videre</a>
+  <a href="#sin-oppsummering" class="brok-nav-card"><span>✓</span>Oppsummering</a>
+</nav>
+
+<section class="brok-section" id="sin-mal">
+  <div class="brok-section-head">
+    <div class="brok-num">1</div>
+    <h4>Dette lærer du</h4>
+  </div>
+  <ul class="brok-list">
+    <li>å formulere sinussetningen og skrive den om etter hva du skal finne</li>
+    <li>å bevise sinussetningen med arealsetningen og med høyden i trekanten</li>
+    <li>å kjenne igjen når sinussetningen kan brukes: to vinkler og en side, eller to sider og en vinkel som ikke ligger mellom dem</li>
+    <li>å avgjøre om to sider og en motstående vinkel (SSV) gir null, én eller to trekanter</li>
+    <li>å finne alle ukjente sider og vinkler i begge trekantene når det finnes to</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="sin-for">
+  <div class="brok-section-head">
+    <div class="brok-num">2</div>
+    <h4>Dette bør du kunne fra før</h4>
+  </div>
+  <ul class="brok-list">
+    <li>Vinkelsummen i en trekant er $180^\circ$.</li>
+    <li>$\sin(180^\circ-v)=\sin v$, og at $\sin v=k$ har to løsninger når $0\lt k\lt 1$. Se <a href="/oppgaver/kap7/7D">7D Generell definisjon av sin v og cos v</a>.</li>
+    <li>Arealsetningen $T=\dfrac12 ab\sin C$. Se <a href="/oppgaver/kap7/7E">7E Arealsetningen</a>.</li>
+    <li>Sinus i en rettvinklet trekant. Se <a href="/oppgaver/kap7/7C">7C Tangens, sinus og cosinus</a>.</li>
+  </ul>
+</section>
+
+<section class="brok-section" id="sin-forklaring">
+  <div class="brok-section-head">
+    <div class="brok-num">3</div>
+    <h4>Forklaringen</h4>
+  </div>
+  <h5>Steg 1: side og motstående vinkel hører sammen</h5>
+  <p>I trekant $ABC$ ligger siden $a$ motsatt vinkel $A$, $b$ motsatt $B$ og $c$ motsatt $C$. Sinussetningen sier at forholdet mellom sinus til en vinkel og den motstående siden er det samme for alle tre parene. Den lengste siden ligger alltid motsatt den største vinkelen.</p>
+  <figure class="fm-figur" id="fig-7F-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 336" role="img" aria-labelledby="t-7F-1 d-7F-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7F-1">Sinussetningen: hver side hører sammen med vinkelen rett overfor</title>
+<desc id="d-7F-1">En trekant med hjørnene A nede til venstre, B nede til høyre og C øverst. Sida a ligger rett overfor vinkel A og er oransje som vinkelbuen i A. Sida b ligger rett overfor vinkel B og er grønn som buen i B. Sida c ligger rett overfor vinkel C og er blå som buen i C. Under trekanten står sinussetningen: a/sin A = b/sin B = c/sin C. Hver brøk har en side og vinkelen rett overfor den, med samme farge under.</desc>
+<path d="M86 236 L368 236 L253.06 36.91 Z" fill="var(--fig-ink,#222)" fill-opacity="0.05" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="368" y1="236" x2="253.06" y2="36.91" stroke="#D55E00" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="86" y1="236" x2="253.06" y2="36.91" stroke="#009E73" stroke-width="3.2" stroke-linecap="butt"/>
+<line x1="86" y1="236" x2="368" y2="236" stroke="var(--fig-blue,#0072B2)" stroke-width="3.2" stroke-linecap="butt"/>
+<path d="M86 236 L120 236 A34 34 0 0 0 107.85 209.95 Z" fill="#D55E00" fill-opacity="0.15" stroke="none"/>
+<path d="M120 236 A34 34 0 0 0 107.85 209.95" fill="none" stroke="#D55E00" stroke-width="2"/>
+<path d="M368 236 L351 206.56 A34 34 0 0 0 334 236 Z" fill="#009E73" fill-opacity="0.15" stroke="none"/>
+<path d="M351 206.56 A34 34 0 0 0 334 236" fill="none" stroke="#009E73" stroke-width="2"/>
+<path d="M253.06 36.91 L233.77 59.89 A30 30 0 0 0 268.06 62.89 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="none"/>
+<path d="M233.77 59.89 A30 30 0 0 0 268.06 62.89" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<text x="325.8" y="132.99" font-size="21" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="155.65" y="130.17" font-size="21" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="227" y="259.33" font-size="21" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<text x="70.35" y="246.05" font-size="21" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="383.27" y="245.94" font-size="21" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan></text>
+<text x="253.06" y="25.29" font-size="21" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">C</tspan></text>
+<text x="156.65" y="284.6" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="156.65" y="307.78" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">A</tspan></text>
+<line x1="133.05" y1="290.3" x2="180.25" y2="290.3" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="191.25" y="296" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="240.26" y="284.6" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan></text>
+<text x="240.26" y="307.78" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">B</tspan></text>
+<line x1="217.03" y1="290.3" x2="263.48" y2="290.3" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="274.48" y="296" font-size="19" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="323.61" y="284.6" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">c</tspan></text>
+<text x="323.61" y="307.78" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">sin <tspan font-style="italic">C</tspan></text>
+<line x1="300.26" y1="290.3" x2="346.95" y2="290.3" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="134.55" y1="317.96" x2="178.75" y2="317.96" stroke="#D55E00" stroke-width="3.5" stroke-linecap="butt"/>
+<line x1="218.53" y1="317.96" x2="261.98" y2="317.96" stroke="#009E73" stroke-width="3.5" stroke-linecap="butt"/>
+<line x1="301.76" y1="317.96" x2="345.45" y2="317.96" stroke="var(--fig-blue,#0072B2)" stroke-width="3.5" stroke-linecap="butt"/>
+</svg>
+    <figcaption>I sinussetningen hører hver side sammen med vinkelen rett overfor seg. Samme farge viser hvilke som hører sammen.</figcaption>
+  </figure>
+  <h5>Steg 2: når kan du bruke den?</h5>
+  <p>For å bruke sinussetningen trenger du ett helt par, en side og vinkelen motsatt den, pluss én opplysning til. Det skjer i tre situasjoner:</p>
+  <ul class="brok-list">
+    <li><strong>VVS:</strong> to vinkler og en side som ikke ligger mellom dem.</li>
+    <li><strong>VSV:</strong> to vinkler og siden mellom dem. Finn den tredje vinkelen med vinkelsummen. Da har du et par.</li>
+    <li><strong>SSV:</strong> to sider og en vinkel som ligger motsatt en av dem.</li>
+  </ul>
+  <p>Kjenner du to sider og vinkelen <em>mellom</em> dem (SVS), eller tre sider (SSS), har du ikke noe par. Da må du bruke cosinussetningen fra 7G.</p>
+  <h5>Steg 3: finne en side</h5>
+  <p>Når du skal finne en side, gir sinussetningen alltid ett svar. Bruk formen med sidene i telleren, for eksempel $b=\dfrac{a\sin B}{\sin A}$.</p>
+  <h5>Steg 4: finne en vinkel, og det tvetydige tilfellet</h5>
+  <p>Når du skal finne en vinkel, bruker du formen med sinus i telleren: $\sin B=\dfrac{b\sin A}{a}$. Fra 7D vet du at $\sin B=k$ kan ha to løsninger, $B_1$ og $B_2=180^\circ-B_1$. Begge passer i sinussetningen. Spørsmålet er om begge gir en trekant der vinkelsummen er $180^\circ$.</p>
+  <p>Tenk deg at du kjenner vinkel $A$ og sidene $b$ og $a$. Tegn vinkel $A$, og sett av $b=AC$ langs det ene vinkelbeinet. Siden $a$ skal gå fra $C$ til et punkt $B$ på det andre vinkelbeinet. Avstanden fra $C$ til dette beinet er høyden $h=b\sin A$. Slå en sirkel med sentrum i $C$ og radius $a$. Hvis $A$ er spiss, får du:</p>
+  <ul class="brok-list">
+    <li>$a\lt h$: sirkelen når ikke fram til beinet. <strong>Ingen trekant.</strong></li>
+    <li>$a=h$: sirkelen tangerer beinet. <strong>Én trekant</strong>, og den er rettvinklet i $B$.</li>
+    <li>$h\lt a\lt b$: sirkelen skjærer beinet i to punkter $B_1$ og $B_2$. <strong>To trekanter.</strong></li>
+    <li>$a\ge b$: det ene skjæringspunktet havner på feil side av $A$. <strong>Én trekant.</strong></li>
+  </ul>
+  <p>Hvis $A$ er rett eller stump, finnes det én trekant når $a\gt b$ og ingen når $a\le b$. Den største vinkelen må nemlig ligge motsatt den lengste siden.</p>
+  <figure class="fm-figur" id="fig-7F-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t-7F-2 d-7F-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-7F-2">Det tvetydige tilfellet: to mulige trekanter med de samme opplysningene</title>
+<desc id="d-7F-2">Vinkel A = 35° og sida b = AC = 7 er gitt. Sida a = 5 skal gå fra C ned til grunnlinja. En stiplet sirkelbue med sentrum i C og radius 5 skjærer grunnlinja i to punkter, B₁ og B₂. Derfor finnes det to trekanter med de samme opplysningene: AB₁C med en stump vinkel i B₁ og AB₂C med en spiss vinkel i B₂. Den stiplede høyden fra C er b · sin A ≈ 4,0, som er kortere enn a = 5, og a er kortere enn b. Under figuren står at b · sin A &lt; a &lt; b gir to løsninger.</desc>
+<line x1="14" y1="240" x2="468" y2="240" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M30 240 L156.69 240 L293.77 55.31 Z" fill="#D55E00" fill-opacity="0.14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156.69 240 L430.84 240 L293.77 55.31 Z" fill="#009E73" fill-opacity="0.14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.08 201.35 A230 230 0 0 0 466.24 207.46" fill="none" stroke="#CC79A7" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="30" y1="240" x2="293.77" y2="55.31" stroke="var(--fig-ink,#222)" stroke-width="2.6" stroke-linecap="butt"/>
+<line x1="293.77" y1="55.31" x2="156.69" y2="240" stroke="#D55E00" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="293.77" y1="55.31" x2="430.84" y2="240" stroke="#009E73" stroke-width="2.8" stroke-linecap="butt"/>
+<line x1="293.77" y1="55.31" x2="293.77" y2="240" stroke="var(--fig-guide,#888)" stroke-width="1.4" stroke-dasharray="4 4" stroke-linecap="butt"/>
+<path d="M303.77 240 L303.77 230 L293.77 230" fill="none" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M74 240 A44 44 0 0 0 66.04 214.76" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.6"/>
+<text x="89.22" y="227.96" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">35<tspan dx="-1.87">°</tspan></text>
+<circle cx="156.69" cy="240" r="5" fill="#D55E00"/>
+<circle cx="430.84" cy="240" r="5" fill="#009E73"/>
+<circle cx="293.77" cy="55.31" r="4.5" fill="var(--fig-ink,#222)"/>
+<text x="146.06" y="129.9" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan> = 7</text>
+<text x="261.98" y="152.5" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan> = 5</text>
+<text x="402.59" y="155.05" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan> = 5</text>
+<text x="324.68" y="177.85" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan> sin <tspan font-style="italic">A</tspan></text>
+<text x="25.34" y="260.65" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">A</tspan></text>
+<text x="144.95" y="264.67" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan><tspan font-size="16" dy="5.2">1</tspan></text>
+<text x="440.87" y="265.17" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">B</tspan><tspan font-size="16" dy="5.2">2</tspan></text>
+<text x="293.77" y="40.91" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">C</tspan></text>
+<text x="240" y="334" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">b</tspan> sin <tspan font-style="italic">A</tspan> &lt; <tspan font-style="italic">a</tspan> &lt; <tspan font-style="italic">b</tspan> gir to trekanter: <tspan font-style="italic">AB</tspan><tspan font-size="16" dy="4.42">1</tspan><tspan font-style="italic" dy="-4.42">C</tspan> og <tspan font-style="italic">AB</tspan><tspan font-size="16" dy="4.42">2</tspan><tspan font-style="italic" dy="-4.42">C</tspan></text>
+</svg>
+    <figcaption>Det tvetydige tilfellet: Når $b\sin A\lt a\lt b$, treffer sirkelbuen med radius $a$ grunnlinja to steder, og vi får to trekanter.</figcaption>
+  </figure>
+</section>
+
+<section class="brok-section" id="sin-setninger">
+  <div class="brok-section-head">
+    <div class="brok-num">4</div>
+    <h4>Sinussetningen</h4>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sinussetningen</strong>
+    <p>I en trekant $ABC$ med sider $a$, $b$ og $c$ motsatt vinklene $A$, $B$ og $C$ er</p>
+    <div class="brok-math">$\dfrac{\sin A}{a}=\dfrac{\sin B}{b}=\dfrac{\sin C}{c}$</div>
+    <p>eller, snudd på hodet,</p>
+    <div class="brok-math">$\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}$</div>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Det tvetydige tilfellet (SSV)</strong>
+    <p>Kjent: $A$, $a$ og $b$. Regn ut $\sin B=\dfrac{b\sin A}{a}$.</p>
+    <ul class="brok-list">
+      <li>$\sin B\gt 1$: ingen trekant.</li>
+      <li>$\sin B=1$: én trekant, $B=90^\circ$.</li>
+      <li>$\sin B\lt 1$: $B_1=\sin^{-1}(\sin B)$ gir alltid en trekant. $B_2=180^\circ-B_1$ gir en trekant til bare hvis $A+B_2\lt 180^\circ$.</li>
+    </ul>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Vinkel $A$</th><th>Sammenligning</th><th>Antall trekanter</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Spiss</td><td>$a\lt b\sin A$</td><td>$0$</td></tr>
+        <tr><td>Spiss</td><td>$a=b\sin A$</td><td>$1$ (rettvinklet)</td></tr>
+        <tr><td>Spiss</td><td>$b\sin A\lt a\lt b$</td><td>$2$</td></tr>
+        <tr><td>Spiss</td><td>$a\ge b$</td><td>$1$</td></tr>
+        <tr><td>Rett eller stump</td><td>$a\gt b$</td><td>$1$</td></tr>
+        <tr><td>Rett eller stump</td><td>$a\le b$</td><td>$0$</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="brok-section" id="sin-hvorfor">
+  <div class="brok-section-head">
+    <div class="brok-num">5</div>
+    <h4>Hvorfor stemmer det?</h4>
+  </div>
+  <h5>Bevis 1: med arealsetningen</h5>
+  <p>I 7E viste vi at arealsetningen gjelder for alle trekanter, også når vinkelen er stump. Arealet $T$ av trekant $ABC$ kan derfor skrives på tre måter, avhengig av hvilket par av sider vi bruker:</p>
+  <div class="brok-math">$T=\dfrac12 bc\sin A=\dfrac12 ac\sin B=\dfrac12 ab\sin C$</div>
+  <p>Alle tre uttrykkene er like. Vi deler hvert av dem på det samme positive tallet $\dfrac12 abc$:</p>
+  <div class="brok-math">$\dfrac{\frac12 bc\sin A}{\frac12 abc}=\dfrac{\frac12 ac\sin B}{\frac12 abc}=\dfrac{\frac12 ab\sin C}{\frac12 abc}$</div>
+  <p>I den første brøken forkortes $\dfrac12$, $b$ og $c$, slik at det står igjen $\dfrac{\sin A}{a}$. På samme måte blir de to andre brøkene $\dfrac{\sin B}{b}$ og $\dfrac{\sin C}{c}$. Dermed er</p>
+  <div class="brok-math">$\dfrac{\sin A}{a}=\dfrac{\sin B}{b}=\dfrac{\sin C}{c}$</div>
+  <h5>Bevis 2: med høyden fra $C$</h5>
+  <p>Beviset over skjuler høyden inne i arealsetningen. Vi kan også bruke høyden direkte. Trekk høyden $h$ fra $C$ ned på linja gjennom $A$ og $B$, med fotpunkt $D$. Trekant $ADC$ er rettvinklet i $D$ og har hypotenus $b$. Trekant $BDC$ er rettvinklet i $D$ og har hypotenus $a$.</p>
+  <ul class="brok-list">
+    <li>Hvis $A$ og $B$ begge er spisse, ligger $D$ mellom $A$ og $B$. Da er $h=b\sin A$ og $h=a\sin B$.</li>
+    <li>Hvis $B$ er stump, ligger $D$ på forlengelsen av $AB$ forbi $B$. I trekant $BDC$ er vinkelen ved $B$ da $180^\circ-B$. Det gir $h=a\sin(180^\circ-B)=a\sin B$. Tilsvarende hvis $A$ er stump.</li>
+    <li>Hvis $B=90^\circ$, er $D=B$ og $h=a=a\sin B$.</li>
+  </ul>
+  <p>I alle tilfeller er $b\sin A=a\sin B$. Deler vi på $ab$, får vi $\dfrac{\sin A}{a}=\dfrac{\sin B}{b}$. Trekker vi i stedet høyden fra $A$, får vi på samme måte $\dfrac{\sin B}{b}=\dfrac{\sin C}{c}$.</p>
+  <h5>Hvorfor kan SSV gi null, én eller to trekanter?</h5>
+  <p>Anta at vi kjenner en spiss vinkel $A$ og sidene $b=AC$ og $a=BC$. Punktet $B$ må ligge på det andre vinkelbeinet fra $A$ og ha avstanden $a$ fra $C$. Alle punkter med avstand $a$ fra $C$ ligger på sirkelen med sentrum $C$ og radius $a$. Spørsmålet er derfor hvor mange ganger denne sirkelen skjærer vinkelbeinet.</p>
+  <p>Den korteste avstanden fra $C$ til linja er normalen, altså høyden $h=b\sin A$. Er $a\lt h$, når sirkelen ikke fram. Er $a=h$, berører den linja i ett punkt. Er $a\gt h$, skjærer sirkelen linja i to punkter som ligger symmetrisk om fotpunktet $D$. Det ene ligger lenger fra $A$ enn $D$, det andre nærmere. Det nærmeste punktet ligger på vinkelbeinet, altså på samme side av $A$ som $D$, bare hvis $a\lt b$. Er $a\ge b$, havner det i $A$ eller på feil side av $A$, og bare én trekant gjenstår.</p>
+  <p>I regningen ser du det samme. Punktene $B_1$ og $B_2$ i figur 7F-2 danner en likebeint trekant $B_1CB_2$ med $CB_1=CB_2=a$. Basisvinklene er like store. Derfor er vinkelen ved $B_2$ i trekant $AB_2C$ lik $180^\circ-B_1$. Det er nettopp den andre løsningen av $\sin B=k$.</p>
+</section>
+
+<section class="brok-section" id="sin-eksempler">
+  <div class="brok-section-head">
+    <div class="brok-num">6</div>
+    <h4>Gjennomgåtte eksempler</h4>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> I trekant $ABC$ er $\angle A=50^\circ$, $\angle B=60^\circ$ og $a=10$. Finn $\angle C$, $b$ og $c$.</p>
+    <p><em>Tenk slik:</em> Paret $a$ og $A$ er kjent. Finn $C$ med vinkelsummen, og bruk sinussetningen med sidene i telleren.</p>
+    <div class="brok-math">$\angle C=180^\circ-50^\circ-60^\circ=70^\circ$</div>
+    <div class="brok-math">$b=\dfrac{a\sin B}{\sin A}=\dfrac{10\sin 60^\circ}{\sin 50^\circ}\approx 11{,}31 \qquad c=\dfrac{10\sin 70^\circ}{\sin 50^\circ}\approx 12{,}27$</div>
+    <p>Kontroll: den største vinkelen, $C$, ligger motsatt den lengste siden, $c$.</p>
+    <p><strong>Svar:</strong> $\angle C=70^\circ$, $b\approx 11{,}3$ og $c\approx 12{,}3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> I trekant $ABC$ er $\angle A=45^\circ$, $\angle B=30^\circ$ og $a=8$. Finn $b$ eksakt.</p>
+    <p><em>Tenk slik:</em> Sett inn eksakte verdier og del brøkene.</p>
+    <div class="brok-math">$b=\dfrac{8\sin 30^\circ}{\sin 45^\circ}=\dfrac{8\cdot\frac12}{\frac{\sqrt2}{2}}=\dfrac{4\cdot 2}{\sqrt2}=\dfrac{8}{\sqrt2}=4\sqrt2$</div>
+    <p><strong>Svar:</strong> $b=4\sqrt2$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> I trekant $ABC$ er $\angle A=40^\circ$, $\angle B=65^\circ$ og siden mellom dem er $c=12$. Finn $a$ og $b$.</p>
+    <p><em>Tenk slik:</em> Dette er VSV. Finn $C$ først, så har du paret $c$ og $C$.</p>
+    <div class="brok-math">$\angle C=180^\circ-40^\circ-65^\circ=75^\circ$</div>
+    <div class="brok-math">$a=\dfrac{12\sin 40^\circ}{\sin 75^\circ}\approx 7{,}99 \qquad b=\dfrac{12\sin 65^\circ}{\sin 75^\circ}\approx 11{,}26$</div>
+    <p><strong>Svar:</strong> $a\approx 7{,}99$ og $b\approx 11{,}3$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> I trekant $ABC$ er $\angle A=55^\circ$, $a=10$ og $b=8$. Finn $\angle B$, $\angle C$ og $c$. Hvor mange trekanter finnes?</p>
+    <p><em>Tenk slik:</em> SSV. Her er $a\ge b$, så det finnes bare én trekant. Sjekk det likevel med vinkelsummen.</p>
+    <div class="brok-math">$\sin B=\dfrac{8\sin 55^\circ}{10}\approx 0{,}6553 \quad\Rightarrow\quad B_1\approx 40{,}9^\circ$</div>
+    <p>Den andre muligheten er $B_2=180^\circ-40{,}9^\circ=139{,}1^\circ$. Men $55^\circ+139{,}1^\circ\gt 180^\circ$, så den gir ingen trekant.</p>
+    <div class="brok-math">$\angle C=180^\circ-55^\circ-40{,}9^\circ=84{,}1^\circ \qquad c=\dfrac{10\sin 84{,}1^\circ}{\sin 55^\circ}\approx 12{,}14$</div>
+    <p><strong>Svar:</strong> én trekant med $\angle B\approx 40{,}9^\circ$, $\angle C\approx 84{,}1^\circ$ og $c\approx 12{,}1$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> I trekant $ABC$ er $\angle A=30^\circ$, $a=5$ og $b=10$. Hvor mange trekanter finnes? Finn $\angle B$.</p>
+    <p><em>Tenk slik:</em> Regn ut høyden $h=b\sin A$ og sammenlign med $a$.</p>
+    <div class="brok-math">$h=10\sin 30^\circ=10\cdot\dfrac12=5=a$</div>
+    <div class="brok-math">$\sin B=\dfrac{10\cdot\frac12}{5}=1 \quad\Rightarrow\quad B=90^\circ$</div>
+    <p>Sirkelen om $C$ tangerer vinkelbeinet. Det finnes bare én trekant, og den er rettvinklet.</p>
+    <p><strong>Svar:</strong> én trekant, $\angle B=90^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> I trekant $ABC$ skal $\angle A=40^\circ$, $a=5$ og $b=10$. Vis at trekanten ikke finnes.</p>
+    <p><em>Tenk slik:</em> Er siden $a$ kortere enn høyden fra $C$?</p>
+    <div class="brok-math">$h=10\sin 40^\circ\approx 6{,}43\gt 5=a$</div>
+    <p>I regningen ser du det som $\sin B=\dfrac{10\sin 40^\circ}{5}\approx 1{,}29$. Ingen vinkel har sinus større enn $1$.</p>
+    <p><strong>Svar:</strong> Ingen trekant har disse målene.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> I trekant $ABC$ er $\angle A=40^\circ$, $a=7$ og $b=10$. Vis at det finnes to trekanter, og finn $\angle B$, $\angle C$ og $c$ i begge.</p>
+    <p><em>Tenk slik:</em> Sammenlign $a$ med $h=b\sin A$ og med $b$. Regn så ut begge løsningene for $B$, og fullfør hver trekant for seg.</p>
+    <div class="brok-math">$h=10\sin 40^\circ\approx 6{,}43 \qquad 6{,}43\lt 7\lt 10$</div>
+    <p>Altså er $h\lt a\lt b$, og det finnes to trekanter.</p>
+    <div class="brok-math">$\sin B=\dfrac{10\sin 40^\circ}{7}\approx 0{,}9183 \quad\Rightarrow\quad B_1\approx 66{,}7^\circ,\quad B_2\approx 113{,}3^\circ$</div>
+    <div class="brok-math">$C_1=180^\circ-40^\circ-66{,}7^\circ=73{,}3^\circ \qquad c_1=\dfrac{7\sin 73{,}3^\circ}{\sin 40^\circ}\approx 10{,}43$</div>
+    <div class="brok-math">$C_2=180^\circ-40^\circ-113{,}3^\circ=26{,}7^\circ \qquad c_2=\dfrac{7\sin 26{,}7^\circ}{\sin 40^\circ}\approx 4{,}89$</div>
+    <p><strong>Svar:</strong> Trekant 1: $B\approx 66{,}7^\circ$, $C\approx 73{,}3^\circ$, $c\approx 10{,}4$. Trekant 2: $B\approx 113{,}3^\circ$, $C\approx 26{,}7^\circ$, $c\approx 4{,}89$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> I trekant $ABC$ er $\angle A=30^\circ$, $a=5$ og $b=5\sqrt2$. Finn alle mulige verdier for $\angle B$ og $\angle C$.</p>
+    <p><em>Tenk slik:</em> Finn $\sin B$ eksakt. Sjekk deretter vinkelsummen for begge løsningene.</p>
+    <div class="brok-math">$\sin B=\dfrac{b\sin A}{a}=\dfrac{5\sqrt2\cdot\frac12}{5}=\dfrac{\sqrt2}{2}$</div>
+    <div class="brok-math">$B_1=45^\circ \qquad B_2=180^\circ-45^\circ=135^\circ$</div>
+    <p>Sjekk: $30^\circ+45^\circ\lt 180^\circ$ og $30^\circ+135^\circ=165^\circ\lt 180^\circ$. Begge gir en trekant. Det stemmer med at $a=5$ ligger mellom $h=5\sqrt2\cdot\dfrac12\approx 3{,}5$ og $b=5\sqrt2\approx 7{,}1$.</p>
+    <div class="brok-math">$C_1=180^\circ-30^\circ-45^\circ=105^\circ \qquad C_2=180^\circ-30^\circ-135^\circ=15^\circ$</div>
+    <p><strong>Svar:</strong> $B=45^\circ$ og $C=105^\circ$, eller $B=135^\circ$ og $C=15^\circ$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Fra punktet $A$ på flat mark ser du toppen $T$ av en ås under en vinkel på $28^\circ$ med horisontalen. Du går $120$ m rett mot åsen til punktet $B$. Der er vinkelen $41^\circ$. Hvor høy er åsen over bakkenivå?</p>
+    <p><em>Tenk slik:</em> Trekant $ABT$ er ikke rettvinklet, men du kjenner en side og kan finne alle vinklene. Finn $BT$ med sinussetningen, og bruk så den rettvinklede trekanten under $T$.</p>
+    <div class="brok-math">$\angle ABT=180^\circ-41^\circ=139^\circ \qquad \angle ATB=180^\circ-28^\circ-139^\circ=13^\circ$</div>
+    <div class="brok-math">$BT=\dfrac{120\sin 28^\circ}{\sin 13^\circ}\approx 250{,}4$</div>
+    <div class="brok-math">$h=BT\cdot\sin 41^\circ\approx 164{,}3$</div>
+    <p>Legg merke til at vinkelen ved $T$ er differansen $41^\circ-28^\circ$. Det er en ytre vinkel i trekanten.</p>
+    <p><strong>Svar:</strong> ca. $164$ m</p>
+  </div>
+</section>
+
+<section class="brok-section" id="sin-feil">
+  <div class="brok-section-head">
+    <div class="brok-num">7</div>
+    <h4>Typiske feil</h4>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 1: å glemme den stumpe løsningen.</strong></p>
+    <p>I eksempel 7 gir kalkulatoren bare $B\approx 66{,}7^\circ$. Hvis du stopper der, mister du trekanten med $B\approx 113{,}3^\circ$. Sjekk alltid $180^\circ-B_1$ når du finner en vinkel med sinussetningen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 2: å ta med den stumpe løsningen uten å sjekke vinkelsummen.</strong></p>
+    <p>I eksempel 4 er $B_2\approx 139{,}1^\circ$ også en løsning av $\sin B\approx 0{,}6553$. Men $55^\circ+139{,}1^\circ\gt 180^\circ$, så den gir ingen trekant.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 3: å bruke sinussetningen uten et kjent par.</strong></p>
+    <p>Med $a=5$, $b=7$ og $\angle C=50^\circ$ er vinkelen mellom de kjente sidene. Det finnes ingen kjent side med kjent motstående vinkel. Bruk cosinussetningen (7G).</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å parre en side med feil vinkel.</strong></p>
+    <p>Siden $a$ hører sammen med vinkelen <em>motsatt</em> $a$, altså $A$. Merk av parene i en skisse før du setter inn. En god kontroll: den lengste siden skal ligge motsatt den største vinkelen.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å runde av for tidlig.</strong></p>
+    <p>Hvis du runder $\sin B$ til $0{,}9$ i eksempel 7, får du $B_1\approx 64{,}2^\circ$ i stedet for $66{,}7^\circ$. Behold alle desimaler i kalkulatoren eller i en variabel, og rund av bare i svaret.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sjekk deg selv.</strong> Har du brukt sinussetningen til å finne en vinkel, spør: Kan supplementvinkelen også gi en trekant?
+  </div>
+</section>
+
+<section class="brok-section" id="sin-verktoy">
+  <div class="brok-section-head">
+    <div class="brok-num">8</div>
+    <h4>Med digitale verktøy</h4>
+  </div>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Oppgavene har vinkler som $30^\circ$, $45^\circ$, $60^\circ$ eller $90^\circ$. Svar eksakt, og vis med vinkelsummen eller med $h=b\sin A$ hvor mange trekanter som finnes.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
+  <ul class="brok-list">
+    <li><code>Løs(b/sin(60°) = 10/sin(50°), b)</code> og ≈ gir $b\approx 11{,}31$.</li>
+    <li><code>asind(10*sin(40°)/7)</code> og ≈ gir $B_1\approx 66{,}67^\circ$. Den andre kandidaten er $180^\circ-66{,}67^\circ=113{,}33^\circ$. Sjekk vinkelsummen selv.</li>
+    <li>Skriver du opp hvilken setning du bruker og hvilke tall du setter inn, får du uttelling for framgangsmåten selv om du regner med CAS.</li>
+  </ul>
+  <p><strong>Del 2: Python.</strong> Funksjonen under løser SSV-tilfellet og gir en liste med én tuppel $(B, C, c)$ for hver trekant som finnes. Den sjekker vinkelsummen for begge kandidatene.</p>
+  <pre><code>import math
+
+def ssv(A, a, b):
+    sinB = b * math.sin(math.radians(A)) / a
+    if sinB > 1:
+        return []
+    B1 = math.degrees(math.asin(sinB))
+    trekanter = []
+    for B in sorted({round(B1, 6), round(180 - B1, 6)}):
+        C = 180 - A - B
+        if C > 0:
+            c = a * math.sin(math.radians(C)) / math.sin(math.radians(A))
+            trekanter.append((round(B, 2), round(C, 2), round(c, 2)))
+    return trekanter
+
+print(ssv(40, 7, 10))    # [(66.67, 73.33, 10.43), (113.33, 26.67, 4.89)]
+print(ssv(55, 10, 8))    # [(40.94, 84.06, 12.14)]
+print(ssv(40, 5, 10))    # []</code></pre>
+  <p>Mengden <code>{...}</code> sørger for at $B=90^\circ$ bare telles én gang.</p>
+</section>
+
+<section class="brok-section" id="sin-sjekk">
+  <div class="brok-section-head">
+    <div class="brok-num">?</div>
+    <h4>Sjekk at du har forstått</h4>
+  </div>
+  <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva må du minst kjenne for å kunne bruke sinussetningen?</span></summary>
+    <div class="brok-sjekk-svar">Ett par med en side og vinkelen motsatt den, pluss én side eller vinkel til.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">I trekant $ABC$ er $\angle A=30^\circ$, $\angle B=60^\circ$ og $a=6$. Finn $b$ eksakt.</span></summary>
+    <div class="brok-sjekk-svar">$b=\dfrac{6\cdot\frac{\sqrt3}{2}}{\frac12}=6\sqrt3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">$\angle A=30^\circ$, $b=12$ og $a=8$. Hvor mange trekanter finnes?</span></summary>
+    <div class="brok-sjekk-svar">$h=12\cdot\dfrac12=6$. Siden $6\lt 8\lt 12$, finnes det to trekanter.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: I trekant $ABC$ er $\angle A=20^\circ$, $a=4$ og $b=8$. En elev skriver: «$\sin B=\dfrac{8\sin 20^\circ}{4}\approx 0{,}684$, altså er $B\approx 43{,}2^\circ$.»</span></summary>
+    <div class="brok-sjekk-svar">Eleven har glemt den andre løsningen. $B\approx 180^\circ-43{,}2^\circ=136{,}8^\circ$ er også mulig, fordi $20^\circ+136{,}8^\circ\lt 180^\circ$. Det finnes to trekanter.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">$\angle A=110^\circ$, $a=6$ og $b=9$. Hvor mange trekanter finnes?</span></summary>
+    <div class="brok-sjekk-svar">Ingen. Når $A$ er stump, må $a$ være den lengste siden, men $a\lt b$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du kjenner $a=7$, $b=9$ og $\angle C=64^\circ$. Sinussetningen eller cosinussetningen?</span></summary>
+    <div class="brok-sjekk-svar">Cosinussetningen. Vinkelen ligger mellom de kjente sidene (SVS), så du har ikke noe kjent par.</div>
+  </details>
+</section>
+
+<section class="brok-section" id="sin-ov">
+  <div class="brok-section-head">
+    <div class="brok-num">9</div>
+    <h4>Øv videre</h4>
+  </div>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap7/7F">7F Sinussetningen</a>.</p>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.38">Oppgave 7.38</a></td><td>To vinkler og en side</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.39">Oppgave 7.39</a></td><td>SSV med bare én løsning</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.40">Oppgave 7.40</a></td><td>SSV med to trekanter</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.41">Oppgave 7.41</a></td><td>SSV uten trekant</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.42">Oppgave 7.42</a></td><td>Eksakt side</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.43">Oppgave 7.43</a></td><td>Avstand til et skip fra to observatører</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7F#oppgave-7.44">Oppgave 7.44</a></td><td>Bevis sinussetningen med arealsetningen</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7OP#oppgave-7.OP7">Kapitteltest 7.OP7</a></td><td>Del 2: det tvetydige tilfellet</td></tr>
+        <tr><td><a href="/oppgaver/kap7/7SM#oppgave-7.S4">Sammendrag 7.S4</a></td><td>Repetisjon av de tre setningene</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Neste tema er <a href="/oppgaver/kap7/7G">7G Cosinussetningen</a>.</p>
+</section>
+
+<section class="brok-section" id="sin-oppsummering">
+  <div class="brok-section-head">
+    <div class="brok-num">✓</div>
+    <h4>Oppsummering</h4>
+  </div>
+  <div class="brok-table-wrap">
+    <table class="brok-table">
+      <thead>
+        <tr><th>Du kjenner</th><th>Du finner</th><th>Antall svar</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>VVS eller VSV</td><td>Sider</td><td>Ett</td></tr>
+        <tr><td>SSV</td><td>Vinkel</td><td>$0$, $1$ eller $2$. Sjekk $h=b\sin A$ eller vinkelsummen</td></tr>
+        <tr><td>SVS eller SSS</td><td>–</td><td>Bruk cosinussetningen</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="brok-list">
+    <li>$\dfrac{\sin A}{a}=\dfrac{\sin B}{b}=\dfrac{\sin C}{c}$. Bruk formen med det ukjente i telleren.</li>
+    <li>Sinussetningen følger av at arealet kan skrives på tre måter.</li>
+    <li>Når du finner en vinkel, sjekk alltid supplementvinkelen.</li>
+  </ul>
+  <p>Når du kjenner to sider og vinkelen mellom dem, eller alle tre sidene, har du ikke noe par. Da trenger du cosinussetningen i 7G.</p>
+</section>

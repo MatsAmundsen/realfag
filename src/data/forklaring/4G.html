@@ -1,10 +1,10 @@
-<p class="brok-lead">Vekstfart forteller hvor fort noe endrer seg: hvor mange grader i minuttet en ovn blir varmere, eller hvor mange kroner i året et beløp vokser. Her lærer du forskjellen på gjennomsnittlig og momentan vekstfart og hvordan du finner begge. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">Vekstfart forteller hvor fort en størrelse endrer seg, for eksempel kilometer per time, grader per minutt eller kroner per år. For en lineær funksjon er vekstfarten stigningstallet fra 4B, og den er den samme overalt. Her lærer du å måle vekstfarten til krumme grafer, først i snitt over et intervall og så i ett enkelt punkt. Det siste er grunnlaget for derivasjon i 4H.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#vf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#vf-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#vf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#vf-regler" class="brok-nav-card"><span>4</span>Sekant og tangent</a>
+  <a href="#vf-setninger" class="brok-nav-card"><span>4</span>Sekant og tangent</a>
   <a href="#vf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#vf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#vf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -22,10 +22,10 @@
   <ul class="brok-list">
     <li>å regne ut gjennomsnittlig vekstfart i et intervall og gi svaret med riktig enhet</li>
     <li>å forklare at gjennomsnittlig vekstfart er stigningstallet til en sekant</li>
-    <li>å forklare at momentan vekstfart er stigningstallet til tangenten i ett punkt</li>
+    <li>å forklare at momentan vekstfart er stigningstallet til tangenten, og grenseverdien når $\Delta x\to 0$</li>
+    <li>å regne ut momentan vekstfart med differansekvotienten for enkle polynomfunksjoner</li>
     <li>å anslå momentan vekstfart med et lite intervall, grafisk eller digitalt</li>
     <li>å bruke en tangent til å anslå funksjonsverdier nær punktet</li>
-    <li>å tolke vekstfart i praktiske sammenhenger</li>
   </ul>
 </section>
 
@@ -35,8 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Stigningstall og topunktsformelen. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
+    <li>Stigningstall, topunktsformelen og ettpunktsformelen. Se <a href="/oppgaver/kap4/4B">4B Lineære funksjoner</a>.</li>
     <li>Å regne ut funksjonsverdier og forenkle uttrykk. Se <a href="/oppgaver/kap4/4A">4A Funksjonsbegrepet</a> og <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Kvadratsetningene, for eksempel $(1+h)^2=1+2h+h^2$. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
     <li>Andregradsfunksjoner og eksponentialfunksjoner. Se <a href="/oppgaver/kap4/4C">4C Polynomfunksjoner</a> og <a href="/oppgaver/kap4/4F">4F Eksponentialfunksjoner</a>.</li>
   </ul>
 </section>
@@ -46,14 +47,14 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: gjennomsnittlig vekstfart</h5>
-  <p>Den <strong>gjennomsnittlige vekstfarten</strong> til $f$ fra $x_1$ til $x_2$ er endringen i $y$ delt på endringen i $x$:</p>
+  <h5>Gjennomsnittlig vekstfart</h5>
+  <p>Den <strong>gjennomsnittlige vekstfarten</strong> til $f$ fra $x_1$ til $x_2$ er endringen i funksjonsverdi delt på endringen i $x$:</p>
   <div class="brok-math">$\dfrac{\Delta y}{\Delta x}=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$</div>
-  <p>Den sier hvor mye $y$ endrer seg per enhet $x$ i snitt. Enheten er enheten til $y$ delt på enheten til $x$, for eksempel km per time eller kroner per år. Den kalles også gjennomsnittsfart.</p>
-  <h5>Steg 2: sekanten</h5>
-  <p>En <strong>sekant</strong> er en rett linje gjennom to punkter på grafen. Den gjennomsnittlige vekstfarten er stigningstallet til sekanten gjennom $(x_1,f(x_1))$ og $(x_2,f(x_2))$. Det er topunktsformelen fra 4B brukt på to punkter på en krum graf.</p>
-  <h5>Steg 3: momentan vekstfart</h5>
-  <p>La det andre punktet gli nærmere og nærmere det første. Da nærmer sekanten seg <strong>tangenten</strong>, linja som berører grafen i punktet og er like bratt som grafen der. Den <strong>momentane vekstfarten</strong> i et punkt er stigningstallet til tangenten i punktet. Den sier hvor fort $f$ endrer seg akkurat der.</p>
+  <p>Den sier hvor mye $f$ i snitt endrer seg per enhet $x$ i intervallet. Enheten er enheten til $y$ delt på enheten til $x$. Kjører du $45$ km på $3$ timer, er gjennomsnittsfarten $15$ km per time, selv om du kanskje sto stille en stund underveis.</p>
+  <h5>Sekanten</h5>
+  <p>En <strong>sekant</strong> er en rett linje gjennom to punkter på grafen. Brøken over er topunktsformelen fra 4B brukt på punktene $(x_1, f(x_1))$ og $(x_2, f(x_2))$. Gjennomsnittlig vekstfart er derfor stigningstallet til sekanten.</p>
+  <h5>Momentan vekstfart og tangenten</h5>
+  <p>Speedometeret i en bil viser ikke gjennomsnittsfarten, men farten akkurat nå. Det tilsvarer <strong>momentan vekstfart</strong>, altså vekstfarten i ett punkt. Vi finner den ved å la det andre punktet gli nærmere og nærmere det første. Da blir sekanten til slutt <strong>tangenten</strong>, linja som berører grafen i punktet og er like bratt som grafen der. Den momentane vekstfarten er stigningstallet til tangenten.</p>
   <figure class="fm-figur" id="fig-4G-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-labelledby="t-4G-1-sekant-tangent d-4G-1-sekant-tangent" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4G-1-sekant-tangent">Sekanter mot tangent til x² i x = 1</title>
@@ -107,35 +108,112 @@
 <line x1="100" y1="139.2" x2="124" y2="139.2" stroke="var(--fig-ink,#222)" stroke-width="2.5" stroke-dasharray="6 3" stroke-linecap="butt"/>
 <text x="131" y="144.2" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">tangent: <tspan font-style="italic">a</tspan> = 2</text>
 </svg>
-    <figcaption>Sekanter som nærmer seg tangenten.</figcaption>
+    <figcaption>Sekanter fra (1, 1) på grafen til x² har stigningstall 4, 3 og 2,5. De nærmer seg tangenten, som har stigningstall 2.</figcaption>
   </figure>
-  <h5>Steg 4: tre måter å finne momentan vekstfart</h5>
-  <ul class="brok-list">
-    <li>Grafisk: tegn tangenten, les av to punkter på den og regn ut stigningstallet.</li>
-    <li>Med et lite intervall: regn ut gjennomsnittlig vekstfart fra $x$ til $x+0{,}01$ eller over et lite intervall rundt $x$.</li>
-    <li>Digitalt: la GeoGebra tegne tangenten og regne ut stigningstallet. I 4H lærer du å regne det ut eksakt.</li>
-  </ul>
-  <div class="brok-utdyp">
-  <h5>Utdyping: enheter, og sekanter som krymper</h5>
-  <p>Vekstfart har alltid enheten «$y$-enhet per $x$-enhet». Er $f(t)$ temperaturen i grader etter $t$ minutter, måles vekstfarten i grader per minutt. Svaret på en oppgave om vekstfart er ikke ferdig før du har skrevet enheten og sagt hva tallet betyr.</p>
-  <p>Den momentane vekstfarten i $x=a$ kan du finne tilnærmet ved å regne gjennomsnittlig vekstfart i stadig mindre intervaller $[a,a+h]$. For $f(x)=x^2$ i $x=3$:</p>
-  <div class="brok-table-wrap"><table class="brok-table"><thead><tr><th>$h$</th><th>$1$</th><th>$0{,}1$</th><th>$0{,}01$</th><th>$0{,}001$</th></tr></thead><tbody><tr><td>$\dfrac{f(3+h)-f(3)}{h}$</td><td>$7$</td><td>$6{,}1$</td><td>$6{,}01$</td><td>$6{,}001$</td></tr></tbody></table></div>
-  <p>Tallene nærmer seg $6$. Den momentane vekstfarten i $x=3$ er $6$. Det er stigningstallet til tangenten i punktet $(3,9)$.</p>
-  </div>
+  <p>Vi skriver $\Delta x=x_2-x_1$ for lengden av intervallet. Figuren under viser $f(x)=0{,}5x^2$ og punktet $P(1;\ 0{,}5)$. Med $\Delta x=2$, $1$ og $0{,}5$ har sekantene stigningstall $2$, $1{,}5$ og $1{,}25$. Generelt er stigningstallet $1+0{,}5\cdot\Delta x$. Når $\Delta x$ går mot $0$, går dette mot $1$. Tangenten i $P$ har derfor stigningstall $1$ og likningen $y=x-0{,}5$.</p>
+  <figure class="fm-figur" id="fig-4G-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img" aria-labelledby="t-4G-2 d-4G-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-4G-2">Sekanter som nærmer seg tangenten når Δx går mot 0</title>
+<desc id="d-4G-2">Grafen til f(x) = 0,5x² med lik skala på aksene. Det faste punktet er P(1; 0,5). Tre sekanter går fra P til Q1(3; 4,5), Q2(2; 2) og Q3(1,5; 1,125), med Δx = 2, 1 og 0,5. Stigningstallene er 2, 1,5 og 1,25. For sekanten PQ1 er Δx = 2 og Δy = 4 markert med en stiplet trekant. Tangenten i P er stiplet og har stigningstall 1, likningen y = x − 0,5. En tabell viser at stigningstallet til sekanten er 1 + 0,5 · Δx, som går mot 1 når Δx går mot 0. En pil under x-aksen viser at Q flytter seg mot P.</desc>
+<line x1="108" y1="350" x2="108" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="168" y1="350" x2="168" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="228" y1="350" x2="228" y2="26" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="254" x2="252" y2="254" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="194" x2="252" y2="194" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="134" x2="252" y2="134" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="30" y1="74" x2="252" y2="74" stroke="var(--fig-grid,#e5e5e5)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="26" y1="314" x2="255" y2="314" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M264 314 L254 309.5 L254 318.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="48" y1="354" x2="48" y2="23" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M48 14 L43.5 24 L52.5 24 Z" fill="var(--fig-ink,#222)"/>
+<line x1="108" y1="310" x2="108" y2="318" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="108" y="336" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<line x1="168" y1="310" x2="168" y2="318" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="168" y="336" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="228" y1="310" x2="228" y2="318" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="228" y="336" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<line x1="44" y1="254" x2="52" y2="254" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="40" y="259.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">1</text>
+<line x1="44" y1="194" x2="52" y2="194" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="40" y="199.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">2</text>
+<line x1="44" y1="134" x2="52" y2="134" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="40" y="139.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">3</text>
+<line x1="44" y1="74" x2="52" y2="74" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="40" y="79.5" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">4</text>
+<text x="266" y="336" font-size="18" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">x</tspan></text>
+<text x="58" y="22" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan></text>
+<line x1="75" y1="350" x2="237" y2="26" stroke="#D55E00" stroke-width="2.25" stroke-linecap="round"/>
+<line x1="64" y1="350" x2="252" y2="68" stroke="#009E73" stroke-width="2.25" stroke-linecap="round"/>
+<line x1="55.2" y1="350" x2="252" y2="104" stroke="#CC79A7" stroke-width="2.25" stroke-linecap="round"/>
+<line x1="42" y1="350" x2="252" y2="140" stroke="var(--fig-ink,#222)" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="108" y1="284" x2="228" y2="284" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<line x1="228" y1="284" x2="228" y2="44" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<path d="M30 311.3 L30.51 311.45 L31.02 311.6 L31.53 311.74 L32.04 311.88 L32.56 312.01 L33.07 312.14 L33.58 312.27 L34.09 312.39 L34.6 312.5 L35.11 312.62 L35.62 312.72 L36.13 312.83 L36.64 312.93 L37.15 313.02 L37.67 313.11 L38.18 313.2 L38.69 313.28 L39.2 313.35 L39.71 313.43 L40.22 313.5 L40.73 313.56 L41.24 313.62 L41.75 313.67 L42.26 313.73 L42.78 313.77 L43.29 313.81 L43.8 313.85 L44.31 313.89 L44.82 313.92 L45.33 313.94 L45.84 313.96 L46.35 313.98 L46.86 313.99 L47.37 314 L47.89 314 L48.4 314 L48.91 313.99 L49.42 313.98 L49.93 313.97 L50.44 313.95 L50.95 313.93 L51.46 313.9 L51.97 313.87 L52.48 313.83 L53 313.79 L53.51 313.75 L54.02 313.7 L54.53 313.64 L55.04 313.59 L55.55 313.52 L56.06 313.46 L56.57 313.39 L57.08 313.31 L57.59 313.23 L58.11 313.15 L58.62 313.06 L59.13 312.97 L59.64 312.87 L60.15 312.77 L60.66 312.66 L61.17 312.55 L61.68 312.44 L62.19 312.32 L62.71 312.2 L63.22 312.07 L63.73 311.94 L64.24 311.8 L64.75 311.66 L65.26 311.52 L65.77 311.37 L66.28 311.21 L66.79 311.06 L67.3 310.89 L67.82 310.73 L68.33 310.56 L68.84 310.38 L69.35 310.2 L69.86 310.02 L70.37 309.83 L70.88 309.64 L71.39 309.44 L71.9 309.24 L72.41 309.03 L72.93 308.82 L73.44 308.61 L73.95 308.39 L74.46 308.17 L74.97 307.94 L75.48 307.71 L75.99 307.47 L76.5 307.23 L77.01 306.99 L77.52 306.74 L78.04 306.48 L78.55 306.22 L79.06 305.96 L79.57 305.7 L80.08 305.42 L80.59 305.15 L81.1 304.87 L81.61 304.58 L82.12 304.3 L82.63 304 L83.15 303.71 L83.66 303.4 L84.17 303.1 L84.68 302.79 L85.19 302.47 L85.7 302.16 L86.21 301.83 L86.72 301.5 L87.23 301.17 L87.74 300.84 L88.26 300.5 L88.77 300.15 L89.28 299.8 L89.79 299.45 L90.3 299.09 L90.81 298.73 L91.32 298.36 L91.83 297.99 L92.34 297.61 L92.86 297.23 L93.37 296.85 L93.88 296.46 L94.39 296.07 L94.9 295.67 L95.41 295.27 L95.92 294.86 L96.43 294.45 L96.94 294.04 L97.45 293.62 L97.97 293.2 L98.48 292.77 L98.99 292.34 L99.5 291.9 L100.01 291.46 L100.52 291.01 L101.03 290.56 L101.54 290.11 L102.05 289.65 L102.56 289.19 L103.08 288.72 L103.59 288.25 L104.1 287.78 L104.61 287.3 L105.12 286.81 L105.63 286.32 L106.14 285.83 L106.65 285.33 L107.16 284.83 L107.67 284.32 L108.19 283.81 L108.7 283.3 L109.21 282.78 L109.72 282.26 L110.23 281.73 L110.74 281.2 L111.25 280.66 L111.76 280.12 L112.27 279.57 L112.78 279.02 L113.3 278.47 L113.81 277.91 L114.32 277.35 L114.83 276.78 L115.34 276.21 L115.85 275.64 L116.36 275.06 L116.87 274.47 L117.38 273.88 L117.89 273.29 L118.41 272.69 L118.92 272.09 L119.43 271.48 L119.94 270.87 L120.45 270.26 L120.96 269.64 L121.47 269.02 L121.98 268.39 L122.49 267.76 L123.01 267.12 L123.52 266.48 L124.03 265.83 L124.54 265.18 L125.05 264.53 L125.56 263.87 L126.07 263.21 L126.58 262.54 L127.09 261.87 L127.6 261.19 L128.12 260.51 L128.63 259.83 L129.14 259.14 L129.65 258.45 L130.16 257.75 L130.67 257.05 L131.18 256.34 L131.69 255.63 L132.2 254.91 L132.71 254.2 L133.23 253.47 L133.74 252.74 L134.25 252.01 L134.76 251.27 L135.27 250.53 L135.78 249.79 L136.29 249.04 L136.8 248.28 L137.31 247.53 L137.82 246.76 L138.34 246 L138.85 245.22 L139.36 244.45 L139.87 243.67 L140.38 242.88 L140.89 242.09 L141.4 241.3 L141.91 240.5 L142.42 239.7 L142.93 238.89 L143.45 238.08 L143.96 237.27 L144.47 236.45 L144.98 235.63 L145.49 234.8 L146 233.97 L146.51 233.13 L147.02 232.29 L147.53 231.44 L148.04 230.59 L148.56 229.74 L149.07 228.88 L149.58 228.02 L150.09 227.15 L150.6 226.28 L151.11 225.4 L151.62 224.52 L152.13 223.64 L152.64 222.75 L153.16 221.85 L153.67 220.96 L154.18 220.05 L154.69 219.15 L155.2 218.24 L155.71 217.32 L156.22 216.4 L156.73 215.48 L157.24 214.55 L157.75 213.62 L158.27 212.68 L158.78 211.74 L159.29 210.79 L159.8 209.84 L160.31 208.89 L160.82 207.93 L161.33 206.97 L161.84 206 L162.35 205.03 L162.86 204.05 L163.38 203.07 L163.89 202.09 L164.4 201.1 L164.91 200.1 L165.42 199.11 L165.93 198.1 L166.44 197.1 L166.95 196.09 L167.46 195.07 L167.97 194.05 L168.49 193.03 L169 192 L169.51 190.97 L170.02 189.93 L170.53 188.89 L171.04 187.84 L171.55 186.79 L172.06 185.74 L172.57 184.68 L173.08 183.61 L173.6 182.55 L174.11 181.48 L174.62 180.4 L175.13 179.32 L175.64 178.23 L176.15 177.14 L176.66 176.05 L177.17 174.95 L177.68 173.85 L178.2 172.74 L178.71 171.63 L179.22 170.52 L179.73 169.4 L180.24 168.27 L180.75 167.15 L181.26 166.01 L181.77 164.88 L182.28 163.73 L182.79 162.59 L183.31 161.44 L183.82 160.28 L184.33 159.12 L184.84 157.96 L185.35 156.79 L185.86 155.62 L186.37 154.44 L186.88 153.26 L187.39 152.08 L187.9 150.89 L188.42 149.7 L188.93 148.5 L189.44 147.3 L189.95 146.09 L190.46 144.88 L190.97 143.66 L191.48 142.44 L191.99 141.22 L192.5 139.99 L193.01 138.76 L193.53 137.52 L194.04 136.28 L194.55 135.03 L195.06 133.78 L195.57 132.53 L196.08 131.27 L196.59 130 L197.1 128.74 L197.61 127.46 L198.12 126.19 L198.64 124.91 L199.15 123.62 L199.66 122.33 L200.17 121.04 L200.68 119.74 L201.19 118.44 L201.7 117.13 L202.21 115.82 L202.72 114.5 L203.23 113.18 L203.75 111.86 L204.26 110.53 L204.77 109.2 L205.28 107.86 L205.79 106.52 L206.3 105.17 L206.81 103.82 L207.32 102.47 L207.83 101.11 L208.35 99.75 L208.86 98.38 L209.37 97.01 L209.88 95.63 L210.39 94.25 L210.9 92.86 L211.41 91.47 L211.92 90.08 L212.43 88.68 L212.94 87.28 L213.46 85.87 L213.97 84.46 L214.48 83.04 L214.99 81.62 L215.5 80.2 L216.01 78.77 L216.52 77.34 L217.03 75.9 L217.54 74.46 L218.05 73.01 L218.57 71.56 L219.08 70.11 L219.59 68.65 L220.1 67.18 L220.61 65.72 L221.12 64.24 L221.63 62.77 L222.14 61.29 L222.65 59.8 L223.16 58.31 L223.68 56.82 L224.19 55.32 L224.7 53.82 L225.21 52.31 L225.72 50.8 L226.23 49.28 L226.74 47.76 L227.25 46.24 L227.76 44.71 L228.27 43.18 L228.79 41.64 L229.3 40.1 L229.81 38.55 L230.32 37 L230.83 35.44 L231.34 33.88 L231.85 32.32 L232.36 30.75 L232.87 29.18 L233.38 27.6 L233.9 26.02" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108" cy="284" r="5" fill="var(--fig-ink,#222)"/>
+<circle cx="228" cy="44" r="5" fill="#D55E00"/>
+<circle cx="168" cy="194" r="5" fill="#009E73"/>
+<circle cx="138" cy="246.5" r="5" fill="#CC79A7"/>
+<text x="98" y="276" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">P</tspan></text>
+<text x="237" y="50" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">Q</tspan><tspan dy="4.25" font-size="16">1</tspan><tspan dy="-4.25"> </tspan></text>
+<text x="150" y="182" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)"><tspan font-style="italic">Q</tspan><tspan dy="4.25" font-size="16">2</tspan><tspan dy="-4.25"> </tspan></text>
+<text x="150" y="270.5" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">Q</tspan><tspan dy="4.25" font-size="16">3</tspan><tspan dy="-4.25"> </tspan></text>
+<text x="168" y="303" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">Δ<tspan font-style="italic">x</tspan> = 2</text>
+<text x="222" y="260" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">Δ<tspan font-style="italic">y</tspan> = 4</text>
+<line x1="228" y1="362" x2="123" y2="362" stroke="var(--fig-ink,#222)" stroke-width="1.5" stroke-linecap="butt"/>
+<path d="M114 362 L124 366.5 L124 357.5 Z" fill="var(--fig-ink,#222)"/>
+<text x="236" y="368" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Δ<tspan font-style="italic">x</tspan> → 0</text>
+<text x="304" y="34" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">f</tspan>(<tspan font-style="italic">x</tspan>) = 0,5<tspan font-style="italic">x</tspan><tspan dy="-7.14" font-size="16">2</tspan><tspan dy="7.14"> </tspan></text>
+<text x="304" y="58" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">P</tspan>(1; 0,5)</text>
+<text x="372" y="98" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Δ<tspan font-style="italic">x</tspan></text>
+<text x="438" y="98" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<line x1="304" y1="106" x2="470" y2="106" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="306" y1="124" x2="328" y2="124" stroke="#D55E00" stroke-width="3" stroke-linecap="round"/>
+<text x="372" y="130" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="438" y="130" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="306" y1="150" x2="328" y2="150" stroke="#009E73" stroke-width="3" stroke-linecap="round"/>
+<text x="372" y="156" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="438" y="156" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1,5</text>
+<line x1="306" y1="176" x2="328" y2="176" stroke="#CC79A7" stroke-width="3" stroke-linecap="round"/>
+<text x="372" y="182" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">0,5</text>
+<text x="438" y="182" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1,25</text>
+<line x1="306" y1="202" x2="328" y2="202" stroke="var(--fig-ink,#222)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="372" y="208" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">→ 0</text>
+<text x="438" y="208" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">→ 1</text>
+<text x="304" y="248" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan> = </text>
+<text x="352" y="235" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Δ<tspan font-style="italic">y</tspan></text>
+<line x1="335" y1="242" x2="369" y2="242" stroke="var(--fig-ink,#222)" stroke-width="1.25" stroke-linecap="butt"/>
+<text x="352" y="260" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Δ<tspan font-style="italic">x</tspan></text>
+<text x="304" y="294" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">= 1 + 0,5 · Δ<tspan font-style="italic">x</tspan></text>
+<text x="304" y="330" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Tangent i <tspan font-style="italic">P</tspan>:</text>
+<text x="304" y="354" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">y</tspan> = <tspan font-style="italic">x</tspan> − 0,5</text>
+</svg>
+    <figcaption>Når Q nærmer seg P, går Δx mot 0, og stigningstallet til sekanten nærmer seg stigningstallet til tangenten.</figcaption>
+  </figure>
+  <p>Dette skriver vi med en <strong>grenseverdi</strong>. Den momentane vekstfarten i $x=a$ er</p>
+  <div class="brok-math">$\displaystyle\lim_{\Delta x\to 0}\dfrac{f(a+\Delta x)-f(a)}{\Delta x}$</div>
+  <p>Brøken kalles <strong>differansekvotienten</strong>. Uttrykket leses «grenseverdien når $\Delta x$ går mot $0$». Vi kan ikke sette $\Delta x=0$ direkte, for da blir nevneren $0$. Vi forenkler i stedet brøken først og ser hva den nærmer seg.</p>
+  <h5>Tre måter å finne momentan vekstfart</h5>
+  <p>Du kan tegne tangenten og regne ut stigningstallet fra to punkter på den. Du kan regne ut gjennomsnittlig vekstfart over et svært lite intervall, som fra $x$ til $x+0{,}01$. Eller du kan regne ut grenseverdien eksakt, slik som over. I 4H lærer du regler som gir svaret direkte.</p>
+  <h5>Tangenten som anslag</h5>
+  <p>Nær punktet ligger en glatt graf nesten oppå tangenten. Kjenner du $f(a)$ og den momentane vekstfarten $m$ i $x=a$, kan du anslå $f(a+h)\approx f(a)+m\cdot h$ for små $h$. Anslaget blir som regel dårligere jo lenger bort du går.</p>
 </section>
 
-<section class="brok-section" id="vf-regler">
+<section class="brok-section" id="vf-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Sekant, tangent og de to vekstfartene</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Gjennomsnittlig vekstfart</strong>
-    <p>$\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$, stigningstallet til sekanten. Enhet: enhet for $y$ per enhet for $x$.</p>
+    <p>$\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$ er stigningstallet til sekanten gjennom $(x_1, f(x_1))$ og $(x_2, f(x_2))$. Enhet: enheten til $y$ per enhet til $x$.</p>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Momentan vekstfart</strong>
-    <p>Stigningstallet til tangenten i punktet. I et toppunkt eller bunnpunkt er tangenten vannrett, og den momentane vekstfarten er $0$.</p>
+    <p>Den momentane vekstfarten i $x=a$ er $\displaystyle\lim_{\Delta x\to 0}\dfrac{f(a+\Delta x)-f(a)}{\Delta x}$, altså stigningstallet til tangenten i $(a, f(a))$. I et toppunkt eller bunnpunkt er tangenten vannrett, og den momentane vekstfarten er $0$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Tangenten</strong>
+    <p>Er den momentane vekstfarten $m$ i $x=a$, er tangenten $y=m\cdot(x-a)+f(a)$. Nær $a$ er $f(x)\approx m\cdot(x-a)+f(a)$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -145,7 +223,7 @@
       <tbody>
         <tr><td>Gjelder</td><td>Et intervall</td><td>Ett punkt</td></tr>
         <tr><td>Linje</td><td>Sekant</td><td>Tangent</td></tr>
-        <tr><td>Finnes ved</td><td>Formelen over</td><td>Tangent, lite intervall eller digitalt</td></tr>
+        <tr><td>Finnes ved</td><td>Differansekvotienten</td><td>Grenseverdi, lite intervall, tangent eller digitalt</td></tr>
       </tbody>
     </table>
   </div>
@@ -156,12 +234,20 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor nærmer sekanten seg tangenten?</h5>
-  <p>Se på $f(x)=x^2$ og punktet der $x=1$. Gjennomsnittlig vekstfart fra $1$ til $1+h$ er</p>
-  <div class="brok-math">$\dfrac{(1+h)^2-1^2}{h}=\dfrac{2h+h^2}{h}=2+h$</div>
-  <p>for $h\neq 0$. Når intervallet blir kortere, blir $h$ mindre. Da kommer $2+h$ nærmere og nærmere $2$. Tangenten i $(1,1)$ har derfor stigningstall $2$. Vi kan ikke sette $h=0$ direkte, for da får vi null i nevneren. Det er derfor vi lar $h$ bli liten i stedet.</p>
-  <h5>Hvorfor er vekstfarten $0$ i et toppunkt?</h5>
-  <p>Like før toppen stiger grafen, og like etter synker den. I selve toppunktet ligger tangenten vannrett. En vannrett linje har stigningstall $0$.</p>
+  <h5>Gjennomsnittlig vekstfart er stigningstallet til sekanten</h5>
+  <p>Sekanten er den rette linja gjennom $(x_1, f(x_1))$ og $(x_2, f(x_2))$. I 4B fant vi stigningstallet til en linje gjennom to punkter med topunktsformelen $a=\dfrac{y_2-y_1}{x_2-x_1}$. Setter vi inn $y_1=f(x_1)$ og $y_2=f(x_2)$, får vi nøyaktig brøken for gjennomsnittlig vekstfart. Sekanten går fra samme startverdi til samme sluttverdi som $f$, men med jevn fart hele veien.</p>
+  <h5>Fra sekant til tangent: grenseverdien</h5>
+  <p>Vi tar $f(x)=0{,}5x^2$ i punktet $x=1$ og lar intervallet ha lengden $\Delta x$. Med første kvadratsetning er $(1+\Delta x)^2=1+2\Delta x+(\Delta x)^2$. Da blir differansekvotienten</p>
+  <div class="brok-math">$\dfrac{f(1+\Delta x)-f(1)}{\Delta x}=\dfrac{0{,}5\left(1+2\Delta x+(\Delta x)^2\right)-0{,}5}{\Delta x}=\dfrac{\Delta x+0{,}5(\Delta x)^2}{\Delta x}=1+0{,}5\cdot\Delta x$</div>
+  <p>Forkortingen er lov fordi $\Delta x\neq 0$. Uttrykket $1+0{,}5\cdot\Delta x$ er stigningstallet til sekanten for hvert intervall. Med $\Delta x=2$, $1$ og $0{,}5$ får vi $2$, $1{,}5$ og $1{,}25$, som i figuren. Når $\Delta x$ går mot $0$, går $0{,}5\cdot\Delta x$ mot $0$, og stigningstallet går mot $1$:</p>
+  <div class="brok-math">$\displaystyle\lim_{\Delta x\to 0}\left(1+0{,}5\cdot\Delta x\right)=1$</div>
+  <p>Grenseverdien fungerer også når $\Delta x$ er negativ, altså når det andre punktet ligger til venstre for $P$. Da ligger sekantene på den andre siden av tangenten, men stigningstallet nærmer seg det samme tallet. Tangenten er den eneste linja gjennom $P$ som sekantene fra begge sider nærmer seg.</p>
+  <h5>Det samme i et vilkårlig punkt</h5>
+  <p>For $g(x)=x^2$ i punktet $x=a$ gir samme regning</p>
+  <div class="brok-math">$\dfrac{(a+\Delta x)^2-a^2}{\Delta x}=\dfrac{2a\Delta x+(\Delta x)^2}{\Delta x}=2a+\Delta x\ \to\ 2a$</div>
+  <p>Den momentane vekstfarten til $x^2$ er altså $2a$ i punktet $x=a$. I $x=1$ gir det $2$, som i figuren med sekanter til $x^2$. Dette er første steg mot derivasjon i 4H.</p>
+  <h5>Hvorfor vekstfarten er $0$ i et toppunkt</h5>
+  <p>La $(a, f(a))$ være et toppunkt. Da er $f(a+\Delta x)\leq f(a)$ når $\Delta x$ er liten. For $\Delta x>0$ er differansekvotienten da $\leq 0$, og for $\Delta x\lt 0$ er den $\geq 0$, fordi både teller og nevner er negative. Grenseverdien må passe med begge sidene, og det eneste tallet som er både $\leq 0$ og $\geq 0$ er $0$. Tangenten i et toppunkt er derfor vannrett. Samme argument gjelder for et bunnpunkt.</p>
 </section>
 
 <section class="brok-section" id="vf-eksempler">
@@ -170,14 +256,14 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Finn gjennomsnittlig vekstfart til $f(x)=x^2-2x$ i intervallet $[1,4]$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Finn gjennomsnittlig vekstfart til $f(x)=x^2-2x$ i intervallet $[1, 4]$.</p>
     <p><em>Tenk slik:</em> Regn ut funksjonsverdiene i endepunktene først.</p>
-    <div class="brok-math">$f(1)=-1\qquad f(4)=8$</div>
-    <div class="brok-math">$\dfrac{f(4)-f(1)}{4-1}=\dfrac{8-(-1)}{3}=3$</div>
-    <p>I snitt øker $f$ med $3$ for hver enhet $x$ øker. Sekanten gjennom $(1,-1)$ og $(4,8)$ har stigningstall $3$.</p>
+    <div class="brok-math">$f(1)=1-2=-1\qquad f(4)=16-8=8$</div>
+    <div class="brok-math">$\dfrac{f(4)-f(1)}{4-1}=\dfrac{8-(-1)}{3}=\dfrac{9}{3}=3$</div>
+    <p><strong>Svar:</strong> Gjennomsnittlig vekstfart er $3$. Sekanten gjennom $(1, -1)$ og $(4, 8)$ har stigningstall $3$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> På en sykkeltur er strekningen målt hver time.</p>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> På en sykkeltur er strekningen målt hver time.</p>
     <div class="brok-table-wrap">
       <table class="brok-table">
         <thead>
@@ -188,48 +274,60 @@
         </tbody>
       </table>
     </div>
-    <p><em>Tenk slik:</em> Vekstfarten har enheten km per time.</p>
+    <p>Finn gjennomsnittsfarten for hele turen og for den andre timen.</p>
+    <p><em>Tenk slik:</em> Vekstfarten har enheten km per time. Den andre timen er intervallet fra $t=1$ til $t=2$.</p>
     <div class="brok-math">$\dfrac{45-0}{3-0}=15\qquad \dfrac{30-18}{2-1}=12$</div>
-    <p>Hele turen gikk i snitt $15$ km/h. Den andre timen gikk saktere, $12$ km/h.</p>
+    <p><strong>Svar:</strong> Hele turen gikk i snitt $15$ km/h. Den andre timen gikk saktere, $12$ km/h.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Anslå den momentane vekstfarten til $g(x)=x^3$ i $x=1$.</p>
-    <p><em>Tenk slik:</em> Bruk stadig mindre intervaller som starter i $x=1$.</p>
-    <div class="brok-math">$\dfrac{1{,}1^3-1}{0{,}1}=3{,}31\qquad \dfrac{1{,}01^3-1}{0{,}01}=3{,}0301$</div>
-    <p>Tallene nærmer seg $3$. Den momentane vekstfarten i $x=1$ er omtrent $3$.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $f(x)=0{,}5x^2$ og $P(1;\ 0{,}5)$. Finn stigningstallet til sekanten fra $P$ til $Q(2;\ 2)$ og fra $P$ til $Q(1{,}5;\ 1{,}125)$.</p>
+    <p><em>Tenk slik:</em> Bruk topunktsformelen. Kontroller med formelen $1+0{,}5\cdot\Delta x$.</p>
+    <div class="brok-math">$\dfrac{2-0{,}5}{2-1}=\dfrac{1{,}5}{1}=1{,}5\qquad \dfrac{1{,}125-0{,}5}{1{,}5-1}=\dfrac{0{,}625}{0{,}5}=1{,}25$</div>
+    <p>Kontroll: $\Delta x=1$ gir $1+0{,}5=1{,}5$, og $\Delta x=0{,}5$ gir $1+0{,}25=1{,}25$.</p>
+    <p><strong>Svar:</strong> $1{,}5$ og $1{,}25$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> En tangent til grafen til $f$ i punktet $(1,2)$ går også gjennom $(3,8)$. Hva er den momentane vekstfarten i $x=1$, og hva er likningen for tangenten?</p>
-    <p><em>Tenk slik:</em> Tangenten er en rett linje. Bruk topunktsformelen.</p>
-    <div class="brok-math">$a=\dfrac{8-2}{3-1}=3\qquad y=3(x-1)+2=3x-1$</div>
-    <p>Den momentane vekstfarten i $x=1$ er $3$, og tangenten er $y=3x-1$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Finn den momentane vekstfarten til $f(x)=x^2$ i $x=3$ med grenseverdi. Finn så likningen for tangenten.</p>
+    <p><em>Tenk slik:</em> Sett opp differansekvotienten, bruk kvadratsetningen og forkort med $\Delta x$ før du lar $\Delta x$ gå mot $0$.</p>
+    <div class="brok-math">$\dfrac{(3+\Delta x)^2-3^2}{\Delta x}=\dfrac{9+6\Delta x+(\Delta x)^2-9}{\Delta x}=6+\Delta x\ \to\ 6$</div>
+    <div class="brok-math">$f(3)=9\qquad y=6(x-3)+9=6x-9$</div>
+    <p><strong>Svar:</strong> Den momentane vekstfarten er $6$, og tangenten er $y=6x-9$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Vi vet at $f(2)=5$ og at den momentane vekstfarten i $x=2$ er $4$. Anslå $f(2{,}1)$.</p>
-    <p><em>Tenk slik:</em> Nær punktet ligger en glatt graf nesten oppå tangenten.</p>
-    <div class="brok-math">$y=4(x-2)+5\qquad 4\cdot 0{,}1+5=5{,}4$</div>
-    <p>Et anslag er $f(2{,}1)\approx 5{,}4$. Anslaget er best når vi er nær $x=2$, og det blir som regel dårligere jo lenger bort vi går. Med bare $f(2)$ og den momentane vekstfarten i $x=2$ kan vi ikke vite hvor god tilnærmingen er.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> En tangent til grafen til $f$ i punktet $(1, 2)$ går også gjennom $(3, 8)$. Finn den momentane vekstfarten i $x=1$ og likningen for tangenten.</p>
+    <p><em>Tenk slik:</em> Tangenten er en rett linje. Bruk topunktsformelen og så ettpunktsformelen.</p>
+    <div class="brok-math">$a=\dfrac{8-2}{3-1}=\dfrac{6}{2}=3\qquad y=3(x-1)+2=3x-1$</div>
+    <p><strong>Svar:</strong> Den momentane vekstfarten i $x=1$ er $3$, og tangenten er $y=3x-1$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Finn gjennomsnittlig vekstfart til $p(x)=-(x-2)^2+4$ i $[0,4]$.</p>
-    <p><em>Tenk slik:</em> Regn ut endepunktene.</p>
-    <div class="brok-math">$p(0)=0\qquad p(4)=0\qquad \dfrac{0-0}{4-0}=0$</div>
-    <p>Gjennomsnittet er $0$, selv om funksjonen stiger opp til toppunktet $(2,4)$ og synker etterpå. Snittet sier bare noe om endepunktene.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Temperaturen i en kopp te er $T(t)=20+70\cdot 0{,}9^t$ grader etter $t$ minutter. Finn den gjennomsnittlige vekstfarten de første $5$ minuttene, og tolk svaret.</p>
-    <p><em>Tenk slik:</em> Regn ut $T(0)$ og $T(5)$, og del endringen på $5$.</p>
-    <div class="brok-math">$T(0)=90,\qquad T(5)=20+70\cdot 0{,}9^5\approx 61{,}3$</div>
-    <div class="brok-math">$\dfrac{61{,}3-90}{5-0}\approx -5{,}7$</div>
-    <p>Teen ble i gjennomsnitt omtrent $5{,}7$ grader kaldere per minutt de første fem minuttene. Minustegnet betyr at temperaturen synker.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Vi vet at $f(2)=5$ og at den momentane vekstfarten i $x=2$ er $4$. Anslå $f(2{,}1)$.</p>
+    <p><em>Tenk slik:</em> Nær punktet ligger grafen nesten oppå tangenten.</p>
+    <div class="brok-math">$y=4(x-2)+5\qquad f(2{,}1)\approx 4\cdot 0{,}1+5=5{,}4$</div>
+    <p>Uten mer informasjon om $f$ vet vi ikke hvor godt anslaget er. Det er som regel best nær $x=2$.</p>
+    <p><strong>Svar:</strong> $f(2{,}1)\approx 5{,}4$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Bruk sekanter med $h=0{,}1$ og $h=0{,}01$ til å anslå den momentane vekstfarten til $f(x)=x^3$ i $x=2$.</p>
-    <p><em>Tenk slik:</em> Regn ut $\dfrac{f(2+h)-f(2)}{h}$ for hver $h$.</p>
-    <div class="brok-math">$h=0{,}1:\ \dfrac{2{,}1^3-8}{0{,}1}=\dfrac{9{,}261-8}{0{,}1}=12{,}61$</div>
-    <div class="brok-math">$h=0{,}01:\ \dfrac{2{,}01^3-8}{0{,}01}=12{,}0601$</div>
-    <p>Tallene nærmer seg $12$. Den momentane vekstfarten i $x=2$ er $12$. I 4H ser du at derivasjonsregelen gir det samme: $3\cdot 2^2=12$.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Temperaturen i en kopp te er $T(t)=20+70\cdot 0{,}9^t$ grader etter $t$ minutter. a) Finn den gjennomsnittlige vekstfarten de første $5$ minuttene. b) Anslå den momentane vekstfarten når $t=5$. Tolk svarene.</p>
+    <p><em>Tenk slik:</em> I a) deler du endringen på $5$. I b) bruker du et lite intervall, fra $t=5$ til $t=5{,}01$, eller tangenten i GeoGebra.</p>
+    <div class="brok-math">$T(0)=90\qquad T(5)=20+70\cdot 0{,}9^5\approx 61{,}33\qquad \dfrac{61{,}33-90}{5-0}\approx -5{,}7$</div>
+    <div class="brok-math">$\dfrac{T(5{,}01)-T(5)}{0{,}01}\approx -4{,}35$</div>
+    <p>Minustegnet betyr at temperaturen synker. Etter $5$ minutter synker den saktere enn i snitt de første minuttene, fordi teen nærmer seg romtemperaturen.</p>
+    <p><strong>Svar:</strong> a) Omtrent $-5{,}7$ grader per minutt. b) Omtrent $-4{,}4$ grader per minutt.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Finn den momentane vekstfarten til $f(x)=x^3$ i $x=2$. Kontroller med sekanter med $\Delta x=0{,}1$ og $\Delta x=0{,}01$.</p>
+    <p><em>Tenk slik:</em> Gang ut $(2+\Delta x)^3=(2+\Delta x)^2\cdot(2+\Delta x)$, trekk fra $8$ og forkort.</p>
+    <div class="brok-math">$(2+\Delta x)^3=8+12\Delta x+6(\Delta x)^2+(\Delta x)^3$</div>
+    <div class="brok-math">$\dfrac{(2+\Delta x)^3-8}{\Delta x}=12+6\Delta x+(\Delta x)^2\ \to\ 12$</div>
+    <div class="brok-math">$\Delta x=0{,}1:\ 12+0{,}6+0{,}01=12{,}61\qquad \Delta x=0{,}01:\ 12+0{,}06+0{,}0001=12{,}0601$</div>
+    <p><strong>Svar:</strong> Den momentane vekstfarten i $x=2$ er $12$. Sekantene gir $12{,}61$ og $12{,}0601$, som nærmer seg $12$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Gitt $g(x)=x^2$. Finn punktet der den momentane vekstfarten er lik den gjennomsnittlige vekstfarten i intervallet $[1, 3]$.</p>
+    <p><em>Tenk slik:</em> Regn ut snittet først. Bruk så at den momentane vekstfarten til $x^2$ i $x=a$ er $2a$, fra «Hvorfor stemmer det?».</p>
+    <div class="brok-math">$\dfrac{g(3)-g(1)}{3-1}=\dfrac{9-1}{2}=4\qquad 2a=4\ \Rightarrow\ a=2$</div>
+    <p>Tangenten i $(2, 4)$ er parallell med sekanten gjennom $(1, 1)$ og $(3, 9)$. Begge har stigningstall $4$.</p>
+    <p><strong>Svar:</strong> I punktet $(2, 4)$.</p>
   </div>
 </section>
 
@@ -238,15 +336,15 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: ulik rekkefølge i teller og nevner.</strong></p>
     <div class="brok-math">$\dfrac{f(x_2)-f(x_1)}{x_1-x_2} \neq \dfrac{f(x_2)-f(x_1)}{x_2-x_1}$</div>
-    <p>Hvis du trekker fra i motsatt rekkefølge i nevneren, får du feil fortegn. I eksempel 1 gir $\dfrac{8-(-1)}{1-4}=-3$ i stedet for $3$. Start med samme punkt både oppe og nede.</p>
+    <p>I eksempel 1 gir $\dfrac{8-(-1)}{1-4}=-3$ i stedet for $3$. Start med samme punkt både oppe og nede.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å dele på $x_2$ i stedet for $x_2-x_1$.</strong></p>
-    <p>I eksempel 2 er intervallet fra $t=1$ til $t=2$ én time langt. Å dele $12$ km på $2$ gir $6$ km/h, som er feil.</p>
+    <p>I eksempel 2 er den andre timen fra $t=1$ til $t=2$, altså én time lang. Å dele $12$ km på $2$ gir $6$ km/h, som er feil.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å blande funksjonsverdi og vekstfart.</strong></p>
@@ -254,14 +352,15 @@
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 4: å tro at gjennomsnittet gjelder overalt.</strong></p>
-    <p>Gjennomsnittlig vekstfart $0$ betyr bare at $f(x_1)=f(x_2)$. Funksjonen kan ha steget og sunket imellom, slik som i eksempel 6.</p>
+    <p>For $p(x)=-(x-2)^2+4$ er $p(0)=p(4)=0$, så gjennomsnittlig vekstfart på $[0, 4]$ er $0$. Likevel stiger grafen fram til toppunktet $(2, 4)$ og synker etterpå.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å glemme enheten.</strong></p>
-    <p>Svaret $15$ i eksempel 2 betyr ingenting alene. Skriv $15$ km/h.</p>
+    <p><strong>Feil 5: å sette $\Delta x=0$ før du har forkortet.</strong></p>
+    <p>$\dfrac{(3+\Delta x)^2-9}{\Delta x}$ gir $\dfrac{0}{0}$ med $\Delta x=0$, og det er ikke et tall. Forkort først til $6+\Delta x$, og la så $\Delta x$ gå mot $0$.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Hvis grafen stiger på hele intervallet, skal gjennomsnittlig vekstfart være positiv. Hvis den synker på hele intervallet, skal den være negativ. Stiger grafen i en del og synker i en annen, kan svaret bli hva som helst, også $0$ (eksempel 6).
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å glemme enheten.</strong></p>
+    <p>Svaret $15$ i eksempel 2 betyr ingenting alene. Skriv $15$ km/h, og si hva tallet betyr i situasjonen.</p>
   </div>
 </section>
 
@@ -270,20 +369,26 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Momentan vekstfart finner du raskt digitalt.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Du regner ut gjennomsnittlig vekstfart med brøken og momentan vekstfart med differansekvotienten for enkle polynomer, som i eksempel 4 og 9. Skriv alltid hvilke punkter du bruker.</p>
+  <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
-    <li>Skriv <code>f(x)=x^3</code> og så <code>t=Tangent(1,f)</code>. Da tegnes tangenten i $x=1$.</li>
-    <li><code>Stigning(t)</code> gir stigningstallet til tangenten, her $3$.</li>
-    <li>En sekant tegner du med <code>Linje((1,f(1)),(1.1,f(1.1)))</code>. Flytt det andre punktet nærmere og se at sekanten nærmer seg tangenten.</li>
-    <li>I CAS kan du skrive <code>(f(4)-f(1))/(4-1)</code> for gjennomsnittlig vekstfart.</li>
+    <li>Skriv <code>f(x)=0.5x^2</code> og så <code>t=Tangent(1,f)</code>. Da tegnes tangenten $y=x-0{,}5$ fra figuren over.</li>
+    <li><code>Stigning(t)</code> gir stigningstallet til tangenten, her $1$.</li>
+    <li>En sekant tegner du med <code>Linje((1,f(1)),(2,f(2)))</code>. Lag en glider for $\Delta x$ og flytt det andre punktet nærmere $P$.</li>
+    <li>I CAS gir <code>(f(4)-f(1))/(4-1)</code> den gjennomsnittlige vekstfarten når <code>f</code> er definert.</li>
+    <li>I CAS gir <code>Grense(((3+h)^2-9)/h,h,0)</code> svaret $6$, som i eksempel 4.</li>
   </ul>
-  <p><strong>Python.</strong> Programmet regner ut gjennomsnittlig vekstfart over et lite intervall, som i eksempel 3.</p>
-  <pre><code>def g(x):
+  <p><strong>Del 2: Python.</strong> Programmet regner ut differansekvotienten til $x^3$ i $x=2$ for stadig mindre $\Delta x$, som i eksempel 8. Python skriver desimaltall med punktum.</p>
+  <pre><code>def f(x):
     return x**3
 
-h = 0.01
-print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
-  <p>Prøv med <code>h = 0.0001</code> og se at svaret kommer enda nærmere $3$.</p>
+def sekant(a, dx):
+    return (f(a + dx) - f(a)) / dx
+
+print(round(sekant(2, 0.1), 4))     # 12.61
+print(round(sekant(2, 0.01), 4))    # 12.0601
+print(round(sekant(2, 0.001), 4))   # 12.006</code></pre>
+  <p>Tallene nærmer seg $12$. Uten <code>round</code> viser Python små avrundingsfeil langt ute i desimalene, fordi datamaskinen lagrer desimaltall med begrenset nøyaktighet.</p>
 </section>
 
 <section class="brok-section" id="vf-sjekk">
@@ -293,20 +398,28 @@ print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er gjennomsnittlig vekstfart til $f(x)=2x+5$ i $[1,10]$?</span></summary>
-    <div class="brok-sjekk-svar">$2$. For en lineær funksjon er vekstfarten lik stigningstallet overalt.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er forskjellen på en sekant og en tangent?</span></summary>
+    <div class="brok-sjekk-svar">En sekant går gjennom to punkter på grafen og gir gjennomsnittlig vekstfart. En tangent berører grafen i ett punkt og gir momentan vekstfart der.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">En bil har kjørt $120$ km etter $2$ timer og $300$ km etter $5$ timer. Hva er gjennomsnittsfarten mellom disse tidspunktene?</span></summary>
-    <div class="brok-sjekk-svar">$\dfrac{300-120}{5-2}=60$ km/t.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Finn gjennomsnittlig vekstfart til $f(x)=x^2+1$ i $[1, 3]$.</span></summary>
+    <div class="brok-sjekk-svar">$f(1)=2$ og $f(3)=10$. Da er $\dfrac{10-2}{3-1}=4$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hva er forskjellen på en sekant og en tangent?</span></summary>
-    <div class="brok-sjekk-svar">En sekant går gjennom to punkter på grafen. En tangent berører grafen i ett punkt og har samme retning som grafen der.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">En vannbeholder har $200$ L klokka $8$ og $140$ L klokka $11$. Hva er den gjennomsnittlige vekstfarten, med enhet?</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{140-200}{11-8}=-20$. Vannmengden minker i snitt med $20$ L per time.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hva er den momentane vekstfarten i et toppunkt?</span></summary>
-    <div class="brok-sjekk-svar">$0$. Tangenten er vannrett.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev skal finne momentan vekstfart til $x^2$ i $x=1$ og skriver $\dfrac{(1+0)^2-1}{0}=0$.</span></summary>
+    <div class="brok-sjekk-svar">Eleven har satt $\Delta x=0$ og delt på $0$. Riktig er å forkorte først: $\dfrac{(1+\Delta x)^2-1}{\Delta x}=2+\Delta x$, som går mot $2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Bruk differansekvotienten til å finne den momentane vekstfarten til $f(x)=3x^2$ i $x=1$.</span></summary>
+    <div class="brok-sjekk-svar">$\dfrac{3(1+\Delta x)^2-3}{\Delta x}=\dfrac{6\Delta x+3(\Delta x)^2}{\Delta x}=6+3\Delta x$, som går mot $6$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du har en tabell med målinger hver time og vil vite hvor fort temperaturen steg akkurat klokka $12$. Hvilken metode velger du?</span></summary>
+    <div class="brok-sjekk-svar">Med bare målinger har du ingen formel å ta grenseverdien av. Bruk gjennomsnittlig vekstfart over et lite intervall rundt klokka $12$, for eksempel fra $11$ til $13$, som et anslag. Med en modell kan du i stedet tegne tangenten i GeoGebra.</div>
   </details>
 </section>
 
@@ -315,17 +428,17 @@ print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4G">4G Vekstfart</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap4/4G">4G Vekstfart</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.44">Oppgave 4.44</a></td><td>Forklar de to vekstfartene og hvordan de regnes ut</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.45">Oppgave 4.45</a></td><td>Sekanter og tangenter til en parabel</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.46">Oppgave 4.46</a></td><td>Bruk en tangent til å anslå en funksjonsverdi</td></tr>
-        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.47">Oppgave 4.47</a></td><td>Temperaturen i en industriovn</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.44">Oppgave 4.44</a></td><td>Forklar gjennomsnittlig og momentan vekstfart</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.45">Oppgave 4.45</a></td><td>Gjennomsnittsfart og tangent for en andregradsfunksjon</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.46">Oppgave 4.46</a></td><td>Tangent i et punkt og anslag med tangenten</td></tr>
+        <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.47">Oppgave 4.47</a></td><td>Temperatur i en industriovn</td></tr>
         <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.48">Oppgave 4.48</a></td><td>Tangenter til en tredjegradsfunksjon</td></tr>
         <tr><td><a href="/oppgaver/kap4/4G#oppgave-4.49">Oppgave 4.49</a></td><td>Lag en funksjon med gitte vekstfarter</td></tr>
         <tr><td><a href="/oppgaver/kap4/4G#oppgave-4G.7">Ekstraøving 1 (4G.7)</a></td><td>Fra stort til lite intervall</td></tr>
@@ -335,7 +448,7 @@ print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 4G har 8 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a>.</p>
+  <p>Ekstraøving 1 er en god start, fordi du går fra stort til lite intervall som i figuren med sekanter. Oppgave 4.49 er krevende og tester at du skiller de to vekstfartene.</p>
 </section>
 
 <section class="brok-section" id="vf-oppsummering">
@@ -350,15 +463,11 @@ print(round((g(1 + h) - g(1)) / h, 4))   # 3.0301</code></pre>
       </thead>
       <tbody>
         <tr><td>Gjennomsnittlig vekstfart</td><td>$\dfrac{8-(-1)}{4-1}=3$</td><td>Stigningstallet til sekanten</td></tr>
-        <tr><td>Momentan vekstfart</td><td>Tangent i punktet</td><td>Lite intervall gir et anslag</td></tr>
+        <tr><td>Momentan vekstfart</td><td>$\displaystyle\lim_{\Delta x\to 0}(6+\Delta x)=6$</td><td>Stigningstallet til tangenten</td></tr>
         <tr><td>Anslå en verdi</td><td>$f(2{,}1)\approx 5{,}4$</td><td>Bruk tangenten nær punktet</td></tr>
         <tr><td>Toppunkt og bunnpunkt</td><td>Vannrett tangent</td><td>Momentan vekstfart $0$</td></tr>
       </tbody>
     </table>
   </div>
-  <ul class="brok-list">
-    <li>Gjennomsnitt gjelder et intervall, momentan gjelder ett punkt.</li>
-    <li>Samme rekkefølge i teller og nevner.</li>
-    <li>Ta alltid med enheten.</li>
-  </ul>
+  <p>Gjennomsnitt gjelder et intervall, momentan gjelder ett punkt. Ta alltid med enheten. Grenseverdien av differansekvotienten gir en ny funksjon, den deriverte. I <a href="/oppgaver/kap4/4H">4H Derivasjon og ekstremalpunkt</a> lærer du regler som gir den direkte, og du bruker den til å finne toppunkt og bunnpunkt.</p>
 </section>
