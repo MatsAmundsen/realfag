@@ -1,10 +1,10 @@
-<p class="brok-lead">Svært store og svært små tall er vanskelige å lese med alle nullene. På standardform skriver du dem som et tall mellom $1$ og $10$ ganget med en tierpotens. Her lærer du å skrive om, regne med standardform, bruke prefikser og runde av med riktig antall gjeldende siffer. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">Avstanden til sola er omtrent $150\,000\,000\,000$ meter, og et hydrogenatom er omtrent $0{,}0000000001$ meter. Slike tall er vanskelige å lese og lette å skrive feil. På standardform skriver vi dem som et tall mellom $1$ og $10$ ganget med en tierpotens, og da kan vi regne med dem ved hjelp av potensreglene fra 1D.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#stf-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#stf-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#stf-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#stf-regler" class="brok-nav-card"><span>4</span>Regler</a>
+  <a href="#stf-setninger" class="brok-nav-card"><span>4</span>Regler og prefikser</a>
   <a href="#stf-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#stf-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#stf-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,11 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å skrive store og små tall på standardform og tilbake</li>
-    <li>å gange og dele tall på standardform</li>
-    <li>å legge sammen tall på standardform</li>
-    <li>å bruke prefikser som kilo, mikro og nano</li>
-    <li>å telle gjeldende siffer og runde av et svar</li>
+    <li>å skrive store og små tall på standardform og tilbake til vanlig form</li>
+    <li>å sammenligne tall på standardform ved hjelp av størrelsesordenen</li>
+    <li>å gange, dele, legge sammen og trekke fra tall på standardform</li>
+    <li>å bruke prefikser som kilo, mega, mikro og nano</li>
+    <li>å telle gjeldende siffer og runde av et svar med riktig nøyaktighet</li>
+    <li>å forklare hvorfor standardformen er entydig, og hvorfor regnereglene følger av potensreglene</li>
   </ul>
 </section>
 
@@ -34,8 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Potensreglene, spesielt $10^m\cdot 10^n=10^{m+n}$ og $10^{-n}=\dfrac{1}{10^n}$. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
-    <li>Desimaltall og plassverdi. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Potensreglene, spesielt $10^m\cdot 10^n=10^{m+n}$, $\dfrac{10^m}{10^n}=10^{m-n}$ og $10^{-n}=\dfrac{1}{10^n}$. Se <a href="/oppgaver/kap1/1D">1D Potenser</a>.</li>
+    <li>Desimaltall, plassverdi og avrunding. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Å faktorisere ut en felles faktor, som i $3\cdot 10^5+4\cdot 10^5=(3+4)\cdot 10^5$. Det er samme grep som i eksempel 8 i 1D.</li>
   </ul>
 </section>
 
@@ -44,32 +46,160 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: hva standardform er</h5>
-  <p>Et tall er på <strong>standardform</strong> når det er skrevet som $a\cdot 10^n$, der $1\leq a\lt 10$ og $n$ er et helt tall. $4{,}5\cdot 10^3$ er på standardform. $45\cdot 10^2$ er ikke det, fordi $45$ er større enn $10$.</p>
-  <h5>Steg 2: skrive om</h5>
-  <p>Flytt kommaet til det står ett siffer som ikke er null foran det. Tell hvor mange plasser du flyttet. Hvis tallet var $10$ eller større, er eksponenten positiv. Hvis tallet var mindre enn $1$, er den negativ. Hvis det lå mellom $1$ og $10$, er eksponenten $0$. $52\,000\,000=5{,}2\cdot 10^7$ og $0{,}00038=3{,}8\cdot 10^{-4}$.</p>
-  <h5>Steg 3: gange og dele</h5>
-  <p>Gang eller del tallene foran for seg og tierpotensene for seg. Bruk potensreglene på tierpotensene. Hvis tallet foran ikke er mellom $1$ og $10$ etterpå, justerer du til slutt.</p>
-  <h5>Steg 4: legge sammen</h5>
-  <p>Her finnes ingen snarvei med eksponentene. Skriv begge tallene med samme tierpotens, og legg sammen tallene foran.</p>
-  <h5>Steg 5: gjeldende siffer</h5>
-  <p>Gjeldende siffer viser hvor nøyaktig et tall er. Alle siffer som ikke er null, teller. Nuller mellom slike siffer teller. Nuller foran det første sifferet som ikke er null, teller ikke. Nuller til slutt etter kommaet teller, for de viser at du har målt så nøyaktig. Når tallene er målinger eller avrundede tall, skal svaret ved ganging og deling ha like mange gjeldende siffer som tallet med færrest. I rene regnestykker med nøyaktige tall gjelder ikke dette.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: eksponenten er størrelsesordenen</h5>
-  <p>Eksponenten i $a\cdot 10^n$ sier hvor stort tallet er, omtrent. Tall med samme eksponent ligger innenfor en faktor $10$ fra hverandre. Vil du sammenligne to tall på standardform, ser du derfor først på eksponenten. Bare hvis eksponentene er like, sammenligner du $a$.</p>
-  <p>Når du ganger eller deler, regner du med tallene for seg og potensene for seg. Når du legger sammen, må potensene være like først. Det er samme logikk som med enheter: $3$ meter pluss $40$ centimeter er ikke $43$ av noe, før du har gjort om til samme enhet.</p>
-  <p>Ved ganging og deling skal svaret ha like mange gjeldende siffer som det tallet i oppgaven som har færrest. Rund av til slutt, ikke underveis.</p>
-  </div>
+  <h5>Hva standardform er</h5>
+  <p>Et tall er på <strong>standardform</strong> når det er skrevet som $a\cdot 10^n$, der $1\le a\lt 10$ og $n$ er et helt tall. Tallet $4{,}5\cdot 10^3$ er på standardform. Tallene $45\cdot 10^2$ og $0{,}45\cdot 10^4$ har samme verdi, $4500$, men er ikke på standardform, fordi tallet foran ikke ligger mellom $1$ og $10$. Kravet til $a$ sørger for at hvert tall har nøyaktig én standardform.</p>
+  <h5>Fra vanlig tall til standardform</h5>
+  <p>Vi flytter kommaet til det står nøyaktig ett siffer som ikke er null, foran det. Antall plasser vi flyttet, blir eksponenten. Var tallet $10$ eller større, flyttet vi mot venstre, og eksponenten er positiv. Var tallet mindre enn $1$, flyttet vi mot høyre, og eksponenten er negativ. Slik blir $52\,000\,000=5{,}2\cdot 10^7$ og $0{,}00038=3{,}8\cdot 10^{-4}$.</p>
+  <figure class="fm-figur" id="fig-1E-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 318" role="img" aria-labelledby="t-1E-2 d-1E-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-1E-2">Kommaflytting: 52 000 000 og 0,00038 på standardform</title>
+<desc id="d-1E-2">Øverst står sifrene i 52 000 000. Kommaet står egentlig etter det siste sifferet. Sju små buer viser at kommaet flyttes sju plasser til venstre, til det står mellom 5 og 2. Da blir tallet 5,2 · 10⁷. Tallet er større enn 10, så eksponenten er positiv. Nederst står sifrene i 0,00038. Fire små buer viser at kommaet flyttes fire plasser til høyre, til det står mellom 3 og 8. Nullene foran blir borte, og tallet blir 3,8 · 10⁻⁴. Tallet er mindre enn 1, så eksponenten er negativ.</desc>
+<text x="42" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">5</text>
+<text x="70" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="98" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="126" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="154" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="182" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="210" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="238" y="96" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">0</text>
+<text x="253" y="98" font-size="22" text-anchor="middle" fill="var(--fig-guide,#888)">,</text>
+<text x="57" y="98" font-size="22" text-anchor="middle" fill="#D55E00">,</text>
+<path d="M252 70 L250.25 67.66 L248.5 65.41 L246.75 63.33 L245 61.51 L243.25 60.02 L241.5 58.91 L239.75 58.23 L238 58 L236.25 58.23 L234.5 58.91 L232.75 60.02 L231 61.51 L229.25 63.33 L227.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 70 L227.06 62.94 L231.34 67.7 Z" fill="#D55E00"/>
+<path d="M224 70 L222.25 67.66 L220.5 65.41 L218.75 63.33 L217 61.51 L215.25 60.02 L213.5 58.91 L211.75 58.23 L210 58 L208.25 58.23 L206.5 58.91 L204.75 60.02 L203 61.51 L201.25 63.33 L199.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196 70 L199.06 62.94 L203.34 67.7 Z" fill="#D55E00"/>
+<path d="M196 70 L194.25 67.66 L192.5 65.41 L190.75 63.33 L189 61.51 L187.25 60.02 L185.5 58.91 L183.75 58.23 L182 58 L180.25 58.23 L178.5 58.91 L176.75 60.02 L175 61.51 L173.25 63.33 L171.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 70 L171.06 62.94 L175.34 67.7 Z" fill="#D55E00"/>
+<path d="M168 70 L166.25 67.66 L164.5 65.41 L162.75 63.33 L161 61.51 L159.25 60.02 L157.5 58.91 L155.75 58.23 L154 58 L152.25 58.23 L150.5 58.91 L148.75 60.02 L147 61.51 L145.25 63.33 L143.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 70 L143.06 62.94 L147.34 67.7 Z" fill="#D55E00"/>
+<path d="M140 70 L138.25 67.66 L136.5 65.41 L134.75 63.33 L133 61.51 L131.25 60.02 L129.5 58.91 L127.75 58.23 L126 58 L124.25 58.23 L122.5 58.91 L120.75 60.02 L119 61.51 L117.25 63.33 L115.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 70 L115.06 62.94 L119.34 67.7 Z" fill="#D55E00"/>
+<path d="M112 70 L110.25 67.66 L108.5 65.41 L106.75 63.33 L105 61.51 L103.25 60.02 L101.5 58.91 L99.75 58.23 L98 58 L96.25 58.23 L94.5 58.91 L92.75 60.02 L91 61.51 L89.25 63.33 L87.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 70 L87.06 62.94 L91.34 67.7 Z" fill="#D55E00"/>
+<path d="M84 70 L82.25 67.66 L80.5 65.41 L78.75 63.33 L77 61.51 L75.25 60.02 L73.5 58.91 L71.75 58.23 L70 58 L68.25 58.23 L66.5 58.91 L64.75 60.02 L63 61.51 L61.25 63.33 L59.5 65.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56 70 L59.06 62.94 L63.34 67.7 Z" fill="#D55E00"/>
+<text x="154" y="48" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">7 plasser til venstre</text>
+<text x="274" y="96" font-size="22" text-anchor="start" fill="var(--fig-ink,#222)">= 5,2 ⋅ 10<tspan font-size="16" dy="-8.8">7</tspan></text>
+<text x="28" y="128" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Tallet er større enn 10: eksponenten er positiv,</text>
+<text x="28" y="152" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">og den er lik antall plasser, 7.</text>
+<text x="42" y="250" font-size="22" text-anchor="middle" fill="var(--fig-guide,#888)">0</text>
+<text x="70" y="250" font-size="22" text-anchor="middle" fill="var(--fig-guide,#888)">0</text>
+<text x="98" y="250" font-size="22" text-anchor="middle" fill="var(--fig-guide,#888)">0</text>
+<text x="126" y="250" font-size="22" text-anchor="middle" fill="var(--fig-guide,#888)">0</text>
+<text x="154" y="250" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="182" y="250" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<text x="57" y="252" font-size="22" text-anchor="middle" fill="var(--fig-guide,#888)">,</text>
+<text x="169" y="252" font-size="22" text-anchor="middle" fill="#D55E00">,</text>
+<path d="M56 224 L57.75 221.66 L59.5 219.41 L61.25 217.33 L63 215.51 L64.75 214.02 L66.5 212.91 L68.25 212.23 L70 212 L71.75 212.23 L73.5 212.91 L75.25 214.02 L77 215.51 L78.75 217.33 L80.5 219.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 224 L76.66 221.7 L80.94 216.94 Z" fill="#D55E00"/>
+<path d="M84 224 L85.75 221.66 L87.5 219.41 L89.25 217.33 L91 215.51 L92.75 214.02 L94.5 212.91 L96.25 212.23 L98 212 L99.75 212.23 L101.5 212.91 L103.25 214.02 L105 215.51 L106.75 217.33 L108.5 219.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 224 L104.66 221.7 L108.94 216.94 Z" fill="#D55E00"/>
+<path d="M112 224 L113.75 221.66 L115.5 219.41 L117.25 217.33 L119 215.51 L120.75 214.02 L122.5 212.91 L124.25 212.23 L126 212 L127.75 212.23 L129.5 212.91 L131.25 214.02 L133 215.51 L134.75 217.33 L136.5 219.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 224 L132.66 221.7 L136.94 216.94 Z" fill="#D55E00"/>
+<path d="M140 224 L141.75 221.66 L143.5 219.41 L145.25 217.33 L147 215.51 L148.75 214.02 L150.5 212.91 L152.25 212.23 L154 212 L155.75 212.23 L157.5 212.91 L159.25 214.02 L161 215.51 L162.75 217.33 L164.5 219.41" fill="none" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M168 224 L160.66 221.7 L164.94 216.94 Z" fill="#D55E00"/>
+<text x="112" y="202" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">4 plasser til høyre</text>
+<text x="218" y="250" font-size="22" text-anchor="start" fill="var(--fig-ink,#222)">= 3,8 ⋅ 10<tspan font-size="16" dy="-8.8">−4</tspan></text>
+<text x="28" y="282" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Tallet er mindre enn 1: eksponenten er negativ,</text>
+<text x="28" y="306" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">og antall plasser er 4. Nullene foran blir borte.</text>
+</svg>
+    <figcaption>Kommaet flyttes til det står ett siffer foran det. Antall plasser blir eksponenten: $5{,}2\cdot 10^7$ og $3{,}8\cdot 10^{-4}$.</figcaption>
+  </figure>
+  <p>Ligger tallet allerede mellom $1$ og $10$, flytter vi ikke kommaet, og eksponenten er $0$: $7{,}3=7{,}3\cdot 10^0$. Den andre veien gjør vi det motsatte. Positiv eksponent flytter kommaet mot høyre, så $6{,}02\cdot 10^5=602\,000$. Negativ eksponent flytter det mot venstre, så $1{,}6\cdot 10^{-3}=0{,}0016$.</p>
+  <h5>Eksponenten er størrelsesordenen</h5>
+  <p>Eksponenten i $a\cdot 10^n$ forteller omtrent hvor stort tallet er. Alle tall med eksponent $n$ ligger mellom $10^n$ og $10^{n+1}$. Skal vi sammenligne to positive tall på standardform, ser vi derfor først på eksponenten. Størst eksponent gir størst tall. Bare hvis eksponentene er like, sammenligner du $a$.</p>
+  <figure class="fm-figur" id="fig-1E-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-labelledby="t-1E-1 d-1E-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-1E-1">Størrelsesordener: lengder fra et atom til avstanden til sola</title>
+<desc id="d-1E-1">En loddrett logaritmisk tallinje for lengder i meter, fra 10⁻¹¹ m nederst til 10¹² m øverst. Hvert lite hakk er en tierpotens, så ett hakk opp betyr 10 ganger så lang. Til venstre er tierpotensene merket med prefiksene: 1 nm = 10⁻⁹ m, 1 µm = 10⁻⁶ m, 1 mm = 10⁻³ m, 1 m = 10⁰ m, 1 km = 10³ m, 1 Mm = 10⁶ m og 1 Gm = 10⁹ m. Til høyre står omtrentlige lengder på standardform: et hydrogenatom ca. 1 · 10⁻¹⁰ m, bølgelengden til blått lys ca. 4,5 · 10⁻⁷ m, en maur ca. 5 · 10⁻³ m, et menneske ca. 1,8 · 10⁰ m, Galdhøpiggen ca. 2,5 · 10³ m, jordradien ca. 6,4 · 10⁶ m og avstanden fra jorda til sola ca. 1,5 · 10¹¹ m.</desc>
+<line x1="150" y1="400" x2="150" y2="28" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M150 18 L154.5 28 L145.5 28 Z" fill="var(--fig-ink,#222)"/>
+<line x1="145" y1="400" x2="155" y2="400" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="383.74" x2="155" y2="383.74" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="367.48" x2="159" y2="367.48" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="373.48" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 nm = 10<tspan font-size="16" dy="-6.8">−9</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="351.22" x2="155" y2="351.22" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="334.96" x2="155" y2="334.96" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="318.7" x2="159" y2="318.7" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="324.7" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 µm = 10<tspan font-size="16" dy="-6.8">−6</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="302.43" x2="155" y2="302.43" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="286.17" x2="155" y2="286.17" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="269.91" x2="159" y2="269.91" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="275.91" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 mm = 10<tspan font-size="16" dy="-6.8">−3</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="253.65" x2="155" y2="253.65" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="237.39" x2="155" y2="237.39" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="221.13" x2="159" y2="221.13" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="227.13" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 m = 10<tspan font-size="16" dy="-6.8">0</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="204.87" x2="155" y2="204.87" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="188.61" x2="155" y2="188.61" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="172.35" x2="159" y2="172.35" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="178.35" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 km = 10<tspan font-size="16" dy="-6.8">3</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="156.09" x2="155" y2="156.09" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="139.83" x2="155" y2="139.83" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="123.57" x2="159" y2="123.57" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="129.57" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 Mm = 10<tspan font-size="16" dy="-6.8">6</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="107.3" x2="155" y2="107.3" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="91.04" x2="155" y2="91.04" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="141" y1="74.78" x2="159" y2="74.78" stroke="var(--fig-ink,#222)" stroke-width="1.4" stroke-linecap="butt"/>
+<text x="134" y="80.78" font-size="17" text-anchor="end" fill="var(--fig-ink,#222)">1 Gm = 10<tspan font-size="16" dy="-6.8">9</tspan><tspan dy="6.8"> m</tspan></text>
+<line x1="145" y1="58.52" x2="155" y2="58.52" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="42.26" x2="155" y2="42.26" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="145" y1="26" x2="155" y2="26" stroke="var(--fig-ink,#222)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="150" y1="383.74" x2="184" y2="383.74" stroke="#CC79A7" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="383.74" r="4.5" fill="#CC79A7"/>
+<text x="190" y="389.74" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">1 ⋅ 10<tspan font-size="16" dy="-6.8">−10</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="389.74" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">hydrogenatom</text>
+<line x1="150" y1="324.33" x2="184" y2="324.33" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="324.33" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="190" y="330.33" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">4,5 ⋅ 10<tspan font-size="16" dy="-6.8">−7</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="330.33" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">bølgelengde, blått lys</text>
+<line x1="150" y1="258.55" x2="184" y2="258.55" stroke="#009E73" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="258.55" r="4.5" fill="#009E73"/>
+<text x="190" y="264.55" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">5 ⋅ 10<tspan font-size="16" dy="-6.8">−3</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="264.55" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">maur</text>
+<line x1="150" y1="216.98" x2="184" y2="216.98" stroke="#D55E00" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="216.98" r="4.5" fill="#D55E00"/>
+<text x="190" y="222.98" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">1,8 ⋅ 10<tspan font-size="16" dy="-6.8">0</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="222.98" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">menneske</text>
+<line x1="150" y1="165.88" x2="184" y2="165.88" stroke="#009E73" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="165.88" r="4.5" fill="#009E73"/>
+<text x="190" y="171.88" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">2,5 ⋅ 10<tspan font-size="16" dy="-6.8">3</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="171.88" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Galdhøpiggen</text>
+<line x1="150" y1="110.46" x2="184" y2="110.46" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="110.46" r="4.5" fill="var(--fig-blue,#0072B2)"/>
+<text x="190" y="116.46" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">6,4 ⋅ 10<tspan font-size="16" dy="-6.8">6</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="116.46" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">jordradien</text>
+<line x1="150" y1="39.4" x2="184" y2="39.4" stroke="#D55E00" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="150" cy="39.4" r="4.5" fill="#D55E00"/>
+<text x="190" y="45.4" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">1,5 ⋅ 10<tspan font-size="16" dy="-6.8">11</tspan><tspan dy="6.8"> m</tspan></text>
+<text x="306" y="45.4" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">jorda–sola</text>
+<text x="190" y="414" font-size="16" text-anchor="start" fill="var(--fig-ink,#222)">Ett hakk opp: 10 ganger så langt</text>
+</svg>
+    <figcaption>Eksponenten viser størrelsesordenen. Hvert hakk på tallinja er en faktor $10$.</figcaption>
+  </figure>
+  <p>Figuren viser lengder fra et hydrogenatom, ca. $1\cdot 10^{-10}$ m, til avstanden fra jorda til sola, ca. $1{,}5\cdot 10^{11}$ m. Et menneske på ca. $1{,}8\cdot 10^0$ m ligger midt imellom. Hvert hakk opp er ti ganger så langt, så avstanden til sola er omtrent $10^{11}$ ganger så lang som en person er høy.</p>
+  <h5>Regning med standardform</h5>
+  <p>Når vi ganger eller deler, regner vi med tallene foran for seg og med tierpotensene for seg. Tierpotensene tar vi med potensreglene. Havner tallet foran utenfor intervallet fra $1$ til $10$, justerer vi til slutt: $24\cdot 10^3=2{,}4\cdot 10^4$. Når vi legger sammen eller trekker fra, finnes det ingen snarvei med eksponentene. Da skriver vi først begge tallene med samme tierpotens og legger sammen tallene foran.</p>
+  <h5>Prefikser</h5>
+  <p>I naturfag og teknologi bruker vi ofte prefikser i stedet for tierpotenser. Et prefiks står for en bestemt tierpotens, slik at $3\ \text{km}=3\cdot 10^3\ \text{m}$ og $450\ \text{nm}=450\cdot 10^{-9}\ \text{m}=4{,}5\cdot 10^{-7}\ \text{m}$. Prefiksene i tabellen under går i steg på $10^3$.</p>
+  <h5>Gjeldende siffer</h5>
+  <p>Gjeldende siffer viser hvor nøyaktig et tall er. Alle siffer som ikke er null, teller. Nuller mellom slike siffer teller også. Nuller foran det første sifferet som ikke er null, teller ikke, fordi de bare viser hvor kommaet står. Nuller til slutt etter kommaet teller, for de forteller at vi har målt så nøyaktig. Når vi ganger eller deler målte eller avrundede tall, skal svaret ha like mange gjeldende siffer som tallet med færrest. Vi runder av til slutt, ikke underveis. Regner vi med eksakte tall, som $365$ døgn i et år, begrenser ikke de tallene nøyaktigheten.</p>
 </section>
 
-<section class="brok-section" id="stf-regler">
+<section class="brok-section" id="stf-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Standardform, prefikser og gjeldende siffer</h4>
   </div>
   <div class="brok-box brok-box-ok">
-    <strong>Standardform</strong>
-    <p>$a\cdot 10^n$ med $1\leq a\lt 10$ og $n$ helt. Gang og del tallene og potensene hver for seg. Legg sammen bare med samme tierpotens.</p>
+    <strong>Standardform og regneregler</strong>
+    <ul class="brok-list">
+      <li>Standardform: $a\cdot 10^n$ med $1\le a\lt 10$ og $n$ helt. Hvert positivt tall har nøyaktig én standardform.</li>
+      <li>Ganging: $(a\cdot 10^m)\cdot(b\cdot 10^n)=(a\cdot b)\cdot 10^{m+n}$.</li>
+      <li>Deling: $\dfrac{a\cdot 10^m}{b\cdot 10^n}=\dfrac{a}{b}\cdot 10^{m-n}$.</li>
+      <li>Addisjon: $a\cdot 10^n+b\cdot 10^n=(a+b)\cdot 10^n$. Eksponentene må være like.</li>
+      <li>Juster til slutt hvis tallet foran ikke ligger mellom $1$ og $10$.</li>
+    </ul>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -106,11 +236,25 @@
     <h4>Hvorfor stemmer det?</h4>
   </div>
   <h5>Hvorfor flytter tierpotensen kommaet?</h5>
-  <p>Å gange med $10$ flytter kommaet én plass til høyre. Å gange med $10^7$ er å gange med $10$ sju ganger, så kommaet flyttes sju plasser. $10^{-4}=\dfrac{1}{10^4}$, så å gange med $10^{-4}$ er å dele på $10$ fire ganger.</p>
-  <h5>Hvorfor kan vi gange tallene og potensene hver for seg?</h5>
-  <p>Ganging kan gjøres i hvilken som helst rekkefølge. Derfor er $(4\cdot 10^5)\cdot(6\cdot 10^{-2})=(4\cdot 6)\cdot(10^5\cdot 10^{-2})$. Ved pluss går ikke dette, og derfor må tierpotensene være like.</p>
-  <h5>Hvorfor er standardform nyttig for gjeldende siffer?</h5>
-  <p>Tallet $300$ kan ha ett, to eller tre gjeldende siffer. Hvis du skriver $3{,}0\cdot 10^2$, ser alle at det er to.</p>
+  <p>I posisjonssystemet har hvert siffer en verdi som avhenger av plassen. I $352{,}7$ står $3$ for $3\cdot 10^2$, $5$ for $5\cdot 10^1$, $2$ for $2\cdot 10^0$ og $7$ for $7\cdot 10^{-1}$. Ganger vi tallet med $10$, øker hver eksponent med $1$. Hvert siffer rykker da én plass opp, og det ser ut som om kommaet flytter seg én plass til høyre. Å gange med $10^7$ er å gange med $10$ sju ganger. Fordi $10^{-4}=\dfrac{1}{10^4}$, er det å gange med $10^{-4}$ det samme som å dele på $10$ fire ganger.</p>
+  <h5>Hvorfor er standardformen entydig?</h5>
+  <p>Tierpotensene deler de positive tallene i intervaller: fra $10^{-1}$ til $1$, fra $1$ til $10$, fra $10$ til $100$ og så videre. Hvert intervall begynner der det forrige slutter, og de overlapper ikke. Et positivt tall $x$ ligger derfor i nøyaktig ett slikt intervall, altså finnes det nøyaktig ett helt tall $n$ med</p>
+  <div class="brok-math">$10^n\le x\lt 10^{n+1}$</div>
+  <p>Deler vi på $10^n$, får vi $1\le \dfrac{x}{10^n}\lt 10$. Med $a=\dfrac{x}{10^n}$ er altså $x=a\cdot 10^n$ på standardform. Det viser at standardformen finnes.</p>
+  <p>Anta så at det samme tallet har to standardformer, $a\cdot 10^n=b\cdot 10^m$, der $n\lt m$. Deler vi på $10^n$, får vi $a=b\cdot 10^{m-n}$. Her er $b\ge 1$ og $10^{m-n}\ge 10$, så $a\ge 10$. Det strider mot kravet $a\lt 10$. Altså må $n=m$, og da er også $a=b$. Uten kravet til $a$ ville det ikke vært slik, for $45\cdot 10^2$, $4{,}5\cdot 10^3$ og $0{,}45\cdot 10^4$ er samme tall.</p>
+  <h5>Hvorfor kan vi gange og dele tallene og potensene hver for seg?</h5>
+  <p>Faktorer kan stokkes og grupperes som vi vil. Sammen med gangeregelen for potenser gir det</p>
+  <div class="brok-math">$(a\cdot 10^m)\cdot(b\cdot 10^n)=(a\cdot b)\cdot(10^m\cdot 10^n)=(a\cdot b)\cdot 10^{m+n}$</div>
+  <p>Når $1\le a\lt 10$ og $1\le b\lt 10$, er $1\le a\cdot b\lt 100$. Tallet foran blir altså aldri for lite, og blir det for stort, er det nok å flytte kommaet én plass: $a\cdot b=\dfrac{a\cdot b}{10}\cdot 10^1$. Da øker eksponenten med $1$.</p>
+  <p>Deling går på samme måte med delingsregelen:</p>
+  <div class="brok-math">$\dfrac{a\cdot 10^m}{b\cdot 10^n}=\dfrac{a}{b}\cdot\dfrac{10^m}{10^n}=\dfrac{a}{b}\cdot 10^{m-n}$</div>
+  <p>Her er $\dfrac{1}{10}\lt\dfrac{a}{b}\lt 10$. Tallet foran blir aldri for stort, men det kan bli mindre enn $1$. Da skriver vi $\dfrac{a}{b}=\left(10\cdot\dfrac{a}{b}\right)\cdot 10^{-1}$, og eksponenten minker med $1$.</p>
+  <h5>Hvorfor krever addisjon lik eksponent?</h5>
+  <p>Har tallene samme tierpotens, er $10^n$ en felles faktor, og den distributive loven gir</p>
+  <div class="brok-math">$a\cdot 10^n+b\cdot 10^n=(a+b)\cdot 10^n$</div>
+  <p>Med ulike eksponenter finnes ingen slik felles faktor. Det er det samme som i posisjonssystemet, der vi bare kan legge sammen siffer som står på samme plass. I $600\,000+40\,000$ legger vi ikke $6$ og $4$ sammen til $10$ av noe. Vi skriver $6\cdot 10^5+0{,}4\cdot 10^5=6{,}4\cdot 10^5$, akkurat som vi stiller opp tall med enerne under enerne. Summen kan også trenge justering, for eksempel $7\cdot 10^3+5\cdot 10^3=12\cdot 10^3=1{,}2\cdot 10^4$.</p>
+  <h5>Hvorfor bestemmer tallet med færrest gjeldende siffer?</h5>
+  <p>Et målt tall er et avrundet tall. Er en side målt til $5{,}2$ cm, ligger den egentlige lengden mellom $5{,}15$ og $5{,}25$ cm. Er den andre målt til $3{,}47$ cm, ligger den mellom $3{,}465$ og $3{,}475$ cm. Arealet ligger da mellom $5{,}15\cdot 3{,}465\approx 17{,}84$ og $5{,}25\cdot 3{,}475\approx 18{,}24$ cm². Kalkulatoren gir $5{,}2\cdot 3{,}47=18{,}044$, men bare de to første sifrene er til å stole på. Derfor skriver vi $18$ cm², med to gjeldende siffer, like mange som i $5{,}2$.</p>
 </section>
 
 <section class="brok-section" id="stf-eksempler">
@@ -119,57 +263,74 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Skriv $52\,000\,000$ og $0{,}00038$ på standardform.</p>
-    <p><em>Tenk slik:</em> Flytt kommaet til det står ett siffer foran det, og tell plassene.</p>
-    <p>Kommaet flyttes sju plasser til venstre i det første tallet og fire plasser til høyre i det andre.</p>
-    <div class="brok-math">$52\,000\,000=5{,}2\cdot 10^7$</div>
-    <div class="brok-math">$0{,}00038=3{,}8\cdot 10^{-4}$</div>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Skriv $3\,400\,000$ og $0{,}000072$ på standardform.</p>
+    <p><em>Tenk slik:</em> Flytt kommaet til det står ett siffer foran det, og tell plassene. Stort tall gir positiv eksponent, lite tall gir negativ.</p>
+    <p>I det første tallet flyttes kommaet seks plasser mot venstre. I det andre flyttes det fem plasser mot høyre.</p>
+    <div class="brok-math">$3\,400\,000=3{,}4\cdot 10^6$</div>
+    <div class="brok-math">$0{,}000072=7{,}2\cdot 10^{-5}$</div>
+    <p><strong>Svar:</strong> $3{,}4\cdot 10^6$ og $7{,}2\cdot 10^{-5}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Regn ut $(4\cdot 10^5)\cdot(6\cdot 10^{-2})$.</p>
-    <p><em>Tenk slik:</em> Tallene for seg, potensene for seg, og juster til slutt.</p>
-    <div class="brok-math">$(4\cdot 10^5)\cdot(6\cdot 10^{-2})=24\cdot 10^{3}=2{,}4\cdot 10^4$</div>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Skriv $2{,}05\cdot 10^4$ og $9\cdot 10^{-3}$ som vanlige tall.</p>
+    <p><em>Tenk slik:</em> Positiv eksponent flytter kommaet mot høyre, negativ mot venstre. Fyll på med nuller der det trengs.</p>
+    <div class="brok-math">$2{,}05\cdot 10^4=20\,500$</div>
+    <div class="brok-math">$9\cdot 10^{-3}=\dfrac{9}{1000}=0{,}009$</div>
+    <p><strong>Svar:</strong> $20\,500$ og $0{,}009$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Regn ut $\dfrac{6{,}3\cdot 10^8}{9\cdot 10^3}$.</p>
-    <p><em>Tenk slik:</em> $6{,}3:9=0{,}7$, som er mindre enn $1$. Da må du justere.</p>
-    <div class="brok-math">$\dfrac{6{,}3\cdot 10^8}{9\cdot 10^3}=0{,}7\cdot 10^5=7\cdot 10^4$</div>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $(4\cdot 10^5)\cdot(6\cdot 10^{-2})$.</p>
+    <p><em>Tenk slik:</em> Tallene for seg og potensene for seg. Juster til slutt.</p>
+    <div class="brok-math">$(4\cdot 10^5)\cdot(6\cdot 10^{-2})=(4\cdot 6)\cdot 10^{5+(-2)}=24\cdot 10^{3}=2{,}4\cdot 10^4$</div>
+    <p><strong>Svar:</strong> $2{,}4\cdot 10^4$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Regn ut $6\cdot 10^5+4\cdot 10^4$.</p>
-    <p><em>Tenk slik:</em> Skriv $4\cdot 10^4$ med $10^5$.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $\dfrac{6{,}3\cdot 10^8}{9\cdot 10^3}$.</p>
+    <p><em>Tenk slik:</em> $6{,}3:9=0{,}7$, som er mindre enn $1$. Da må vi justere, og eksponenten minker med $1$.</p>
+    <div class="brok-math">$\dfrac{6{,}3\cdot 10^8}{9\cdot 10^3}=\dfrac{6{,}3}{9}\cdot 10^{8-3}=0{,}7\cdot 10^5=7\cdot 10^4$</div>
+    <p><strong>Svar:</strong> $7\cdot 10^4$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $6\cdot 10^5+4\cdot 10^4$ og $8{,}1\cdot 10^{-3}-6\cdot 10^{-4}$.</p>
+    <p><em>Tenk slik:</em> Gjør eksponentene like først. Det er enklest å skrive om tallet med minst eksponent.</p>
     <div class="brok-math">$6\cdot 10^5+4\cdot 10^4=6\cdot 10^5+0{,}4\cdot 10^5=6{,}4\cdot 10^5$</div>
+    <div class="brok-math">$8{,}1\cdot 10^{-3}-6\cdot 10^{-4}=8{,}1\cdot 10^{-3}-0{,}6\cdot 10^{-3}=7{,}5\cdot 10^{-3}$</div>
+    <p><strong>Svar:</strong> $6{,}4\cdot 10^5$ og $7{,}5\cdot 10^{-3}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Bølgelengden til blått lys er omtrent $0{,}00000045$ m. Skriv den på standardform og med et passende prefiks.</p>
-    <p><em>Tenk slik:</em> $10^{-7}$ har ikke eget prefiks, men $10^{-9}$ er nano.</p>
-    <div class="brok-math">$4{,}5\cdot 10^{-7}=450\cdot 10^{-9}$</div>
-    <p>Bølgelengden er $450$ nm.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Bølgelengden til blått lys er omtrent $0{,}00000045$ m. Skriv den på standardform og med et passende prefiks.</p>
+    <p><em>Tenk slik:</em> $10^{-7}$ har ikke eget prefiks, men $10^{-9}$ er nano. Skriv tallet med $10^{-9}$.</p>
+    <div class="brok-math">$0{,}00000045\ \text{m}=4{,}5\cdot 10^{-7}\ \text{m}=450\cdot 10^{-9}\ \text{m}=450\ \text{nm}$</div>
+    <p><strong>Svar:</strong> $4{,}5\cdot 10^{-7}$ m, eller $450$ nm.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> En sykkel triller med farten $2{,}4$ m/s i $125$ s. Hvor langt kommer den?</p>
-    <p><em>Tenk slik:</em> $2{,}4$ har to gjeldende siffer og $125$ har tre. Svaret får to.</p>
-    <p>$2{,}4\cdot 125=300$. Med to gjeldende siffer skriver vi $3{,}0\cdot 10^2$ m.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Ordne fra minst til størst: $3{,}2\cdot 10^{-4}$, $9{,}1\cdot 10^{-5}$, $1{,}5\cdot 10^{-4}$.</p>
-    <p><em>Tenk slik:</em> Minst eksponent betyr minst tall, fordi alle $a$ ligger mellom $1$ og $10$.</p>
-    <p>$10^{-5}$ er minst, så $9{,}1\cdot 10^{-5}$ er minst. Av de to med $10^{-4}$ er $1{,}5$ minst.</p>
-    <div class="brok-math">$9{,}1\cdot 10^{-5}\lt 1{,}5\cdot 10^{-4}\lt 3{,}2\cdot 10^{-4}$</div>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> En sykkel triller med farten $2{,}4$ m/s i $125$ s. Hvor langt kommer den?</p>
+    <p><em>Tenk slik:</em> $2{,}4$ har to gjeldende siffer og $125$ har tre. Svaret skal ha to.</p>
+    <div class="brok-math">$2{,}4\cdot 125=300$</div>
+    <p>Skriver vi bare $300$ m, ser ingen hvor mange siffer som gjelder. På standardform blir det tydelig.</p>
+    <p><strong>Svar:</strong> Sykkelen kommer $3{,}0\cdot 10^2$ m.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $(3\cdot 10^4)^2$ og $\sqrt{1{,}6\cdot 10^{9}}$.</p>
-    <p><em>Tenk slik:</em> Potens av et produkt: hver faktor opphøyes. For roten må eksponenten være et partall, så skriv om først.</p>
-    <div class="brok-math">$(3\cdot 10^4)^2=9\cdot 10^8$</div>
-    <div class="brok-math">$\sqrt{1{,}6\cdot 10^{9}}=\sqrt{16\cdot 10^{8}}=4\cdot 10^{4}$</div>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $(3\cdot 10^4)^2$ og $\sqrt{1{,}6\cdot 10^{9}}$.</p>
+    <p><em>Tenk slik:</em> Potens av et produkt: begge faktorene opphøyes. For roten må eksponenten være et partall, så vi skriver om før vi tar roten.</p>
+    <div class="brok-math">$(3\cdot 10^4)^2=3^2\cdot 10^{4\cdot 2}=9\cdot 10^8$</div>
+    <div class="brok-math">$\sqrt{1{,}6\cdot 10^{9}}=\sqrt{16\cdot 10^{8}}=\sqrt{16}\cdot\sqrt{10^8}=4\cdot 10^{4}$</div>
+    <p><strong>Svar:</strong> $9\cdot 10^8$ og $4\cdot 10^4$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Jorda har masse $5{,}97\cdot 10^{24}$ kg og Månen $7{,}35\cdot 10^{22}$ kg. Hvor mange ganger tyngre er jorda, og hva er den samlede massen?</p>
-    <p><em>Tenk slik:</em> Deling: tall for seg og potenser for seg. Sum: gjør potensene like først.</p>
-    <div class="brok-math">$\dfrac{5{,}97\cdot 10^{24}}{7{,}35\cdot 10^{22}}=0{,}812\ldots\cdot 10^{2}\approx 81{,}2$</div>
-    <div class="brok-math">$5{,}97\cdot 10^{24}+0{,}0735\cdot 10^{24}=6{,}0435\cdot 10^{24}\approx 6{,}04\cdot 10^{24}\ \text{kg}$</div>
-    <p>Jorda er omtrent $81$ ganger tyngre. Begge massene er oppgitt med tre gjeldende siffer, så svarene får også tre.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Jorda har masse $5{,}97\cdot 10^{24}$ kg, og Månen har masse $7{,}35\cdot 10^{22}$ kg. Hvor mange ganger tyngre er jorda, og hva er den samlede massen?</p>
+    <p><em>Tenk slik:</em> Ved deling regner vi tall for seg og potenser for seg. Ved summen må potensene være like først. Begge massene har tre gjeldende siffer.</p>
+    <div class="brok-math">$\dfrac{5{,}97\cdot 10^{24}}{7{,}35\cdot 10^{22}}=\dfrac{5{,}97}{7{,}35}\cdot 10^{2}\approx 0{,}812\cdot 10^{2}=81{,}2$</div>
+    <div class="brok-math">$5{,}97\cdot 10^{24}+7{,}35\cdot 10^{22}=5{,}97\cdot 10^{24}+0{,}0735\cdot 10^{24}=6{,}0435\cdot 10^{24}\approx 6{,}04\cdot 10^{24}$</div>
+    <p><strong>Svar:</strong> Jorda er omtrent $81{,}2$ ganger så tung som Månen, og den samlede massen er omtrent $6{,}04\cdot 10^{24}$ kg.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Ett lysår er strekningen lyset går på ett år. Regn ut ett lysår i meter når lysfarten er $3{,}00\cdot 10^8$ m/s og vi regner med $365$ døgn i året. Stjernen Proxima Centauri er omtrent $4{,}0\cdot 10^{16}$ m unna. Hvor mange lysår er det?</p>
+    <p><em>Tenk slik:</em> Finn antall sekunder i et år først. Tallene $365$, $24$ og $3600$ er eksakte, så det er lysfarten og avstanden som bestemmer antall gjeldende siffer.</p>
+    <div class="brok-math">$365\cdot 24\cdot 3600\ \text{s}=31\,536\,000\ \text{s}\approx 3{,}1536\cdot 10^7\ \text{s}$</div>
+    <div class="brok-math">$3{,}00\cdot 10^8\cdot 3{,}1536\cdot 10^7=9{,}4608\cdot 10^{15}\approx 9{,}46\cdot 10^{15}\ \text{m}$</div>
+    <div class="brok-math">$\dfrac{4{,}0\cdot 10^{16}}{9{,}4608\cdot 10^{15}}\approx 0{,}423\cdot 10^{1}\approx 4{,}2$</div>
+    <p>Vi regner videre med det uavrundede lysåret og runder av til slutt. Avstanden har to gjeldende siffer, så svaret får to.</p>
+    <p><strong>Svar:</strong> Ett lysår er omtrent $9{,}46\cdot 10^{15}$ m, og Proxima Centauri er omtrent $4{,}2$ lysår unna.</p>
   </div>
 </section>
 
@@ -178,32 +339,34 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke har samme verdi. Derfor regner vi ut begge sidene.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å flytte kommaet uten å endre eksponenten.</strong></p>
     <div class="brok-math">$45\cdot 10^3 \neq 4{,}5\cdot 10^3$</div>
-    <p>Venstre side er $45\,000$, høyre side er $4\,500$. Når kommaet flyttes én plass til venstre, må eksponenten øke med $1$: $45\cdot 10^3=4{,}5\cdot 10^4$.</p>
+    <p>Venstre side er $45\,000$, høyre side er $4\,500$. Når tallet foran blir ti ganger mindre, må tierpotensen bli ti ganger større: $45\cdot 10^3=4{,}5\cdot 10^4$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å telle plassene feil i små tall.</strong></p>
     <div class="brok-math">$0{,}0072 \neq 7{,}2\cdot 10^{-2}$</div>
-    <p>$7{,}2\cdot 10^{-2}=0{,}072$. Kommaet må flyttes tre plasser, så $0{,}0072=7{,}2\cdot 10^{-3}$.</p>
+    <p>$7{,}2\cdot 10^{-2}=0{,}072$. Kommaet må flyttes tre plasser for å havne etter $7$, så $0{,}0072=7{,}2\cdot 10^{-3}$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å legge sammen eksponentene ved pluss.</strong></p>
     <div class="brok-math">$2\cdot 10^3+3\cdot 10^4 \neq 5\cdot 10^7$</div>
-    <p>Venstre side er $32\,000$. Riktig er $0{,}2\cdot 10^4+3\cdot 10^4=3{,}2\cdot 10^4$.</p>
+    <p>Venstre side er $2000+30\,000=32\,000$. Riktig er $0{,}2\cdot 10^4+3\cdot 10^4=3{,}2\cdot 10^4$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 4: å glemme å justere til slutt.</strong></p>
-    <p>$(5\cdot 10^3)\cdot(4\cdot 10^2)=20\cdot 10^5$ er riktig regnet, men ikke på standardform. Svaret er $2\cdot 10^6$.</p>
+    <p>$(5\cdot 10^3)\cdot(4\cdot 10^2)=20\cdot 10^5$ er riktig regnet, men ikke på standardform. Svaret skal være $2\cdot 10^6$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å telle nullene foran.</strong></p>
-    <p>$0{,}050$ har to gjeldende siffer, ikke fire. Nullene foran viser bare hvor kommaet står.</p>
+    <p><strong>Feil 5: å sammenligne bare tallet foran.</strong></p>
+    <div class="brok-math">$9{,}1\cdot 10^{-5} \lt 1{,}5\cdot 10^{-4}$</div>
+    <p>Mange tror at venstre side er størst fordi $9{,}1\gt 1{,}5$. Men $-5\lt -4$, så venstre side er $0{,}000091$ og høyre side er $0{,}00015$. Se på eksponenten først.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Er tallet foran tierpotensen minst $1$ og mindre enn $10$? Sammenlign med tallet du startet med. Hvis det var $10$ eller større, skal eksponenten være positiv. Hvis det var mindre enn $1$, skal den være negativ. Hvis det lå mellom $1$ og $10$, er eksponenten $0$.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å skrive av alle sifrene fra kalkulatoren.</strong></p>
+    <p>Et rom er målt til $5{,}8$ m og $3{,}25$ m, og kalkulatoren gir arealet $18{,}85$ m². Svaret ser nøyaktig ut, men $5{,}8$ har bare to gjeldende siffer. Arealet skal derfor oppgis som $19$ m². Rund av i siste steg, ikke underveis.</p>
   </div>
 </section>
 
@@ -212,17 +375,30 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> Skriv tierpotenser med <code>^</code>.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Du må kunne skrive om til og fra standardform, gange, dele og legge sammen for hånd, som i eksempel 1, 3, 5 og 8. Tallene er da valgt slik at regningen går opp.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> Kalkulatoren og GeoGebra viser store tall med <code>E</code>: <code>9.46E15</code> betyr $9{,}46\cdot 10^{15}$. Skriv alltid svaret med tierpotens og desimalkomma i besvarelsen, ikke med <code>E</code>.</p>
   <ul class="brok-list">
-    <li><code>(4*10^5)*(6*10^(-2))</code> gir $24000$.</li>
-    <li>I menyen Innstillinger kan du velge hvor mange desimaler eller gjeldende siffer GeoGebra viser på skjermen.</li>
+    <li>I GeoGebra CAS skriver du $10^n$ som <code>10^n</code> og bruker desimalpunktum. <code>(4*10^5)*(6*10^(-2))</code> gir $24\,000$, som er $2{,}4\cdot 10^4$.</li>
+    <li><code>Numerisk(5.97*10^24/(7.35*10^22), 3)</code> gir $81{,}2$, avrundet til tre gjeldende siffer.</li>
+    <li><code>Numerisk(3.00*10^8*365*24*3600, 3)</code> gir $9{,}46\cdot 10^{15}$, som i eksempel 10.</li>
   </ul>
-  <p><strong>Python.</strong> I Python skrives $4\cdot 10^5$ som <code>4e5</code>, og <code>:.1e</code> viser svaret på standardform med én desimal.</p>
-  <pre><code>print(4e5 * 6e-2, 6.3e8 / 9e3)
-print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
-# 24000.0 70000.0
-# 2.4e+04 3.0e+02</code></pre>
-  <p>Python skriver <code>2.4e+04</code> for $2{,}4\cdot 10^4$. Den siste verdien er svaret i eksempel 6 med to gjeldende siffer.</p>
+  <p><strong>Python.</strong> I Python skriver vi standardform med <code>e</code>, slik at <code>5.97e24</code> er $5{,}97\cdot 10^{24}$. Formatet <code>:.2e</code> gir tre gjeldende siffer på standardform, og <code>:.3g</code> gir tre gjeldende siffer uten tierpotens når tallet ikke er for stort. Python bruker desimalpunktum.</p>
+  <pre><code>jord = 5.97e24
+maane = 7.35e22
+print(f"{4e5 * 6e-2:.1e}")
+print(f"{jord / maane:.3g}")
+print(f"{jord + maane:.2e}")
+# 2.4e+04
+# 81.2
+# 6.04e+24</code></pre>
+  <p>Det neste programmet regner ut eksempel 10. Tallet på sekunder er eksakt, mens lysåret rundes av til tre gjeldende siffer og antall lysår til to.</p>
+  <pre><code>c = 3.00e8
+aar = 365 * 24 * 60 * 60
+lysaar = c * aar
+print(aar, f"{lysaar:.2e}")
+print(f"{4.0e16 / lysaar:.2g}")
+# 31536000 9.46e+15
+# 4.2</code></pre>
 </section>
 
 <section class="brok-section" id="stf-sjekk">
@@ -232,20 +408,28 @@ print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Skriv $0{,}000\,705$ på standardform.</span></summary>
-    <div class="brok-sjekk-svar">$7{,}05\cdot 10^{-4}$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $12\cdot 10^{-3}$ på standardform? Hvis ikke, skriv det om.</span></summary>
+    <div class="brok-sjekk-svar">Nei, fordi $12\ge 10$. Tallet foran blir ti ganger mindre, så eksponenten øker med $1$: $12\cdot 10^{-3}=1{,}2\cdot 10^{-2}$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvor mange gjeldende siffer har $0{,}0300$?</span></summary>
-    <div class="brok-sjekk-svar">Tre: $3$, $0$, $0$. Nullene foran teller ikke, nullene bak teller.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Regn ut $(2{,}5\cdot 10^{-3})\cdot(8\cdot 10^6)$ uten kalkulator.</span></summary>
+    <div class="brok-sjekk-svar">$2{,}5\cdot 8=20$ og $10^{-3}\cdot 10^6=10^3$. Det gir $20\cdot 10^3=2\cdot 10^4$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Regn ut $\dfrac{8\cdot 10^{3}}{2\cdot 10^{-2}}$.</span></summary>
-    <div class="brok-sjekk-svar">$4\cdot 10^{5}$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: Sara skriver $3\cdot 10^4+5\cdot 10^3=8\cdot 10^7$.</span></summary>
+    <div class="brok-sjekk-svar">Hun har lagt sammen tallene og eksponentene. Ved pluss må eksponentene være like: $3\cdot 10^4+0{,}5\cdot 10^4=3{,}5\cdot 10^4$, altså $35\,000$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Er $12\cdot 10^5$ på standardform?</span></summary>
-    <div class="brok-sjekk-svar">Nei, $12$ er større enn $10$. Riktig er $1{,}2\cdot 10^6$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvilket tall er størst, $7\cdot 10^{-6}$ eller $2\cdot 10^{-5}$? Hvordan ser du det raskt?</span></summary>
+    <div class="brok-sjekk-svar">$2\cdot 10^{-5}$ er størst. Begge er på standardform, og $-5\gt -6$, så vi trenger ikke se på tallene foran. Som vanlige tall er de $0{,}000007$ og $0{,}00002$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hvor mange gjeldende siffer har $0{,}0400$ og $5{,}03\cdot 10^6$?</span></summary>
+    <div class="brok-sjekk-svar">Begge har tre. I $0{,}0400$ teller ikke nullene foran $4$, men de to nullene til slutt teller. I $5{,}03\cdot 10^6$ teller nullen mellom $5$ og $3$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">En bakterie er $0{,}0000032$ m lang. Hvilket prefiks passer, og hva blir lengden?</span></summary>
+    <div class="brok-sjekk-svar">$0{,}0000032\ \text{m}=3{,}2\cdot 10^{-6}\ \text{m}$. Faktoren $10^{-6}$ er mikro, så lengden er $3{,}2\ \mu\text{m}$.</div>
   </details>
 </section>
 
@@ -261,18 +445,18 @@ print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.74">Oppgave 1.74</a></td><td>Lite tall på standardform, og deling</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.75">Oppgave 1.75</a></td><td>Sammenligne tall på ulik form</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.76">Oppgave 1.76</a></td><td>Prefiks for $10^{-6}$</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.77">Oppgave 1.77</a></td><td>Standardform i en praktisk situasjon</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.78">Oppgave 1.78</a></td><td>Fra kilogram til gram</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.79">Oppgave 1.79</a></td><td>Deling med standardform</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.74">Oppgave 1.74</a></td><td>Skrive om til standardform og dele</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.75">Oppgave 1.75</a></td><td>Ordne tall etter størrelse</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.76">Oppgave 1.76</a></td><td>Velge et passende prefiks</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.77">Oppgave 1.77</a></td><td>Hjerteslag per måned og gjennom et liv</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.78">Oppgave 1.78</a></td><td>Massen til et elektron i gram</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.79">Oppgave 1.79</a></td><td>Hvor lang tid lyset bruker fra sola</td></tr>
         <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.80">Oppgave 1.80</a></td><td>Telle gjeldende siffer</td></tr>
         <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.81">Oppgave 1.81</a></td><td>Areal med riktig antall gjeldende siffer</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1E har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
+  <p>Oppgave 1.79 ligner eksempel 10, og oppgave 1.81 bygger på feil 6. Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
 </section>
 
 <section class="brok-section" id="stf-oppsummering">
@@ -286,16 +470,18 @@ print(f"{4e5 * 6e-2:.1e}", f"{2.4 * 125:.1e}")
         <tr><th>Situasjon</th><th>Gjør dette</th></tr>
       </thead>
       <tbody>
-        <tr><td>Skrive om</td><td>Ett siffer foran kommaet, tell plassene</td></tr>
-        <tr><td>Gange og dele</td><td>Tallene for seg, potensene for seg, juster</td></tr>
-        <tr><td>Legge sammen</td><td>Samme tierpotens først</td></tr>
-        <tr><td>Avrunde</td><td>Målinger som ganges eller deles: like mange gjeldende siffer som tallet med færrest</td></tr>
+        <tr><td>Skrive på standardform</td><td>Flytt kommaet til ett siffer foran, antall plasser blir eksponenten</td></tr>
+        <tr><td>Sammenligne</td><td>Se på eksponenten først, deretter på tallet foran</td></tr>
+        <tr><td>Gange eller dele</td><td>Tallene for seg, potensene for seg, juster til slutt</td></tr>
+        <tr><td>Legge sammen eller trekke fra</td><td>Gjør eksponentene like først</td></tr>
+        <tr><td>Målte tall</td><td>Like mange gjeldende siffer som tallet med færrest</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>$1\leq a\lt 10$ i $a\cdot 10^n$.</li>
-    <li>Tall mindre enn $1$ har negativ eksponent.</li>
-    <li>Nullene foran teller ikke som gjeldende siffer.</li>
+    <li>Hvert positivt tall har nøyaktig én standardform $a\cdot 10^n$ med $1\le a\lt 10$.</li>
+    <li>Regnereglene for standardform er potensreglene for grunntall $10$.</li>
+    <li>Standardform viser tydelig hvor mange gjeldende siffer et tall har.</li>
   </ul>
+  <p>I 1D og 1E har vi brukt regler og vist hvorfor de gjelder. I <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a> ser vi nærmere på hva et matematisk bevis er, og hvordan vi viser at en påstand gjelder for alle tall, eller at den ikke gjør det.</p>
 </section>

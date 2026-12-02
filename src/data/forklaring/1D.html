@@ -1,10 +1,10 @@
-<p class="brok-lead">En potens er en kort måte å skrive gjentatt ganging på. Med noen få regler kan du forenkle store uttrykk med potenser, regne med null og negative eksponenter, og forstå hva en brøk i eksponenten betyr. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I 1B skrev vi tall som produkter av primtall, og i 1C forkortet vi brøker ved å stryke like faktorer. En potens er en kort skrivemåte for nettopp slike produkter med like faktorer. Her lærer du potensreglene, hvorfor de gjelder, og hvorfor de tvinger fram betydningen av null, negative eksponenter og brøkeksponenter.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#ptn-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#ptn-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#ptn-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#ptn-regler" class="brok-nav-card"><span>4</span>Potensreglene</a>
+  <a href="#ptn-setninger" class="brok-nav-card"><span>4</span>Potensreglene</a>
   <a href="#ptn-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#ptn-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ptn-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å forklare grunntall og eksponent</li>
-    <li>å bruke reglene for ganging, deling og potens av potens</li>
-    <li>å regne med eksponenten $0$ og negative eksponenter</li>
+    <li>å forklare hva grunntall og eksponent er, og å regne ut potenser med negative grunntall</li>
+    <li>å bruke reglene for ganging, deling, potens av potens og potens av produkt og brøk</li>
+    <li>å regne med eksponenten $0$, negative eksponenter og brøkeksponenter</li>
     <li>å skrive tall med samme grunntall før du forenkler</li>
-    <li>å regne med brøkeksponenter som $a^{\frac{1}{2}}=\sqrt{a}$</li>
     <li>å faktorisere ut en felles potens, som i $3^{n+2}-3^n$</li>
+    <li>å utlede potensreglene fra definisjonen og forklare hvorfor $a^0=1$ og $a^{-n}=\dfrac{1}{a^n}$</li>
   </ul>
 </section>
 
@@ -35,9 +35,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Regnerekkefølge og at $-3^2$ ikke er det samme som $(-3)^2$. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
-    <li>Kvadratrot og primtallsfaktorisering. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
-    <li>Brøkregning. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
+    <li>Regnerekkefølge, og at $-3^2$ ikke er det samme som $(-3)^2$. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Kvadratrot og primtallsfaktorisering, for eksempel $72=2^3\cdot 3^2$. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Brøkregning og forkorting ved å stryke felles faktorer. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
   </ul>
 </section>
 
@@ -46,39 +46,71 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: grunntall og eksponent</h5>
-  <p>I $a^n$ er $a$ <strong>grunntallet</strong> og $n$ <strong>eksponenten</strong>. Når $n$ er et naturlig tall, betyr $a^n$ at du ganger $a$ med seg selv $n$ ganger: $2^4=2\cdot 2\cdot 2\cdot 2=16$.</p>
-  <h5>Steg 2: ganging og deling med samme grunntall</h5>
-  <p>$a^3\cdot a^2$ er tre faktorer $a$ og så to til, altså $a^5$. Ved ganging legger du sammen eksponentene. Ved deling stryker du like mange faktorer oppe og nede, så du trekker fra eksponentene.</p>
-  <h5>Steg 3: parenteser</h5>
-  <p>$(a^3)^2=a^3\cdot a^3=a^6$, så ved potens av en potens ganger du eksponentene. En eksponent utenfor en parentes med et produkt eller en brøk gjelder hver faktor inni: $(2x)^3=2^3x^3=8x^3$.</p>
-  <h5>Steg 4: null og negative eksponenter</h5>
-  <p>For $a\neq 0$ er $a^0=1$ og $a^{-n}=\dfrac{1}{a^n}$. En negativ eksponent på en brøk snur brøken: $\left(\dfrac{2}{3}\right)^{-1}=\dfrac{3}{2}$.</p>
-  <h5>Steg 5: samme grunntall</h5>
-  <p>Å legge sammen eller trekke fra eksponentene virker bare når grunntallene er like: $a^m\cdot a^n=a^{m+n}$ og $\dfrac{a^m}{a^n}=a^{m-n}$. Skriv derfor om først: $4=2^2$, $8=2^3$, $9=3^2$, $27=3^3$. Er eksponentene like og grunntallene ulike, bruker du produktregelen: $2^3\cdot 3^3=6^3$.</p>
-  <h5>Steg 6: brøkeksponenter</h5>
-  <p>$a^{\frac{1}{n}}$ er $n$-te roten av $a$, og $a^{\frac{m}{n}}$ er $n$-te roten opphøyd i $m$. Regn helst roten først, så blir tallene små. Her er $a>0$.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: én fast rekkefølge for store potensuttrykk</h5>
-  <p>Store uttrykk blir oversiktlige hvis du alltid går fram på samme måte:</p>
-  <ol class="brok-list">
-    <li>Skriv tallene med primtall som grunntall, for eksempel $8=2^3$ og $9=3^2$.</li>
-    <li>Løs opp parenteser med potens av potens og potens av produkt.</li>
-    <li>Ta ett grunntall om gangen. Legg sammen eksponentene i telleren og trekk fra eksponentene i nevneren.</li>
-    <li>Skriv svaret med positive eksponenter.</li>
-  </ol>
-  <p>Pass på fortegn når grunntallet er negativt. $(-2)^4=16$ og $(-2)^3=-8$: en partallseksponent gir positivt svar, en oddetallseksponent gir negativt. Men $-2^4=-16$, fordi potensen regnes før minus.</p>
-  </div>
+  <h5>Potens som gjentatt ganging</h5>
+  <p>I potensen $a^n$ er $a$ <strong>grunntallet</strong> og $n$ <strong>eksponenten</strong>. Når $n$ er et naturlig tall, betyr $a^n$ et produkt med $n$ like faktorer $a$. Altså er $2^4=2\cdot 2\cdot 2\cdot 2=16$, mens $4^2=4\cdot 4=16$ bare tilfeldigvis gir det samme. Allerede $2^5=32$ og $5^2=25$ viser at grunntall og eksponent ikke kan bytte plass.</p>
+  <p>Eksponenten gjelder bare det som står rett foran den. I $(-2)^4$ er grunntallet $-2$, og fire negative faktorer gir et positivt svar: $(-2)^4=16$. I $-2^4$ er grunntallet $2$, og minustegnet kommer etterpå: $-2^4=-16$. En odde eksponent på et negativt grunntall gir negativt svar, for eksempel $(-2)^3=-8$.</p>
+  <h5>Ganging og deling med samme grunntall</h5>
+  <p>Produktet $a^3\cdot a^2$ består av tre faktorer $a$ og deretter to til. Det er fem faktorer, altså $a^5$. Når grunntallet er det samme, legger vi derfor sammen eksponentene. Ved deling stryker vi like mange faktorer oppe og nede, akkurat som da vi forkortet brøker i 1C. Da står det igjen $\dfrac{a^6}{a^2}=a^4$, og eksponentene er trukket fra hverandre.</p>
+  <h5>Parenteser: potens av potens, produkt og brøk</h5>
+  <p>$(a^3)^2$ betyr $a^3\cdot a^3$, som er $a^6$. Ved potens av en potens ganger vi altså eksponentene. Står det et produkt inni parentesen, skal hver faktor opphøyes: $(2x)^3=2x\cdot 2x\cdot 2x=8x^3$. Det samme gjelder teller og nevner i en brøk, så $\left(\dfrac{x}{2}\right)^3=\dfrac{x^3}{8}$.</p>
+  <h5>Eksponenten null og negative eksponenter</h5>
+  <p>Se på rekka $2^3=8$, $2^2=4$, $2^1=2$. Hver gang eksponenten minker med $1$, deler vi på $2$. Fortsetter vi mønsteret ett steg til, får vi $2^0=2:2=1$. Deretter kommer $2^{-1}=\dfrac{1}{2}$, $2^{-2}=\dfrac{1}{4}$ og $2^{-3}=\dfrac{1}{8}$. Det samme skjer for alle grunntall unntatt $0$. For $a\neq 0$ er $a^0=1$ og $a^{-n}=\dfrac{1}{a^n}$.</p>
+  <figure class="fm-figur" id="fig-1D-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 384" role="img" aria-labelledby="t-1D-1 d-1D-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-1D-1">Potenser av 2 fra 2³ ned til 2⁻³</title>
+<desc id="d-1D-1">Sju søyler fra venstre mot høyre for 2³, 2², 2¹, 2⁰, 2⁻¹, 2⁻² og 2⁻³. Høydene er 8, 4, 2, 1, 1/2, 1/4 og 1/8, tegnet i riktig forhold. Hver søyle er halvparten så høy som søylen til venstre for den. Over søylene står: Ett steg mot høyre, eksponenten minker med 1, og vi deler på 2. Søylen for 2⁰ er grønn og har høyden 1. Søylene for negative eksponenter er oransje og viser at 2⁻ⁿ = 1/2ⁿ.</desc>
+<text x="240" y="24" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Ett steg mot høyre: eksponenten minker med 1,</text>
+<text x="240" y="46" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">og vi deler på 2.</text>
+<line x1="40" y1="62" x2="431" y2="62" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M440 62 L430 66.5 L430 57.5 Z" fill="var(--fig-ink,#222)"/>
+<line x1="16" y1="300" x2="464" y2="300" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<path d="M30 300 L30 100 L66 100 L66 300" fill="var(--fig-blue,#0072B2)" fill-opacity="0.3" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="48" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">3</tspan></text>
+<text x="48" y="360" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<path d="M94 300 L94 200 L130 200 L130 300" fill="var(--fig-blue,#0072B2)" fill-opacity="0.3" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="112" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">2</tspan></text>
+<text x="112" y="360" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<path d="M158 300 L158 250 L194 250 L194 300" fill="var(--fig-blue,#0072B2)" fill-opacity="0.3" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="176" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">1</tspan></text>
+<text x="176" y="360" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<path d="M222 300 L222 275 L258 275 L258 300" fill="#009E73" fill-opacity="0.3" stroke="#009E73" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="240" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">0</tspan></text>
+<text x="240" y="360" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<path d="M286 300 L286 287.5 L322 287.5 L322 300" fill="#D55E00" fill-opacity="0.3" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="304" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">−1</tspan></text>
+<text x="304" y="349.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="304" y="371.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<line x1="297" y1="354.6" x2="311" y2="354.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<path d="M350 300 L350 293.75 L386 293.75 L386 300" fill="#D55E00" fill-opacity="0.3" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="368" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">−2</tspan></text>
+<text x="368" y="349.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="368" y="371.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<line x1="361" y1="354.6" x2="375" y2="354.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<path d="M414 300 L414 296.88 L450 296.88 L450 300" fill="#D55E00" fill-opacity="0.3" stroke="#D55E00" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="432" y="326" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-size="16" dy="-7.2">−3</tspan></text>
+<text x="432" y="349.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="432" y="371.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<line x1="425" y1="354.6" x2="439" y2="354.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+</svg>
+    <figcaption>Hvert steg mot høyre deler på $2$. Derfor er $2^0=1$ og $2^{-n}=\tfrac{1}{2^n}$.</figcaption>
+  </figure>
+  <p>En negativ eksponent betyr altså ikke et negativt tall, men et tall i nevneren. På en brøk snur den negative eksponenten brøken: $\left(\dfrac{2}{3}\right)^{-1}=\dfrac{3}{2}$ og $\left(\dfrac{2}{3}\right)^{-2}=\dfrac{9}{4}$.</p>
+  <h5>Skriv om til samme grunntall</h5>
+  <p>Regelen om å legge sammen eller trekke fra eksponenter virker bare når grunntallene er like. Derfor lønner det seg å skrive tallene som potenser av primtall først: $4=2^2$, $8=2^3$, $16=2^4$, $9=3^2$ og $27=3^3$. Da blir for eksempel $8^2\cdot 4=2^6\cdot 2^2=2^8$. Er grunntallene ulike, men eksponentene like, kan vi i stedet slå sammen grunntallene: $2^3\cdot 3^3=(2\cdot 3)^3=6^3$.</p>
+  <h5>Brøkeksponenter</h5>
+  <p>For $a\gt 0$ er $a^{\frac{1}{2}}=\sqrt{a}$, og generelt er $a^{\frac{1}{n}}$ det positive tallet som opphøyd i $n$ gir $a$. Vi skriver det $\sqrt[n]{a}$. En brøkeksponent $\frac{m}{n}$ betyr at vi tar $n$-te roten og opphøyer i $m$: $8^{\frac{2}{3}}=\left(\sqrt[3]{8}\right)^2=2^2=4$. Ta helst roten først, så blir tallene små.</p>
+  <h5>Store uttrykk og summer av potenser</h5>
+  <p>Et stort potensuttrykk blir oversiktlig når vi går fram i fast rekkefølge. Vi skriver tallene med primtall som grunntall, løser opp parentesene, samler hvert grunntall for seg og skriver til slutt svaret med positive eksponenter. Pass på at reglene bare handler om ganging og deling. For en sum som $a^m+a^n$ finnes det ingen regel. Har leddene en felles potens, kan vi derimot faktorisere: $3^{n+2}-3^n=3^n\cdot 3^2-3^n=3^n(9-1)=8\cdot 3^n$.</p>
 </section>
 
-<section class="brok-section" id="ptn-regler">
+<section class="brok-section" id="ptn-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
     <h4>Potensreglene samlet</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Potensreglene</strong>
-    <p>For $a\neq 0$, $b\neq 0$ og hele tall $m$ og $n$. Brøkeksponenter bruker vi bare når $a>0$.</p>
+    <p>Reglene gjelder for $a\neq 0$, $b\neq 0$ og hele tall $m$ og $n$. Med brøkeksponenter krever vi $a\gt 0$ og $b\gt 0$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -89,11 +121,11 @@
         <tr><td>Ganging</td><td>$a^m\cdot a^n=a^{m+n}$</td><td>$x^2\cdot x^5=x^7$</td></tr>
         <tr><td>Deling</td><td>$\dfrac{a^m}{a^n}=a^{m-n}$</td><td>$\dfrac{y^6}{y^2}=y^4$</td></tr>
         <tr><td>Potens av potens</td><td>$(a^m)^n=a^{m\cdot n}$</td><td>$(x^3)^4=x^{12}$</td></tr>
-        <tr><td>Produkt</td><td>$(a\cdot b)^n=a^n\cdot b^n$</td><td>$(3x)^2=9x^2$</td></tr>
-        <tr><td>Brøk</td><td>$\left(\dfrac{a}{b}\right)^n=\dfrac{a^n}{b^n}$</td><td>$\left(\dfrac{x}{2}\right)^3=\dfrac{x^3}{8}$</td></tr>
-        <tr><td>Null</td><td>$a^0=1$</td><td>$7^0=1$</td></tr>
-        <tr><td>Negativ</td><td>$a^{-n}=\dfrac{1}{a^n}$</td><td>$5^{-2}=\dfrac{1}{25}$</td></tr>
-        <tr><td>Brøkeksponent</td><td>$a^{\frac{1}{n}}=\sqrt[n]{a}$</td><td>$8^{\frac{1}{3}}=2$</td></tr>
+        <tr><td>Potens av produkt</td><td>$(a\cdot b)^n=a^n\cdot b^n$</td><td>$(3x)^2=9x^2$</td></tr>
+        <tr><td>Potens av brøk</td><td>$\left(\dfrac{a}{b}\right)^n=\dfrac{a^n}{b^n}$</td><td>$\left(\dfrac{x}{2}\right)^3=\dfrac{x^3}{8}$</td></tr>
+        <tr><td>Eksponenten null</td><td>$a^0=1$</td><td>$7^0=1$</td></tr>
+        <tr><td>Negativ eksponent</td><td>$a^{-n}=\dfrac{1}{a^n}$</td><td>$5^{-2}=\dfrac{1}{25}$</td></tr>
+        <tr><td>Brøkeksponent</td><td>$a^{\frac{1}{n}}=\sqrt[n]{a}$ og $a^{\frac{m}{n}}=\left(\sqrt[n]{a}\right)^m$</td><td>$8^{\frac{1}{3}}=2$ og $8^{\frac{2}{3}}=4$</td></tr>
       </tbody>
     </table>
   </div>
@@ -104,12 +136,91 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor er $a^0=1$?</h5>
-  <p>Delingsregelen gir $\dfrac{a^3}{a^3}=a^{3-3}=a^0$. Men et tall delt på seg selv er $1$. Hvis regelen skal gjelde også her, må $a^0=1$. Det forutsetter $a\neq 0$, for vi kan ikke dele på $0$.</p>
-  <h5>Hvorfor er $a^{-n}=\dfrac{1}{a^n}$?</h5>
-  <p>$\dfrac{a^2}{a^5}$ gir $a^{2-5}=a^{-3}$ med regelen. Hvis du stryker to faktorer oppe og nede, står det $\dfrac{1}{a^3}$. Begge må være riktige, så $a^{-3}=\dfrac{1}{a^3}$.</p>
-  <h5>Hvorfor er $a^{\frac{1}{2}}=\sqrt{a}$?</h5>
-  <p>Med regelen for potens av potens er $\left(a^{\frac{1}{2}}\right)^2=a^{\frac{1}{2}\cdot 2}=a$. Tallet $a^{\frac{1}{2}}$ ganget med seg selv gir $a$. Vi velger det positive tallet, og det er definisjonen av $\sqrt{a}$.</p>
+  <p>Alt i dette delkapitlet bygger på én definisjon. For et naturlig tall $n$ er</p>
+  <div class="brok-math">$a^n=\underbrace{a\cdot a\cdot \ldots \cdot a}_{n\ \text{faktorer}}$</div>
+  <p>Først utleder vi reglene for naturlige eksponenter. Deretter spør vi hva $a^0$, $a^{-n}$ og $a^{\frac{1}{n}}$ må bety hvis reglene fortsatt skal gjelde.</p>
+  <h5>Ganging: $a^m\cdot a^n=a^{m+n}$</h5>
+  <p>$a^m$ er $m$ faktorer $a$, og $a^n$ er $n$ faktorer $a$. Ganger vi dem, står alle faktorene etter hverandre:</p>
+  <div class="brok-math">$a^m\cdot a^n=\underbrace{a\cdot \ldots \cdot a}_{m}\cdot\underbrace{a\cdot \ldots \cdot a}_{n}=\underbrace{a\cdot \ldots \cdot a}_{m+n}=a^{m+n}$</div>
+  <p>Vi har bare telt faktorer. Derfor gjelder regelen for alle naturlige tall $m$ og $n$, ikke bare for tallene vi har prøvd.</p>
+  <h5>Deling: $\dfrac{a^m}{a^n}=a^{m-n}$</h5>
+  <p>Anta først at $m\gt n$ og $a\neq 0$. Etter gangeregelen er $a^m=a^{m-n}\cdot a^n$, fordi $(m-n)+n=m$. Da kan vi forkorte faktoren $a^n$:</p>
+  <div class="brok-math">$\dfrac{a^m}{a^n}=\dfrac{a^{m-n}\cdot a^n}{a^n}=a^{m-n}$</div>
+  <p>Forkortingen er lov fordi $a^n\neq 0$ når $a\neq 0$. Det er derfor kravet $a\neq 0$ står i regelen.</p>
+  <h5>Potens av potens og potens av produkt</h5>
+  <p>$(a^m)^n$ er $n$ like faktorer $a^m$. Med gangeregelen legger vi sammen $m$ med seg selv $n$ ganger:</p>
+  <div class="brok-math">$(a^m)^n=\underbrace{a^m\cdot a^m\cdot \ldots \cdot a^m}_{n}=a^{m+m+\ldots+m}=a^{m\cdot n}$</div>
+  <p>For $(a\cdot b)^n$ har vi $n$ faktorer $a\cdot b$. Faktorer kan stokkes i vilkårlig rekkefølge, så vi samler alle $a$-ene for seg og alle $b$-ene for seg. Det gir $a^n\cdot b^n$. Brøkregelen følger på samme måte, fordi $\dfrac{a}{b}\cdot\dfrac{a}{b}\cdot\ldots=\dfrac{a\cdot a\cdot\ldots}{b\cdot b\cdot\ldots}$.</p>
+  <h5>Hvorfor må $a^0=1$?</h5>
+  <p>Definisjonen sier ingenting om null faktorer. Vi får altså velge hva $a^0$ skal bety. Men vi vil at gangeregelen fortsatt skal gjelde. Da må</p>
+  <div class="brok-math">$a^m\cdot a^0=a^{m+0}=a^m$</div>
+  <p>Deler vi begge sider på $a^m$, som er ulik $0$, får vi $a^0=1$. Ingen annen verdi får regelen til å virke. Delingsregelen gir det samme: $\dfrac{a^3}{a^3}=a^{3-3}=a^0$, og et tall delt på seg selv er $1$. Argumentet bryter sammen for $a=0$, fordi vi da må dele på $0$. Derfor lar vi $0^0$ være udefinert i 1T.</p>
+  <h5>Hvorfor må $a^{-n}=\dfrac{1}{a^n}$?</h5>
+  <p>Igjen krever vi at gangeregelen skal gjelde, nå med eksponentene $n$ og $-n$:</p>
+  <div class="brok-math">$a^n\cdot a^{-n}=a^{n+(-n)}=a^0=1$</div>
+  <p>Altså er $a^{-n}$ det tallet som ganget med $a^n$ gir $1$. Det er nettopp $\dfrac{1}{a^n}$. Vi kan kontrollere at dette passer med delingsregelen. Etter regelen er $\dfrac{a^2}{a^5}=a^{2-5}=a^{-3}$. Stryker vi to faktorer oppe og nede, står det $\dfrac{1}{a^3}$. Begge veier må gi samme tall, så $a^{-3}=\dfrac{1}{a^3}$.</p>
+  <figure class="fm-figur" id="fig-1D-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" role="img" aria-labelledby="t-1D-2 d-1D-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-1D-2">Potensreglene sett med faktorer</title>
+<desc id="d-1D-2">Øverst: a³ · a² skrives som tre blå faktorer a ganget med to oransje faktorer a. Det blir fem faktorer, så a³ · a² = a³⁺² = a⁵. Nederst: a² delt på a⁵ vises som en brøk med to faktorer a i telleren og fem i nevneren. To faktorer er strøket oppe og to nede, og da står 1 over tre faktorer a igjen, altså 1/a³. Delingsregelen gir a²⁻⁵ = a⁻³. Begge må stemme, så a⁻³ = 1/a³.</desc>
+<text x="16" y="26" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Ganging: tell faktorene, og legg sammen eksponentene.</text>
+<text x="16" y="69" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">3</tspan><tspan dy="8"> ⋅ </tspan><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">2</tspan><tspan dy="8"> =</tspan></text>
+<rect x="112" y="46" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="128" y="68" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="149" y="46" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="165" y="68" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="186" y="46" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="202" y="68" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="228" y="69" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">⋅</text>
+<rect x="238" y="46" width="32" height="32" rx="4" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.6"/>
+<text x="254" y="68" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="275" y="46" width="32" height="32" rx="4" fill="#D55E00" fill-opacity="0.15" stroke="#D55E00" stroke-width="1.6"/>
+<text x="291" y="68" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<text x="319" y="69" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">= <tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">3+2</tspan><tspan dy="8"> = </tspan><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">5</tspan></text>
+<text x="16" y="128" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Deling: stryk like mange faktorer oppe og nede.</text>
+<text x="29.11" y="194" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">2</tspan></text>
+<text x="29.11" y="224.4" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">5</tspan></text>
+<line x1="17.5" y1="200" x2="40.72" y2="200" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="47.22" y="206" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<rect x="151.5" y="160" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="167.5" y="182" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="188.5" y="160" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="204.5" y="182" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="96" y="208" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="112" y="230" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="133" y="208" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="149" y="230" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="170" y="208" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="186" y="230" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="207" y="208" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="223" y="230" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<rect x="244" y="208" width="32" height="32" rx="4" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6"/>
+<text x="260" y="230" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan></text>
+<line x1="92" y1="200" x2="280" y2="200" stroke="var(--fig-ink,#222)" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="148.5" y1="195" x2="186.5" y2="157" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="93" y1="243" x2="131" y2="205" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="185.5" y1="195" x2="223.5" y2="157" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="130" y1="243" x2="168" y2="205" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<text x="288" y="206" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="321.67" y="194" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="321.67" y="224.4" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-8">3</tspan></text>
+<line x1="310.06" y1="200" x2="333.28" y2="200" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="28.99" y="284" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">Regelen gir <tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">2−5</tspan><tspan dy="6.8"> = </tspan><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">−3</tspan><tspan dy="6.8">. Begge må stemme, så </tspan><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">−3</tspan><tspan dy="6.8"> =</tspan></text>
+<text x="433.94" y="273.8" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">1</text>
+<text x="433.94" y="300.54" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">a</tspan><tspan font-size="16" dy="-6.8">3</tspan></text>
+<line x1="423.09" y1="278.9" x2="444.78" y2="278.9" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="446.28" y="284" font-size="17" text-anchor="start" fill="var(--fig-ink,#222)">.</text>
+</svg>
+    <figcaption>Ved ganging teller du faktorene. Ved deling stryker du like mange oppe og nede, og da ser du at $a^{-3}=\tfrac{1}{a^3}$.</figcaption>
+  </figure>
+  <p>Med disse definisjonene gjelder alle reglene også for negative eksponenter. Et eksempel er $a^{-2}\cdot a^{-3}=\dfrac{1}{a^2}\cdot\dfrac{1}{a^3}=\dfrac{1}{a^5}=a^{-5}$, som er det samme som gangeregelen gir: $a^{-2+(-3)}=a^{-5}$.</p>
+  <h5>Hvorfor må $a^{\frac{1}{n}}=\sqrt[n]{a}$?</h5>
+  <p>Nå krever vi at regelen for potens av potens skal gjelde for brøkeksponenter. Da må</p>
+  <div class="brok-math">$\left(a^{\frac{1}{n}}\right)^n=a^{\frac{1}{n}\cdot n}=a^1=a$</div>
+  <p>Altså må $a^{\frac{1}{n}}$ være et tall som opphøyd i $n$ gir $a$. For $a\gt 0$ velger vi det positive tallet, og det er definisjonen av $\sqrt[n]{a}$. Deretter følger $a^{\frac{m}{n}}=\left(a^{\frac{1}{n}}\right)^m=\left(\sqrt[n]{a}\right)^m$ av den samme regelen.</p>
+  <p>Kravet $a\gt 0$ er nødvendig. Hvis vi tillot $a=-8$, ville $(-8)^{\frac{1}{3}}=-2$, mens $(-8)^{\frac{2}{6}}=\left((-8)^2\right)^{\frac{1}{6}}=64^{\frac{1}{6}}=2$. Eksponentene $\frac{1}{3}$ og $\frac{2}{6}$ er like, men svarene er ulike. Reglene ville motsi hverandre.</p>
+  <h5>Hvorfor finnes det ingen regel for $a^m+a^n$?</h5>
+  <p>Alle reglene bygger på at vi teller faktorer. En sum har ledd, ikke faktorer. Et lite tall viser at det ikke går: $2^2+2^3=4+8=12$, mens $2^{2+3}=32$. Det vi kan gjøre, er å faktorisere ut en felles potens, slik som i forklaringen.</p>
 </section>
 
 <section class="brok-section" id="ptn-eksempler">
@@ -118,56 +229,75 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Forenkle $\dfrac{x^4\cdot x^5}{x^6}$.</p>
-    <p><em>Tenk slik:</em> Legg sammen i telleren, trekk fra nevneren.</p>
-    <div class="brok-math">$\dfrac{x^4\cdot x^5}{x^6}=\dfrac{x^9}{x^6}=x^3$</div>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $(-2)^4$, $-2^4$ og $(-2)^3$.</p>
+    <p><em>Tenk slik:</em> Finn grunntallet først. Står minustegnet inni parentesen, er det med i hver faktor.</p>
+    <div class="brok-math">$(-2)^4=(-2)\cdot(-2)\cdot(-2)\cdot(-2)=16$</div>
+    <div class="brok-math">$-2^4=-(2\cdot 2\cdot 2\cdot 2)=-16$</div>
+    <div class="brok-math">$(-2)^3=(-2)\cdot(-2)\cdot(-2)=-8$</div>
+    <p><strong>Svar:</strong> $(-2)^4=16$, $-2^4=-16$ og $(-2)^3=-8$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Forenkle $(3x^2)^3$ og $\left(\dfrac{2}{3}\right)^{-2}$.</p>
-    <p><em>Tenk slik:</em> Eksponenten utenfor gjelder hver faktor. Negativ eksponent snur brøken.</p>
-    <div class="brok-math">$(3x^2)^3=3^3\cdot x^{2\cdot 3}=27x^6$</div>
-    <div class="brok-math">$\left(\dfrac{2}{3}\right)^{-2}=\left(\dfrac{3}{2}\right)^{2}=\dfrac{9}{4}$</div>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Forenkle $\dfrac{x^4\cdot x^5}{x^6}$.</p>
+    <p><em>Tenk slik:</em> Samme grunntall overalt. Legg sammen eksponentene i telleren, og trekk fra eksponenten i nevneren.</p>
+    <div class="brok-math">$\dfrac{x^4\cdot x^5}{x^6}=\dfrac{x^{4+5}}{x^6}=\dfrac{x^9}{x^6}=x^{9-6}=x^3$</div>
+    <p><strong>Svar:</strong> $x^3$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Forenkle $\dfrac{(2a^3b^{-2})^2}{8a^4b^{-1}}$ og skriv svaret med positive eksponenter.</p>
-    <p><em>Tenk slik:</em> Løs opp parentesen, og ta så ett grunntall om gangen.</p>
-    <div class="brok-math">$\dfrac{(2a^3b^{-2})^2}{8a^4b^{-1}}=\dfrac{4a^6b^{-4}}{8a^4b^{-1}}=\dfrac{1}{2}a^{2}b^{-3}=\dfrac{a^2}{2b^3}$</div>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Regn ut $10^{-3}$, $2^{-3}$ og $5^0$.</p>
+    <p><em>Tenk slik:</em> En negativ eksponent flytter potensen ned i nevneren. Eksponenten null gir alltid $1$ når grunntallet ikke er $0$.</p>
+    <div class="brok-math">$10^{-3}=\dfrac{1}{10^3}=\dfrac{1}{1000}=0{,}001$</div>
+    <div class="brok-math">$2^{-3}=\dfrac{1}{2^3}=\dfrac{1}{8}$</div>
+    <p><strong>Svar:</strong> $10^{-3}=0{,}001$, $2^{-3}=\dfrac{1}{8}$ og $5^0=1$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Regn ut $\dfrac{9^3\cdot 3^{-2}}{27}$.</p>
-    <p><em>Tenk slik:</em> Skriv alt med grunntall $3$: $9^3=(3^2)^3=3^6$ og $27=3^3$.</p>
-    <div class="brok-math">$\dfrac{3^6\cdot 3^{-2}}{3^3}=3^{6-2-3}=3^1=3$</div>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Forenkle $(2a^3b^{-2})^3\cdot a^{-5}\cdot b^4$, og skriv svaret med positive eksponenter.</p>
+    <p><em>Tenk slik:</em> Løs opp parentesen først. Eksponenten $3$ gjelder alle tre faktorene, også tallet $2$. Samle så $a$-ene og $b$-ene hver for seg.</p>
+    <div class="brok-math">$(2a^3b^{-2})^3=2^3\cdot a^{3\cdot 3}\cdot b^{-2\cdot 3}=8a^9b^{-6}$</div>
+    <div class="brok-math">$8a^9b^{-6}\cdot a^{-5}\cdot b^4=8a^{9-5}\cdot b^{-6+4}=8a^4b^{-2}=\dfrac{8a^4}{b^2}$</div>
+    <p><strong>Svar:</strong> $\dfrac{8a^4}{b^2}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Regn ut $25^{\frac{3}{2}}$ og $32^{-\frac{1}{5}}$.</p>
-    <p><em>Tenk slik:</em> Roten først. $\sqrt{25}=5$, og femteroten av $32$ er $2$, fordi $2^5=32$.</p>
-    <div class="brok-math">$25^{\frac{3}{2}}=5^3=125$</div>
-    <div class="brok-math">$32^{-\frac{1}{5}}=\dfrac{1}{2}$</div>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $\dfrac{8^2\cdot 4^3}{2^{10}}$.</p>
+    <p><em>Tenk slik:</em> Grunntallene er ulike, men alle er potenser av $2$. Skriv $8=2^3$ og $4=2^2$.</p>
+    <div class="brok-math">$\dfrac{8^2\cdot 4^3}{2^{10}}=\dfrac{(2^3)^2\cdot (2^2)^3}{2^{10}}=\dfrac{2^6\cdot 2^6}{2^{10}}=\dfrac{2^{12}}{2^{10}}=2^2=4$</div>
+    <p><strong>Svar:</strong> $4$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Forenkle $3^{n+2}-3^n$.</p>
-    <p><em>Tenk slik:</em> $3^{n+2}=3^2\cdot 3^n=9\cdot 3^n$. Da har begge leddene faktoren $3^n$.</p>
-    <div class="brok-math">$3^{n+2}-3^n=9\cdot 3^n-3^n=8\cdot 3^n$</div>
-    <p>Sjekk med $n=1$: $3^3-3=24$ og $8\cdot 3=24$.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Regn ut $(-3)^2$, $-3^2$, $(-2)^5$ og $\left(-\dfrac{1}{2}\right)^{-3}$.</p>
-    <p><em>Tenk slik:</em> Er minus inni parentesen, er det en del av grunntallet. Negativ eksponent snur brøken.</p>
-    <div class="brok-math">$(-3)^2=9,\qquad -3^2=-9,\qquad (-2)^5=-32$</div>
-    <div class="brok-math">$\left(-\dfrac{1}{2}\right)^{-3}=(-2)^3=-8$</div>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $27^{\frac{2}{3}}$ og $16^{-\frac{3}{4}}$.</p>
+    <p><em>Tenk slik:</em> Nevneren i eksponenten gir roten, telleren gir potensen. Ta roten først. Minustegnet tar vi til slutt ved å skrive svaret som en brøk.</p>
+    <div class="brok-math">$27^{\frac{2}{3}}=\left(\sqrt[3]{27}\right)^2=3^2=9$</div>
+    <div class="brok-math">$16^{-\frac{3}{4}}=\dfrac{1}{16^{\frac{3}{4}}}=\dfrac{1}{\left(\sqrt[4]{16}\right)^3}=\dfrac{1}{2^3}=\dfrac{1}{8}$</div>
+    <p><strong>Svar:</strong> $27^{\frac{2}{3}}=9$ og $16^{-\frac{3}{4}}=\dfrac{1}{8}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Forenkle $\dfrac{4^3\cdot 8^{-1}}{2^{5}}$.</p>
-    <p><em>Tenk slik:</em> Skriv alt med grunntall $2$: $4^3=(2^2)^3=2^6$ og $8^{-1}=(2^3)^{-1}=2^{-3}$.</p>
-    <div class="brok-math">$\dfrac{2^6\cdot 2^{-3}}{2^5}=2^{6-3-5}=2^{-2}=\dfrac{1}{4}$</div>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> Forenkle $\dfrac{(3x^2y)^2}{(xy^3)^{-1}}$.</p>
+    <p><em>Tenk slik:</em> En negativ eksponent i nevneren betyr at faktoren egentlig hører hjemme i telleren, fordi $\dfrac{1}{c^{-1}}=c$.</p>
+    <div class="brok-math">$(3x^2y)^2=9x^4y^2$</div>
+    <div class="brok-math">$\dfrac{9x^4y^2}{(xy^3)^{-1}}=9x^4y^2\cdot xy^3=9x^{4+1}y^{2+3}=9x^5y^5$</div>
+    <p><strong>Svar:</strong> $9x^5y^5$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Løs likningen $2^{x+1}=32$ og forenkle $\dfrac{2^{n+3}+2^{n}}{9\cdot 2^{n}}$.</p>
-    <p><em>Tenk slik:</em> Skriv begge sider med samme grunntall. Like potenser med samme grunntall har like eksponenter. I brøken faktoriserer du ut $2^n$.</p>
-    <div class="brok-math">$2^{x+1}=2^5 \ \Rightarrow\ x+1=5 \ \Rightarrow\ x=4$</div>
-    <div class="brok-math">$\dfrac{2^{n+3}+2^{n}}{9\cdot 2^{n}}=\dfrac{2^n(2^3+1)}{9\cdot 2^n}=\dfrac{9\cdot 2^n}{9\cdot 2^n}=1$</div>
-    <p>Svaret er $1$ for alle $n$. Sjekk med $n=1$: $\dfrac{16+2}{18}=1$.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Vis at $3^{n+2}-3^n=8\cdot 3^n$ for alle hele tall $n$. Bruk resultatet til å regne ut $\dfrac{3^{n+2}-3^n}{3^{n-1}}$.</p>
+    <p><em>Tenk slik:</em> Det finnes ingen regel for en differanse av potenser. Skriv derfor $3^{n+2}$ som $3^n\cdot 3^2$, og faktoriser ut $3^n$.</p>
+    <div class="brok-math">$3^{n+2}-3^n=3^n\cdot 3^2-3^n\cdot 1=3^n(9-1)=8\cdot 3^n$</div>
+    <div class="brok-math">$\dfrac{3^{n+2}-3^n}{3^{n-1}}=\dfrac{8\cdot 3^n}{3^{n-1}}=8\cdot 3^{n-(n-1)}=8\cdot 3^1=24$</div>
+    <p>Kontroll med $n=1$: $\dfrac{3^3-3^1}{3^0}=\dfrac{27-3}{1}=24$.</p>
+    <p><strong>Svar:</strong> Uttrykket er lik $24$ for alle $n$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Finn $x$ slik at $9^x=27^{x-1}$.</p>
+    <p><em>Tenk slik:</em> Skriv begge sider med grunntall $3$. Når to potenser med samme grunntall er like, må eksponentene være like.</p>
+    <div class="brok-math">$9^x=(3^2)^x=3^{2x}$ og $27^{x-1}=(3^3)^{x-1}=3^{3x-3}$</div>
+    <div class="brok-math">$3^{2x}=3^{3x-3}\;\Rightarrow\; 2x=3x-3\;\Rightarrow\; x=3$</div>
+    <p>Kontroll: $9^3=729$ og $27^{2}=729$.</p>
+    <p><strong>Svar:</strong> $x=3$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Hvilket tall er størst av $2^{100}$, $3^{63}$ og $10^{30}$?</p>
+    <p><em>Tenk slik:</em> Én sammenligning kan vi gjøre for hånd: $2^{10}=1024$ er litt større enn $10^3$. Resten lar vi Python eller CAS regne ut.</p>
+    <div class="brok-math">$2^{100}=\left(2^{10}\right)^{10}=1024^{10}\gt 1000^{10}=\left(10^3\right)^{10}=10^{30}$</div>
+    <p>Med Python, se programmet under Digitale verktøy, får vi $2^{100}\approx 1{,}27\cdot 10^{30}$ og $3^{63}\approx 1{,}14\cdot 10^{30}$. Begge har altså $31$ siffer, men $2^{100}$ er størst.</p>
+    <p><strong>Svar:</strong> $10^{30}\lt 3^{63}\lt 2^{100}$, så $2^{100}$ er størst.</p>
   </div>
 </section>
 
@@ -179,31 +309,33 @@
   <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å gange eksponentene ved ganging.</strong></p>
-    <div class="brok-math">$x^2\cdot x^4 \neq x^8$</div>
-    <p>Prøv med $x=2$. Venstre side er $4\cdot 16=64$, og høyre side er $256$. Riktig er $x^6$.</p>
+    <div class="brok-math">$a^3\cdot a^2 \neq a^6$</div>
+    <p>Med $a=2$ er venstre side $8\cdot 4=32$, mens $2^6=64$. Tell faktorene: tre og to blir fem, så $a^3\cdot a^2=a^5$. Eksponentene ganges bare ved potens av potens, som i $(a^3)^2=a^6$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å ta potensen ledd for ledd.</strong></p>
-    <div class="brok-math">$(a+b)^2 \neq a^2+b^2$</div>
-    <p>Prøv med $a=b=1$. Venstre side er $4$, og høyre side er $2$. Produktregelen gjelder for ganging, ikke for pluss.</p>
+    <p><strong>Feil 2: å ta med minustegnet i potensen uten parentes.</strong></p>
+    <div class="brok-math">$-3^2 \neq 9$</div>
+    <p>Potensen regnes før minustegnet, så $-3^2=-(3\cdot 3)=-9$. Bare $(-3)^2$ er $9$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å gange grunntallene.</strong></p>
-    <div class="brok-math">$2^3\cdot 2^4 \neq 4^7$</div>
-    <p>Grunntallet står uendret: $2^3\cdot 2^4=2^7=128$, mens $4^7=16384$.</p>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å lese negativ eksponent som negativt tall.</strong></p>
-    <div class="brok-math">$a^{-2} \neq -a^2$</div>
-    <p>Prøv med $a=2$. Venstre side er $\dfrac{1}{4}$, og høyre side er $-4$. Negativ eksponent gir en brøk, ikke et negativt tall.</p>
-  </div>
-  <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å glemme at eksponenten gjelder tallet foran.</strong></p>
+    <p><strong>Feil 3: å glemme å opphøye tallet foran.</strong></p>
     <div class="brok-math">$(2x)^3 \neq 2x^3$</div>
-    <p>Prøv med $x=1$. Venstre side er $8$, og høyre side er $2$. I $2x^3$ gjelder eksponenten bare $x$.</p>
+    <p>Med $x=1$ er venstre side $8$ og høyre side $2$. Eksponenten utenfor parentesen gjelder hver faktor inni: $(2x)^3=2^3x^3=8x^3$.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Sett inn et lite tall, som $2$, i det opprinnelige uttrykket og i svaret ditt. Hvis du får samme verdi, er forenklingen trolig riktig.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 4: å tro at negativ eksponent gir negativt tall.</strong></p>
+    <div class="brok-math">$a^{-2} \neq -a^2$</div>
+    <p>Med $a=2$ er $2^{-2}=\dfrac{1}{4}$, mens $-2^2=-4$. En negativ eksponent flytter potensen til nevneren og endrer ikke fortegnet.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 5: å legge sammen eksponentene når grunntallene er ulike.</strong></p>
+    <div class="brok-math">$2^3\cdot 5^3 \neq 10^6$</div>
+    <p>Venstre side er $8\cdot 125=1000=10^3$. Med ulike grunntall og like eksponenter bruker vi produktregelen: $2^3\cdot 5^3=(2\cdot 5)^3=10^3$.</p>
+  </div>
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å lage en regel for summer.</strong></p>
+    <div class="brok-math">$a^2+a^3 \neq a^5$</div>
+    <p>Med $a=2$ er venstre side $4+8=12$, mens $2^5=32$. Potensreglene gjelder bare for ganging og deling. Faktoriser heller: $a^2+a^3=a^2(1+a)$.</p>
   </div>
 </section>
 
@@ -212,17 +344,31 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> CAS forenkler potensuttrykk og regner eksakt.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Potensregning er typisk Del 1-stoff. Du må kunne forenkle uttrykk som i eksempel 2, 4, 5 og 8 for hånd. Kontroller gjerne svaret ved å sette inn et lite tall, for eksempel $a=2$, i både oppgaven og svaret.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS kan du kontrollere forenklinger og regne ut store potenser. Skriv opp kommandoen og svaret i besvarelsen.</p>
   <ul class="brok-list">
-    <li><code>Forenkle((2a^3 b^(-2))^2/(8a^4 b^(-1)))</code> gir $\dfrac{a^2}{2b^3}$.</li>
-    <li><code>25^(3/2)</code> gir $125$.</li>
+    <li><code>Forenkle((2a^3 b^(-2))^3 a^(-5) b^4)</code> gir $\dfrac{8a^4}{b^2}$, som i eksempel 4.</li>
+    <li><code>27^(2/3)</code> gir $9$, og <code>16^(-3/4)</code> gir $\dfrac{1}{8}$, som i eksempel 6.</li>
+    <li><code>Løs(9^x = 27^(x - 1))</code> gir $x=3$, som i eksempel 9.</li>
+    <li><code>2^100</code> gir det eksakte heltallet med $31$ siffer. Med <code>Numerisk(2^100, 3)</code> får du tre gjeldende siffer, $1{,}27\cdot 10^{30}$.</li>
   </ul>
-  <p><strong>Python.</strong> I Python skrives potens med <code>**</code>.</p>
-  <pre><code>print(2**10, 10**3)
-print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
-# 1024 1000
-# 125.0 24 24</code></pre>
-  <p>Den andre linja sjekker eksempel 5 og eksempel 6 med $n=1$. Python skriver <code>125.0</code>, med punktum, fordi $\frac{3}{2}$ blir et desimaltall.</p>
+  <p><strong>Python.</strong> Modulen <code>fractions</code> regner eksakt med brøker, også med negative eksponenter. Programmet kontrollerer eksempel 3, brøken $\left(\dfrac{2}{3}\right)^{-2}$ fra forklaringen og sjekkspørsmål 5.</p>
+  <pre><code>from fractions import Fraction
+
+print(Fraction(2)**-3)
+print(Fraction(2, 3)**-2)
+print(Fraction(3)**-2 + Fraction(2, 3)**-1)
+# 1/8
+# 9/4
+# 29/18</code></pre>
+  <p>Det neste programmet sammenligner tallene i eksempel 10. Python regner eksakt med store heltall, så sammenligningen er sikker.</p>
+  <pre><code>a = 2**100
+b = 3**63
+c = 10**30
+print(a &gt; b, b &gt; c)
+print(len(str(a)), len(str(b)), len(str(c)))
+# True True
+# 31 31 31</code></pre>
 </section>
 
 <section class="brok-section" id="ptn-sjekk">
@@ -232,20 +378,28 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er $x^3\cdot x^{-3}$?</span></summary>
-    <div class="brok-sjekk-svar">$x^0=1$ (når $x\neq 0$).</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hva er grunntallet og eksponenten i $(-5)^3$, og hva er verdien?</span></summary>
+    <div class="brok-sjekk-svar">Grunntallet er $-5$ og eksponenten er $3$. Verdien er $(-5)\cdot(-5)\cdot(-5)=-125$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Er $(a^2)^3$ og $a^{2^3}$ det samme?</span></summary>
-    <div class="brok-sjekk-svar">Nei. $(a^2)^3=a^6$, mens $a^{2^3}=a^8$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Forenkle $\dfrac{a^2\cdot a^{-4}}{a^{-5}}$.</span></summary>
+    <div class="brok-sjekk-svar">$a^{2+(-4)-(-5)}=a^{2-4+5}=a^3$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Regn ut $27^{\frac{2}{3}}$.</span></summary>
-    <div class="brok-sjekk-svar">Tredjeroten av $27$ er $3$, og $3^2=9$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Finn feilen: Jonas skriver $(3x^2)^3=9x^6$.</span></summary>
+    <div class="brok-sjekk-svar">Han har ganget $3$ med $3$ i stedet for å opphøye. Riktig er $(3x^2)^3=3^3\cdot x^{2\cdot 3}=27x^6$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv $\dfrac{1}{x^4}$ som en potens.</span></summary>
-    <div class="brok-sjekk-svar">$x^{-4}$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Hvordan regner du ut $4^3\cdot 8^{-2}$ uten kalkulator?</span></summary>
+    <div class="brok-sjekk-svar">Skriv alt med grunntall $2$: $4^3=2^6$ og $8^{-2}=2^{-6}$. Da er produktet $2^{6-6}=2^0=1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Regn ut $3^{-2}+\left(\dfrac{2}{3}\right)^{-1}$. Hvorfor er $0^{-1}$ ikke definert?</span></summary>
+    <div class="brok-sjekk-svar">$3^{-2}+\left(\dfrac{2}{3}\right)^{-1}=\dfrac{1}{9}+\dfrac{3}{2}=\dfrac{2}{18}+\dfrac{27}{18}=\dfrac{29}{18}$. Tallet $0^{-1}$ måtte vært $\dfrac{1}{0}$, og vi kan ikke dele på $0$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Regn ut $32^{\frac{3}{5}}$ og $\left(\dfrac{1}{4}\right)^{-\frac{1}{2}}$.</span></summary>
+    <div class="brok-sjekk-svar">$32^{\frac{3}{5}}=\left(\sqrt[5]{32}\right)^3=2^3=8$. Den negative eksponenten snur brøken: $\left(\dfrac{1}{4}\right)^{-\frac{1}{2}}=4^{\frac{1}{2}}=2$.</div>
   </details>
 </section>
 
@@ -254,7 +408,7 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1D">1D Potenser</a>.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap1/1D">1D Potenser</a>. Start gjerne med oppgave 1.62 og 1.63 hvis du vil bygge opp fra definisjonen.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
@@ -262,7 +416,7 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
       </thead>
       <tbody>
         <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.54">Oppgave 1.54</a></td><td>Ganging og deling med samme grunntall</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.55">Oppgave 1.55</a></td><td>Negative tall, null og negative eksponenter</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.55">Oppgave 1.55</a></td><td>Negative grunntall, null og negative eksponenter</td></tr>
         <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.56">Oppgave 1.56</a></td><td>Negativ eksponent og brøk som grunntall</td></tr>
         <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.57">Oppgave 1.57</a></td><td>Forenkle et sammensatt uttrykk</td></tr>
         <tr><td><a href="/oppgaver/kap1/1D#oppgave-1.58">Oppgave 1.58</a></td><td>Finn feilene i to løsninger</td></tr>
@@ -284,7 +438,7 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1D har 20 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1E">1E Standardform</a>.</p>
+  <p>Oppgave 1.59 og 1.71 bruker samme grep som eksempel 8. Neste delkapittel er <a href="/oppgaver/kap1/1E">1E Standardform</a>.</p>
 </section>
 
 <section class="brok-section" id="ptn-oppsummering">
@@ -301,14 +455,18 @@ print(25**(3/2), 3**3 - 3**1, 8 * 3**1)
         <tr><td>Ganging, samme grunntall</td><td>Legg sammen eksponentene</td></tr>
         <tr><td>Deling, samme grunntall</td><td>Trekk fra eksponentene</td></tr>
         <tr><td>Potens av potens</td><td>Gang eksponentene</td></tr>
-        <tr><td>Negativ eksponent</td><td>Skriv som brøk</td></tr>
-        <tr><td>Ulike grunntall</td><td>Skriv om til samme grunntall først</td></tr>
+        <tr><td>Parentes med produkt eller brøk</td><td>Opphøy hver faktor, også tallet foran</td></tr>
+        <tr><td>Negativ eksponent</td><td>Skriv som brøk, $a^{-n}=\dfrac{1}{a^n}$</td></tr>
+        <tr><td>Brøkeksponent</td><td>Ta roten først, opphøy etterpå</td></tr>
+        <tr><td>Ulike grunntall</td><td>Skriv om til potenser av primtall først</td></tr>
+        <tr><td>Sum av potenser</td><td>Ingen regel. Faktoriser ut en felles potens</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>$a^0=1$ og $a^{-n}=\dfrac{1}{a^n}$ når $a\neq 0$.</li>
-    <li>Det finnes ingen regel for $a^m+a^n$. Faktoriser heller ut en felles potens.</li>
-    <li>Sjekk med et lite tall.</li>
+    <li>Reglene for naturlige eksponenter følger av at vi teller faktorer.</li>
+    <li>$a^0=1$, $a^{-n}=\dfrac{1}{a^n}$ og $a^{\frac{1}{n}}=\sqrt[n]{a}$ er de eneste definisjonene som lar reglene fortsette å gjelde.</li>
+    <li>Kontroller en forenkling ved å sette inn et lite tall.</li>
   </ul>
+  <p>Med grunntall $10$ gir potensreglene oss et effektivt verktøy for svært store og svært små tall. I <a href="/oppgaver/kap1/1E">1E Standardform</a> skriver vi slike tall som $a\cdot 10^n$ og regner med dem ved hjelp av reglene fra dette delkapitlet.</p>
 </section>

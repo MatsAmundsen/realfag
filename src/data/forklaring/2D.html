@@ -1,10 +1,10 @@
-<p class="brok-lead">Å faktorisere et andregradsuttrykk betyr å skrive det som et produkt. Du har fire verktøy: kvadratsetningene baklengs, to tall med riktig sum og produkt, nullpunkter og fullstendige kvadraters metode. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">Et andregradsuttrykk som $x^2-x-20$ har ingen felles faktor i alle leddene, men det kan likevel skrives som et produkt: $(x-5)(x+4)$. Her lærer du å kjenne igjen hvilken metode som passer, og hvorfor metodene virker. Faktorisert form viser nullpunktene direkte, og den trenger du når du forkorter brøker i 2E og løser likninger i kapittel 3.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#fk-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#fk-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#fk-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#fk-regler" class="brok-nav-card"><span>4</span>Metodene</a>
+  <a href="#fk-setninger" class="brok-nav-card"><span>4</span>Metodene</a>
   <a href="#fk-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#fk-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fk-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,13 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å kjenne igjen fullstendige kvadrater og differanser mellom to kvadrater, og å faktorisere dem</li>
-    <li>å faktorisere $x^2+bx+c$ ved å finne to tall med riktig sum og produkt</li>
-    <li>å faktorisere $ax^2+bx+c$ ved hjelp av nullpunktene</li>
-    <li>å ta ut felles faktor først og å velge riktig metode etterpå</li>
-    <li>å finne tallet som mangler for å få et fullstendig kvadrat</li>
-    <li>å bruke fullstendige kvadraters metode til å faktorisere og til å skrive et uttrykk på formen $(x+p)^2+q$</li>
-    <li>å vite når et uttrykk ikke kan faktoriseres med hele tall, og å kontrollere svaret ved å gange ut</li>
+    <li>å ta ut felles faktor først og så faktorisere videre</li>
+    <li>å faktorisere med kvadratsetningene baklengs</li>
+    <li>å faktorisere $x^2+bx+c$ med sum og produkt</li>
+    <li>å fullføre kvadratet og faktorisere med konjugatsetningen</li>
+    <li>å faktorisere når tallet foran $x^2$ ikke er $1$</li>
+    <li>å avgjøre og begrunne når et uttrykk ikke kan faktoriseres</li>
   </ul>
 </section>
 
@@ -36,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Felles faktor: $ab+ac=a(b+c)$. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
-    <li>De tre kvadratsetningene, både for å gange ut og for å faktorisere. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>. Der faktoriserte du allerede enkle tilfeller. Her går du videre.</li>
-    <li>Å gange ut parenteser og trekke sammen like ledd. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
-    <li>Kvadratrøtter, som du bruker når et tall ikke er et kvadrattall. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Kvadratsetningene og konjugatsetningen. Se <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>.</li>
+    <li>Felles faktor og gruppering. Se <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>.</li>
+    <li>Å gange ut to parenteser. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Kvadratrøtter som $\sqrt{5}$. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
   </ul>
 </section>
 
@@ -48,66 +47,60 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <p>Et <strong>andregradsuttrykk</strong> er et uttrykk som $x^2+5x+6$, med $x^2$ som høyeste potens. Å faktorisere det betyr å finne parenteser som gir uttrykket når du ganger dem ut. Her er $x^2+5x+6=(x+2)(x+3)$.</p>
-  <p>Når du ser et uttrykk, spør deg selv i denne rekkefølgen:</p>
-  <ul class="brok-list">
-    <li><strong>Steg 1.</strong> Finnes det en felles faktor? Ta den ut først.</li>
-    <li><strong>Steg 2.</strong> Har uttrykket to ledd med minus mellom, og er begge kvadrater, som $x^2-25$? Da er det konjugatsetningen baklengs.</li>
-    <li><strong>Steg 3.</strong> Har det tre ledd, og er tallet foran $x^2$ lik $1$? Sjekk om det er et fullstendig kvadrat. Hvis ikke, se etter to tall med riktig sum og produkt.</li>
-    <li><strong>Steg 4.</strong> Hvis tallet foran $x^2$ ikke er $1$, finner du nullpunktene og bruker $a(x-x_1)(x-x_2)$.</li>
-    <li><strong>Steg 5.</strong> Fant du ikke to hele tall? Bruk fullstendige kvadraters metode, eller konkluder at det ikke går med hele tall.</li>
-  </ul>
+  <p>Et <strong>andregradsuttrykk</strong> har formen $ax^2+bx+c$ med $a\neq 0$. Å faktorisere det betyr å skrive det som et produkt av førstegradsfaktorer, for eksempel $x^2+5x+6=(x+2)(x+3)$. Du sjekker alltid ved å gange ut.</p>
+  <h5>Felles faktor først</h5>
+  <p>Start alltid med å se etter en felles faktor. Den gjør tallene mindre og avslører ofte et kjent mønster: $2x^2-18=2(x^2-9)=2(x+3)(x-3)$.</p>
+  <h5>To kvadrater med minus mellom</h5>
+  <p>Er uttrykket en differanse mellom to kvadrater, bruker du konjugatsetningen baklengs. Finn $a$ og $b$ ved å ta kvadratroten av hvert ledd:</p>
+  <div class="brok-math">$x^2-25=(x+5)(x-5) \qquad 4x^2-49=(2x)^2-7^2=(2x+7)(2x-7)$</div>
+  <h5>Fullstendige kvadrater</h5>
+  <p>Er første og siste ledd kvadrater, og er midtleddet det dobbelte produktet av rotene, er uttrykket et <strong>fullstendig kvadrat</strong>. I $x^2-12x+36$ er $x^2$ og $36=6^2$ kvadrater, og $2\cdot x\cdot 6=12x$. Fortegnet på midtleddet bestemmer fortegnet i parentesen:</p>
+  <div class="brok-math">$x^2-12x+36=(x-6)^2$</div>
   <h5>Sum og produkt</h5>
-  <p>Når du ganger ut $(x+p)(x+q)$, får du $x^2+(p+q)x+pq$. Tallet foran $x$ er summen av $p$ og $q$. Konstantleddet er produktet. Når du skal faktorisere $x^2-x-20$, leter du etter to tall med produkt $-20$ og sum $-1$. Tallene $-5$ og $4$ passer. Derfor er uttrykket $(x-5)(x+4)$.</p>
-  <h5>Når tallet foran $x^2$ ikke er 1</h5>
-  <p>For et uttrykk som $3x^2+10x+8$ finner du først nullpunktene, altså løsningene av $3x^2+10x+8=0$. Kall dem $x_1$ og $x_2$. Da er uttrykket lik $a(x-x_1)(x-x_2)$, der $a$ er tallet foran $x^2$. Nullpunktene finner du med abc-formelen, som du lærer i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>. Vi viser der hvorfor dette stemmer.</p>
-  <p>Det finnes også en alternativ måte, ac-metoden. Du multipliserer $a$ med konstantleddet, deler midtleddet i to ledd og grupperer som i 2C. Den er vist som alternativ i Eksempel 4.</p>
-  <h5>Fullstendige kvadraters metode</h5>
-  <p>Noen uttrykk er nesten et fullstendig kvadrat. Uttrykket $x^2+6x$ mangler tallet $9$. Du legger til $9$ og trekker fra $9$, slik at verdien ikke endres. Da får du $(x+3)^2-9$. Dette er en differanse mellom to kvadrater. Da kan du bruke konjugatsetningen.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: hvilken metode skal jeg velge?</h5>
-  <ol class="brok-list">
-    <li>Er det en felles faktor? Ta den ut først, for eksempel $2x^2-18=2(x^2-9)$.</li>
-    <li>Er det to kvadrater med minus imellom? Bruk konjugatsetningen.</li>
-    <li>Er første og siste ledd kvadrater, og er midtleddet det dobbelte produktet? Bruk første eller andre kvadratsetning.</li>
-    <li>Er tallet foran $x^2$ lik $1$ og finner du to heltall med riktig sum og produkt? Bruk sum og produkt.</li>
-    <li>Ellers: fullfør kvadratet, eller finn nullpunktene med abc-formelen (3D og 3F).</li>
-  </ol>
-  </div>
+  <p>Ganger du ut $(x+p)(x+q)$, får du $x^2+(p+q)x+pq$. Tallet foran $x$ er summen av $p$ og $q$, og konstantleddet er produktet. For å faktorisere $x^2-x-20$ leter du derfor etter to hele tall med produkt $-20$ og sum $-1$. Produktet er negativt, så tallene har ulikt fortegn. Paret $-5$ og $4$ passer:</p>
+  <div class="brok-math">$x^2-x-20=(x-5)(x+4)$</div>
+  <p>Er produktet positivt og summen negativ, er begge tallene negative. Er både produktet og summen positive, er begge positive.</p>
+  <h5>Fullføre kvadratet</h5>
+  <p>Mange uttrykk er nesten et fullstendig kvadrat. Uttrykket $x^2+6x$ mangler bare $3^2=9$ for å bli $(x+3)^2$. Vi legger til $9$ og trekker fra $9$, så verdien ikke endres. Da kan vi bruke konjugatsetningen:</p>
+  <div class="brok-math">$x^2+6x-7=(x+3)^2-9-7=(x+3)^2-4^2=(x+3-4)(x+3+4)=(x-1)(x+7)$</div>
+  <p>Tallet du legger til, er alltid kvadratet av halve koeffisienten foran $x$. Metoden virker også når det ikke finnes hele tall med riktig sum og produkt, og den viser når uttrykket ikke kan faktoriseres.</p>
+  <h5>Når tallet foran $x^2$ ikke er $1$</h5>
+  <p>For $3x^2+10x+8$ kan du bruke en variant av gruppering fra 2C. Regn ut $a\cdot c=3\cdot 8=24$, og finn to tall med produkt $24$ og sum $10$. Det er $4$ og $6$. Del midtleddet i to, og grupper:</p>
+  <div class="brok-math">$3x^2+10x+8=3x^2+4x+6x+8=x(3x+4)+2(3x+4)=(3x+4)(x+2)$</div>
+  <p>Den andre måten er å finne nullpunktene $x_1$ og $x_2$, altså løsningene av $ax^2+bx+c=0$. Da er uttrykket $a(x-x_1)(x-x_2)$. Her er nullpunktene $-2$ og $-\tfrac43$, så $3x^2+10x+8=3(x+2)\left(x+\tfrac43\right)=(x+2)(3x+4)$. Nullpunktene finner du generelt med abc-formelen i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</p>
+  <h5>Når det ikke går</h5>
+  <p>Uttrykket $x^2+4$ kan ikke faktoriseres med reelle tall. Det er en <em>sum</em> av to kvadrater, og $x^2+4\geq 4$ for alle $x$. Uttrykket $x^2+6x+4$ kan faktoriseres, men ikke med hele tall: $x^2+6x+4=(x+3)^2-5=\left(x+3-\sqrt{5}\right)\left(x+3+\sqrt{5}\right)$.</p>
 </section>
 
-<section class="brok-section" id="fk-regler">
+<section class="brok-section" id="fk-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Definisjoner og metoder</h4>
+    <h4>Regler og metoder</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Kvadratsetningene baklengs</strong>
-    <div class="brok-math">$a^2+2ab+b^2=(a+b)^2$</div>
-    <div class="brok-math">$a^2-2ab+b^2=(a-b)^2$</div>
-    <div class="brok-math">$a^2-b^2=(a+b)(a-b)$</div>
+    <div class="brok-math">$a^2+2ab+b^2=(a+b)^2 \qquad a^2-2ab+b^2=(a-b)^2 \qquad a^2-b^2=(a+b)(a-b)$</div>
     <strong>Sum og produkt</strong>
     <div class="brok-math">$x^2+(p+q)x+pq=(x+p)(x+q)$</div>
     <strong>Å fullføre kvadratet</strong>
-    <div class="brok-math">$x^2+bx+\left(\tfrac{b}{2}\right)^2=\left(x+\tfrac{b}{2}\right)^2$</div>
+    <div class="brok-math">$x^2+bx=\left(x+\tfrac{b}{2}\right)^2-\left(\tfrac{b}{2}\right)^2$</div>
     <strong>Nullpunktfaktorisering</strong>
-    <div class="brok-math">$ax^2+bx+c=a(x-x_1)(x-x_2)$ når $a\neq 0$ og $x_1$ og $x_2$ er nullpunktene</div>
+    <div class="brok-math">$ax^2+bx+c=a(x-x_1)(x-x_2)$</div>
+    <p>Dette gjelder når $a\neq 0$ og $x_1$ og $x_2$ er nullpunktene til uttrykket. Har uttrykket ingen nullpunkter, kan det ikke faktoriseres i reelle førstegradsfaktorer.</p>
   </div>
-  <p>Her er $a\neq 0$, og $x_1$ og $x_2$ er nullpunktene til $ax^2+bx+c$, altså løsningene av $ax^2+bx+c=0$. Nullpunktfaktorisering er hovedmetoden når tallet foran $x^2$ ikke er $1$. Når $a=1$, er sum og produkt ofte raskere. Hvis $b^2-4ac>0$, er det to ulike nullpunkter. Hvis $b^2-4ac=0$, er $x_1=x_2$, og uttrykket blir $a(x-x_1)^2$. Et eksempel er $4x^2-12x+9=4\left(x-\tfrac{3}{2}\right)^2=(2x-3)^2$. Hvis $b^2-4ac<0$, finnes ingen nullpunkter, og uttrykket kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall. Diskriminanten lærer du i <a href="/oppgaver/kap3/3D">3D ABC-formelen</a>.</p>
-  <p>Et uttrykk $x^2+bx+c$ er et <strong>fullstendig kvadrat</strong> nøyaktig når $c=\left(\tfrac{b}{2}\right)^2$, altså når konstantleddet er kvadratet av halve tallet foran $x$.</p>
-  <p>Et uttrykk som $x^2+9$ kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall. Det samme gjelder $x^2+c$ for alle $c>0$.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Hva ser du?</th><th>Metode</th><th>Eksempel</th></tr>
       </thead>
       <tbody>
-        <tr><td>Felles faktor i alle ledd</td><td>Ta den ut først</td><td>$5x^2-45=5(x^2-9)$</td></tr>
-        <tr><td>To kvadrater med minus</td><td>Konjugatsetningen</td><td>$25y^2-49=(5y-7)(5y+7)$</td></tr>
-        <tr><td>Tallet foran $x^2$ er $1$, og konstantleddet er kvadratet av halve midtleddet</td><td>Kvadratsetningen baklengs</td><td>$x^2+18x+81=(x+9)^2$</td></tr>
-        <tr><td>Tre ledd, tallet foran $x^2$ er $1$, ikke fullstendig kvadrat</td><td>Sum og produkt</td><td>$x^2-x-20=(x-5)(x+4)$</td></tr>
-        <tr><td>Tre ledd, og tallet foran $x^2$ er ikke $1$</td><td>Nullpunktfaktorisering (hovedmetode)</td><td>$3x^2+10x+8=3\left(x+\tfrac{4}{3}\right)(x+2)=(3x+4)(x+2)$</td></tr>
-        <tr><td>Ingen hele tall passer</td><td>Fullføre kvadratet</td><td>$x^2-4x-6=(x-2)^2-10=\left(x-2-\sqrt{10}\right)\left(x-2+\sqrt{10}\right)$</td></tr>
+        <tr><td>Felles faktor i alle ledd</td><td>Ta den ut først</td><td>$2x^2-18=2(x+3)(x-3)$</td></tr>
+        <tr><td>To kvadrater med minus mellom</td><td>Konjugatsetningen</td><td>$x^2-25=(x+5)(x-5)$</td></tr>
+        <tr><td>Kvadrat, dobbelt produkt, kvadrat</td><td>Første eller andre kvadratsetning</td><td>$x^2-12x+36=(x-6)^2$</td></tr>
+        <tr><td>$x^2+bx+c$ med hele tall</td><td>Sum og produkt</td><td>$x^2-x-20=(x-5)(x+4)$</td></tr>
+        <tr><td>Ingen hele tall passer</td><td>Fullfør kvadratet</td><td>$x^2+6x+4=(x+3)^2-5$</td></tr>
+        <tr><td>Tallet foran $x^2$ er ikke $1$</td><td>$ac$-metoden eller nullpunkter</td><td>$3x^2+10x+8=(3x+4)(x+2)$</td></tr>
+        <tr><td>Sum av to kvadrater</td><td>Kan ikke faktoriseres</td><td>$x^2+4$</td></tr>
       </tbody>
     </table>
   </div>
@@ -118,12 +111,12 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Sum og produkt</h5>
-  <p>Vi ganger ut og trekker sammen:</p>
+  <h5>Faktorisering er utganging baklengs</h5>
+  <p>Alle metodene bygger på identiteter du allerede har bevist. Kvadratsetningene ble bevist i 2B, og de gjelder begge veier. Sum og produkt kommer av å gange ut:</p>
   <div class="brok-math">$(x+p)(x+q)=x^2+qx+px+pq=x^2+(p+q)x+pq$</div>
-  <p>Faktoriseringen er altså dette baklengs. Fortegnene til $p$ og $q$ følger av konstantleddet. Hvis konstantleddet er positivt, har $p$ og $q$ samme fortegn. Hvis det er negativt, har de ulike fortegn.</p>
-  <h5>Fullføre kvadratet med areal</h5>
-  <p>Et kvadrat med side $x+3$ har areal $(x+3)^2=x^2+6x+9$. Det består av et kvadrat $x^2$, to rektangler $3x$ og et lite hjørnekvadrat $3\cdot 3=9$. Fjerner du hjørnekvadratet, blir arealet $x^2+6x$. Altså er $x^2+6x=(x+3)^2-9$. Figuren gir mening når $x>0$, men likheten gjelder for alle $x$, som algebraen under viser.</p>
+  <p>Finner du $p$ og $q$ slik at $p+q=b$ og $pq=c$, har du derfor skrevet $x^2+bx+c$ som et produkt. Ganger du ut og får det du startet med, er faktoriseringen riktig.</p>
+  <h5>Fullføre kvadratet</h5>
+  <p>Første kvadratsetning gir $\left(x+\tfrac{b}{2}\right)^2=x^2+bx+\left(\tfrac{b}{2}\right)^2$. Trekker vi fra $\left(\tfrac{b}{2}\right)^2$ på begge sider, får vi regelen. Figuren viser det for $b=6$. Kvadratet med side $x+3$ består av $x^2$, to rektangler $3x$ og et hjørne $9$. Tar vi bort hjørnet, står $x^2+6x$ igjen.</p>
   <figure class="fm-figur" id="fig-2D-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 408" role="img" aria-labelledby="t-2D-1 d-2D-1" style="max-width:100%;height:auto">
 <title id="t-2D-1">Fullføre kvadratet med areal</title>
@@ -170,15 +163,14 @@
 </svg>
     <figcaption>Kvadratet med side x + 3 uten hjørnekvadratet 9 har areal x² + 6x.</figcaption>
   </figure>
-  <p>Med algebra: $(x+3)^2-9=(x+3-3)(x+3+3)=x(x+6)$. Det er det samme som å sette $x$ utenfor parentes i $x^2+6x$. Derfor er det en kontroll.</p>
-  <h5>Hvorfor $x^2+4$ ikke kan skrives som et produkt av to førstegradsuttrykk med reelle tall</h5>
-  <p>Anta at $x^2+4=(x+p)(x+q)$. Da må $p+q=0$ og $pq=4$. Fra $p+q=0$ følger $q=-p$. Da er $pq=-p^2$. Men $-p^2$ er aldri positiv. Derfor kan det ikke bli $4$. Det finnes ingen slike reelle tall.</p>
-  <h5>Når bare kvadratrøtter hjelper</h5>
-  <p>Uttrykket $x^2-4x-6$ har ingen hele tall med produkt $-6$ og sum $-4$. Hvis du prøver alle par, får du summene $-5$, $5$, $-1$ og $1$. Med fullstendige kvadraters metode går det likevel. Tallet $10$ er ikke et kvadrattall, men $\sqrt{10}$ finnes og kan brukes:</p>
-  <div class="brok-math">$x^2-4x-6=(x-2)^2-4-6=(x-2)^2-10=\left(x-2-\sqrt{10}\right)\left(x-2+\sqrt{10}\right)$</div>
-  <div class="brok-box brok-box-tip">
-    <strong>Kontroller alltid ved å gange ut.</strong> En faktorisering er riktig bare hvis du får det opprinnelige uttrykket tilbake.
-  </div>
+  <h5>Hvorfor nullpunktene gir faktorene</h5>
+  <p>Fullfører vi kvadratet i $x^2+bx+c$, får vi</p>
+  <div class="brok-math">$x^2+bx+c=\left(x+\tfrac{b}{2}\right)^2-d \qquad \text{der}\quad d=\left(\tfrac{b}{2}\right)^2-c$</div>
+  <p>Nå er det tre muligheter. Er $d\gt 0$, er $d=\left(\sqrt{d}\right)^2$, og konjugatsetningen gir</p>
+  <div class="brok-math">$x^2+bx+c=\left(x+\tfrac{b}{2}-\sqrt{d}\right)\left(x+\tfrac{b}{2}+\sqrt{d}\right)$</div>
+  <p>Et produkt er null når en av faktorene er null. Nullpunktene er derfor $x_1=-\tfrac{b}{2}+\sqrt{d}$ og $x_2=-\tfrac{b}{2}-\sqrt{d}$, og uttrykket er $(x-x_1)(x-x_2)$. Er $d=0$, er uttrykket $\left(x+\tfrac{b}{2}\right)^2$ med ett nullpunkt. Er $d\lt 0$, er uttrykket et kvadrat pluss et positivt tall. Da er det aldri null, og det kan ikke ha noen faktor $(x-r)$, for da ville $x=r$ vært et nullpunkt. Står det et tall $a\neq 1$ foran $x^2$, tar du ut $a$ først: $ax^2+bx+c=a\left(x^2+\tfrac{b}{a}x+\tfrac{c}{a}\right)$. Slik får du $a(x-x_1)(x-x_2)$.</p>
+  <h5>Hvorfor $ac$-metoden virker</h5>
+  <p>Anta at $ax^2+bx+c=(px+r)(qx+s)$. Ganger vi ut, er $a=pq$, $b=ps+qr$ og $c=rs$. Tallene $ps$ og $qr$ har summen $b$ og produktet $ps\cdot qr=pq\cdot rs=ac$. Det er de to tallene du leter etter når du deler midtleddet. Grupperingen setter så faktorene sammen igjen.</p>
 </section>
 
 <section class="brok-section" id="fk-eksempler">
@@ -186,77 +178,67 @@
     <div class="brok-num">6</div>
     <h4>Gjennomgåtte eksempler</h4>
   </div>
-  <h5>Kvadratsetningene baklengs</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Faktoriser a) $x^2+18x+81$ og b) $25y^2-49$.</p>
-    <p><em>Tenk slik:</em> I a) er $81=9^2$, og midtleddet er $2\cdot x\cdot 9=18x$. I b) er begge leddene kvadrater, med minus mellom.</p>
-    <div class="brok-math">a) $x^2+18x+81=(x+9)^2$</div>
-    <div class="brok-math">b) $25y^2-49=(5y)^2-7^2=(5y-7)(5y+7)$</div>
-  </div>
-  <h5>Sum og produkt</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Faktoriser a) $x^2-x-20$, b) $x^2+9x+14$ og c) $x^2+10x+16$.</p>
-    <p><em>Tenk slik:</em> Skriv opp par av faktorer til konstantleddet og se på summen. For $-20$ er parene $(1,-20)$, $(-1,20)$, $(2,-10)$, $(-2,10)$, $(4,-5)$ og $(-4,5)$. Summene er $-19$, $19$, $-8$, $8$, $-1$ og $1$. Vi vil ha $-1$.</p>
-    <div class="brok-math">a) $x^2-x-20=(x-5)(x+4)$</div>
-    <div class="brok-math">b) $x^2+9x+14=(x+2)(x+7)$, fordi $2\cdot 7=14$ og $2+7=9$</div>
-    <div class="brok-math">c) $x^2+10x+16=(x+2)(x+8)$, fordi $2\cdot 8=16$ og $2+8=10$</div>
-    <p>Uttrykket i c) er det samme som i 2B, der du så at det ikke er et fullstendig kvadrat. Det kan likevel faktoriseres.</p>
-  </div>
-  <h5>Felles faktor først</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Faktoriser a) $5x^2-45$, b) $4x^2-24x+36$ og c) $2x^2+10x-28$.</p>
-    <p><em>Tenk slik:</em> Ta ut felles faktor først. Da blir det som er igjen, enklere å faktorisere.</p>
-    <div class="brok-math">a) $5x^2-45=5(x^2-9)=5(x-3)(x+3)$</div>
-    <div class="brok-math">b) $4x^2-24x+36=4(x^2-6x+9)=4(x-3)^2$</div>
-    <div class="brok-math">c) $2x^2+10x-28=2(x^2+5x-14)=2(x+7)(x-2)$</div>
-  </div>
-  <h5>Når tallet foran $x^2$ ikke er 1</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Faktoriser $3x^2+10x+8$.</p>
-    <p><em>Tenk slik:</em> Finn nullpunktene med abc-formelen. Her er $a=3$, $b=10$ og $c=8$. Sett så inn i $a(x-x_1)(x-x_2)$.</p>
-    <div class="brok-math">$x=\dfrac{-10\pm\sqrt{10^2-4\cdot 3\cdot 8}}{2\cdot 3}=\dfrac{-10\pm\sqrt{100-96}}{2\cdot 3}=\dfrac{-10\pm 2}{6}$</div>
-    <div class="brok-math">$x_1=-\dfrac{4}{3}\quad\text{og}\quad x_2=-2$</div>
-    <div class="brok-math">$3x^2+10x+8=3\left(x+\dfrac{4}{3}\right)(x+2)=(3x+4)(x+2)$</div>
-    <p>Faktoren $3$ ganges inn i den første parentesen: $3\left(x+\tfrac{4}{3}\right)=3x+4$.</p>
-    <p>Sjekk: $(3x+4)(x+2)=3x^2+6x+4x+8=3x^2+10x+8$.</p>
-    <p><strong>Alternativ måte (ac-metoden).</strong> Produktet av $3$ og $8$ er $24$. To tall med produkt $24$ og sum $10$ er $4$ og $6$. Del midtleddet i to og grupper.</p>
-    <div class="brok-math">$3x^2+10x+8=3x^2+4x+6x+8=x(3x+4)+2(3x+4)=(3x+4)(x+2)$</div>
-    <p>Begge metodene gir samme svar.</p>
-  </div>
-  <h5>Fullstendige kvadraters metode</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Hvilket tall mangler i a) $x^2-10x+\square$ og b) $x^2+3x+\square$?</p>
-    <p><em>Tenk slik:</em> Halver tallet foran $x$ og kvadrer det.</p>
-    <div class="brok-math">a) $\left(\tfrac{-10}{2}\right)^2=(-5)^2=25$, så $x^2-10x+25=(x-5)^2$</div>
-    <div class="brok-math">b) $\left(\tfrac{3}{2}\right)^2=\tfrac{9}{4}$, så $x^2+3x+\tfrac{9}{4}=\left(x+\tfrac{3}{2}\right)^2$</div>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Faktoriser $x^2-49$.</p>
+    <p><em>Tenk slik:</em> To ledd med minus mellom, og $49=7^2$. Det er konjugatsetningen baklengs.</p>
+    <div class="brok-math">$x^2-49=x^2-7^2=(x+7)(x-7)$</div>
+    <p><strong>Svar:</strong> $(x+7)(x-7)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Faktoriser $x^2+10x+9$ ved å fullføre kvadratet.</p>
-    <p><em>Tenk slik:</em> Halvparten av $10$ er $5$, og $5^2=25$. Legg til og trekk fra $25$. Bruk så konjugatsetningen.</p>
-    <div class="brok-math">$x^2+10x+9=(x+5)^2-25+9=(x+5)^2-16=(x+5-4)(x+5+4)=(x+1)(x+9)$</div>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Faktoriser $x^2-12x+36$.</p>
+    <p><em>Tenk slik:</em> Første og siste ledd er kvadrater av $x$ og $6$. Midtleddet må da være $2\cdot 6\cdot x=12x$, og det stemmer. Minus i midtleddet gir andre kvadratsetning.</p>
+    <div class="brok-math">$x^2-12x+36=x^2-2\cdot 6\cdot x+6^2=(x-6)^2$</div>
+    <p><strong>Svar:</strong> $(x-6)^2$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> Faktoriser $x^2-4x-6$.</p>
-    <p><em>Tenk slik:</em> Det finnes ingen hele tall med produkt $-6$ og sum $-4$. Fullfør kvadratet. Tallet $10$ er ikke et kvadrattall. Derfor får svaret en kvadratrot.</p>
-    <div class="brok-math">$x^2-4x-6=(x-2)^2-4-6=(x-2)^2-10=\left(x-2-\sqrt{10}\right)\left(x-2+\sqrt{10}\right)$</div>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Faktoriser $x^2+8x+15$.</p>
+    <p><em>Tenk slik:</em> To tall med produkt $15$ og sum $8$. Begge er positive. Prøv faktorparene til $15$: $1\cdot 15$ og $3\cdot 5$.</p>
+    <div class="brok-math">$3\cdot 5=15 \qquad 3+5=8 \qquad x^2+8x+15=(x+3)(x+5)$</div>
+    <p>Kontroll: $(x+3)(x+5)=x^2+5x+3x+15=x^2+8x+15$.</p>
+    <p><strong>Svar:</strong> $(x+3)(x+5)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> Skriv $2x^2+8x+3$ på formen $a(x+p)^2+q$.</p>
-    <p><em>Tenk slik:</em> Sett $2$ utenfor de to første leddene. Fullfør kvadratet inni parentesen. Husk at det som trekkes fra inni, også ganges med $2$.</p>
-    <div class="brok-math">$2x^2+8x+3=2(x^2+4x)+3=2\big((x+2)^2-4\big)+3=2(x+2)^2-8+3=2(x+2)^2-5$</div>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $x^2-2x-24$.</p>
+    <p><em>Tenk slik:</em> Produktet $-24$ er negativt, så tallene har ulikt fortegn. Summen $-2$ er negativ, så det negative tallet er størst i tallverdi. Faktorparene til $24$ er $1\cdot 24$, $2\cdot 12$, $3\cdot 8$ og $4\cdot 6$.</p>
+    <div class="brok-math">$-6\cdot 4=-24 \qquad -6+4=-2 \qquad x^2-2x-24=(x-6)(x+4)$</div>
+    <p><strong>Svar:</strong> $(x-6)(x+4)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> Kan a) $x^2-16$ og b) $x^2+16$ faktoriseres?</p>
-    <p><em>Tenk slik:</em> Se på fortegnet mellom kvadratene.</p>
-    <div class="brok-math">a) $x^2-16=(x-4)(x+4)$</div>
-    <p>b) Nei. $x^2+16$ kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Faktoriser $3x^3-12x$ så langt som mulig.</p>
+    <p><em>Tenk slik:</em> Felles faktor først. Se så om det som blir igjen, er et kjent mønster.</p>
+    <div class="brok-math">$3x^3-12x=3x(x^2-4)=3x(x+2)(x-2)$</div>
+    <p><strong>Svar:</strong> $3x(x+2)(x-2)$</p>
   </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Faktoriser $x^4-16$ så langt det går med reelle tall.</p>
-    <p><em>Tenk slik:</em> $x^4=(x^2)^2$ og $16=4^2$. Bruk konjugatsetningen, og se etter om en av faktorene kan faktoriseres videre.</p>
-    <div class="brok-math">$x^4-16=(x^2-4)(x^2+4)=(x-2)(x+2)(x^2+4)$</div>
-    <p>$x^2+4$ kan ikke faktoriseres med reelle tall, fordi $x^2+4$ aldri blir $0$.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $x^2-4x-21$ ved å fullføre kvadratet. Kontroller med sum og produkt.</p>
+    <p><em>Tenk slik:</em> Halvparten av $-4$ er $-2$, og $(-2)^2=4$. Legg til og trekk fra $4$.</p>
+    <div class="brok-math">$x^2-4x-21=(x-2)^2-4-21=(x-2)^2-25=(x-2)^2-5^2$</div>
+    <div class="brok-math">$=(x-2-5)(x-2+5)=(x-7)(x+3)$</div>
+    <p>Kontroll: $-7\cdot 3=-21$ og $-7+3=-4$.</p>
+    <p><strong>Svar:</strong> $(x-7)(x+3)$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Faktoriser $x^2+6x+4$, om mulig.</p>
+    <p><em>Tenk slik:</em> Faktorparene til $4$ er $1\cdot 4$ og $2\cdot 2$, og ingen av dem har sum $6$. Fullfør kvadratet og se om resten er positiv eller negativ.</p>
+    <div class="brok-math">$x^2+6x+4=(x+3)^2-9+4=(x+3)^2-5=(x+3)^2-\left(\sqrt{5}\right)^2$</div>
+    <div class="brok-math">$=\left(x+3-\sqrt{5}\right)\left(x+3+\sqrt{5}\right)$</div>
+    <p>Uttrykket kan faktoriseres, men ikke med hele tall. Nullpunktene er $-3+\sqrt{5}$ og $-3-\sqrt{5}$.</p>
+    <p><strong>Svar:</strong> $\left(x+3-\sqrt{5}\right)\left(x+3+\sqrt{5}\right)$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Faktoriser $2x^2+x-6$.</p>
+    <p><em>Tenk slik:</em> Tallet foran $x^2$ er $2$. Bruk $ac$-metoden: $a\cdot c=2\cdot(-6)=-12$. Finn to tall med produkt $-12$ og sum $1$. Det er $4$ og $-3$.</p>
+    <div class="brok-math">$2x^2+x-6=2x^2+4x-3x-6=2x(x+2)-3(x+2)=(x+2)(2x-3)$</div>
+    <p>Kontroll med nullpunkter: $x=-2$ og $x=\tfrac32$ gir $2(x+2)\left(x-\tfrac32\right)=(x+2)(2x-3)$.</p>
+    <p><strong>Svar:</strong> $(x+2)(2x-3)$</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Faktoriser $x^4-13x^2+36$ fullstendig, og kontroller med CAS.</p>
+    <p><em>Tenk slik:</em> Uttrykket har bare $x^4$, $x^2$ og et tall. Skriv $u=x^2$, så får du et andregradsuttrykk i $u$.</p>
+    <div class="brok-math">$u^2-13u+36=(u-4)(u-9) \qquad -4\cdot(-9)=36,\ \ -4+(-9)=-13$</div>
+    <div class="brok-math">$x^4-13x^2+36=(x^2-4)(x^2-9)=(x+2)(x-2)(x+3)(x-3)$</div>
+    <p>I GeoGebra CAS gir <code>Faktoriser(x^4-13x^2+36)</code> de samme fire faktorene, eventuelt i en annen rekkefølge. Kontroll med $x=1$: $1-13+36=24$ og $3\cdot(-1)\cdot 4\cdot(-2)=24$.</p>
+    <p><strong>Svar:</strong> $(x+2)(x-2)(x+3)(x-3)$</p>
   </div>
 </section>
 
@@ -266,34 +248,33 @@
     <h4>Typiske feil</h4>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: feil fortegn i et fullstendig kvadrat.</strong></p>
-    <div class="brok-math">$x^2-12x+36 \neq (x+6)^2$</div>
-    <p>Midtleddet er negativt. Derfor må det være andre kvadratsetning: $x^2-12x+36=(x-6)^2$. Prøv med $x=1$. Venstre side er $25$, og den gale høyresiden gir $49$.</p>
+    <p><strong>Feil 1: å stoppe etter felles faktor.</strong></p>
+    <p>$5x^2-20=5(x^2-4)$ er riktig, men ikke ferdig. Parentesen er en differanse mellom kvadrater. Fullstendig faktorisert er $5(x+2)(x-2)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å tro at alt med kvadrater først og sist er et fullstendig kvadrat.</strong></p>
-    <div class="brok-math">$x^2+14x+36 \neq (x+6)^2$</div>
-    <p>Midtleddet må være $2\cdot 6\cdot x=12x$, men det er $14x$. Prøv med $x=1$. Venstre side er $51$, og den gale høyresiden gir $49$.</p>
+    <p><strong>Feil 2: å faktorisere en sum av kvadrater.</strong></p>
+    <div class="brok-math">$x^2+9\neq (x+3)(x-3) \qquad x^2+9\neq (x+3)^2$</div>
+    <p>Ganger du ut, får du $x^2-9$ og $x^2+6x+9$. Uttrykket $x^2+9$ er aldri null og kan ikke faktoriseres med reelle tall.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: å tro at $x^2+25$ kan faktoriseres.</strong></p>
-    <div class="brok-math">$x^2+25 \neq (x+5)(x+5)$</div>
-    <p>Produktet $(x+5)(x+5)$ er $x^2+10x+25$. Prøv med $x=1$. Venstre side er $26$, og den gale høyresiden gir $36$. Heller ikke $(x+5)(x-5)=x^2-25$ passer.</p>
+    <p><strong>Feil 3: å se bare på første og siste ledd.</strong></p>
+    <div class="brok-math">$x^2+14x+36\neq (x+6)^2$</div>
+    <p>Midtleddet i $(x+6)^2$ må være $2\cdot 6\cdot x=12x$, men det er $14x$. Uttrykket er ikke et fullstendig kvadrat. Fullfører du kvadratet, får du $(x+7)^2-13$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å glemme felles faktor.</strong></p>
-    <div class="brok-math">$3x^2-27 \neq (x-3)(x+3)$</div>
-    <p>Faktoren $3$ mangler. Riktig er $3x^2-27=3(x-3)(x+3)$. Prøv med $x=1$. Venstre side er $-24$, og den gale høyresiden gir $-8$.</p>
+    <p><strong>Feil 4: feil fortegn i sum og produkt.</strong></p>
+    <div class="brok-math">$x^2-x-20\neq (x+5)(x-4)$</div>
+    <p>Produktet er riktig, men summen $5+(-4)=1$ gir $+x$. Kontroller summen også: $(x-5)(x+4)$ gir $-5+4=-1$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å bytte fortegn på tallene i sum og produkt.</strong></p>
-    <div class="brok-math">$x^2-x-20 \neq (x+5)(x-4)$</div>
-    <p>Produktet er riktig ($-20$), men summen er $+1$, ikke $-1$. Riktig er $(x-5)(x+4)$. Prøv med $x=1$. Venstre side er $-20$, og den gale høyresiden gir $-18$.</p>
+    <p><strong>Feil 5: å glemme $a$ foran nullpunktfaktorene.</strong></p>
+    <div class="brok-math">$2x^2+x-6\neq (x+2)\left(x-\tfrac32\right)$</div>
+    <p>Ganger du ut høyre side, starter den med $x^2$, ikke $2x^2$. Riktig er $2(x+2)\left(x-\tfrac32\right)=(x+2)(2x-3)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 6: å glemme å trekke fra når du fullfører kvadratet.</strong></p>
-    <div class="brok-math">$x^2+10x+9 \neq (x+5)^2+9$</div>
-    <p>Siden $(x+5)^2=x^2+10x+25$, må du trekke fra $25$: $x^2+10x+9=(x+5)^2-16$. Prøv med $x=0$. Venstre side er $9$, og den gale høyresiden gir $34$.</p>
+    <div class="brok-math">$x^2+6x-7\neq (x+3)^2-7$</div>
+    <p>$(x+3)^2$ inneholder $+9$ som ikke var der fra før. Det må trekkes fra igjen: $x^2+6x-7=(x+3)^2-9-7=(x+3)^2-16$.</p>
   </div>
 </section>
 
@@ -302,21 +283,34 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere det du har faktorisert for hånd.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Skriv hvilken metode du bruker, for eksempel «sum og produkt: $-5\cdot 4=-20$ og $-5+4=-1$». Kontroller ved å gange ut. Tallene i Del 1 er valgt slik at sum og produkt, kvadratsetningene eller fullføring av kvadratet går greit for hånd.</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
-    <li><code>Faktoriser(x^2-x-20)</code> gir et uttrykk lik $(x-5)(x+4)$.</li>
-    <li><code>RegnUt((3x+4)(x+2))</code> ganger ut og gir et uttrykk lik $3x^2+10x+8$.</li>
-    <li>For $x^2-4x-6$ finnes ingen faktorisering med hele tall. Kommandoen <code>Faktoriser</code> faktoriserer bare med rasjonale tall. <code>IFaktoriser</code> tar også med irrasjonale tall som $\sqrt{10}$. Det er slik oppgave 2.36 beskriver verktøyene.</li>
+    <li><code>Faktoriser(x^2-x-20)</code> gir $(x-5)(x+4)$.</li>
+    <li><code>Faktoriser(x^4-13x^2+36)</code> gir $(x-3)(x-2)(x+2)(x+3)$, som i eksempel 9.</li>
+    <li><code>Faktoriser(x^2+6x+4)</code> gir uttrykket uendret tilbake, fordi <code>Faktoriser</code> bare bruker rasjonale tall. <code>IFaktoriser(x^2+6x+4)</code> tar med røtter og gir $\left(x+3-\sqrt{5}\right)\left(x+3+\sqrt{5}\right)$.</li>
+    <li><code>Faktoriser(x^2+4)</code> gir også uttrykket tilbake. Her finnes det ingen reell faktorisering.</li>
   </ul>
-  <p>CAS kan skrive faktorene i en annen rekkefølge enn du ville gjort.</p>
-  <p><strong>Python.</strong> Programmet leter etter to hele tall med produkt $-20$ og sum $-1$. Hvert par vises to ganger, én gang for hver rekkefølge.</p>
-  <pre><code>c = -20
-b = -1
-for p in range(-20, 21):
-    if p != 0 and c % p == 0:
-        q = c // p
-        if p + q == b:
-            print(p, q)   # -5 4  og  4 -5</code></pre>
+  <p><strong>Del 2: Python.</strong> Funksjonen <code>sum_produkt</code> leter etter hele tall $p\le q$ med $p+q=s$ og $pq=c$. En tom liste betyr at det ikke finnes slike tall. SymPy-funksjonen <code>factor</code> faktoriserer, og med <code>extension=sqrt(5)</code> kan den bruke $\sqrt{5}$.</p>
+  <pre><code>from sympy import symbols, factor, sqrt
+
+def sum_produkt(s, c):
+    par = []
+    for p in range(-abs(c), abs(c) + 1):
+        if p != 0 and c % p == 0:
+            q = c // p
+            if p + q == s and p &lt;= q:
+                par.append((p, q))
+    return par
+
+print(sum_produkt(-1, -20))   # [(-5, 4)]
+print(sum_produkt(8, 15))     # [(3, 5)]
+print(sum_produkt(6, 4))      # []
+
+x = symbols('x')
+print(factor(x**2 - 4*x - 21))                  # (x - 7)*(x + 3)
+print(factor(x**2 + 6*x + 4, extension=sqrt(5)))  # (x - sqrt(5) + 3)*(x + sqrt(5) + 3)</code></pre>
+  <p>Den tredje linjen viser at $x^2+6x+4$ ikke kan faktoriseres med hele tall, som i eksempel 7.</p>
 </section>
 
 <section class="brok-section" id="fk-sjekk">
@@ -326,20 +320,28 @@ for p in range(-20, 21):
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Faktoriser $x^2-7x+12$.</span></summary>
-    <div class="brok-sjekk-svar">To tall med sum $-7$ og produkt $12$: $-3$ og $-4$. Svaret er $(x-3)(x-4)$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Hvilken type uttrykk er $x^2-18x+81$? Faktoriser.</span></summary>
+    <div class="brok-sjekk-svar">Et fullstendig kvadrat: $81=9^2$ og $2\cdot 9\cdot x=18x$. Minus i midtleddet gir $(x-9)^2$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Faktoriser $3x^2-12$.</span></summary>
-    <div class="brok-sjekk-svar">$3(x^2-4)=3(x-2)(x+2)$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Faktoriser $x^2+3x-10$.</span></summary>
+    <div class="brok-sjekk-svar">To tall med produkt $-10$ og sum $3$: $5$ og $-2$. Svaret er $(x+5)(x-2)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Hvilket tall mangler for at $x^2+8x+\square$ skal bli et fullstendig kvadrat?</span></summary>
-    <div class="brok-sjekk-svar">$\left(\dfrac{8}{2}\right)^2=16$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Faktoriser $4x^2-1$.</span></summary>
+    <div class="brok-sjekk-svar">$4x^2-1=(2x)^2-1^2=(2x+1)(2x-1)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Kan $x^2+2x+5$ faktoriseres med reelle tall?</span></summary>
-    <div class="brok-sjekk-svar">Nei. $x^2+2x+5=(x+1)^2+4$, som aldri blir $0$.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev skriver $x^2-5x+6=(x+2)(x+3)$.</span></summary>
+    <div class="brok-sjekk-svar">Produktet $6$ stemmer, men summen $2+3=5$ gir $+5x$. Begge tallene må være negative: $(x-2)(x-3)$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Hvilket tall må stå i $\square$ for at $x^2+12x+\square$ skal bli et fullstendig kvadrat?</span></summary>
+    <div class="brok-sjekk-svar">Kvadratet av halve koeffisienten: $\left(\tfrac{12}{2}\right)^2=36$. Da er $x^2+12x+36=(x+6)^2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Kan $x^2+2x+5$ faktoriseres med reelle tall? Begrunn.</span></summary>
+    <div class="brok-sjekk-svar">Nei. $x^2+2x+5=(x+1)^2+4$, som alltid er minst $4$. Uttrykket har ingen nullpunkter og derfor ingen faktor $(x-r)$.</div>
   </details>
 </section>
 
@@ -348,28 +350,28 @@ for p in range(-20, 21):
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2D">2D Faktorisering</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2D">2D Faktorisering</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.10">Oppgave 2.10</a></td><td>Kvadratsetninger baklengs og felles faktor</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.11">Oppgave 2.11</a></td><td>Faktorisere med hele tall, hvis det er mulig</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.25">Ekstraøving 1 (2.25)</a></td><td>Kjenne igjen typen</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.26">Ekstraøving 2 (2.26)</a></td><td>Faktorisere, eller forklare hvorfor det ikke går</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.47">Ekstraøving 3 (2.47)</a></td><td>Faktorisere andregradsuttrykk, også med tall foran $x^2$</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.48">Ekstraøving 4 (2.48)</a></td><td>Felles faktor først, så videre</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.49">Ekstraøving 5 (2.49)</a></td><td>Fullstendig kvadrat og å fylle inn tallet</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.50">Ekstraøving 6 (2.50)</a></td><td>Blandet faktorisering</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.30">Ekstraøving 7 (2.30)</a></td><td>Fullstendige kvadraters metode med areal</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.10">Oppgave 2.10</a></td><td>Kvadratsetningene baklengs og «fyll inn tallet»</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.11">Oppgave 2.11</a></td><td>Faktorisere med hele tall hvis det er mulig</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.25">Ekstraøving 1 (2.25)</a></td><td>Tre grunnleggende typer</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.26">Ekstraøving 2 (2.26)</a></td><td>Mulig eller ikke mulig</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.47">Ekstraøving 3 (2.47)</a></td><td>Kjenne igjen typen, også med $a\neq 1$</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.48">Ekstraøving 4 (2.48)</a></td><td>Felles faktor først</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.49">Ekstraøving 5 (2.49)</a></td><td>Fullstendig kvadrat</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.50">Ekstraøving 6 (2.50)</a></td><td>Velg metode selv</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.30">Ekstraøving 7 (2.30)</a></td><td>Fullføre kvadratet og konjugatsetningen</td></tr>
         <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.31">Ekstraøving 8 (2.31)</a></td><td>Skrive på formen $a(x+p)^2+q$</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.36">Ekstraøving 9 (2.36)</a></td><td>CAS i GeoGebra</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.36">Ekstraøving 9 (2.36)</a></td><td>CAS: Faktoriser og IFaktoriser</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP7">Øveprøve 2.OP7</a></td><td>Fullstendig kvadrat, uten hjelpemidler</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2D har 11 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Faktorisering brukes videre i <a href="/oppgaver/kap2/2E">2E Algebraiske brøker</a> og i <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a>.</p>
 </section>
 
 <section class="brok-section" id="fk-oppsummering">
@@ -377,26 +379,12 @@ for p in range(-20, 21):
     <div class="brok-num">✓</div>
     <h4>Oppsummering</h4>
   </div>
-  <div class="brok-table-wrap">
-    <table class="brok-table">
-      <thead>
-        <tr><th>Metode</th><th>Formel</th><th>Merk deg</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Fullstendig kvadrat</td><td>$a^2\pm 2ab+b^2=(a\pm b)^2$</td><td>Midtleddet er $2ab$</td></tr>
-        <tr><td>Differanse mellom kvadrater</td><td>$a^2-b^2=(a+b)(a-b)$</td><td>Minus mellom</td></tr>
-        <tr><td>Sum og produkt</td><td>$x^2+(p+q)x+pq=(x+p)(x+q)$</td><td>Sjekk fortegn</td></tr>
-        <tr><td>Nullpunktfaktorisering (hovedmetode)</td><td>$ax^2+bx+c=a(x-x_1)(x-x_2)$</td><td>Husk $a\neq 0$. Når $b^2-4ac=0$, blir det $a(x-x_1)^2$. Ikke mulig med reelle tall når $b^2-4ac<0$</td></tr>
-        <tr><td>Fullføre kvadratet</td><td>$x^2+bx=\left(x+\tfrac{b}{2}\right)^2-\left(\tfrac{b}{2}\right)^2$</td><td>Legg til og trekk fra</td></tr>
-      </tbody>
-    </table>
-  </div>
   <ul class="brok-list">
-    <li>Ta ut felles faktor først.</li>
-    <li>For $x^2+bx+c$ virker kvadratsetningen bare når konstantleddet er kvadratet av halve tallet foran $x$.</li>
-    <li>Et uttrykk som $x^2+9$ kan ikke skrives som et produkt av to førstegradsuttrykk med reelle tall.</li>
-    <li>Er diskriminanten negativ, kan uttrykket ikke skrives som et produkt av to førstegradsuttrykk med reelle tall.</li>
-    <li>Hvis ingen hele tall passer, kan fullstendige kvadraters metode gi faktorer med kvadratrot.</li>
-    <li>Kontroller alltid ved å gange ut.</li>
+    <li>Se først etter felles faktor. Se så etter to kvadrater med minus mellom, eller et fullstendig kvadrat.</li>
+    <li>For $x^2+bx+c$: finn to tall med sum $b$ og produkt $c$.</li>
+    <li>Fullfør kvadratet når ingen hele tall passer: $x^2+bx=\left(x+\tfrac{b}{2}\right)^2-\left(\tfrac{b}{2}\right)^2$.</li>
+    <li>Er tallet foran $x^2$ ikke $1$, bruk $ac$-metoden eller $a(x-x_1)(x-x_2)$.</li>
+    <li>Har uttrykket ingen nullpunkter, kan det ikke faktoriseres. Kontroller alltid ved å gange ut.</li>
   </ul>
+  <p>Faktorisert form brukes straks i 2E, der du forkorter algebraiske brøker. I <a href="/oppgaver/kap3/3C">3C Andregradslikninger</a> og <a href="/oppgaver/kap3/3F">3F Funksjoner og nullpunktfaktorisering</a> bruker du den til å løse likninger og finne nullpunkter.</p>
 </section>

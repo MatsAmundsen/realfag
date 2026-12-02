@@ -1,10 +1,10 @@
-<p class="brok-lead">For å forkorte en brøk trenger du den største felles faktoren til teller og nevner. For å legge sammen brøker trenger du en felles nevner. Her lærer du å finne begge, og du får alle reglene for brøkregning samlet. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">Brøker dukker opp overalt i 1T: i likninger, i funksjonsuttrykk og i sannsynlighet. For å forkorte en brøk trenger vi den største felles faktoren til teller og nevner, og for å legge sammen brøker trenger vi en felles nevner. Begge deler finner vi med primtallsfaktoriseringen fra 1B, og i dette delkapitlet begrunner vi også hvorfor brøkreglene ser ut som de gjør.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#fob-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#fob-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#fob-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#fob-regler" class="brok-nav-card"><span>4</span>Regler</a>
+  <a href="#fob-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#fob-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#fob-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fob-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,10 +20,10 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å finne største felles faktor (SFF) med Euklids algoritme og med primtallsfaktorisering</li>
+    <li>å finne største felles faktor (SFF) med primtallsfaktorisering og med Euklids algoritme</li>
     <li>å finne minste felles multiplum (MFM) og bruke det som fellesnevner</li>
-    <li>å utvide og forkorte brøker</li>
-    <li>å legge sammen, trekke fra, gange og dele brøker</li>
+    <li>å utvide og forkorte brøker og forklare hvorfor verdien ikke endres</li>
+    <li>å legge sammen, trekke fra, gange og dele brøker og begrunne reglene</li>
     <li>å regne med blandede tall, negative tall og enkle algebraiske brøker</li>
   </ul>
 </section>
@@ -34,8 +34,9 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Primtallsfaktorisering. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
-    <li>Rasjonale tall og regnerekkefølge. Se <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>.</li>
+    <li>Primtallsfaktorisering, som i <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>. Der faktoriserte vi blant annet $252=2^2\cdot 3^2\cdot 7$.</li>
+    <li>Rasjonale tall, fortegnsregler og regnerekkefølge fra <a href="/oppgaver/kap1/1A">1A Tallmengder og regneregler</a>. Der så vi også at deling på $0$ ikke er definert, og derfor kan en nevner aldri være $0$.</li>
+    <li>Den distributive loven $a(b+c)=ab+ac$.</li>
   </ul>
 </section>
 
@@ -44,44 +45,66 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <h5>Steg 1: SFF og MFM</h5>
-  <p>En <strong>faktor</strong> i et tall går opp i tallet. Et <strong>multiplum</strong> av et tall er tallet ganget med et helt tall. Den største faktoren to tall har felles, kalles SFF. Det minste tallet begge går opp i, kalles MFM. Med primtallsfaktorisering finner du SFF ved å ta med hver felles primfaktor så mange ganger som den står i <em>begge</em> tallene. For MFM tar du med hver primfaktor så mange ganger som den står i det tallet der den står flest ganger.</p>
-  <h5>Steg 2: Euklids algoritme</h5>
-  <p>Del det største tallet på det minste og finn resten. Del så det minste tallet på resten. Fortsett til resten blir $0$. Tallet du delte på i det siste steget, er SFF.</p>
-  <h5>Steg 3: utvide og forkorte</h5>
-  <p>Hvis du ganger teller og nevner med samme tall, <strong>utvider</strong> du brøken. Hvis du deler begge på samme tall, <strong>forkorter</strong> du. Verdien endres ikke. Hvis du deler på SFF av teller og nevner, er brøken forkortet så langt det går.</p>
-  <h5>Steg 4: pluss og minus</h5>
-  <p>Brøkene må ha samme nevner. Bruk MFM av nevnerne som fellesnevner, utvid hver brøk, og legg sammen eller trekk fra tellerne. Nevneren står uendret.</p>
-  <h5>Steg 5: gange og dele</h5>
-  <p>Gang teller med teller og nevner med nevner. Å dele på en brøk er det samme som å gange med den omvendte brøken, der teller og nevner har byttet plass. Et blandet tall som $2\tfrac{1}{4}$ betyr $2+\dfrac{1}{4}$. Skriv det om til en uekte brøk før du regner.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: SFF forkorter, MFM legger sammen</h5>
-  <p>Primtallsfaktorene til to tall gir både SFF og MFM. Skriv $84=2^2\cdot 3\cdot 7$ og $36=2^2\cdot 3^2$. SFF tar med de primfaktorene som finnes i <em>begge</em> tallene, med den laveste eksponenten: $2^2\cdot 3=12$. MFM tar med <em>alle</em> primfaktorene, med den høyeste eksponenten: $2^2\cdot 3^2\cdot 7=252$. Det gjelder alltid at $\text{SFF}\cdot\text{MFM}=a\cdot b$. Her er $12\cdot 252=3024=84\cdot 36$.</p>
-  <p>Du kan alltid bruke produktet av nevnerne som fellesnevner. MFM gir bare mindre tall underveis og mindre å forkorte til slutt. Ved ganging og deling trenger du ingen fellesnevner i det hele tatt. Der forkorter du på kryss før du ganger.</p>
-  </div>
+  <h5>Faktorer, multipler, SFF og MFM</h5>
+  <p>Et tall $d$ er en <strong>faktor</strong> i $a$ hvis $d$ går opp i $a$. Faktorene i $12$ er $1, 2, 3, 4, 6$ og $12$. Et <strong>multiplum</strong> av $a$ er $a$ ganget med et naturlig tall, så multiplene av $12$ er $12, 24, 36, \ldots$ Den største faktoren to tall har felles, kaller vi <strong>største felles faktor</strong>, SFF. Det minste tallet som begge tallene går opp i, kaller vi <strong>minste felles multiplum</strong>, MFM.</p>
+  <p>Primtallsfaktoriseringen gir begge. Vi ser på $84=2^2\cdot 3\cdot 7$ og $36=2^2\cdot 3^2$. SFF tar med de primfaktorene som finnes i <em>begge</em> tallene, med den laveste eksponenten: $2^2\cdot 3=12$. MFM tar med <em>alle</em> primfaktorene, med den høyeste eksponenten: $2^2\cdot 3^2\cdot 7=252$.</p>
+  <figure class="fm-figur" id="fig-1C-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 306" role="img" aria-labelledby="t-1C-1 d-1C-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-1C-1">SFF og MFM av 84 og 36 med primfaktorer</title>
+<desc id="d-1C-1">To sirkler som overlapper. Den venstre sirkelen hører til 84 = 2² · 3 · 7, og den høyre til 36 = 2² · 3². I overlappen står primfaktorene som begge tallene har felles: 2, 2 og 3. Bare i den venstre sirkelen står 7, og bare i den høyre står 3. Under står at SFF er produktet av faktorene i overlappen, 2 · 2 · 3 = 12, og at MFM er produktet av alle faktorene i figuren, 7 · 2 · 2 · 3 · 3 = 252.</desc>
+<circle cx="180" cy="145" r="95" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
+<circle cx="300" cy="145" r="95" fill="#D55E00" fill-opacity="0.12" stroke="#D55E00" stroke-width="2"/>
+<text x="130" y="34" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">84 = 2<tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> ⋅ 3 ⋅ 7</tspan></text>
+<text x="350" y="34" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">36 = 2<tspan font-size="16" dy="-7.2">2</tspan><tspan dy="7.2"> ⋅ 3</tspan><tspan font-size="16" dy="-7.2">2</tspan></text>
+<text x="240" y="116" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="240" y="152" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">2</text>
+<text x="240" y="188" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="130" y="152" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">7</text>
+<text x="350" y="152" font-size="22" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="240" y="272" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">SFF: tallene i overlappen, 2 ⋅ 2 ⋅ 3 = 12</text>
+<text x="240" y="298" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">MFM: alle tallene, 7 ⋅ 2 ⋅ 2 ⋅ 3 ⋅ 3 = 252</text>
+</svg>
+    <figcaption>Primfaktorene til $84$ og $36$. Overlappen gir SFF $=2\cdot 2\cdot 3=12$, og alle faktorene til sammen gir MFM $=252$.</figcaption>
+  </figure>
+  <p>Overlappen i figuren er det tallene har felles, og det gir SFF. Alt som står i figuren til sammen, gir MFM.</p>
+  <h5>Euklids algoritme</h5>
+  <p>Store tall er tungvinte å faktorisere. Da bruker vi heller <strong>Euklids algoritme</strong>: Vi deler det største tallet på det minste og finner resten. Så deler vi det minste tallet på resten, og fortsetter slik til resten blir $0$. Tallet vi delte på i det siste steget, er SFF. For $84$ og $36$ får vi $84=2\cdot 36+12$ og $36=3\cdot 12+0$, så SFF er $12$.</p>
+  <h5>Hva en brøk betyr</h5>
+  <p>Brøken $\dfrac{a}{b}$ betyr $a$ deler som hver er $\dfrac{1}{b}$ av en hel. Den betyr også $a:b$, fordi brøkstreken er et deletegn. En brøk der telleren er mindre enn nevneren, er en <strong>ekte brøk</strong>. Ellers er den <strong>uekte</strong>. Et <strong>blandet tall</strong> som $2\tfrac{1}{4}$ betyr $2+\dfrac{1}{4}=\dfrac{9}{4}$. Før vi regner, skriver vi blandede tall om til uekte brøker.</p>
+  <h5>Utvide og forkorte</h5>
+  <p>Ganger vi teller og nevner med samme tall, <strong>utvider</strong> vi brøken. Deler vi begge på samme tall, <strong>forkorter</strong> vi den. Verdien er den samme: $\dfrac{3}{4}=\dfrac{6}{8}=\dfrac{9}{12}$. Deler vi på SFF av teller og nevner, er brøken forkortet så langt det går.</p>
+  <h5>Pluss og minus</h5>
+  <p>Vi kan bare legge sammen deler som er like store. Derfor må brøkene ha samme nevner før vi legger sammen eller trekker fra tellerne. Nevneren står uendret. Produktet av nevnerne kan alltid brukes som fellesnevner, men MFM av nevnerne gir de minste tallene og minst å forkorte til slutt.</p>
+  <h5>Gange og dele</h5>
+  <p>Ved ganging trenger vi ingen fellesnevner. Vi ganger teller med teller og nevner med nevner. Det lønner seg å forkorte på kryss før vi ganger, så tallene blir små. Å dele på en brøk er det samme som å gange med den <strong>omvendte brøken</strong>, der teller og nevner har byttet plass. Et helt tall skriver vi som en brøk med nevner $1$, for eksempel $5=\dfrac{5}{1}$.</p>
+  <h5>Fortegn og brøkstrek</h5>
+  <p>Et minustegn kan stå foran brøken, i telleren eller i nevneren: $-\dfrac{a}{b}=\dfrac{-a}{b}=\dfrac{a}{-b}$. Står det minus foran en brøkstrek, gjelder det hele telleren, akkurat som minus foran en parentes. Brøkstreken virker nemlig som en parentes rundt telleren og en rundt nevneren.</p>
 </section>
 
-<section class="brok-section" id="fob-regler">
+<section class="brok-section" id="fob-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>SFF, MFM og brøkregler</h4>
+    <h4>Regler og setninger</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Brøkregler</strong>
-    <p>For heltall $a$, $b$, $c$ og $d$ der nevnerne ikke er $0$. Ved deling må også $c\neq 0$:</p>
-    <div class="brok-math">$\dfrac{a}{b}+\dfrac{c}{b}=\dfrac{a+c}{b}$</div>
-    <div class="brok-math">$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}$</div>
-    <div class="brok-math">$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$</div>
+    <p>For tall $a$, $b$, $c$, $d$ og $k$ der ingen nevner er $0$, og der $c\neq 0$ ved deling og $k\neq 0$ ved utviding:</p>
+    <div class="brok-math">$\dfrac{a}{b}=\dfrac{a\cdot k}{b\cdot k}\qquad \dfrac{a}{b}+\dfrac{c}{b}=\dfrac{a+c}{b}\qquad \dfrac{a}{b}+\dfrac{c}{d}=\dfrac{ad+bc}{bd}$</div>
+    <div class="brok-math">$\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{a\cdot c}{b\cdot d}\qquad \dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$</div>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>SFF og MFM</strong>
+    <p>SFF er produktet av de felles primfaktorene med laveste eksponent. MFM er produktet av alle primfaktorene med høyeste eksponent. For to naturlige tall $a$ og $b$ er $\text{SFF}\cdot\text{MFM}=a\cdot b$. Euklids algoritme: Har $a$ og $b$ resten $r$ ved divisjon, har $a$ og $b$ samme SFF som $b$ og $r$.</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Begrep</th><th>Betyr</th><th>Eksempel med $12$ og $18$</th></tr>
+        <tr><th>Begrep</th><th>Betyr</th><th>Med $12=2^2\cdot 3$ og $18=2\cdot 3^2$</th></tr>
       </thead>
       <tbody>
-        <tr><td>SFF</td><td>Største tall som går opp i begge</td><td>$6$</td></tr>
-        <tr><td>MFM</td><td>Minste tall begge går opp i</td><td>$36$</td></tr>
-        <tr><td>Sammenheng</td><td>$\text{SFF}\cdot\text{MFM}$ er produktet av tallene</td><td>$6\cdot 36=12\cdot 18$</td></tr>
+        <tr><td>SFF</td><td>Største tall som går opp i begge</td><td>$2\cdot 3=6$</td></tr>
+        <tr><td>MFM</td><td>Minste tall begge går opp i</td><td>$2^2\cdot 3^2=36$</td></tr>
+        <tr><td>Sammenheng</td><td>$\text{SFF}\cdot\text{MFM}=a\cdot b$</td><td>$6\cdot 36=216=12\cdot 18$</td></tr>
       </tbody>
     </table>
   </div>
@@ -92,12 +115,28 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Hvorfor endres ikke verdien når du utvider?</h5>
-  <p>Å gange teller og nevner med $3$ er det samme som å gange hele brøken med $\dfrac{3}{3}=1$. Å gange med $1$ endrer ingenting.</p>
-  <h5>Hvorfor ganger vi med den omvendte?</h5>
-  <p>$\dfrac{a}{b}:\dfrac{c}{d}$ spør hvilket tall som ganget med $\dfrac{c}{d}$ gir $\dfrac{a}{b}$. Prøv med $\dfrac{a}{b}\cdot\dfrac{d}{c}$. Hvis du ganger det med $\dfrac{c}{d}$, står det $\dfrac{a}{b}\cdot\dfrac{d\cdot c}{c\cdot d}=\dfrac{a}{b}$. Det passer.</p>
-  <h5>Hvorfor virker Euklids algoritme?</h5>
-  <p>Skriv $a=q\cdot b+r$. Et tall som går opp i både $a$ og $b$, går også opp i $r=a-q\cdot b$. Og et tall som går opp i $b$ og $r$, går opp i $a$. Derfor har $a$ og $b$ samme felles faktorer som $b$ og $r$. Tallene blir mindre for hvert steg, og til slutt går divisjonen opp.</p>
+  <h5>Utviding og forkorting endrer ikke verdien</h5>
+  <p>Å gange teller og nevner med $k$ er det samme som å gange hele brøken med $\dfrac{k}{k}=1$:</p>
+  <div class="brok-math">$\dfrac{a\cdot k}{b\cdot k}=\dfrac{a}{b}\cdot\dfrac{k}{k}=\dfrac{a}{b}\cdot 1=\dfrac{a}{b}$</div>
+  <p>Vi kan også se det på delene. Brøken $\dfrac{3}{4}$ er tre firedeler. Deler vi hver firedel i to like store biter, får vi åttedeler, og de tre firedelene blir til seks åttedeler. Det er like mye som før, bare delt i flere og mindre biter. Forkorting er den samme operasjonen baklengs.</p>
+  <h5>Hvorfor vi trenger fellesnevner</h5>
+  <p>Nevneren forteller hvor store delene er, og telleren hvor mange det er av dem. Tre tideler og fire femtendeler er deler av ulik størrelse, så vi kan ikke bare legge sammen tellerne. Det blir som å legge sammen $3$ meter og $4$ centimeter og få $7$ av noe. Først må vi dele opp i like store deler. Med fellesnevner $30$ er hver tidel tre trettideler og hver femtendel to trettideler, som vist i figuren i eksempel 3.</p>
+  <p>Generelt utvider vi den ene brøken med $d$ og den andre med $b$:</p>
+  <div class="brok-math">$\dfrac{a}{b}+\dfrac{c}{d}=\dfrac{a\cdot d}{b\cdot d}+\dfrac{c\cdot b}{d\cdot b}=\dfrac{ad+bc}{bd}$</div>
+  <p>Hvorfor ikke legge sammen nevnerne også? Da ville $\dfrac{1}{2}+\dfrac{1}{2}$ bli $\dfrac{2}{4}=\dfrac{1}{2}$. To halve ble altså en halv, og det er åpenbart galt.</p>
+  <h5>Hvorfor teller ganger teller og nevner ganger nevner</h5>
+  <p>Vi tenker oss et kvadrat med areal $1$ og regner ut $\dfrac{2}{3}\cdot\dfrac{4}{5}$ som arealet av et rektangel med sider $\dfrac{2}{3}$ og $\dfrac{4}{5}$. Vi deler den ene siden i $3$ like deler og den andre i $5$. Da er kvadratet delt i $3\cdot 5=15$ like små rektangler. Rektangelet vårt dekker $2\cdot 4=8$ av dem, så arealet er $\dfrac{8}{15}$.</p>
+  <p>Med vilkårlige tall deler vi sidene i $b$ og $d$ deler. Da er kvadratet delt i $b\cdot d$ små rektangler, og rektangelet med sider $\dfrac{a}{b}$ og $\dfrac{c}{d}$ dekker $a\cdot c$ av dem. Derfor er $\dfrac{a}{b}\cdot\dfrac{c}{d}=\dfrac{ac}{bd}$. Ordet «av» betyr ganging her: $\dfrac{2}{3}$ av $\dfrac{4}{5}$ er $\dfrac{8}{15}$.</p>
+  <h5>Hvorfor deling er å gange med den omvendte</h5>
+  <p>Fra 1A vet vi at $a:b=c$ betyr at $c\cdot b=a$. Brøkdivisjonen $\dfrac{a}{b}:\dfrac{c}{d}$ spør altså etter tallet som ganget med $\dfrac{c}{d}$ gir $\dfrac{a}{b}$. Vi prøver med $\dfrac{a}{b}\cdot\dfrac{d}{c}$:</p>
+  <div class="brok-math">$\left(\dfrac{a}{b}\cdot\dfrac{d}{c}\right)\cdot\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d\cdot c}{c\cdot d}=\dfrac{a}{b}\cdot 1=\dfrac{a}{b}$</div>
+  <p>Det passer, så $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$. Vi kommer fram til det samme med fellesnevner. Når delene er like store, er deling bare å dele tellerne på hverandre:</p>
+  <div class="brok-math">$\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{ad}{bd}:\dfrac{bc}{bd}=\dfrac{ad}{bc}$</div>
+  <p>Et konkret eksempel: $\dfrac{3}{4}:\dfrac{1}{2}$ spør hvor mange halve det går på tre firedeler. Svaret er halvannen, og regelen gir $\dfrac{3}{4}\cdot\dfrac{2}{1}=\dfrac{6}{4}=\dfrac{3}{2}$.</p>
+  <h5>Hvorfor Euklids algoritme virker</h5>
+  <p>Vi skriver $a=q\cdot b+r$, der $r$ er resten. Et tall som går opp i både $a$ og $b$, går også opp i $r=a-q\cdot b$. Og et tall som går opp i både $b$ og $r$, går opp i $a=q\cdot b+r$. Derfor har paret $a$ og $b$ nøyaktig de samme felles faktorene som paret $b$ og $r$, og dermed samme SFF. Tallene blir mindre for hvert steg, så til slutt blir resten $0$. Da går det siste tallet vi delte på, opp i det forrige, og det er SFF.</p>
+  <h5>Hvorfor $\text{SFF}\cdot\text{MFM}=a\cdot b$</h5>
+  <p>Se på én primfaktor om gangen. Står den med eksponent $e$ i $a$ og $f$ i $b$, får SFF den minste av dem og MFM den største. Til sammen blir det $e+f$, som er nøyaktig det $a\cdot b$ har. For $84$ og $36$ er $12\cdot 252=3024=84\cdot 36$.</p>
 </section>
 
 <section class="brok-section" id="fob-eksempler">
@@ -106,57 +145,207 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Finn SFF og MFM av $84$ og $36$.</p>
-    <p><em>Tenk slik:</em> Bruk Euklids algoritme for SFF, og sjekk med primtallsfaktorisering.</p>
-    <p>$84=2\cdot 36+12$ og $36=3\cdot 12+0$. Resten ble $0$ i det siste steget, og da var divisoren $12$, så SFF er $12$.</p>
-    <p>Sjekk: $84=2^2\cdot 3\cdot 7$ og $36=2^2\cdot 3^2$. Felles er $2^2\cdot 3=12$. MFM er $2^2\cdot 3^2\cdot 7=252$, og $12\cdot 252=3024=84\cdot 36$.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Finn SFF og MFM av $84$ og $36$.</p>
+    <p><em>Tenk slik:</em> Vi bruker Euklids algoritme for SFF og kontrollerer med primtallsfaktorisering, som i figuren i forklaringen.</p>
+    <div class="brok-math">$84=2\cdot 36+12\qquad 36=3\cdot 12+0$</div>
+    <p>Resten ble $0$ da vi delte på $12$, så SFF er $12$. Med primfaktorer er $84=2^2\cdot 3\cdot 7$ og $36=2^2\cdot 3^2$. Felles er $2^2\cdot 3=12$, og MFM er $2^2\cdot 3^2\cdot 7=252$. Kontroll: $12\cdot 252=3024=84\cdot 36$.</p>
+    <p><strong>Svar:</strong> SFF er $12$ og MFM er $252$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Forkort $\dfrac{84}{36}$ så langt det går.</p>
-    <p><em>Tenk slik:</em> Del teller og nevner på SFF, som er $12$.</p>
-    <div class="brok-math">$\dfrac{84}{36}=\dfrac{84:12}{36:12}=\dfrac{7}{3}$</div>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Forkort $\dfrac{84}{36}$ så langt det går, og skriv svaret som et blandet tall.</p>
+    <p><em>Tenk slik:</em> Vi deler teller og nevner på SFF, som er $12$ fra eksempel 1.</p>
+    <div class="brok-math">$\dfrac{84}{36}=\dfrac{84:12}{36:12}=\dfrac{7}{3}=\dfrac{6}{3}+\dfrac{1}{3}=2\tfrac{1}{3}$</div>
+    <p><strong>Svar:</strong> $\dfrac{84}{36}=\dfrac{7}{3}=2\tfrac{1}{3}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Regn ut $\dfrac{3}{10}+\dfrac{4}{15}$.</p>
-    <p><em>Tenk slik:</em> $10=2\cdot 5$ og $15=3\cdot 5$, så MFM er $2\cdot 3\cdot 5=30$.</p>
-    <div class="brok-math">$\dfrac{3}{10}+\dfrac{4}{15}=\dfrac{9}{30}+\dfrac{8}{30}=\dfrac{17}{30}$</div>
-    <p>$17$ er et primtall som ikke går opp i $30$, så brøken kan ikke forkortes.</p>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $\dfrac{3}{10}+\dfrac{4}{15}$.</p>
+    <p><em>Tenk slik:</em> $10=2\cdot 5$ og $15=3\cdot 5$, så MFM er $2\cdot 3\cdot 5=30$. Vi utvider den første brøken med $3$ og den andre med $2$.</p>
+    <div class="brok-math">$\dfrac{3}{10}+\dfrac{4}{15}=\dfrac{3\cdot 3}{10\cdot 3}+\dfrac{4\cdot 2}{15\cdot 2}=\dfrac{9}{30}+\dfrac{8}{30}=\dfrac{17}{30}$</div>
+    <figure class="fm-figur" id="fig-1C-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" role="img" aria-labelledby="t-1C-2 d-1C-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-1C-2">Brøkstrimler: 3/10 + 4/15 med fellesnevner 30</title>
+<desc id="d-1C-2">Tre like lange strimler delt i 30 like små ruter. Den øverste er delt i 10 tideler, og 3 tideler er fargelagt blå. Hver tidel er delt i 3 små ruter, så det blå er 9 av 30 ruter: 3/10 = 9/30. Den midterste er delt i 15 femtendeler, og 4 av dem er fargelagt oransje. Hver femtendel er 2 små ruter, så det oransje er 8 av 30 ruter: 4/15 = 8/30. Den nederste strimmelen har de 9 blå og de 8 oransje rutene etter hverandre, til sammen 17 av 30 ruter: 9/30 + 8/30 = 17/30.</desc>
+<text x="53" y="23.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="53" y="45.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">10</text>
+<line x1="41.5" y1="28.6" x2="64.5" y2="28.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="70.5" y="34" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="102" y="23.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<text x="102" y="45.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="90.5" y1="28.6" x2="113.5" y2="28.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="460" y="32" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">hver tidel deles i 3</text>
+<path d="M40 56 L166 56 L166 84 L40 84 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="54" y1="56" x2="54" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="68" y1="56" x2="68" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="82" y1="56" x2="82" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="96" y1="56" x2="96" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="110" y1="56" x2="110" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="124" y1="56" x2="124" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="138" y1="56" x2="138" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="152" y1="56" x2="152" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="166" y1="56" x2="166" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="180" y1="56" x2="180" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="194" y1="56" x2="194" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="208" y1="56" x2="208" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="222" y1="56" x2="222" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="236" y1="56" x2="236" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="250" y1="56" x2="250" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="264" y1="56" x2="264" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="278" y1="56" x2="278" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="292" y1="56" x2="292" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="306" y1="56" x2="306" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="320" y1="56" x2="320" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="334" y1="56" x2="334" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="348" y1="56" x2="348" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="362" y1="56" x2="362" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="376" y1="56" x2="376" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="390" y1="56" x2="390" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="404" y1="56" x2="404" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="418" y1="56" x2="418" y2="84" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="432" y1="56" x2="432" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="446" y1="56" x2="446" y2="84" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<path d="M40 56 L460 56 L460 84 L40 84 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="53" y="115.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">4</text>
+<text x="53" y="137.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">15</text>
+<line x1="41.5" y1="120.6" x2="64.5" y2="120.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="70.5" y="126" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="102" y="115.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<text x="102" y="137.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="90.5" y1="120.6" x2="113.5" y2="120.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="460" y="124" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">hver femtendel deles i 2</text>
+<path d="M40 148 L152 148 L152 176 L40 176 Z" fill="#D55E00" fill-opacity="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="54" y1="148" x2="54" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="68" y1="148" x2="68" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="82" y1="148" x2="82" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="96" y1="148" x2="96" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="110" y1="148" x2="110" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="124" y1="148" x2="124" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="138" y1="148" x2="138" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="152" y1="148" x2="152" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="166" y1="148" x2="166" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="180" y1="148" x2="180" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="194" y1="148" x2="194" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="208" y1="148" x2="208" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="222" y1="148" x2="222" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="236" y1="148" x2="236" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="250" y1="148" x2="250" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="264" y1="148" x2="264" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="278" y1="148" x2="278" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="292" y1="148" x2="292" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="306" y1="148" x2="306" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="320" y1="148" x2="320" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="334" y1="148" x2="334" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="348" y1="148" x2="348" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="362" y1="148" x2="362" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="376" y1="148" x2="376" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="390" y1="148" x2="390" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="404" y1="148" x2="404" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="418" y1="148" x2="418" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="432" y1="148" x2="432" y2="176" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="446" y1="148" x2="446" y2="176" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<path d="M40 148 L460 148 L460 176 L40 176 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="53" y="207.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">9</text>
+<text x="53" y="229.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="41.5" y1="212.6" x2="64.5" y2="212.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="70.5" y="218" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">+</text>
+<text x="102" y="207.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">8</text>
+<text x="102" y="229.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="90.5" y1="212.6" x2="113.5" y2="212.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="119.5" y="218" font-size="18" text-anchor="start" fill="var(--fig-ink,#222)">=</text>
+<text x="151.01" y="207.2" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">17</text>
+<text x="151.01" y="229.16" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">30</text>
+<line x1="139.51" y1="212.6" x2="162.51" y2="212.6" stroke="var(--fig-ink,#222)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="460" y="216" font-size="16" text-anchor="end" fill="var(--fig-ink,#222)">17 av 30 ruter</text>
+<path d="M40 240 L166 240 L166 268 L40 268 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 240 L278 240 L278 268 L166 268 Z" fill="#D55E00" fill-opacity="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="54" y1="240" x2="54" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="68" y1="240" x2="68" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="82" y1="240" x2="82" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="96" y1="240" x2="96" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="110" y1="240" x2="110" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="124" y1="240" x2="124" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="138" y1="240" x2="138" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="152" y1="240" x2="152" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="166" y1="240" x2="166" y2="268" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linecap="butt"/>
+<line x1="180" y1="240" x2="180" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="194" y1="240" x2="194" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="208" y1="240" x2="208" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="222" y1="240" x2="222" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="236" y1="240" x2="236" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="250" y1="240" x2="250" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="264" y1="240" x2="264" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="278" y1="240" x2="278" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="292" y1="240" x2="292" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="306" y1="240" x2="306" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="320" y1="240" x2="320" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="334" y1="240" x2="334" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="348" y1="240" x2="348" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="362" y1="240" x2="362" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="376" y1="240" x2="376" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="390" y1="240" x2="390" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="404" y1="240" x2="404" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="418" y1="240" x2="418" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="432" y1="240" x2="432" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="446" y1="240" x2="446" y2="268" stroke="var(--fig-guide2,#aaa)" stroke-width="0.8" stroke-linecap="butt"/>
+<path d="M40 240 L460 240 L460 268 L40 268 Z" fill="none" stroke="var(--fig-ink,#222)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="round"/>
+</svg>
+      <figcaption>Med fellesnevner $30$ blir delene like store: $\tfrac{3}{10}+\tfrac{4}{15}=\tfrac{9}{30}+\tfrac{8}{30}=\tfrac{17}{30}$.</figcaption>
+    </figure>
+    <p>$17$ er et primtall som ikke går opp i $30$, så brøken kan ikke forkortes. Overslag: $0{,}3+0{,}27$ er litt mer enn $0{,}5$, og $\dfrac{17}{30}$ er også litt mer enn en halv.</p>
+    <p><strong>Svar:</strong> $\dfrac{17}{30}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Regn ut $\dfrac{4}{9}\cdot\dfrac{3}{8}$ og $\dfrac{5}{6}:\dfrac{10}{9}$.</p>
-    <p><em>Tenk slik:</em> Forkort gjerne før du ganger, så blir tallene små.</p>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $\dfrac{4}{9}\cdot\dfrac{3}{8}$ og $\dfrac{5}{6}:\dfrac{10}{9}$.</p>
+    <p><em>Tenk slik:</em> Vi forkorter på kryss før vi ganger. Ved deling snur vi først brøken vi deler på.</p>
     <div class="brok-math">$\dfrac{4}{9}\cdot\dfrac{3}{8}=\dfrac{4\cdot 3}{9\cdot 8}=\dfrac{1\cdot 1}{3\cdot 2}=\dfrac{1}{6}$</div>
     <div class="brok-math">$\dfrac{5}{6}:\dfrac{10}{9}=\dfrac{5}{6}\cdot\dfrac{9}{10}=\dfrac{5\cdot 9}{6\cdot 10}=\dfrac{1\cdot 3}{2\cdot 2}=\dfrac{3}{4}$</div>
+    <p>I den første delte vi $4$ og $8$ på $4$ og $3$ og $9$ på $3$. I den andre delte vi $5$ og $10$ på $5$ og $9$ og $6$ på $3$.</p>
+    <p><strong>Svar:</strong> $\dfrac{1}{6}$ og $\dfrac{3}{4}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Regn ut $2\tfrac{1}{4}$ minus $1\tfrac{2}{3}$.</p>
-    <p><em>Tenk slik:</em> Gjør om til uekte brøker først: $2+\dfrac{1}{4}=\dfrac{9}{4}$ og $1+\dfrac{2}{3}=\dfrac{5}{3}$.</p>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $2\tfrac{1}{4}-1\tfrac{2}{3}$.</p>
+    <p><em>Tenk slik:</em> Vi gjør om til uekte brøker først: $2+\dfrac{1}{4}=\dfrac{8}{4}+\dfrac{1}{4}=\dfrac{9}{4}$ og $1+\dfrac{2}{3}=\dfrac{5}{3}$. Fellesnevneren er $12$.</p>
     <div class="brok-math">$\dfrac{9}{4}-\dfrac{5}{3}=\dfrac{27}{12}-\dfrac{20}{12}=\dfrac{7}{12}$</div>
+    <p><strong>Svar:</strong> $\dfrac{7}{12}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Regn ut $-3-(-8)+2\cdot(-4)$ og $\dfrac{x}{3}+\dfrac{x}{4}$.</p>
-    <p><em>Tenk slik:</em> Minus foran minus blir pluss. Ganging før pluss. I brøken med $x$ finner du fellesnevner som med tall.</p>
-    <div class="brok-math">$-3-(-8)+2\cdot(-4)=-3+8-8=-3$</div>
-    <div class="brok-math">$\dfrac{x}{3}+\dfrac{x}{4}=\dfrac{4x}{12}+\dfrac{3x}{12}=\dfrac{7x}{12}$</div>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Regn ut $\dfrac{5}{12}\cdot\dfrac{18}{25}$ ved å forkorte før du ganger.</p>
-    <p><em>Tenk slik:</em> $5$ og $25$ har felles faktor $5$. $12$ og $18$ har felles faktor $6$.</p>
-    <div class="brok-math">$\dfrac{5}{12}\cdot\dfrac{18}{25}=\dfrac{1}{2}\cdot\dfrac{3}{5}=\dfrac{3}{10}$</div>
-    <p>Ganger du først, får du $\dfrac{90}{300}$, som også blir $\dfrac{3}{10}$, men med større tall underveis.</p>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $\dfrac{1}{6}+\dfrac{3}{8}-\dfrac{5}{12}$.</p>
+    <p><em>Tenk slik:</em> Vi finner MFM av $6=2\cdot 3$, $8=2^3$ og $12=2^2\cdot 3$. Høyeste eksponent gir $2^3\cdot 3=24$.</p>
+    <div class="brok-math">$\dfrac{1}{6}+\dfrac{3}{8}-\dfrac{5}{12}=\dfrac{4}{24}+\dfrac{9}{24}-\dfrac{10}{24}=\dfrac{4+9-10}{24}=\dfrac{3}{24}=\dfrac{1}{8}$</div>
+    <p>Med produktet $6\cdot 8\cdot 12=576$ som fellesnevner hadde vi fått det samme svaret, men med mye større tall underveis.</p>
+    <p><strong>Svar:</strong> $\dfrac{1}{8}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> Regn ut $\dfrac{1}{6}+\dfrac{3}{8}-\dfrac{5}{12}$.</p>
-    <p><em>Tenk slik:</em> Finn MFM av $6$, $8$ og $12$: $6=2\cdot 3$, $8=2^3$, $12=2^2\cdot 3$. MFM er $2^3\cdot 3=24$.</p>
-    <div class="brok-math">$\dfrac{4}{24}+\dfrac{9}{24}-\dfrac{10}{24}=\dfrac{3}{24}=\dfrac{1}{8}$</div>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Forkort $\dfrac{1001}{1287}$ så langt det går. Bruk Euklids algoritme, og kontroller med CAS.</p>
+    <p><em>Tenk slik:</em> Det er ikke lett å se felles faktorer i så store tall. Euklids algoritme gir SFF uten at vi faktoriserer.</p>
+    <div class="brok-math">$1287=1\cdot 1001+286\qquad 1001=3\cdot 286+143\qquad 286=2\cdot 143+0$</div>
+    <p>SFF er $143$. Da er $1001:143=7$ og $1287:143=9$. CAS gir <code>SFD(1001,1287)</code> $=143$ og <code>1001/1287</code> $=\dfrac{7}{9}$. Faktoriseringene $1001=7\cdot 11\cdot 13$ og $1287=3^2\cdot 11\cdot 13$ viser det samme, for $11\cdot 13=143$.</p>
+    <p><strong>Svar:</strong> $\dfrac{1001}{1287}=\dfrac{7}{9}$.</p>
   </div>
+  <h5 class="brok-flere">Krevende eksempler</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Regn ut $\dfrac{\frac{2}{3}-\frac{1}{4}}{\frac{5}{6}}$ og forenkle $\dfrac{a}{6}-\dfrac{a}{9}$.</p>
-    <p><em>Tenk slik:</em> En brudden brøk er en deling. Regn telleren for seg og del så på nevneren. Med bokstaver gjør du det samme som med tall.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Regn ut $\dfrac{\frac{2}{3}-\frac{1}{4}}{\frac{5}{6}}$, og forenkle $\dfrac{a}{6}-\dfrac{a}{9}$.</p>
+    <p><em>Tenk slik:</em> En brudden brøk er en deling. Vi regner ut telleren for seg og deler så på nevneren. Med bokstaver gjør vi det samme som med tall.</p>
     <div class="brok-math">$\dfrac{2}{3}-\dfrac{1}{4}=\dfrac{8}{12}-\dfrac{3}{12}=\dfrac{5}{12}$</div>
-    <div class="brok-math">$\dfrac{5}{12}:\dfrac{5}{6}=\dfrac{5}{12}\cdot\dfrac{6}{5}=\dfrac{1}{2}$</div>
+    <div class="brok-math">$\dfrac{5}{12}:\dfrac{5}{6}=\dfrac{5}{12}\cdot\dfrac{6}{5}=\dfrac{30}{60}=\dfrac{1}{2}$</div>
     <div class="brok-math">$\dfrac{a}{6}-\dfrac{a}{9}=\dfrac{3a}{18}-\dfrac{2a}{18}=\dfrac{a}{18}$</div>
+    <p>Kontroll av den siste med $a=18$: $\dfrac{18}{6}-\dfrac{18}{9}=3-2=1$, og $\dfrac{18}{18}=1$.</p>
+    <p><strong>Svar:</strong> $\dfrac{1}{2}$ og $\dfrac{a}{18}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Regn ut $\left(\dfrac{1}{2}+\dfrac{1}{3}\cdot\dfrac{3}{4}\right):\left(1-\dfrac{1}{2}\cdot\dfrac{2}{5}\right)$.</p>
+    <p><em>Tenk slik:</em> Vi regner ut hver parentes for seg. Inni parentesene kommer ganging før pluss og minus.</p>
+    <div class="brok-math">$\dfrac{1}{2}+\dfrac{1}{3}\cdot\dfrac{3}{4}=\dfrac{1}{2}+\dfrac{1}{4}=\dfrac{2}{4}+\dfrac{1}{4}=\dfrac{3}{4}$</div>
+    <div class="brok-math">$1-\dfrac{1}{2}\cdot\dfrac{2}{5}=1-\dfrac{1}{5}=\dfrac{5}{5}-\dfrac{1}{5}=\dfrac{4}{5}$</div>
+    <div class="brok-math">$\dfrac{3}{4}:\dfrac{4}{5}=\dfrac{3}{4}\cdot\dfrac{5}{4}=\dfrac{15}{16}$</div>
+    <p><strong>Svar:</strong> $\dfrac{15}{16}$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Skriv $\dfrac{x}{4}+\dfrac{x}{6}-\dfrac{x-3}{12}$ som én brøk.</p>
+    <p><em>Tenk slik:</em> MFM av $4$, $6$ og $12$ er $12$. Minus foran den siste brøkstreken gjelder hele telleren $x-3$, så vi setter parentes rundt den.</p>
+    <div class="brok-math">$\dfrac{x}{4}+\dfrac{x}{6}-\dfrac{x-3}{12}=\dfrac{3x}{12}+\dfrac{2x}{12}-\dfrac{x-3}{12}=\dfrac{3x+2x-(x-3)}{12}$</div>
+    <div class="brok-math">$=\dfrac{3x+2x-x+3}{12}=\dfrac{4x+3}{12}$</div>
+    <p>Kontroll med $x=3$: $\dfrac{3}{4}+\dfrac{3}{6}-\dfrac{0}{12}=\dfrac{9}{12}+\dfrac{6}{12}=\dfrac{15}{12}$, og $\dfrac{4\cdot 3+3}{12}=\dfrac{15}{12}$. Svaret kan ikke forkortes, fordi tallene $4$, $3$ og $12$ ikke har noen felles faktor større enn $1$.</p>
+    <p><strong>Svar:</strong> $\dfrac{4x+3}{12}$.</p>
   </div>
 </section>
 
@@ -165,7 +354,7 @@
     <div class="brok-num">7</div>
     <h4>Typiske feil</h4>
   </div>
-  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. De kan være like for enkelte verdier. Derfor prøver vi med tall.</p>
+  <p>Tegnet $\neq$ betyr her at sidene ikke er like for alle verdier av variablene. Derfor prøver vi med tall når vi vil vise at en omforming er gal.</p>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 1: å legge sammen nevnerne.</strong></p>
     <div class="brok-math">$\dfrac{1}{2}+\dfrac{1}{3} \neq \dfrac{2}{5}$</div>
@@ -174,24 +363,26 @@
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 2: å forkorte bare ett ledd.</strong></p>
     <div class="brok-math">$\dfrac{x+6}{3} \neq x+2$</div>
-    <p>Prøv med $x=3$. Venstre side er $3$, og høyre side er $5$. Du må dele begge leddene: $\dfrac{x+6}{3}=\dfrac{x}{3}+2$. Du kan bare forkorte faktorer, ikke ledd.</p>
+    <p>Prøv med $x=3$. Venstre side er $\dfrac{9}{3}=3$, og høyre side er $5$. Du må dele begge leddene: $\dfrac{x+6}{3}=\dfrac{x}{3}+2$. Bare faktorer kan forkortes, ikke ledd.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 3: å snu feil brøk ved deling.</strong></p>
     <div class="brok-math">$\dfrac{2}{3}:\dfrac{4}{5} \neq \dfrac{3}{2}\cdot\dfrac{4}{5}$</div>
-    <p>Det er brøken du deler <em>på</em> som snus. Riktig er $\dfrac{2}{3}\cdot\dfrac{5}{4}=\dfrac{5}{6}$, mens høyre side er $\dfrac{6}{5}$.</p>
+    <p>Det er brøken du deler <em>på</em> som snus. Riktig er $\dfrac{2}{3}\cdot\dfrac{5}{4}=\dfrac{10}{12}=\dfrac{5}{6}$, mens høyre side er $\dfrac{12}{10}=\dfrac{6}{5}$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: minus foran parentes.</strong></p>
-    <div class="brok-math">$-(x-3) \neq -x-3$</div>
-    <p>Prøv med $x=0$. Venstre side er $3$, og høyre side er $-3$. Minuset skifter fortegn på alle leddene: $-(x-3)=-x+3$.</p>
+    <p><strong>Feil 4: minus foran en brøkstrek.</strong></p>
+    <div class="brok-math">$\dfrac{x}{2}-\dfrac{x-4}{2} \neq \dfrac{x-x-4}{2}$</div>
+    <p>Prøv med $x=0$. Venstre side er $0-\dfrac{-4}{2}=2$, og høyre side er $-2$. Minuset gjelder hele telleren: $\dfrac{x-(x-4)}{2}=\dfrac{x-x+4}{2}=2$.</p>
   </div>
   <div class="brok-box brok-box-tip">
     <p><strong>Feil 5: å lese et blandet tall som ganging.</strong></p>
     <p>$2\tfrac{1}{4}$ betyr $2+\dfrac{1}{4}=\dfrac{9}{4}$, ikke $2\cdot\dfrac{1}{4}=\dfrac{1}{2}$. Skriv om til uekte brøk før du regner videre.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Regn om svaret til desimaltall og sammenlign med et overslag. $\dfrac{17}{30}$ er litt mer enn $\dfrac{1}{2}$, og $0{,}3+0{,}27$ er også litt mer enn $0{,}5$.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å forkorte på kryss ved addisjon.</strong></p>
+    <div class="brok-math">$\dfrac{3}{4}+\dfrac{4}{9} \neq \dfrac{3}{1}+\dfrac{1}{9}$</div>
+    <p>Kryssforkorting er bare lov ved ganging, fordi den bygger på at faktorene kan bytte plass. Ved pluss må du finne fellesnevner: $\dfrac{27}{36}+\dfrac{16}{36}=\dfrac{43}{36}$. Høyre side er $\dfrac{28}{9}$, som er mye større.</p>
   </div>
 </section>
 
@@ -200,12 +391,15 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra.</strong> CAS regner eksakt med brøker.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Brøkregning er en av de vanligste Del 1-ferdighetene, som i eksempel 3, 6 og 9. Velg MFM som fellesnevner, forkort på kryss ved ganging, og gjør et overslag med desimaltall til slutt.</p>
+  <p><strong>Del 2 (med hjelpemidler).</strong> GeoGebra CAS regner eksakt med brøker og gir alltid svaret forkortet så langt det går, som i eksempel 7.</p>
   <ul class="brok-list">
     <li><code>3/10+4/15</code> gir $\dfrac{17}{30}$.</li>
     <li><code>SFD(84,36)</code> gir $12$, og <code>MFM(84,36)</code> gir $252$. <code>SFD</code> står for største felles divisor og er det samme som SFF.</li>
+    <li><code>SFD(1001,1287)</code> gir $143$, og <code>1001/1287</code> gir $\dfrac{7}{9}$.</li>
+    <li><code>(2/3-1/4)/(5/6)</code> gir $\dfrac{1}{2}$, som i eksempel 8.</li>
   </ul>
-  <p><strong>Python.</strong> Euklids algoritme er få linjer, og <code>Fraction</code> regner eksakt med brøker.</p>
+  <p><strong>Python.</strong> Euklids algoritme er bare noen få linjer, og <code>Fraction</code> regner eksakt med brøker.</p>
   <pre><code>from fractions import Fraction
 a, b = 84, 36
 while b &gt; 0:
@@ -214,7 +408,18 @@ print(a)
 print(Fraction(3, 10) + Fraction(4, 15))
 # 12
 # 17/30</code></pre>
-  <p>Linja <code>a, b = b, a % b</code> gjør ett steg i Euklids algoritme: det minste tallet blir det nye største tallet, og resten blir det nye minste.</p>
+  <p>Linja <code>a, b = b, a % b</code> gjør ett steg i Euklids algoritme: Det minste tallet blir det nye største tallet, og resten blir det nye minste. Modulen <code>math</code> har ferdige funksjoner for SFF og MFM, og <code>Fraction</code> forkorter automatisk.</p>
+  <pre><code>import math
+from fractions import Fraction
+print(math.gcd(1001, 1287), math.lcm(84, 36))
+print(Fraction(1001, 1287))
+print((Fraction(2, 3) - Fraction(1, 4)) / Fraction(5, 6))
+print((Fraction(1, 2) + Fraction(1, 3) * Fraction(3, 4)) / (1 - Fraction(1, 2) * Fraction(2, 5)))
+# 143 252
+# 7/9
+# 1/2
+# 15/16</code></pre>
+  <p>De tre siste linjene kontrollerer eksempel 7, 8 og 9.</p>
 </section>
 
 <section class="brok-section" id="fob-sjekk">
@@ -225,11 +430,11 @@ print(Fraction(3, 10) + Fraction(4, 15))
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Finn SFF og MFM av $18$ og $30$.</span></summary>
-    <div class="brok-sjekk-svar">$18=2\cdot 3^2$ og $30=2\cdot 3\cdot 5$. SFF $=6$ og MFM $=90$.</div>
+    <div class="brok-sjekk-svar">$18=2\cdot 3^2$ og $30=2\cdot 3\cdot 5$. SFF $=2\cdot 3=6$ og MFM $=2\cdot 3^2\cdot 5=90$. Kontroll: $6\cdot 90=540=18\cdot 30$.</div>
   </details>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hvorfor kan du ikke forkorte $\dfrac{3+x}{3}$ til $x$?</span></summary>
-    <div class="brok-sjekk-svar">$3$ er et ledd i telleren, ikke en faktor. Med $x=3$ blir uttrykket $2$, ikke $3$.</div>
+    <div class="brok-sjekk-svar">$3$ er et ledd i telleren, ikke en faktor. Med $x=3$ blir uttrykket $\dfrac{6}{3}=2$, ikke $3$.</div>
   </details>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Regn ut $\dfrac{3}{4}:\dfrac{9}{10}$.</span></summary>
@@ -237,7 +442,15 @@ print(Fraction(3, 10) + Fraction(4, 15))
   </details>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Skriv $3\tfrac{2}{5}$ som en uekte brøk.</span></summary>
-    <div class="brok-sjekk-svar">$\dfrac{3\cdot 5+2}{5}=\dfrac{17}{5}$.</div>
+    <div class="brok-sjekk-svar">$3\tfrac{2}{5}=\dfrac{3\cdot 5+2}{5}=\dfrac{17}{5}$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Finn feilen: «$\dfrac{6}{8}+\dfrac{1}{4}=\dfrac{7}{12}$.»</span></summary>
+    <div class="brok-sjekk-svar">Både tellerne og nevnerne er lagt sammen. Med fellesnevner $8$ blir det $\dfrac{6}{8}+\dfrac{2}{8}=\dfrac{8}{8}=1$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du skal regne ut $\dfrac{7}{12}\cdot\dfrac{18}{35}$. Lønner det seg å finne fellesnevner? Regn ut.</span></summary>
+    <div class="brok-sjekk-svar">Nei. Ved ganging trenger du ingen fellesnevner. Forkort på kryss: $7$ og $35$ gir $1$ og $5$, og $18$ og $12$ gir $3$ og $2$. Da blir det $\dfrac{1}{2}\cdot\dfrac{3}{5}=\dfrac{3}{10}$.</div>
   </details>
 </section>
 
@@ -253,32 +466,32 @@ print(Fraction(3, 10) + Fraction(4, 15))
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.37">Oppgave 1.37</a></td><td>Euklids algoritme og SFF</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.37">Oppgave 1.37</a></td><td>Euklids algoritme og SFF, som i eksempel 1</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.38">Oppgave 1.38</a></td><td>Regnerekkefølge med parentes</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.39">Oppgave 1.39</a></td><td>Tallalgoritme og algebraisk uttrykk</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.40">Oppgave 1.40</a></td><td>Brøkstrek som parentes</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.41">Oppgave 1.41</a></td><td>Fra tekst til regnestykke</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.42">Oppgave 1.42</a></td><td>Negative tall og parenteser</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.43">Oppgave 1.43</a></td><td>MFM med primtallsfaktorisering</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.44">Oppgave 1.44</a></td><td>Fellesnevner fra MFM</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.45">Oppgave 1.45</a></td><td>Gange og dele brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.44">Oppgave 1.44</a></td><td>Fellesnevner fra MFM, som i eksempel 3</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.45">Oppgave 1.45</a></td><td>Gange og dele brøker, som i eksempel 4</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.46">Oppgave 1.46</a></td><td>Teller, nevner og ekte brøk</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.47">Oppgave 1.47</a></td><td>Utvide brøker</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.48">Oppgave 1.48</a></td><td>Forkorte med SFF</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.48">Oppgave 1.48</a></td><td>Forkorte med SFF, som i eksempel 2</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.49">Oppgave 1.49</a></td><td>Samme nevner</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.50">Oppgave 1.50</a></td><td>Ulik nevner</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.51">Oppgave 1.51</a></td><td>Gange brøker</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.52">Oppgave 1.52</a></td><td>Dele på en brøk</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.53">Oppgave 1.53</a></td><td>Blandede tall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1.53">Oppgave 1.53</a></td><td>Blandede tall, som i eksempel 5</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E1">Ekstraøving 1 (1C-E1)</a></td><td>Sammenligne brøker</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E2">Ekstraøving 2 (1C-E2)</a></td><td>Regnerekkefølge med brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E2">Ekstraøving 2 (1C-E2)</a></td><td>Regnerekkefølge med brøker, som i eksempel 9</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E3">Ekstraøving 3 (1C-E3)</a></td><td>Brøk i en praktisk situasjon</td></tr>
         <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E4">Ekstraøving 4 (1C-E4)</a></td><td>Fellesnevner som ikke er en av nevnerne</td></tr>
-        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E5">Ekstraøving 5 (1C-E5)</a></td><td>Algebraiske brøker</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1C#oppgave-1C-E5">Ekstraøving 5 (1C-E5)</a></td><td>Algebraiske brøker, som i eksempel 8 og 10</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 1C har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste delkapittel er <a href="/oppgaver/kap1/1D">1D Potenser</a>.</p>
+  <p>Til øveprøven for kapittel 1: <a href="/oppgaver/kap1/1OP#oppgave-1.OP4">Oppgave 4</a> bruker primtallsfaktorisering til å finne SFF, og <a href="/oppgaver/kap1/1OP#oppgave-1.OP5">oppgave 5</a> handler om brøkregning.</p>
 </section>
 
 <section class="brok-section" id="fob-oppsummering">
@@ -289,19 +502,19 @@ print(Fraction(3, 10) + Fraction(4, 15))
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Regneart</th><th>Slik gjør du</th></tr>
+        <tr><th>Regneart</th><th>Slik gjør du</th><th>Hvorfor</th></tr>
       </thead>
       <tbody>
-        <tr><td>Pluss og minus</td><td>Fellesnevner (MFM), så tellerne</td></tr>
-        <tr><td>Gange</td><td>Teller med teller, nevner med nevner</td></tr>
-        <tr><td>Dele</td><td>Gang med den omvendte brøken</td></tr>
-        <tr><td>Forkorte</td><td>Del teller og nevner på SFF</td></tr>
+        <tr><td>Forkorte og utvide</td><td>Del eller gang teller og nevner med samme tall</td><td>Det er å gange med $1$</td></tr>
+        <tr><td>Pluss og minus</td><td>Fellesnevner (MFM), så tellerne</td><td>Bare like store deler kan telles sammen</td></tr>
+        <tr><td>Gange</td><td>Teller med teller, nevner med nevner</td><td>Arealmodellen: $a\cdot c$ av $b\cdot d$ ruter</td></tr>
+        <tr><td>Dele</td><td>Gang med den omvendte brøken</td><td>Svaret ganget med divisoren gir dividenden</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Euklid: del med rest til resten er $0$. Tallet du delte på i det siste steget, er SFF.</li>
-    <li>Du kan bare forkorte faktorer, ikke ledd.</li>
-    <li>Skriv blandede tall som uekte brøker før du regner.</li>
+    <li>SFF: felles primfaktorer med laveste eksponent, eller Euklids algoritme. MFM: alle primfaktorer med høyeste eksponent.</li>
+    <li>Bare faktorer kan forkortes, ikke ledd. Minus foran en brøkstrek gjelder hele telleren.</li>
   </ul>
+  <p>I neste delkapittel, <a href="/oppgaver/kap1/1D">1D Potenser</a>, bruker vi brøkreglene på potenser. Når vi stryker like faktorer oppe og nede i $\dfrac{a^5}{a^2}$, er det nøyaktig den samme forkortingen som her, og den fører oss fram til negative eksponenter.</p>
 </section>

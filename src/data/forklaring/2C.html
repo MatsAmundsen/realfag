@@ -1,10 +1,10 @@
-<p class="brok-lead">Å sette felles faktor utenfor parentes er distributiv lov baklengs. Teknikken gjør uttrykk kortere og tydeligere. Du bruker den også når du skal bevise noe om hele tall. Trykk på et kort for å hoppe til temaet.</p>
+<p class="brok-lead">I 2A ganget du ut parenteser. Her går du motsatt vei og skriver en sum som et produkt ved å sette felles faktor utenfor parentes. Det gjør uttrykk enklere å forkorte og likninger enklere å løse. Den samme teknikken brukes når du skal bevise at noe gjelder for alle hele tall.</p>
 
 <nav class="brok-overview" aria-label="Hoppe til tema">
   <a href="#ff-mal" class="brok-nav-card"><span>1</span>Dette lærer du</a>
   <a href="#ff-for" class="brok-nav-card"><span>2</span>Fra før</a>
   <a href="#ff-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
-  <a href="#ff-regler" class="brok-nav-card"><span>4</span>Definisjoner og metoder</a>
+  <a href="#ff-setninger" class="brok-nav-card"><span>4</span>Reglene</a>
   <a href="#ff-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
   <a href="#ff-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#ff-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
@@ -20,12 +20,12 @@
     <h4>Dette lærer du</h4>
   </div>
   <ul class="brok-list">
-    <li>å faktorisere et tall i primtall</li>
-    <li>å sette felles faktor utenfor parentes, med tall, bokstaver og hele parenteser som felles faktor</li>
-    <li>å gruppere ledd når uttrykket har fire ledd</li>
-    <li>å bruke faktorisering til å forenkle kvadratrøtter</li>
-    <li>å skrive partall, oddetall og påfølgende tall med bokstaver og bevise påstander om hele tall</li>
-    <li>å bruke et moteksempel til å vise at en påstand er feil</li>
+    <li>å primtallsfaktorisere tall og ledd</li>
+    <li>å sette den største felles faktoren utenfor parentes, også når den er en hel parentes</li>
+    <li>å faktorisere fire ledd ved å gruppere dem to og to</li>
+    <li>å forenkle summer av kvadratrøtter med felles faktor</li>
+    <li>å bevise påstander om hele tall med uttrykk som $2n$, $2n+1$ og $n+1$</li>
+    <li>å bruke et moteksempel til å vise at en påstand er gal</li>
   </ul>
 </section>
 
@@ -35,10 +35,10 @@
     <h4>Dette bør du kunne fra før</h4>
   </div>
   <ul class="brok-list">
-    <li>Å gange inn i parentes: $a(b+c)=ab+ac$. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>. I dette temaet bruker du regelen baklengs.</li>
-    <li>Primtall, primtallsfaktorisering og kvadratrøtter. Se <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
-    <li>Største felles faktor. Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a>.</li>
-    <li>Kvadratsetningene fra <a href="/oppgaver/kap2/2B">2B Kvadratsetninger</a>. Første kvadratsetning, $(a+b)^2=a^2+2ab+b^2$, brukes i Eksempel 8, og konjugatsetningen $(a+b)(a-b)=a^2-b^2$ brukes baklengs i tabellen. I 2B lærte du også forskjellen på test og bevis. Her øver du på å bevise.</li>
+    <li>Primtall, primtallsfaktorisering og største felles faktor (SFF). Se <a href="/oppgaver/kap1/1C">1C Faktorer og brøk</a> og <a href="/oppgaver/kap1/1B">1B Figurtall, primtall og kvadratrot</a>.</li>
+    <li>Kvadratrøtter: $\sqrt{a\cdot b}=\sqrt{a}\cdot\sqrt{b}$ når $a, b\geq 0$. Se <a href="/oppgaver/kap1/1B">1B</a>.</li>
+    <li>Den distributive loven $a(b+c)=ab+ac$. Se <a href="/oppgaver/kap2/2A">2A Forenkle uttrykk</a>.</li>
+    <li>Hva et bevis og et moteksempel er. Se <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</li>
   </ul>
 </section>
 
@@ -47,44 +47,42 @@
     <div class="brok-num">3</div>
     <h4>Forklaringen</h4>
   </div>
-  <p>Å <strong>faktorisere</strong> betyr å skrive noe som et produkt. Tallet $12$ kan skrives som $3\cdot 4$ eller som $2\cdot 2\cdot 3$. Det siste kalles <strong>primtallsfaktorisering</strong>, fordi alle faktorene er primtall. Et primtall er et helt tall større enn $1$ som bare kan deles på $1$ og seg selv.</p>
-  <h5>Felles faktor</h5>
-  <p>I uttrykket $12x-18$ går $6$ opp i begge leddene: $12=6\cdot 2$ og $18=6\cdot 3$. Da kan du skrive $6$ utenfor en parentes og la det som blir igjen stå inni:</p>
+  <p>Å <strong>faktorisere</strong> betyr å skrive noe som et produkt. Tallet $12$ kan skrives som $3\cdot 4$ eller som $2\cdot 2\cdot 3$. Den siste skrivemåten er en <strong>primtallsfaktorisering</strong>, fordi alle faktorene er primtall. Et ledd kan faktoriseres på samme måte: $16a^2=2\cdot 2\cdot 2\cdot 2\cdot a\cdot a$.</p>
+  <h5>Felles faktor utenfor parentes</h5>
+  <p>I $12x-18$ går $6$ opp i begge leddene, fordi $12x=6\cdot 2x$ og $18=6\cdot 3$. Da kan vi skrive $6$ én gang utenfor en parentes og la resten stå inni:</p>
   <div class="brok-math">$12x-18=6\cdot 2x-6\cdot 3=6(2x-3)$</div>
-  <p>Slik finner du den felles faktoren:</p>
-  <ul class="brok-list">
-    <li><strong>Steg 1.</strong> Finn det største tallet som går opp i alle leddene.</li>
-    <li><strong>Steg 2.</strong> Ta med hver bokstav som står i alle leddene, med den laveste potensen.</li>
-    <li><strong>Steg 3.</strong> Del hvert ledd på faktoren. Det som blir igjen, skriver du i parentesen.</li>
-    <li><strong>Steg 4.</strong> Kontroller ved å gange ut igjen. Du skal få det du startet med.</li>
-  </ul>
-  <p>I steg 1 er «tallet» koeffisienten, altså tallet som står foran bokstaven. Er første ledd negativt, kan du ta ut minus sammen med tallet. Både $-3x-6=-3(x+2)$ og $-3x-6=3(-x-2)$ er riktige. Den første er vanligvis penest.</p>
-  <p>Felles faktor kan også være en hel parentes. I $3x(x-2)+5(x-2)$ står $(x-2)$ i begge leddene.</p>
-  <h5>Å gruppere</h5>
-  <p>Du kan ta to og to ledd for seg når uttrykket har fire ledd og ingen felles faktor i alle fire. Hvis du er heldig, får du den samme parentesen to ganger. Da er parentesen felles faktor.</p>
-  <h5>Røtter</h5>
-  <p>Faktorisering hjelper også med kvadratrøtter. Du skriver tallet under rottegnet som et produkt der den ene faktoren er et kvadrattall, for eksempel $\sqrt{75}=\sqrt{25\cdot 3}=5\sqrt{3}$.</p>
+  <p>Vi vil vanligvis ta ut den <strong>største felles faktoren</strong>. Den finner du i tre deler. Tallet er SFF av koeffisientene. Bokstavene er de som står i alle leddene, hver med den laveste potensen den har. Er det første leddet negativt, tar du gjerne ut minus også, slik at parentesen starter med et positivt ledd. Så deler du hvert ledd på faktoren og skriver kvotientene i parentesen:</p>
+  <div class="brok-math">$8x^3-12x^2=4x^2\cdot 2x-4x^2\cdot 3=4x^2(2x-3) \qquad -3x-6=-3(x+2)$</div>
+  <p>Kontroller alltid ved å gange ut igjen. Du skal få nøyaktig det du startet med. Tar du ut et helt ledd, blir det $1$ igjen i parentesen: $4x+4=4(x+1)$.</p>
+  <h5>En hel parentes som felles faktor</h5>
+  <p>Den felles faktoren kan være en parentes. I $3x(x-2)+5(x-2)$ står $(x-2)$ i begge leddene. Tenk på den som én størrelse, på samme måte som du tenker på $x$:</p>
+  <div class="brok-math">$3x(x-2)+5(x-2)=(x-2)(3x+5)$</div>
+  <h5>Gruppering</h5>
+  <p>Har et uttrykk fire ledd uten felles faktor i alle fire, kan du ta to og to ledd for seg. Gir begge parene den samme parentesen, er parentesen felles faktor:</p>
+  <div class="brok-math">$xy+4x+3y+12=x(y+4)+3(y+4)=(x+3)(y+4)$</div>
+  <h5>Kvadratrøtter</h5>
+  <p>Faktorisering forenkler også røtter. Skriv tallet under rottegnet som et produkt med et kvadrattall: $\sqrt{75}=\sqrt{25\cdot 3}=5\sqrt{3}$. Da kan røtter som ser ulike ut, få $\sqrt{3}$ som felles faktor:</p>
+  <div class="brok-math">$\sqrt{75}+\sqrt{27}=5\sqrt{3}+3\sqrt{3}=(5+3)\sqrt{3}=8\sqrt{3}$</div>
   <h5>Bevis med bokstaver</h5>
-  <p>Når du skal vise noe for <em>alle</em> hele tall, kan du ikke prøve alle. Da skriver du tallene med bokstaver. Et <strong>partall</strong> kan skrives $2n$ og et <strong>oddetall</strong> kan skrives $2n+1$, der $n$ er et helt tall. Tre tall som følger etter hverandre kan skrives $n$, $n+1$ og $n+2$. Så regner du med uttrykkene og setter felles faktor utenfor.</p>
-  <div class="brok-utdyp">
-  <h5>Utdyping: hvor mye skal ut?</h5>
-  <p>Den største felles faktoren består av tre deler: SFF av tallene, hver bokstav som står i alle ledd med den laveste eksponenten, og eventuelt et minustegn. Det er vanlig å ta ut minus når det første leddet er negativt, slik at parentesen starter med et positivt ledd. Kontroller alltid ved å gange inn igjen.</p>
-  </div>
+  <p>Vil du vise at noe gjelder for <em>alle</em> hele tall, kan du ikke prøve dem én etter én. Da skriver du tallene med bokstaver. Et partall kan skrives $2n$ og et oddetall $2n+1$, der $n$ er et helt tall. Tre hele tall som følger etter hverandre, kan skrives $n$, $n+1$ og $n+2$. Summen av dem er</p>
+  <div class="brok-math">$n+(n+1)+(n+2)=3n+3=3(n+1)$</div>
+  <p>Fordi $n+1$ er et helt tall, er summen $3$ ganger et helt tall. Den er derfor delelig med $3$, uansett hvilke tre tall du starter med. Her gjør felles faktor hele jobben.</p>
 </section>
 
-<section class="brok-section" id="ff-regler">
+<section class="brok-section" id="ff-setninger">
   <div class="brok-section-head">
     <div class="brok-num">4</div>
-    <h4>Definisjoner og metoder</h4>
+    <h4>Regler og setninger</h4>
   </div>
   <div class="brok-box brok-box-ok">
     <strong>Felles faktor</strong>
     <div class="brok-math">$ab+ac=a(b+c)$</div>
-    <strong>Delelig med $k$</strong>
-    <p>Et helt tall er delelig med et helt tall $k\neq 0$ hvis det kan skrives som $k$ ganger et helt tall.</p>
+    <strong>Delelighet</strong>
+    <p>Et helt tall $m$ er delelig med et helt tall $k\neq 0$ hvis $m=k\cdot q$ for et helt tall $q$.</p>
     <strong>Partall og oddetall</strong>
-    <div class="brok-math">$\text{partall}=2n \qquad \text{oddetall}=2n+1$</div>
-    <p>Her er $n$ et helt tall.</p>
+    <div class="brok-math">$\text{partall}=2n \qquad \text{oddetall}=2n+1 \qquad n \text{ helt tall}$</div>
+    <strong>Bevis og moteksempel</strong>
+    <p>Et bevis viser at en påstand gjelder i alle tilfeller. Et moteksempel er ett tilfelle der påstanden er gal, og det er nok til å avvise en påstand om «alle».</p>
   </div>
   <div class="brok-table-wrap">
     <table class="brok-table">
@@ -92,14 +90,14 @@
         <tr><th>Hva ser du?</th><th>Hva gjør du?</th><th>Eksempel</th></tr>
       </thead>
       <tbody>
-        <tr><td>Tall og bokstaver som går igjen</td><td>Ta ut felles tall og bokstaver</td><td>$8x^3-12x^2=4x^2(2x-3)$</td></tr>
-        <tr><td>En hel parentes går igjen</td><td>Ta ut parentesen</td><td>$3x(x-2)+5(x-2)=(x-2)(3x+5)$</td></tr>
+        <tr><td>Tall og bokstaver i alle ledd</td><td>Ta ut SFF og laveste potens</td><td>$8x^3-12x^2=4x^2(2x-3)$</td></tr>
+        <tr><td>En parentes i alle ledd</td><td>Ta ut parentesen</td><td>$3x(x-2)+5(x-2)=(x-2)(3x+5)$</td></tr>
         <tr><td>Fire ledd</td><td>Grupper to og to</td><td>$xy+4x+3y+12=(x+3)(y+4)$</td></tr>
-        <tr><td>To kvadrater med minus</td><td>Konjugatsetningen baklengs</td><td>$x^2-9=(x+3)(x-3)$</td></tr>
+        <tr><td>Røtter med ulike tall</td><td>Trekk ut kvadrattall</td><td>$\sqrt{75}+\sqrt{27}=8\sqrt{3}$</td></tr>
+        <tr><td>Påstand om alle hele tall</td><td>Skriv tallene med bokstaver</td><td>$n+(n+1)+(n+2)=3(n+1)$</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Et <strong>bevis</strong> viser at en påstand er sann for alle tilfeller. Et <strong>moteksempel</strong> er ett eneste tilfelle som viser at en påstand om «alle» er feil.</p>
 </section>
 
 <section class="brok-section" id="ff-hvorfor">
@@ -107,20 +105,50 @@
     <div class="brok-num">5</div>
     <h4>Hvorfor stemmer det?</h4>
   </div>
-  <h5>Felles faktor</h5>
-  <p>Distributiv lov sier $a(b+c)=ab+ac$. Når du setter felles faktor utenfor, leser du den samme likheten fra høyre mot venstre. Tegn et rektangel som er $6$ høyt og $2x$ bredt. Det har areal $12x$. Ta bort en del som er $6$ høy og $3$ bred, med areal $18$. Det som er igjen, er $6$ høyt og $2x-3$ bredt, og arealet er både $12x-18$ og $6(2x-3)$. Figuren gir bare mening når $2x-3>0$.</p>
-  <p>Kontroller alltid ved å gange ut: $6(2x-3)=12x-18$.</p>
-  <h5>Hvorfor den laveste potensen?</h5>
-  <p>I $6x^3+9x^2$ er $x^2$ felles, men ikke $x^3$. Leddet $9x^2$ har bare to $x$-er å gi bort. Riktig er $6x^3+9x^2=3x^2(2x+3)$.</p>
-  <h5>Hva blir igjen når alt tas ut?</h5>
-  <p>Når du tar hele leddet ut, blir det $1$ igjen. For eksempel er $4x+4=4\cdot x+4\cdot 1=4(x+1)$. Parentesen kan ikke bli tom.</p>
-  <h5>Bevis med $2n$ og $2n+1$</h5>
-  <p>Alle partall kan skrives på formen $2n$, der $n$ er et helt tall, fordi et partall er delelig med $2$. Et oddetall er ett mer enn et partall, så det kan skrives $2n+1$. Siden $n$ kan være et hvilket som helst helt tall, dekker uttrykkene alle partall og alle oddetall.</p>
-  <h5>Hvorfor et tall-eksempel ikke er bevis</h5>
-  <p>Påstanden «$n^2-n+11$ er et primtall» stemmer for $n=1,2,\dots,10$. Verdiene er $11,13,17,23,31,41,53,67,83,101$. Alle er primtall. Likevel er påstanden feil. Med $n=11$ får du $11^2-11+11=121=11\cdot 11$. Ti riktige eksempler beviser ingenting. Ett moteksempel er nok til å avvise påstanden.</p>
-  <div class="brok-box brok-box-tip">
-    <strong>Test og bevis er ikke det samme.</strong> Å prøve noen tall kan gi deg en idé om hva som er sant. Et bevis må gjelde alle tall i påstanden. Dette er samme prinsipp som i <a href="/oppgaver/kap2/2B">2B</a>.
-  </div>
+  <h5>Faktorisering er den distributive loven baklengs</h5>
+  <p>Den distributive loven sier at $a(b+c)=ab+ac$ for alle tall. En likhet kan leses begge veier, så $ab+ac=a(b+c)$ er like sann. Når du setter felles faktor utenfor, bruker du derfor den samme regelen som når du ganger ut, bare fra høyre mot venstre. Det er grunnen til at du alltid kan kontrollere ved å gange ut.</p>
+  <p>Vi kan også se det som areal. Et rektangel som er $6$ høyt og $2x$ bredt, har arealet $12x$. Tar vi bort en del som er $6$ høy og $3$ bred, fjerner vi arealet $18$. Det som står igjen, er $6$ høyt og $2x-3$ bredt. Arealet er derfor både $12x-18$ og $6(2x-3)$. Figuren gir bare mening når $2x-3\gt 0$, men regningen gjelder for alle $x$.</p>
+  <figure class="fm-figur" id="fig-2C-1">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t-2C-1 d-2C-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-2C-1">Felles faktor som areal: 12x − 18 = 6(2x − 3)</title>
+<desc id="d-2C-1">Et rektangel med høyde 6 og bredde 2x har arealet 6 · 2x = 12x. Lengst til høyre er en oransje del med bredde 3 og areal 6 · 3 = 18 markert med stiplet kant. Den skal tas bort. Resten er blått, med høyde 6 og bredde 2x − 3. Arealet av det blå er både 12x − 18 og 6(2x − 3). Derfor er 12x − 18 = 6(2x − 3).</desc>
+<path d="M60 74 L360 74 L360 194 L60 194 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360 74 L420 74 L420 194 L360 194 Z" fill="#D55E00" fill-opacity="0.18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360 74 L60 74 L60 194 L360 194" fill="none" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M360 74 L420 74 L420 194 L360 194" fill="none" stroke="#D55E00" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="miter" stroke-linecap="round"/>
+<line x1="360" y1="74" x2="360" y2="194" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="60" y1="58" x2="420" y2="58" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="60" y1="53" x2="60" y2="63" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="420" y1="53" x2="420" y2="63" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="240" y="49" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-style="italic">x</tspan></text>
+<line x1="46" y1="74" x2="46" y2="194" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="41" y1="74" x2="51" y2="74" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="41" y1="194" x2="51" y2="194" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="27" y="139.4" font-size="20" text-anchor="start" fill="var(--fig-ink,#222)">6</text>
+<line x1="60" y1="210" x2="360" y2="210" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="60" y1="205" x2="60" y2="215" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="360" y1="205" x2="360" y2="215" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="360" y1="210" x2="420" y2="210" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="420" y1="205" x2="420" y2="215" stroke="var(--fig-guide,#888)" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="210" y="234" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">2<tspan font-style="italic">x</tspan> − 3</text>
+<text x="390" y="234" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">3</text>
+<text x="210" y="141" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">6(2<tspan font-style="italic">x</tspan> − 3)</text>
+<text x="390" y="141" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)">18</text>
+<text x="240" y="262" font-size="17" text-anchor="middle" fill="var(--fig-ink,#222)">Hele rektangelet: 6 ⋅ 2<tspan font-style="italic">x</tspan> = 12<tspan font-style="italic">x</tspan>. Den oransje delen: 6 ⋅ 3 = 18.</text>
+<text x="240" y="288" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)">Det blå som er igjen: 12<tspan font-style="italic">x</tspan> − 18 = 6(2<tspan font-style="italic">x</tspan> − 3)</text>
+</svg>
+    <figcaption>Tar du bort $18$ fra et rektangel med areal $12x$, står $6(2x-3)$ igjen. Altså er $12x-18=6(2x-3)$.</figcaption>
+  </figure>
+  <h5>Hvorfor den laveste potensen</h5>
+  <p>I $6x^3+9x^2$ er $9x^2=9\cdot x\cdot x$. Leddet har bare to $x$-er å gi bort, så $x^3$ kan ikke være en felles faktor. Den største felles faktoren er $3x^2$, og $6x^3+9x^2=3x^2(2x+3)$. Når du har tatt ut den største felles faktoren, har leddene i parentesen ingen felles faktor igjen. Her er SFF av $2$ og $3$ lik $1$, og bare det ene leddet inneholder $x$.</p>
+  <h5>Hvorfor $2n$ og $2n+1$ dekker alle hele tall</h5>
+  <p>Deler du et helt tall på $2$, blir resten enten $0$ eller $1$. Er resten $0$, kan tallet skrives $2n$. Er resten $1$, kan det skrives $2n+1$. Siden $n$ kan være et hvilket som helst helt tall, også negativt, dekker de to uttrykkene alle hele tall, og intet tall er begge deler.</p>
+  <h5>Hvorfor et bokstavbevis gjelder for alle</h5>
+  <p>Se på påstanden «summen av to oddetall er et partall». Vi skriver oddetallene som $2m+1$ og $2k+1$, med to ulike bokstaver, slik at de kan være to hvilke som helst oddetall:</p>
+  <div class="brok-math">$(2m+1)+(2k+1)=2m+2k+2=2(m+k+1)$</div>
+  <p>Summen og produktet av hele tall er hele tall, så $m+k+1$ er et helt tall. Summen er derfor $2$ ganger et helt tall, altså et partall. Vi har ikke valgt noen bestemte tall, og derfor gjelder argumentet for alle oddetall. Hadde vi brukt $2n+1$ for begge tallene, ville vi bare ha vist påstanden for to like tall.</p>
+  <h5>Hvorfor eksempler ikke er bevis</h5>
+  <p>Påstanden «$n^2-n+11$ er et primtall for alle naturlige tall $n$» stemmer for $n=1, 2, \dots, 10$. Verdiene er $11$, $13$, $17$, $23$, $31$, $41$, $53$, $67$, $83$ og $101$, og alle er primtall. Likevel er påstanden gal. For $n=11$ er $11^2-11+11=121=11\cdot 11$. Felles faktor avslører hvorfor: $n^2-n+11=n(n-1)+11$, og når $n=11$, er begge leddene delelige med $11$. Ti eksempler beviste ingenting, men ett moteksempel var nok.</p>
 </section>
 
 <section class="brok-section" id="ff-eksempler">
@@ -128,72 +156,154 @@
     <div class="brok-num">6</div>
     <h4>Gjennomgåtte eksempler</h4>
   </div>
-  <h5>Felles faktor</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> Faktoriser a) $18x-24$ og b) $90x+84y$.</p>
-    <p><em>Tenk slik:</em> Primtallsfaktoriser tallene for å finne den største felles faktoren. $90=2\cdot 3^2\cdot 5$ og $84=2^2\cdot 3\cdot 7$. Felles er $2\cdot 3=6$.</p>
-    <div class="brok-math">a) $18x-24=6\cdot 3x-6\cdot 4=6(3x-4)$</div>
-    <div class="brok-math">b) $90x+84y=6\cdot 15x+6\cdot 14y=6(15x+14y)$</div>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Faktoriser $15x-20$.</p>
+    <p><em>Tenk slik:</em> SFF av $15$ og $20$ er $5$. Bare det ene leddet har $x$, så ingen bokstav kan tas ut.</p>
+    <div class="brok-math">$15x-20=5\cdot 3x-5\cdot 4=5(3x-4)$</div>
+    <p>Kontroll: $5(3x-4)=15x-20$.</p>
+    <p><strong>Svar:</strong> $5(3x-4)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 2.</strong> Faktoriser $20a^2b+15ab^2$.</p>
-    <p><em>Tenk slik:</em> Tall: $5$ er største felles faktor. Bokstaver: $a$ og $b$ står i begge ledd, med laveste potens $a^1$ og $b^1$. Felles faktor er $5ab$.</p>
-    <div class="brok-math">$20a^2b+15ab^2=5ab\cdot 4a+5ab\cdot 3b=5ab(4a+3b)$</div>
+    <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> Faktoriser $10x^2-4x$.</p>
+    <p><em>Tenk slik:</em> SFF av $10$ og $4$ er $2$. Begge leddene har minst én $x$, så $2x$ er felles faktor.</p>
+    <div class="brok-math">$10x^2-4x=2x\cdot 5x-2x\cdot 2=2x(5x-2)$</div>
+    <p><strong>Svar:</strong> $2x(5x-2)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 3.</strong> Faktoriser a) $8x^3-12x^2$ og b) $7y+7$ og c) $x^2+x$.</p>
-    <p><em>Tenk slik:</em> I a) er $4x^2$ felles. I b) og c) blir det $1$ igjen i parentesen.</p>
-    <div class="brok-math">a) $8x^3-12x^2=4x^2(2x-3)$</div>
-    <div class="brok-math">b) $7y+7=7(y+1)$</div>
-    <div class="brok-math">c) $x^2+x=x(x+1)$</div>
+    <p><strong>Eksempel 3.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 1 · uten hjelpemidler.</em> Faktoriser $6a^2b-9ab^2+3ab$.</p>
+    <p><em>Tenk slik:</em> SFF av $6$, $9$ og $3$ er $3$. Både $a$ og $b$ står i alle tre leddene, med laveste potens $1$. Det siste leddet er hele faktoren, så der blir det $1$ igjen.</p>
+    <div class="brok-math">$6a^2b-9ab^2+3ab=3ab\cdot 2a-3ab\cdot 3b+3ab\cdot 1=3ab(2a-3b+1)$</div>
+    <p><strong>Svar:</strong> $3ab(2a-3b+1)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 4.</strong> Faktoriser $3x(x-2)+5(x-2)$.</p>
-    <p><em>Tenk slik:</em> Parentesen $(x-2)$ står i begge ledd. Den er felles faktor.</p>
-    <div class="brok-math">$3x(x-2)+5(x-2)=(x-2)(3x+5)$</div>
+    <p><strong>Eksempel 4.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $2x(x+3)-5(x+3)$.</p>
+    <p><em>Tenk slik:</em> Parentesen $(x+3)$ står i begge leddene. Ta den ut, og skriv det som blir igjen av hvert ledd, i en ny parentes. Fortegnet foran $5$ følger med.</p>
+    <div class="brok-math">$2x(x+3)-5(x+3)=(x+3)(2x-5)$</div>
+    <p>Kontroll: $(x+3)(2x-5)=2x^2+x-15$, og $2x(x+3)-5(x+3)=2x^2+6x-5x-15=2x^2+x-15$.</p>
+    <p><strong>Svar:</strong> $(x+3)(2x-5)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 5.</strong> Faktoriser $xy+4x+3y+12$.</p>
-    <p><em>Tenk slik:</em> Ta $x$ ut av de to første leddene og $3$ ut av de to siste. Da står $(y+4)$ i begge.</p>
-    <div class="brok-math">$xy+4x+3y+12=x(y+4)+3(y+4)=(x+3)(y+4)$</div>
+    <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $x^3+2x^2+3x+6$.</p>
+    <p><em>Tenk slik:</em> Ingen faktor står i alle fire leddene. Grupper de to første og de to siste.</p>
+    <div class="brok-math">$x^3+2x^2+3x+6=x^2(x+2)+3(x+2)=(x+2)(x^2+3)$</div>
+    <p>Faktoren $x^2+3$ kan ikke faktoriseres videre med reelle tall, fordi den alltid er minst $3$.</p>
+    <p><strong>Svar:</strong> $(x+2)(x^2+3)$</p>
   </div>
-  <h5>Røtter</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 6.</strong> Forenkle $\sqrt{75}+\sqrt{27}$.</p>
-    <p><em>Tenk slik:</em> Finn det største kvadrattallet som går opp i hvert tall. $75=25\cdot 3$ og $27=9\cdot 3$. Da er begge røttene et tall ganger $\sqrt{3}$. De kan slås sammen.</p>
-    <div class="brok-math">$\sqrt{75}+\sqrt{27}=5\sqrt{3}+3\sqrt{3}=(5+3)\sqrt{3}=8\sqrt{3}$</div>
+    <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> Vis at $\sqrt{50}-\sqrt{18}=2\sqrt{2}$.</p>
+    <p><em>Tenk slik:</em> Finn det største kvadrattallet som går opp i $50$ og i $18$. Det er $25$ og $9$.</p>
+    <div class="brok-math">$\sqrt{50}-\sqrt{18}=\sqrt{25\cdot 2}-\sqrt{9\cdot 2}=5\sqrt{2}-3\sqrt{2}=(5-3)\sqrt{2}=2\sqrt{2}$</div>
+    <p><strong>Svar:</strong> Venstre side er lik $2\sqrt{2}$.</p>
   </div>
-  <h5>Bevis og moteksempel</h5>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> Vis at summen av fem hele tall som følger etter hverandre, alltid er delelig med $5$.</p>
-    <p><em>Tenk slik:</em> Kall det første tallet $n$. Da er de fem tallene $n$, $n+1$, $n+2$, $n+3$ og $n+4$.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Vis at summen av fem hele tall som følger etter hverandre, alltid er delelig med $5$.</p>
+    <p><em>Tenk slik:</em> Kall det minste tallet $n$. Da er tallene $n$, $n+1$, $n+2$, $n+3$ og $n+4$. Legg sammen og se etter faktoren $5$.</p>
     <div class="brok-math">$n+(n+1)+(n+2)+(n+3)+(n+4)=5n+10=5(n+2)$</div>
-    <p>Summen er $5$ ganger et helt tall. Derfor er den delelig med $5$.</p>
+    <p>Fordi $n+2$ er et helt tall, er summen $5$ ganger et helt tall. Derfor er den delelig med $5$. Faktoren $n+2$ er dessuten det midterste tallet, og figuren viser hvorfor: Flytter du ruter fra de høye søylene til de lave, blir alle fem søylene like høye som den midterste.</p>
+    <figure class="fm-figur" id="fig-2C-2">
+<svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 306" role="img" aria-labelledby="t-2C-2 d-2C-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
+<title id="t-2C-2">Bevis med figur: summen av fem tall på rad er 5(n + 2)</title>
+<desc id="d-2C-2">Til venstre fem søyler for tallene n, n + 1, n + 2, n + 3 og n + 4. Hver søyle har en blå blokk n og 0, 1, 2, 3 eller 4 små oransje ruter på toppen. De to øverste rutene i den høyeste søylen og den øverste ruta i den nest høyeste er rosa. En pil viser at de rosa rutene flyttes. Til høyre er søylene jevnet ut: Alle fem søylene er n + 2 høye, og de rosa rutene ligger nå på de to laveste søylene. Summen er derfor både 5n + 10 og 5(n + 2), som er 5 ganger et helt tall.</desc>
+<path d="M16 140 L48 140 L48 226 L16 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16 140 L48 140 L48 226 L16 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="32" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M272 140 L304 140 L304 226 L272 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272 140 L304 140 L304 226 L272 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="288" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M272 120 L304 120 L304 140 L272 140 Z" fill="#CC79A7" fill-opacity="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272 120 L304 120 L304 140 L272 140 Z" fill="none" stroke="#CC79A7" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M272 100 L304 100 L304 120 L272 120 Z" fill="#CC79A7" fill-opacity="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272 100 L304 100 L304 120 L272 120 Z" fill="none" stroke="#CC79A7" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M56 140 L88 140 L88 226 L56 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56 140 L88 140 L88 226 L56 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="72" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M56 120 L88 120 L88 140 L56 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56 120 L88 120 L88 140 L56 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M312 140 L344 140 L344 226 L312 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 140 L344 140 L344 226 L312 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="328" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M312 120 L344 120 L344 140 L312 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 120 L344 120 L344 140 L312 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M312 100 L344 100 L344 120 L312 120 Z" fill="#CC79A7" fill-opacity="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 100 L344 100 L344 120 L312 120 Z" fill="none" stroke="#CC79A7" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M96 140 L128 140 L128 226 L96 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 140 L128 140 L128 226 L96 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="112" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M96 120 L128 120 L128 140 L96 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 120 L128 120 L128 140 L96 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M96 100 L128 100 L128 120 L96 120 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 100 L128 100 L128 120 L96 120 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M352 140 L384 140 L384 226 L352 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 140 L384 140 L384 226 L352 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="368" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M352 120 L384 120 L384 140 L352 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 120 L384 120 L384 140 L352 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M352 100 L384 100 L384 120 L352 120 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 100 L384 100 L384 120 L352 120 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M136 140 L168 140 L168 226 L136 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 140 L168 140 L168 226 L136 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="152" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M136 120 L168 120 L168 140 L136 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 120 L168 120 L168 140 L136 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M136 100 L168 100 L168 120 L136 120 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 100 L168 100 L168 120 L136 120 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M136 80 L168 80 L168 100 L136 100 Z" fill="#CC79A7" fill-opacity="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 80 L168 80 L168 100 L136 100 Z" fill="none" stroke="#CC79A7" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M392 140 L424 140 L424 226 L392 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392 140 L424 140 L424 226 L392 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="408" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M392 120 L424 120 L424 140 L392 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392 120 L424 120 L424 140 L392 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M392 100 L424 100 L424 120 L392 120 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392 100 L424 100 L424 120 L392 120 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M176 140 L208 140 L208 226 L176 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 140 L208 140 L208 226 L176 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="192" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M176 120 L208 120 L208 140 L176 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 120 L208 120 L208 140 L176 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M176 100 L208 100 L208 120 L176 120 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 100 L208 100 L208 120 L176 120 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M176 80 L208 80 L208 100 L176 100 Z" fill="#CC79A7" fill-opacity="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 80 L208 80 L208 100 L176 100 Z" fill="none" stroke="#CC79A7" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M176 60 L208 60 L208 80 L176 80 Z" fill="#CC79A7" fill-opacity="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 60 L208 60 L208 80 L176 80 Z" fill="none" stroke="#CC79A7" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M432 140 L464 140 L464 226 L432 226 Z" fill="var(--fig-blue,#0072B2)" fill-opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432 140 L464 140 L464 226 L432 226 Z" fill="none" stroke="var(--fig-blue,#0072B2)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="448" y="190" font-size="20" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan></text>
+<path d="M432 120 L464 120 L464 140 L432 140 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432 120 L464 120 L464 140 L432 140 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<path d="M432 100 L464 100 L464 120 L432 120 Z" fill="#D55E00" fill-opacity="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432 100 L464 100 L464 120 L432 120 Z" fill="none" stroke="#D55E00" stroke-width="1.4" stroke-linejoin="miter" stroke-linecap="round"/>
+<text x="112" y="30" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Fem tall på rad</text>
+<text x="368" y="30" font-size="18" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Jevnet ut</text>
+<text x="240" y="84" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">flytt de</text>
+<text x="240" y="104" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">rosa</text>
+<line x1="216" y1="120" x2="255" y2="120" stroke="var(--fig-ink,#222)" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M264 120 L254 124.5 L254 115.5 Z" fill="var(--fig-ink,#222)"/>
+<text x="112" y="254" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">5<tspan font-style="italic">n</tspan> + 10</text>
+<text x="368" y="254" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)">5(<tspan font-style="italic">n</tspan> + 2)</text>
+<text x="240" y="290" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)"><tspan font-style="italic">n</tspan> + (<tspan font-style="italic">n</tspan> + 1) + (<tspan font-style="italic">n</tspan> + 2) + (<tspan font-style="italic">n</tspan> + 3) + (<tspan font-style="italic">n</tspan> + 4) = 5<tspan font-style="italic">n</tspan> + 10 = 5(<tspan font-style="italic">n</tspan> + 2)</text>
+</svg>
+      <figcaption>Flytter du tre ruter, blir alle fem søylene $n+2$ høye. Summen er $5(n+2)$.</figcaption>
+    </figure>
+    <p><strong>Svar:</strong> Summen er $5(n+2)$ og er derfor delelig med $5$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> Vis at differansen mellom kvadratene til to partall som følger etter hverandre, er delelig med $4$.</p>
-    <p><em>Tenk slik:</em> To partall som følger etter hverandre er $2n$ og $2n+2$.</p>
-    <div class="brok-math">$(2n+2)^2-(2n)^2=4n^2+8n+4-4n^2=8n+4=4(2n+1)$</div>
-    <p>Svaret er $4$ ganger et helt tall.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> Vis at produktet av to partall som følger etter hverandre, alltid er delelig med $8$.</p>
+    <p><em>Tenk slik:</em> To partall på rad kan skrives $2n$ og $2n+2$. Ta ut felles faktor, og bruk at av to hele tall på rad er det ene et partall.</p>
+    <div class="brok-math">$2n(2n+2)=2n\cdot 2(n+1)=4n(n+1)$</div>
+    <p>Av tallene $n$ og $n+1$ er nøyaktig ett et partall. Produktet $n(n+1)$ er derfor et partall, og vi kan skrive $n(n+1)=2k$ for et helt tall $k$. Da er</p>
+    <div class="brok-math">$2n(2n+2)=4\cdot 2k=8k$</div>
+    <p>Kontroll: $4\cdot 6=24=8\cdot 3$ og $10\cdot 12=120=8\cdot 15$.</p>
+    <p><strong>Svar:</strong> Produktet er $8k$ for et helt tall $k$ og er derfor delelig med $8$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> Vis at summen av et partall og et oddetall er et oddetall.</p>
-    <p><em>Tenk slik:</em> Skriv partallet som $2n$ og oddetallet som $2m+1$. Bokstavene $n$ og $m$ er to hele tall som ikke trenger å være like.</p>
-    <div class="brok-math">$2n+(2m+1)=2(n+m)+1$</div>
-    <p>Summen er et partall pluss $1$. Fordi $n+m$ er et helt tall, er $2(n+m)+1$ på formen $2k+1$. Da er summen et oddetall.</p>
-  </div>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 10.</strong> Påstand: «$n^2-n+11$ er et primtall for alle naturlige tall $n$.» Er den sann?</p>
-    <p><em>Tenk slik:</em> Se etter et moteksempel. Her fungerer $n=11$, siden da er alle tre ledd delelige med $11$.</p>
-    <div class="brok-math">$11^2-11+11=121=11\cdot 11$</div>
-    <p>Tallet $121$ er ikke et primtall. Påstanden er feil.</p>
-  </div>
-  <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
-  <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-2">Middels</span> Faktoriser $-6x^3+9x^2-3x$.</p>
-    <p><em>Tenk slik:</em> SFF av $6$, $9$ og $3$ er $3$. Laveste potens av $x$ er $x$. Første ledd er negativt, så ta ut $-3x$.</p>
-    <div class="brok-math">$-6x^3+9x^2-3x=-3x(2x^2-3x+1)$</div>
-    <p>Gang inn for å sjekke: $-3x\cdot 2x^2=-6x^3$, $-3x\cdot(-3x)=9x^2$ og $-3x\cdot 1=-3x$. Parentesen kan faktoriseres videre til $(2x-1)(x-1)$, se 2D.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Kari påstår: «Summen av fire hele tall som følger etter hverandre, er alltid delelig med $4$.» Undersøk påstanden med Python, og finn ut hva som faktisk gjelder.</p>
+    <p><em>Tenk slik:</em> Regn ut noen summer og resten ved deling på $4$. Finner du ett unntak, er påstanden gal. Bruk så bokstaver for å se hva som alltid gjelder.</p>
+    <p>Programmet under «Digitale verktøy» gir summene $10$, $14$, $18$, $22$ og $26$ for $n=1, \dots, 5$, og resten er $2$ hver gang. Allerede $1+2+3+4=10$ er et moteksempel. Med bokstaver får vi</p>
+    <div class="brok-math">$n+(n+1)+(n+2)+(n+3)=4n+6=2(2n+3)=4(n+1)+2$</div>
+    <p>Skrivemåten $2(2n+3)$ viser at summen alltid er et partall. Skrivemåten $4(n+1)+2$ viser at resten ved deling på $4$ alltid er $2$.</p>
+    <p><strong>Svar:</strong> Påstanden er gal, og $1+2+3+4=10$ er et moteksempel. Summen er alltid et partall, men aldri delelig med $4$.</p>
   </div>
 </section>
 
@@ -203,31 +313,31 @@
     <h4>Typiske feil</h4>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 1: å glemme at det blir 1 igjen.</strong></p>
-    <div class="brok-math">$4x+4 \neq 4(x)$</div>
-    <p>Riktig er $4x+4=4(x+1)$. Skriv gjerne $4\cdot x+4\cdot 1$ først. Prøv med $x=1$. Venstre side er $8$, og den gale høyresiden gir $4$.</p>
+    <p><strong>Feil 1: å ikke ta ut hele den felles faktoren.</strong></p>
+    <p>$12x^2-18x=2x(6x-9)$ er riktig regnet, men ikke ferdig. Leddene $6x$ og $9$ har fortsatt faktoren $3$. Den største felles faktoren er $6x$, og $12x^2-18x=6x(2x-3)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 2: å ta ut en bokstav som ikke står i alle ledd.</strong></p>
-    <div class="brok-math">$6a^2+9b \neq 3a(2a+3b)$</div>
-    <p>Bokstaven $a$ står ikke i leddet $9b$. Riktig er $6a^2+9b=3(2a^2+3b)$. Prøv med $a=2$ og $b=1$. Venstre side er $33$, og den gale høyresiden gir $42$.</p>
+    <p><strong>Feil 2: å glemme $1$ når et helt ledd tas ut.</strong></p>
+    <div class="brok-math">$4x+4\neq 4x \qquad 3ab+6a^2b\neq 3ab\cdot 2a$</div>
+    <p>Et ledd som er lik faktoren, etterlater $1$: $4x+4=4(x+1)$ og $3ab+6a^2b=3ab(1+2a)$. Gang ut igjen for å se at ingen ledd har forsvunnet.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 3: fortegnsfeil inni parentesen.</strong></p>
-    <div class="brok-math">$-3x-6 \neq -3(x-2)$</div>
-    <p>Når $-3$ ganges med $-2$, blir det $+6$. Riktig er $-3x-6=-3(x+2)$. Prøv med $x=1$. Venstre side er $-9$, og den gale høyresiden gir $3$.</p>
+    <p><strong>Feil 3: å ta ut den høyeste potensen.</strong></p>
+    <div class="brok-math">$6x^3+9x^2\neq 3x^3(2+3x)$</div>
+    <p>Ganger du ut, får du $6x^3+9x^4$. Du kan bare ta ut så mange $x$-er som det leddet med færrest har. Riktig er $3x^2(2x+3)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 4: å tro at noen tall er bevis.</strong></p>
-    <p>Påstanden om $n^2-n+11$ stemte for ti tall på rad og var likevel feil. For å bevise noe om alle hele tall må du regne med bokstaver, ikke bare prøve tall. Å motbevise en påstand krever bare ett moteksempel.</p>
+    <p><strong>Feil 4: å glemme fortegnsskiftet når minus tas ut.</strong></p>
+    <div class="brok-math">$-3x+6\neq -3(x+6) \qquad -3x+6\neq -3(x+2)$</div>
+    <p>Del hvert ledd på $-3$: $\dfrac{-3x}{-3}=x$ og $\dfrac{6}{-3}=-2$. Riktig er $-3x+6=-3(x-2)$.</p>
   </div>
   <div class="brok-box brok-box-tip">
-    <p><strong>Feil 5: å trekke rota av en sum del for del.</strong></p>
-    <div class="brok-math">$\sqrt{9+16} \neq \sqrt{9}+\sqrt{16}$</div>
-    <p>Venstre side er $\sqrt{25}=5$, og høyre side er $3+4=7$. Du kan dele rota opp i faktorer, $\sqrt{9\cdot 16}=\sqrt{9}\cdot\sqrt{16}$, men ikke i ledd.</p>
+    <p><strong>Feil 5: å tro at en sum av produkter er ferdig faktorisert.</strong></p>
+    <p>Uttrykket $x(y+4)+3(y+4)$ er fortsatt en sum med to ledd. Det er først faktorisert når hele uttrykket er ett produkt: $(x+3)(y+4)$. Sjekk at det ikke står pluss eller minus utenfor alle parenteser.</p>
   </div>
-  <div class="brok-box brok-box-ok">
-    <strong>Sjekk deg selv.</strong> Gang ut parentesen du har laget. Du skal få uttrykket du startet med. Hvis ikke, har du tatt ut for mye, for lite eller byttet fortegn.
+  <div class="brok-box brok-box-tip">
+    <p><strong>Feil 6: å bruke eksempler eller samme bokstav i et bevis.</strong></p>
+    <p>«$3+5=8$ og $7+9=16$, så summen av to oddetall er et partall» er ikke et bevis. Det er heller ikke et bevis å skrive begge oddetallene som $2n+1$, for da viser du bare påstanden for to like tall. Bruk ulike bokstaver, som $2m+1$ og $2k+1$.</p>
   </div>
 </section>
 
@@ -236,21 +346,27 @@
     <div class="brok-num">8</div>
     <h4>Med digitale verktøy</h4>
   </div>
-  <p><strong>GeoGebra CAS.</strong> Bruk CAS til å kontrollere det du har gjort for hånd.</p>
+  <p><strong>Del 1 (uten hjelpemidler).</strong> Faktorisering og bevis med bokstaver er typiske Del 1-oppgaver. Vis den felles faktoren og kontroller ved å gange ut. I et bevis skal du skrive hva bokstavene står for, for eksempel «$n$ er et helt tall».</p>
+  <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
-    <li><code>Faktoriser(12x-18)</code> gir et uttrykk lik $6(2x-3)$.</li>
-    <li><code>Faktoriser(x*y+4x+3y+12)</code> gir et uttrykk lik $(x+3)(y+4)$.</li>
-    <li><code>Forenkle(sqrt(75)+sqrt(27))</code> gir et uttrykk lik $8\sqrt{3}$.</li>
+    <li><code>Faktoriser(12x-18)</code> gir $6(2x-3)$.</li>
+    <li><code>Faktoriser(x^3+2x^2+3x+6)</code> gir $(x+2)(x^2+3)$, som i eksempel 5.</li>
+    <li><code>SFD(84, 36)</code> gir $12$, og <code>Primfaktorer(84)</code> gir $\{2, 2, 3, 7\}$.</li>
+    <li><code>Forenkle(sqrt(50)-sqrt(18))</code> gir $2\sqrt{2}$.</li>
+    <li>CAS kan faktorisere, men ikke bevise en påstand om alle hele tall. Beviset må du skrive selv.</li>
   </ul>
-  <p>CAS kan skrive faktorene i en annen rekkefølge enn du ville gjort.</p>
-  <p><strong>Python.</strong> Programmet leter etter det første naturlige tallet $n$ der $n^2-n+11$ ikke er et primtall. Programmet finner et moteksempel. Det kan ikke bevise at noe alltid stemmer.</p>
-  <pre><code>n = 1
-while True:
-    t = n**2 - n + 11
-    if any(t % d == 0 for d in range(2, t)):
-        print(n, t)   # 11 121
-        break
-    n = n + 1</code></pre>
+  <p><strong>Del 2: Python.</strong> SymPy faktoriserer med <code>factor</code>. De to siste linjene hører til eksempel 9. De lager summen av fire tall på rad for $n=1$ til $5$ og resten ved deling på $4$. Programmet kan finne et moteksempel, men det kan ikke bevise at noe alltid gjelder.</p>
+  <pre><code>from sympy import symbols, factor, sqrt
+
+x = symbols('x')
+print(factor(12*x - 18))                   # 6*(2*x - 3)
+print(factor(x**3 + 2*x**2 + 3*x + 6))     # (x + 2)*(x**2 + 3)
+print(sqrt(50) - sqrt(18))                 # 2*sqrt(2)
+
+summer = [n + (n + 1) + (n + 2) + (n + 3) for n in range(1, 6)]
+print(summer)                              # [10, 14, 18, 22, 26]
+print([s % 4 for s in summer])             # [2, 2, 2, 2, 2]</code></pre>
+  <p>Operatoren <code>%</code> gir resten ved heltallsdivisjon.</p>
 </section>
 
 <section class="brok-section" id="ff-sjekk">
@@ -260,20 +376,28 @@ while True:
   </div>
   <p>Svar for deg selv før du åpner svaret. Får du feil, les avsnittet om temaet en gang til.</p>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Faktoriser $14a^2b-21ab^2$.</span></summary>
-    <div class="brok-sjekk-svar">$7ab(2a-3b)$.</div>
+    <summary><span class="brok-sjekk-nr">1</span><span class="brok-sjekk-q">Er $x(x+3)+2$ faktorisert? Begrunn svaret.</span></summary>
+    <div class="brok-sjekk-svar">Nei. Uttrykket er en sum av to ledd, $x(x+3)$ og $2$. Et faktorisert uttrykk er ett produkt. Ganger du ut, får du $x^2+3x+2$, som kan faktoriseres som $(x+1)(x+2)$. Det lærer du i 2D.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Hva blir igjen inni parentesen når du tar $5x$ ut av $5x$?</span></summary>
-    <div class="brok-sjekk-svar">$1$. $5x=5x\cdot 1$.</div>
+    <summary><span class="brok-sjekk-nr">2</span><span class="brok-sjekk-q">Faktoriser $18a^2b-24ab$.</span></summary>
+    <div class="brok-sjekk-svar">SFF av $18$ og $24$ er $6$, og $a$ og $b$ står i begge leddene. Svaret er $6ab(3a-4)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Faktoriser $a(b+2)-3(b+2)$.</span></summary>
-    <div class="brok-sjekk-svar">$(b+2)(a-3)$.</div>
+    <summary><span class="brok-sjekk-nr">3</span><span class="brok-sjekk-q">Faktoriser $5x(x-1)-(x-1)$.</span></summary>
+    <div class="brok-sjekk-svar">Det andre leddet er $-1\cdot(x-1)$. Da er $5x(x-1)-(x-1)=(x-1)(5x-1)$.</div>
   </details>
   <details class="brok-sjekk">
-    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Bevis at $2n+2n+2$ alltid er et partall.</span></summary>
-    <div class="brok-sjekk-svar">$4n+2=2(2n+1)$, altså $2$ ganger et heltall.</div>
+    <summary><span class="brok-sjekk-nr">4</span><span class="brok-sjekk-q">Finn feilen: En elev skriver $-4x-8=-4(x-2)$.</span></summary>
+    <div class="brok-sjekk-svar">Ganger du ut elevens svar, får du $-4x+8$. Riktig er $-4x-8=-4(x+2)$, fordi $\dfrac{-8}{-4}=2$.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">5</span><span class="brok-sjekk-q">Vis at summen av et partall og et oddetall alltid er et oddetall.</span></summary>
+    <div class="brok-sjekk-svar">Skriv tallene som $2m$ og $2k+1$, der $m$ og $k$ er hele tall. Summen er $2m+2k+1=2(m+k)+1$. Det er ett mer enn et partall, altså et oddetall.</div>
+  </details>
+  <details class="brok-sjekk">
+    <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Hvilken metode passer for $ax+ay+bx+by$? Faktoriser.</span></summary>
+    <div class="brok-sjekk-svar">Fire ledd uten felles faktor i alle: grupper to og to. $ax+ay+bx+by=a(x+y)+b(x+y)=(a+b)(x+y)$.</div>
   </details>
 </section>
 
@@ -282,26 +406,27 @@ while True:
     <div class="brok-num">9</div>
     <h4>Øv videre</h4>
   </div>
-  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>. Ekstraøvingene har både tittel og nummer, og begge er oppgitt her.</p>
+  <p>Oppgavene ligger i <a href="/oppgaver/kap2/2C">2C Felles faktor og bevis</a>. Ekstraøvingene står med både tittel og nummer.</p>
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
         <tr><th>Oppgave</th><th>Hva du øver på</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.7">Oppgave 2.7</a></td><td>Primtallsfaktorisering og første felles faktor</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.8">Oppgave 2.8</a></td><td>Felles faktor med tall og bokstaver, og røtter</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.9">Oppgave 2.9</a></td><td>Første algebraiske bevis: summen av to partall</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.23">Ekstraøving 1 (2.23)</a></td><td>Sette felles faktor utenfor</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.7">Oppgave 2.7</a></td><td>Faktorisere tall og ledd</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.8">Oppgave 2.8</a></td><td>Felles faktor og røtter</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.9">Oppgave 2.9</a></td><td>Bevis med partall</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.23">Ekstraøving 1 (2.23)</a></td><td>Felles faktor utenfor parentes</td></tr>
         <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.24">Ekstraøving 2 (2.24)</a></td><td>Røtter og felles parentes</td></tr>
         <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.44">Ekstraøving 3 (2.44)</a></td><td>Ta ut så mye som mulig</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.45">Ekstraøving 4 (2.45)</a></td><td>Parentes som felles faktor og gruppering</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.46">Ekstraøving 5 (2.46)</a></td><td>Hvor langt kan du faktorisere?</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.45">Ekstraøving 4 (2.45)</a></td><td>Felles parentes og gruppering</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.46">Ekstraøving 5 (2.46)</a></td><td>Hvor langt kan du faktorisere, og finn feilen</td></tr>
         <tr><td><a href="/oppgaver/kap2/2C#oppgave-2.34">Ekstraøving 6 (2.34)</a></td><td>Bevis eller moteksempel</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP6">Øveprøve 2.OP6</a></td><td>Faktorisering, uten hjelpemidler</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Quizen i 2C har 12 spørsmål. Videoer om temaet finner du ved siden av teksten (på mobil i den foldbare boksen øverst). Neste tema er <a href="/oppgaver/kap2/2D">2D Faktorisering</a>. Der faktoriserer du andregradsuttrykk.</p>
+  <p>Øveprøve 2.OP6 b bruker konjugatsetningen baklengs. Den lærer du i <a href="/oppgaver/kap2/2D">2D Faktorisering</a>.</p>
 </section>
 
 <section class="brok-section" id="ff-oppsummering">
@@ -312,20 +437,20 @@ while True:
   <div class="brok-table-wrap">
     <table class="brok-table">
       <thead>
-        <tr><th>Metode</th><th>Formel eller mønster</th><th>Merk deg</th></tr>
+        <tr><th>Metode</th><th>Eksempel</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>Felles faktor</td><td>$ab+ac=a(b+c)$</td><td>Sjekk ved å gange ut</td></tr>
-        <tr><td>Gruppering</td><td>$ab+ac+pb+pc=(a+p)(b+c)$</td><td>Parentesen må bli lik</td></tr>
-        <tr><td>Partall og oddetall</td><td>$2n$ og $2n+1$</td><td>$n$ er et helt tall</td></tr>
+        <tr><td>Felles faktor</td><td>$12x-18=6(2x-3)$</td><td>SFF og laveste potens</td></tr>
+        <tr><td>Felles parentes</td><td>$3x(x-2)+5(x-2)=(x-2)(3x+5)$</td><td>Parentesen er én faktor</td></tr>
+        <tr><td>Gruppering</td><td>$xy+4x+3y+12=(x+3)(y+4)$</td><td>To og to ledd</td></tr>
+        <tr><td>Bevis med bokstaver</td><td>$n+(n+1)+(n+2)=3(n+1)$</td><td>Felles faktor viser deleligheten</td></tr>
       </tbody>
     </table>
   </div>
   <ul class="brok-list">
-    <li>Å faktorisere er å skrive som produkt. Felles faktor er distributiv lov baklengs.</li>
-    <li>Ta med største felles tall og hver felles bokstav med laveste potens.</li>
-    <li>Når hele leddet tas ut, blir det $1$ igjen.</li>
-    <li>I et bevis skriver du tallene med bokstaver og regner. Så viser du at svaret har ønsket form, for eksempel $k$ ganger et helt tall.</li>
-    <li>Ett moteksempel er nok for å vise at en påstand er feil.</li>
+    <li>Faktorisering er den distributive loven lest baklengs. Kontroller ved å gange ut.</li>
+    <li>Partall er $2n$ og oddetall $2n+1$. Bruk ulike bokstaver for ulike tall.</li>
+    <li>Eksempler kan gi ideer og moteksempler, men bare et bokstavbevis viser at noe gjelder for alle.</li>
   </ul>
+  <p>I 2D faktoriserer du andregradsuttrykk som $x^2-25$ og $x^2+5x+6$, der det ikke finnes noen felles faktor i alle leddene.</p>
 </section>
