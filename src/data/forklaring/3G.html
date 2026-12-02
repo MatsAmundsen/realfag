@@ -109,6 +109,13 @@
   <p>Divisjonen gir alltid en <strong>kvotient</strong> $Q(x)$ og en <strong>rest</strong> $R$, slik at $P(x)=(x-a)\cdot Q(x)+R$. Fordi resten har lavere grad enn $x-a$, er den et tall. Går divisjonen ikke opp, skriver vi svaret som $Q(x)+\dfrac{R}{x-a}$, på samme måte som $157:12=13+\dfrac{1}{12}$.</p>
   <h5>Rest og nullpunkt</h5>
   <p>Det viser seg at resten ved divisjon med $x-a$ alltid er $P(a)$. Vi kan altså finne resten uten å dividere. Er $P(a)=0$, går divisjonen opp, og $x-a$ er en faktor. Det er grunnen til at vi leter etter et nullpunkt før vi dividerer. Når polynomet har hele koeffisienter og $1$ foran den høyeste potensen, prøver vi først hele tall som går opp i konstantleddet.</p>
+  <h5>Ukjent konstant og forkorting av brøk</h5>
+  <p>Noen ganger står det en ukjent konstant i polynomet, og du skal forkorte en brøk som $\dfrac{x^3-3x^2+x+d}{x-3}$. Brøken kan bare forkortes til et polynom hvis divisjonen går opp, altså hvis $x-3$ er en faktor i telleren. Faktorsetningen sier at det skjer nøyaktig når telleren er $0$ for $x=3$:</p>
+  <div class="brok-math">$P(3)=3^3-3\cdot 3^2+3+d=27-27+3+d=3+d=0\ \Leftrightarrow\ d=-3$</div>
+  <p>Med $d=-3$ kan vi faktorisere telleren ved å gruppere, eller dele den på $x-3$:</p>
+  <div class="brok-math">$x^3-3x^2+x-3=x^2(x-3)+(x-3)=(x-3)(x^2+1)$</div>
+  <div class="brok-math">$\dfrac{x^3-3x^2+x-3}{x-3}=\dfrac{(x-3)(x^2+1)}{x-3}=x^2+1,\qquad x\neq 3$</div>
+  <p>Forbeholdet $x\neq 3$ må være med. Den opprinnelige brøken er ikke definert for $x=3$, mens $x^2+1$ er definert for alle $x$. For andre verdier av $d$ blir resten $3+d\neq 0$, og da kan brøken bare skrives som $x^2+1+\dfrac{3+d}{x-3}$.</p>
 </section>
 
 <section class="brok-section" id="pd-setninger">
@@ -152,6 +159,10 @@
     <strong>Begrensninger</strong>
     <p>Divisjonen finner ikke nullpunktene for deg. Du må kjenne eller finne ett først. Har kvotienten ingen reelle nullpunkter, stopper faktoriseringen der.</p>
   </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Ukjent konstant og forkorting</strong>
+    <p>Står det en ukjent konstant i $P(x)$, bestemmer du den fra likningen $P(a)=0$. Da er $P(x)=(x-a)\cdot Q(x)$, og $\dfrac{P(x)}{x-a}=Q(x)$ for $x\neq a$.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="pd-hvorfor">
@@ -178,6 +189,10 @@
   <p>Parentesen er et helt tall, så $p$ går opp i $d$. Et helt nullpunkt må derfor være en divisor i konstantleddet, og vi har en kort liste å prøve. Regelen sier ingenting om nullpunkter som er brøker eller rotuttrykk. Står det et annet tall enn $1$ foran $x^3$, kan nullpunktet være en brøk. I eksempel 7 er $\dfrac{1}{2}$ et nullpunkt for $2x^3+3x^2-8x+3$.</p>
   <h5>Hvorfor er resten $P\left(\frac{1}{2}\right)$ når vi deler på $2x-1$?</h5>
   <p>Divisjonen gir $P(x)=(2x-1)\cdot Q(x)+R$. Setter vi inn $x=\dfrac{1}{2}$, blir $2x-1=0$. Da står det igjen $P\left(\dfrac{1}{2}\right)=R$. Argumentet er det samme som i restsetningen. Vi setter bare inn nullpunktet til divisoren.</p>
+  <h5>Hvorfor må vi skrive $x\neq a$ når vi forkorter?</h5>
+  <p>Brøken $\dfrac{P(x)}{x-a}$ har nevneren $0$ når $x=a$, så den har ingen verdi der. Når vi forkorter, deler vi teller og nevner på $x-a$, og det er bare lov når $x-a\neq 0$. Likheten</p>
+  <div class="brok-math">$\dfrac{(x-a)\cdot Q(x)}{x-a}=Q(x)$</div>
+  <p>gjelder derfor for alle $x$ unntatt $x=a$. Det gjelder også når $Q(x)$ selv har $x-a$ som faktor, slik som i oppgave 3.65 b).</p>
 </section>
 
 <section class="brok-section" id="pd-eksempler">
@@ -270,6 +285,18 @@
     <div class="brok-math">$P(2)=8+4p+2q-6=12\ \Leftrightarrow\ 2p+q=5$</div>
     <p>Trekker vi den første likningen fra den andre, får vi $p=0$ og dermed $q=5$. I CAS gir <code>Løs({1+p+q-6=0, 8+4p+2q-6=12}, {p, q})</code> det samme. Da er $P(x)=x^3+5x-6$. Divisjon med $x-1$ gir kvotienten $x^2+x+6$, som har diskriminant $1-24=-23\lt 0$.</p>
     <p><strong>Svar:</strong> $p=0$ og $q=5$, og $P(x)=(x-1)(x^2+x+6)$ kan ikke faktoriseres videre.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Bestem $d$ slik at divisjonen $(x^3-x^2+dx+12):(x+3)$ går opp. Forkort deretter $\dfrac{x^3-x^2+dx+12}{x+3}$ så langt som mulig.</p>
+    <p><em>Tenk slik:</em> $x+3=x-(-3)$. Divisjonen går opp nøyaktig når telleren er $0$ for $x=-3$. Det gir en likning for $d$. Deretter dividerer vi.</p>
+    <div class="brok-math">$P(-3)=(-3)^3-(-3)^2+d\cdot(-3)+12=-27-9-3d+12=-24-3d$</div>
+    <div class="brok-math">$-24-3d=0\ \Leftrightarrow\ d=-8$</div>
+    <p>Vi deler $x^3-x^2-8x+12$ på $x+3$:</p>
+    <div class="brok-math">$x^3:x=x^2\qquad x^2(x+3)=x^3+3x^2\qquad (x^3-x^2)-(x^3+3x^2)=-4x^2$</div>
+    <div class="brok-math">$-4x^2:x=-4x\qquad -4x(x+3)=-4x^2-12x\qquad (-4x^2-8x)-(-4x^2-12x)=4x$</div>
+    <div class="brok-math">$4x:x=4\qquad 4(x+3)=4x+12\qquad (4x+12)-(4x+12)=0$</div>
+    <p>Kvotienten er $x^2-4x+4=(x-2)^2$ etter andre kvadratsetning. Kontroll med $x=0$: $(0+3)\cdot(0-2)^2=12$, som er konstantleddet.</p>
+    <p><strong>Svar:</strong> $d=-8$, og $\dfrac{x^3-x^2-8x+12}{x+3}=x^2-4x+4=(x-2)^2$ for $x\neq -3$.</p>
   </div>
 </section>
 
@@ -395,6 +422,9 @@ for a in (1, -1, 2, -2, 3, -3, 6, -6):
         <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.37">Ekstraøving 2 (3.37)</a></td><td>Dele og faktorisere et tredjegradspolynom</td></tr>
         <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.55">Ekstraøving 3 (3.55)</a></td><td>Fem divisjoner med prøve</td></tr>
         <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.56">Ekstraøving 4 (3.56)</a></td><td>Nullpunktsetningen og polynom fra nullpunkter, som i eksempel 9</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.64">Ekstraøving 5 (3.64)</a></td><td>Del 1: bestemme $d$ slik at divisjonen går opp</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.65">Ekstraøving 6 (3.65)</a></td><td>Del 1: forkorte $\dfrac{P(x)}{x-a}$ med forbehold for $x$</td></tr>
+        <tr><td><a href="/oppgaver/kap3/3G#oppgave-3.66">Ekstraøving 7 (3.66)</a></td><td>Del 1: finne $d$ og forkorte brøken, som i eksempel 11</td></tr>
         <tr><td><a href="/oppgaver/kap3/3OP#oppgave-3.OP10">Øveprøve, oppgave 10</a></td><td>Vise at $P(1)=0$, dividere og faktorisere fullstendig</td></tr>
       </tbody>
     </table>

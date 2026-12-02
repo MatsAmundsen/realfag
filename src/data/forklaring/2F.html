@@ -61,6 +61,9 @@
   <h5>Differanser viser hvilken type formel du leter etter</h5>
   <p>Sett opp en tabell og regn ut differansene mellom naboverdiene. Er differansen den samme hver gang, øker antallet like mye for hver figur, og formelen har formen $dn+k$. Er det differansene mellom differansene som er like, er formelen et andregradsuttrykk. Rektangeltallene $2, 6, 12, 20$ har differansene $4, 6, 8$ og andredifferansen $2$. De er $n(n+1)$: figur $n$ er et rektangel med $n$ rader og $n+1$ prikker i hver rad.</p>
   <p>Tabellen gir deg en antakelse, men den beviser ingenting. Formelen må komme fra hvordan figuren er bygd opp, eller bevises algebraisk. Test den så på en figur du ikke brukte da du fant den.</p>
+  <h5>Å spore en <code>while</code>-løkke uten PC</h5>
+  <p>På Del 1 kan du få et kort Python-program og spørsmålet «Hva skriver programmet ut?». En <code>while</code>-løkke gjentar linjene med innrykk så lenge betingelsen er sann. Betingelsen testes <em>før</em> hver runde, med de verdiene variablene har akkurat da. Når den er usann, hopper programmet til første linje uten innrykk etter løkka.</p>
+  <p>Den sikreste metoden er en <strong>sporingstabell</strong>: én kolonne for hver variabel og én rad for hver runde. Skriv verdiene etter hver linje som endrer dem, og test betingelsen på nytt før neste runde. Står <code>print</code> inne i løkka, skrives det ut én linje per runde. Står den etter løkka, skrives bare sluttverdiene ut. Eksempel 10 viser hvordan.</p>
 </section>
 
 <section class="brok-section" id="fg-setninger">
@@ -291,6 +294,34 @@
     <div class="brok-math">$C_{18}=3\cdot 324-54+1=919 \qquad C_{19}=3\cdot 361-57+1=1027$</div>
     <p><strong>Svar:</strong> Figur $19$, med $1027$ prikker.</p>
   </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 10.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Hva skriver programmet ut? Hva er det programmet regner ut?</p>
+    <pre><code>n = 1
+s = 0
+while s &lt; 20:
+    s = s + n
+    n = n + 2
+print(n, s)</code></pre>
+    <p><em>Tenk slik:</em> Vi lager en sporingstabell. Før hver runde tester vi om $s\lt 20$. Inne i løkka legges $n$ til $s$ først, og deretter økes $n$ med $2$.</p>
+    <div class="brok-table-wrap">
+      <table class="brok-table">
+        <thead>
+          <tr><th>Runde</th><th>Test $s\lt 20$</th><th>$s$ etter runden</th><th>$n$ etter runden</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>start</td><td>–</td><td>$0$</td><td>$1$</td></tr>
+          <tr><td>$1$</td><td>$0\lt 20$, ja</td><td>$0+1=1$</td><td>$3$</td></tr>
+          <tr><td>$2$</td><td>$1\lt 20$, ja</td><td>$1+3=4$</td><td>$5$</td></tr>
+          <tr><td>$3$</td><td>$4\lt 20$, ja</td><td>$4+5=9$</td><td>$7$</td></tr>
+          <tr><td>$4$</td><td>$9\lt 20$, ja</td><td>$9+7=16$</td><td>$9$</td></tr>
+          <tr><td>$5$</td><td>$16\lt 20$, ja</td><td>$16+9=25$</td><td>$11$</td></tr>
+          <tr><td>–</td><td>$25\lt 20$, nei</td><td colspan="2">Løkka stopper</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Programmet legger sammen oddetallene $1+3+5+7+9=25=5^2$. Det stemmer med at summen av de $n$ første oddetallene er $n^2$, som vi viste i 1B. Løkka stopper ved første kvadrattall som er minst $20$, og $n$ er da neste oddetall.</p>
+    <p><strong>Svar:</strong> Programmet skriver ut <code>11 25</code>.</p>
+  </div>
 </section>
 
 <section class="brok-section" id="fg-feil">
@@ -408,6 +439,9 @@ print(c)                             # 169</code></pre>
         <tr><td><a href="/oppgaver/kap2/2F#oppgave-2.57">Ekstraøving 5 (2.57)</a></td><td>L-formet mønster</td></tr>
         <tr><td><a href="/oppgaver/kap2/2F#oppgave-2.58">Ekstraøving 6 (2.58)</a></td><td>Prikkmønster med partall og oddetall</td></tr>
         <tr><td><a href="/oppgaver/kap2/2F#oppgave-2.37">Ekstraøving 7 (2.37)</a></td><td>Python og figurtall</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2F#oppgave-2.59">Ekstraøving 8 (2.59)</a></td><td>Del 1: spore en <code>while</code>-løkke med teller og utskrift</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2F#oppgave-2.60">Ekstraøving 9 (2.60)</a></td><td>Del 1: <code>while</code>-løkke med sumvariabel, som i eksempel 10</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2F#oppgave-2.61">Ekstraøving 10 (2.61)</a></td><td>Del 1: <code>while</code>-løkke med to variabler for sekskanttall</td></tr>
         <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP9">Øveprøve 2.OP9</a></td><td>Formelregning</td></tr>
         <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP10">Øveprøve 2.OP10</a></td><td>Figurtall og generalisering</td></tr>
       </tbody>

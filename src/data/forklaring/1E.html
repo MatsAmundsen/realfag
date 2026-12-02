@@ -182,6 +182,11 @@
   <p>Når vi ganger eller deler, regner vi med tallene foran for seg og med tierpotensene for seg. Tierpotensene tar vi med potensreglene. Havner tallet foran utenfor intervallet fra $1$ til $10$, justerer vi til slutt: $24\cdot 10^3=2{,}4\cdot 10^4$. Når vi legger sammen eller trekker fra, finnes det ingen snarvei med eksponentene. Da skriver vi først begge tallene med samme tierpotens og legger sammen tallene foran.</p>
   <h5>Prefikser</h5>
   <p>I naturfag og teknologi bruker vi ofte prefikser i stedet for tierpotenser. Et prefiks står for en bestemt tierpotens, slik at $3\ \text{km}=3\cdot 10^3\ \text{m}$ og $450\ \text{nm}=450\cdot 10^{-9}\ \text{m}=4{,}5\cdot 10^{-7}\ \text{m}$. Prefiksene i tabellen under går i steg på $10^3$.</p>
+  <h5>Prefikser i formler</h5>
+  <p>Fysikkformler gir riktig enhet bare når tallene settes inn i grunnenhetene: meter, sekunder, kilogram og så videre. Står en lengde i nanometer eller mikrometer, bytter du derfor prefikset ut med tierpotensen <em>før</em> du setter inn i formelen. Grønt lys har bølgelengden $\lambda=500\ \text{nm}$. Frekvensen er $f=\dfrac{c}{\lambda}$, der $c=3{,}0\cdot 10^8\ \text{m/s}$ er lysfarten.</p>
+  <div class="brok-math">$\lambda=500\ \text{nm}=500\cdot 10^{-9}\ \text{m}=5{,}0\cdot 10^{-7}\ \text{m}$</div>
+  <div class="brok-math">$f=\dfrac{3{,}0\cdot 10^8\ \text{m/s}}{5{,}0\cdot 10^{-7}\ \text{m}}=\dfrac{3{,}0}{5{,}0}\cdot 10^{8-(-7)}\ \text{s}^{-1}=0{,}60\cdot 10^{15}\ \text{Hz}=6{,}0\cdot 10^{14}\ \text{Hz}$</div>
+  <p>Meter i teller og nevner forkortes, og igjen står $\text{s}^{-1}$, som kalles hertz ($\text{Hz}$). Hadde vi satt inn $500$ i stedet for $5{,}0\cdot 10^{-7}$, ville svaret blitt $10^9$ ganger for lite. På samme måte er $1{,}5\ \mu\text{m}=1{,}5\cdot 10^{-6}\ \text{m}$ og $2{,}0\ \text{mm}=2{,}0\cdot 10^{-3}\ \text{m}$.</p>
   <h5>Gjeldende siffer</h5>
   <p>Gjeldende siffer viser hvor nøyaktig et tall er. Alle siffer som ikke er null, teller. Nuller mellom slike siffer teller også. Nuller foran det første sifferet som ikke er null, teller ikke, fordi de bare viser hvor kommaet står. Nuller til slutt etter kommaet teller, for de forteller at vi har målt så nøyaktig. Når vi ganger eller deler målte eller avrundede tall, skal svaret ha like mange gjeldende siffer som tallet med færrest. Vi runder av til slutt, ikke underveis. Regner vi med eksakte tall, som $365$ døgn i et år, begrenser ikke de tallene nøyaktigheten.</p>
 </section>
@@ -199,6 +204,7 @@
       <li>Deling: $\dfrac{a\cdot 10^m}{b\cdot 10^n}=\dfrac{a}{b}\cdot 10^{m-n}$.</li>
       <li>Addisjon: $a\cdot 10^n+b\cdot 10^n=(a+b)\cdot 10^n$. Eksponentene må være like.</li>
       <li>Juster til slutt hvis tallet foran ikke ligger mellom $1$ og $10$.</li>
+      <li>I formler: gjør om prefikser til tierpotenser og sett inn i grunnenheter, for eksempel $532\ \text{nm}=5{,}32\cdot 10^{-7}\ \text{m}$.</li>
     </ul>
   </div>
   <div class="brok-table-wrap">
@@ -332,6 +338,14 @@
     <p>Vi regner videre med det uavrundede lysåret og runder av til slutt. Avstanden har to gjeldende siffer, så svaret får to.</p>
     <p><strong>Svar:</strong> Ett lysår er omtrent $9{,}46\cdot 10^{15}$ m, og Proxima Centauri er omtrent $4{,}2$ lysår unna.</p>
   </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En rød laser sender ut lys med bølgelengde $650\ \text{nm}$. Energien til ett foton er $E=\dfrac{h\cdot c}{\lambda}$, der $h=6{,}63\cdot 10^{-34}\ \text{J}\cdot\text{s}$ og $c=3{,}00\cdot 10^8\ \text{m/s}$. Finn energien med tre gjeldende siffer.</p>
+    <p><em>Tenk slik:</em> Bølgelengden må stå i meter før vi setter inn. Vi regner tallene for seg og tierpotensene for seg.</p>
+    <div class="brok-math">$\lambda=650\ \text{nm}=650\cdot 10^{-9}\ \text{m}=6{,}50\cdot 10^{-7}\ \text{m}$</div>
+    <div class="brok-math">$E=\dfrac{6{,}63\cdot 10^{-34}\cdot 3{,}00\cdot 10^8}{6{,}50\cdot 10^{-7}}\ \text{J}=\dfrac{19{,}89}{6{,}50}\cdot 10^{-34+8-(-7)}\ \text{J}\approx 3{,}06\cdot 10^{-19}\ \text{J}$</div>
+    <p>Enhetene: $\dfrac{\text{J}\cdot\text{s}\cdot\text{m/s}}{\text{m}}=\text{J}$. Alle tre tallene har tre gjeldende siffer, så svaret får tre.</p>
+    <p><strong>Svar:</strong> $E\approx 3{,}06\cdot 10^{-19}\ \text{J}$</p>
+  </div>
 </section>
 
 <section class="brok-section" id="stf-feil">
@@ -453,10 +467,12 @@ print(f"{4.0e16 / lysaar:.2g}")
         <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.79">Oppgave 1.79</a></td><td>Hvor lang tid lyset bruker fra sola</td></tr>
         <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.80">Oppgave 1.80</a></td><td>Telle gjeldende siffer</td></tr>
         <tr><td><a href="/oppgaver/kap1/1E#oppgave-1.81">Oppgave 1.81</a></td><td>Areal med riktig antall gjeldende siffer</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1E-E1">Ekstraøving 1 (1E-E1)</a></td><td>Del 1: fra $\text{nm}$ og $\mu\text{m}$ til meter i formelen $f=\dfrac{c}{\lambda}$</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1E#oppgave-1E-E2">Ekstraøving 2 (1E-E2)</a></td><td>Del 2: fotonenergi med realistiske tall, som i eksempel 11</td></tr>
       </tbody>
     </table>
   </div>
-  <p>Oppgave 1.79 ligner eksempel 10, og oppgave 1.81 bygger på feil 6. Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
+  <p>Oppgave 1.79 ligner eksempel 10, oppgave 1.81 bygger på feil 6, og ekstraøvingene trener prefikser i formler. Neste delkapittel er <a href="/oppgaver/kap1/1F">1F Logikk og bevis</a>.</p>
 </section>
 
 <section class="brok-section" id="stf-oppsummering">
