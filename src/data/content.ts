@@ -4,6 +4,7 @@ import { EXTRA, SUB_TITLES } from "./extra-tasks";
 import { MORE23 } from "./extra-kap23";
 import { KAP2_NYE } from "./extra-kap2-nye";
 import { EXTRA_1D, EXTRA_1D_QUIZ } from "./extra-1d";
+import { EKSTRA_KAP1_4 } from "./extra-kap1-4";
 import { TASK_FIGURES, TASK_FASIT_FIGURES, TASK_FIGURE_REQUIRES } from "./task-figures";
 import { FIGURE_REPLACES_IMAGE } from "./kap2-figures";
 import { KAP3_OVEPROVE } from "./kap3-oveprove";
@@ -65,7 +66,7 @@ function attachFigure(op: Oppgave): Oppgave {
 }
 
 function withExtras(dk: Delkapittel): Delkapittel {
-  const extraList = [...(EXTRA[dk.id] || []), ...(MORE23[dk.id] || []), ...(KAP2_NYE[dk.id] || []), ...(EXTRA_1D[dk.id] || []), ...(KAP6_EXTRA[dk.id] || [])];
+  const extraList = [...(EXTRA[dk.id] || []), ...(MORE23[dk.id] || []), ...(KAP2_NYE[dk.id] || []), ...(EXTRA_1D[dk.id] || []), ...(KAP6_EXTRA[dk.id] || []), ...(EKSTRA_KAP1_4[dk.id] || [])];
   const baseQuiz = KAP4_QUIZ[dk.id] ?? dk.quiz;
   const extraQuiz = dk.id === "1D" ? EXTRA_1D_QUIZ : undefined;
   return {

@@ -61,6 +61,16 @@
   <p>Vi forenkler ved å finne det største kvadrattallet som går opp i tallet under rottegnet. Primtallsfaktoriseringen viser det direkte. Hvert par av like faktorer kan tas ut foran roten:</p>
   <div class="brok-math">$\sqrt{72}=\sqrt{2^3\cdot 3^2}=\sqrt{2^2\cdot 3^2\cdot 2}=2\cdot 3\cdot\sqrt{2}=6\sqrt{2}$</div>
   <p>En brøk med rot i nevneren gjør vi enklere å regne med ved å <strong>rasjonalisere</strong>: Vi ganger teller og nevner med roten. Da blir nevneren et helt tall, fordi $\sqrt{a}\cdot\sqrt{a}=a$.</p>
+  <h5>Sammenligne og sortere tall uten kalkulator</h5>
+  <p>Skal du avgjøre hvilket av to rotuttrykk som er størst, flytter du tallet foran roten inn under rottegnet. Det er regelen for å forenkle røtter brukt baklengs:</p>
+  <div class="brok-math">$a\sqrt{b}=\sqrt{a^2}\cdot\sqrt{b}=\sqrt{a^2 b}\qquad (a\ge 0,\ b\ge 0)$</div>
+  <p>Da står begge tallene som én rot, og den største roten har det største tallet under rottegnet. For eksempel er $2\sqrt{15}=\sqrt{4\cdot 15}=\sqrt{60}$. Siden $50\lt 60$, er $\sqrt{50}\lt 2\sqrt{15}$. Et desimaltall sammenligner du med en rot ved å kvadrere det: $7{,}5^2=56{,}25$, så $\sqrt{50}\lt 7{,}5\lt\sqrt{60}$.</p>
+  <p>Skal du sortere en blanding av røtter, potenser, brøker og desimaltall, går du fram i tre trinn:</p>
+  <ul class="brok-list">
+    <li><strong>Fortegn først.</strong> En potens med negativt grunntall er negativ når eksponenten er et oddetall, og positiv når den er et partall: $(-2)^3=-8$, men $(-2)^2=4$. Pass på at $-2^2=-(2^2)=-4$, fordi potensen regnes ut før minustegnet.</li>
+    <li><strong>Regn ut det som er enkelt.</strong> $\left(-\dfrac{1}{3}\right)^3=-\dfrac{1}{27}$ og $\left(\dfrac{2}{3}\right)^2=\dfrac{4}{9}$. En positiv brøk mindre enn $1$ blir mindre når du opphøyer den.</li>
+    <li><strong>Sammenlign tall som ligger nær hverandre</strong> ved å skrive dem på samme form: som røtter, som brøker med felles nevner eller som desimaltall. Blant negative tall er det tallet nærmest $0$ som er størst.</li>
+  </ul>
 </section>
 
 <section class="brok-section" id="fpk-setninger">
@@ -88,6 +98,10 @@
   <div class="brok-box brok-box-ok">
     <strong>Regler for kvadratrot</strong>
     <p>For $a\geq 0$ og $b\geq 0$ er $\sqrt{a\cdot b}=\sqrt{a}\cdot\sqrt{b}$. For $a\geq 0$ og $b>0$ er $\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}$. Like røtter trekkes sammen som like ledd: $3\sqrt{5}+2\sqrt{5}=5\sqrt{5}$. Det finnes ingen tilsvarende regel for $\sqrt{a+b}$.</p>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Sammenligne røtter</strong>
+    <p>$a\sqrt{b}=\sqrt{a^2 b}$ når $a\ge 0$ og $b\ge 0$. For tall $x\ge 0$ og $y\ge 0$ gjelder $x\lt y\ \Leftrightarrow\ \sqrt{x}\lt\sqrt{y}\ \Leftrightarrow\ x^2\lt y^2$.</p>
   </div>
 </section>
 
@@ -214,6 +228,10 @@
   <p>Vi kvadrerer høyresiden: $(\sqrt{a}\cdot\sqrt{b})^2=\sqrt{a}\cdot\sqrt{a}\cdot\sqrt{b}\cdot\sqrt{b}=a\cdot b$. Tallet $\sqrt{a}\cdot\sqrt{b}$ er heller ikke negativt. Da er det per definisjon kvadratroten av $a\cdot b$. For summen går det galt:</p>
   <div class="brok-math">$(\sqrt{a}+\sqrt{b})^2=a+2\sqrt{a}\sqrt{b}+b$</div>
   <p>Leddet $2\sqrt{a}\sqrt{b}$ er positivt når både $a$ og $b$ er positive. Da er $\sqrt{a}+\sqrt{b}$ større enn $\sqrt{a+b}$.</p>
+  <h5>Hvorfor har den største roten det største tallet under rottegnet?</h5>
+  <p>La $0\le a\lt b$, og anta at $\sqrt{a}\ge\sqrt{b}$. Begge røttene er $0$ eller positive, så vi kan gange ulikheten med $\sqrt{a}$ og med $\sqrt{b}$ uten å snu den:</p>
+  <div class="brok-math">$a=\sqrt{a}\cdot\sqrt{a}\ge\sqrt{b}\cdot\sqrt{a}\ge\sqrt{b}\cdot\sqrt{b}=b$</div>
+  <p>Det gir $a\ge b$, som strider mot $a\lt b$. Antakelsen var altså gal, og $\sqrt{a}\lt\sqrt{b}$. Samme argument viser at for tall som ikke er negative, er $x\lt y$ nøyaktig når $x^2\lt y^2$. Derfor kan vi sammenligne $7{,}5$ og $\sqrt{50}$ ved å sammenligne $7{,}5^2=56{,}25$ med $50$.</p>
 </section>
 
 <section class="brok-section" id="fpk-eksempler">
@@ -296,6 +314,16 @@
     <div class="brok-math">$252\cdot 7=2^2\cdot 3^2\cdot 7^2=(2\cdot 3\cdot 7)^2=42^2=1764$</div>
     <div class="brok-math">$\sqrt{1764}=2\cdot 3\cdot 7=42$</div>
     <p><strong>Svar:</strong> $k=7$, og $\sqrt{252\cdot 7}=\sqrt{1764}=42$.</p>
+  </div>
+  <div class="brok-box brok-box-example">
+    <p><strong>Eksempel 11.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 1 · uten hjelpemidler.</em> Sorter tallene fra minst til størst: $3\sqrt{3}$, $\sqrt{28}$, $2{,}4^2$, $\left(-\dfrac{1}{2}\right)^2$, $(-3)^3$ og $\left(-\dfrac{2}{3}\right)^3$.</p>
+    <p><em>Tenk slik:</em> Fortegn først. Deretter regner vi ut det som er enkelt, og til slutt sammenligner vi tallene som ligger nær hverandre ved å skrive dem på samme form.</p>
+    <p>Odde eksponent og negativt grunntall gir negative tall:</p>
+    <div class="brok-math">$(-3)^3=-27\qquad \left(-\dfrac{2}{3}\right)^3=-\dfrac{8}{27}$</div>
+    <p>Siden $-27$ ligger mye lenger fra $0$ enn $-\dfrac{8}{27}$, er $(-3)^3$ minst. De andre tallene er positive:</p>
+    <div class="brok-math">$\left(-\dfrac{1}{2}\right)^2=\dfrac{1}{4}\qquad 3\sqrt{3}=\sqrt{9\cdot 3}=\sqrt{27}\qquad 2{,}4^2=5{,}76$</div>
+    <p>$\dfrac{1}{4}$ er mindre enn $1$, mens røttene er større enn $\sqrt{25}=5$. Siden $27\lt 28$, er $\sqrt{27}\lt\sqrt{28}$. Til slutt er $5{,}5^2=30{,}25\gt 28$, så $\sqrt{28}\lt 5{,}5\lt 5{,}76$.</p>
+    <p><strong>Svar:</strong> $(-3)^3\lt\left(-\dfrac{2}{3}\right)^3\lt\left(-\dfrac{1}{2}\right)^2\lt 3\sqrt{3}\lt\sqrt{28}\lt 2{,}4^2$</p>
   </div>
 </section>
 
@@ -436,6 +464,9 @@ print(s, s * s, 500 - s * s)
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1.36">Oppgave 1.36</a></td><td>Grunnreglene for kvadratrot</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K1">Ekstraøving 1 (1B-K1)</a></td><td>Forenkle røtter</td></tr>
         <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K2">Ekstraøving 2 (1B-K2)</a></td><td>Brøk under roten og rasjonalisering, som i eksempel 9</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K3">Ekstraøving 3 (1B-K3)</a></td><td>Del 1: sammenligne røtter ved å skrive $a\sqrt{b}=\sqrt{a^2 b}$</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K4">Ekstraøving 4 (1B-K4)</a></td><td>Del 1: sortere potenser med negativt grunntall, brøker og desimaltall</td></tr>
+        <tr><td><a href="/oppgaver/kap1/1B#oppgave-1B-K5">Ekstraøving 5 (1B-K5)</a></td><td>Del 1: sortere en blanding av røtter, potenser og desimaltall, som i eksempel 11</td></tr>
       </tbody>
     </table>
   </div>
