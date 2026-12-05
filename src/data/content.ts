@@ -5,6 +5,7 @@ import { MORE23 } from "./extra-kap23";
 import { KAP2_NYE } from "./extra-kap2-nye";
 import { EXTRA_1D, EXTRA_1D_QUIZ } from "./extra-1d";
 import { EKSTRA_KAP1_4 } from "./extra-kap1-4";
+import { EKSTRA_KAP5_7 } from "./extra-kap5-7";
 import { TASK_FIGURES, TASK_FASIT_FIGURES, TASK_FIGURE_REQUIRES } from "./task-figures";
 import { FIGURE_REPLACES_IMAGE } from "./kap2-figures";
 import { KAP3_OVEPROVE } from "./kap3-oveprove";
@@ -66,7 +67,7 @@ function attachFigure(op: Oppgave): Oppgave {
 }
 
 function withExtras(dk: Delkapittel): Delkapittel {
-  const extraList = [...(EXTRA[dk.id] || []), ...(MORE23[dk.id] || []), ...(KAP2_NYE[dk.id] || []), ...(EXTRA_1D[dk.id] || []), ...(KAP6_EXTRA[dk.id] || []), ...(EKSTRA_KAP1_4[dk.id] || [])];
+  const extraList = [...(EXTRA[dk.id] || []), ...(MORE23[dk.id] || []), ...(KAP2_NYE[dk.id] || []), ...(EXTRA_1D[dk.id] || []), ...(KAP6_EXTRA[dk.id] || []), ...(EKSTRA_KAP1_4[dk.id] || []), ...(EKSTRA_KAP5_7[dk.id] || [])];
   const baseQuiz = KAP4_QUIZ[dk.id] ?? dk.quiz;
   const extraQuiz = dk.id === "1D" ? EXTRA_1D_QUIZ : undefined;
   return {
@@ -100,18 +101,8 @@ export const fagsokRaw = (rawFagsok as Kapittel[]).map((kap) => {
 });
 export const fagsok = [
   ...fagsokRaw,
-  ...[KAP5, KAP6, KAP7].map((kap) =>
-    // Kap. 6 går gjennom withExtras: figurer + ekstraøvinger (KAP6_EXTRA).
-    kap.id === "kap6"
-      ? { ...kap, delkapitler: kap.delkapitler.map(withExtras) }
-      : {
-          ...kap,
-          delkapitler: kap.delkapitler.map((dk) => ({
-            ...dk,
-            oppgaver: dk.oppgaver.map(attachFigure),
-          })),
-        },
-  ),
+  // Kap. 5–7 går gjennom withExtras: figurer + ekstraøvinger (KAP6_EXTRA og EKSTRA_KAP5_7).
+  ...[KAP5, KAP6, KAP7].map((kap) => ({ ...kap, delkapitler: kap.delkapitler.map(withExtras) })),
 ];
 export const fagstoff = (rawFagstoff as Fagstoff[]).map((f) => {
   const inline: Record<string, string> = {

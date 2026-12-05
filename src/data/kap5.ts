@@ -134,11 +134,11 @@ const dk5A: Delkapittel = {
 
     o(
       "5A.9",
-      "Løs likningssettet med CAS.<br>$$\\begin{cases}0{,}4x+1{,}5y=8{,}4\\\\ 2{,}5x-0{,}8y=11{,}8\\end{cases}$$<br><br><strong>a)</strong> Skriv kommandoen du bruker i CAS.<br><br><strong>b)</strong> Hva gir CAS som svar?<br><br><strong>c)</strong> Kontroller svaret ved å sette det inn i begge likningene.",
-      "I GeoGebra-CAS kan du skrive likningene i krøllparentes og bruke Løs med begge de ukjente.",
+      "Løs likningssettet uten CAS. Du kan bruke vanlig kalkulator.<br>$$\\begin{cases}0{,}4x+1{,}5y=8{,}4\\\\ 2{,}5x-0{,}8y=11{,}8\\end{cases}$$<br><br><strong>a)</strong> Gang begge likningene med $10$, slik at du blir kvitt desimaltallene.<br><br><strong>b)</strong> Løs settet med addisjonsmetoden.<br><br><strong>c)</strong> Kontroller svaret ved å sette det inn i begge likningene.",
+      "Etter at du har ganget med $10$, får du $4x+15y=84$ og $25x-8y=118$. Gang den første med $8$ og den andre med $15$. Da får $y$ motsatte tall foran seg.",
       [
-        "<strong>a)</strong> Løs({0.4x+1.5y=8.4, 2.5x-0.8y=11.8},{x,y})",
-        "<strong>b)</strong> CAS gir $x=6$ og $y=4$.",
+        "<strong>a)</strong> $4x+15y=84$ og $25x-8y=118$",
+        "<strong>b)</strong> $32x+120y=672$ og $375x-120y=1770$. Summen gir $407x=2442$, så $x=6$. Da er $15y=84-24=60$ og $y=4$.<br><em>Vanlig feil:</em> å gange bare venstresiden med $10$. Begge sider må ganges.",
         "<strong>c)</strong> $0{,}4\\cdot 6+1{,}5\\cdot 4=2{,}4+6=8{,}4$ og $2{,}5\\cdot 6-0{,}8\\cdot 4=15-3{,}2=11{,}8$. Begge stemmer.<br><strong>Svar:</strong> $(6,4)$",
       ],
     ),
@@ -203,7 +203,7 @@ const dk5B: Delkapittel = {
       [
         "<strong>a)</strong> $2$ og $6$ er kroner per GB. $199$ og $99$ er fast månedspris.",
         "<strong>b)</strong> $2x+199=6x+99$, $100=4x$, $x=25$.",
-        "<strong>c)</strong> $f<g$ når $x>25$ (A har lavere GB-pris).<br><strong>Svar:</strong> like ved $25$ GB, A billigst etter det",
+        "<strong>c)</strong> $f\\lt g$ når $x>25$ (A har lavere GB-pris).<br><strong>Svar:</strong> like ved $25$ GB, A billigst etter det",
       ],
     ),
     o(
@@ -472,7 +472,7 @@ const dk5E: Delkapittel = {
       "Diskriminanten $D=1-4(a-2)=9-4a$.",
       [
         "<strong>a)</strong> $x+2=x^2+a$ $\\Rightarrow$ $x^2-x+(a-2)=0$.",
-        "<strong>b)</strong> $D=9-4a$. To når $a<\\dfrac{9}{4}$, én når $a=\\dfrac{9}{4}$, ingen når $a>\\dfrac{9}{4}$.",
+        "<strong>b)</strong> $D=9-4a$. To når $a\\lt \\dfrac{9}{4}$, én når $a=\\dfrac{9}{4}$, ingen når $a>\\dfrac{9}{4}$.",
         "<strong>c)</strong> $x^2-x-6=0$, $(x-3)(x+2)=0$. Punktene $(3,5)$ og $(-2,0)$.<br><strong>Svar:</strong> $D=9-4a$; når $a=-4$: $(3,5)$ og $(-2,0)$",
       ],
     ),
@@ -509,10 +509,10 @@ const dk5E: Delkapittel = {
     ),
     o(
       "5E.10",
-      "CAS/graftegner viser $f(x)=x^3-5x+1$ og $g(x)=-x+1$ i samme ruteark. Hjelpemidler er tillatt.<br><br><strong>a)</strong> Les av $x$-verdiene der grafene skjærer. Kontroller med CAS at $f(x)=g(x)$ har nøyaktig tre løsninger.<br><br><strong>b)</strong> Løs $f(x)\\ge g(x)$ grafisk.<br><br><strong>c)</strong> Vis at $f(x)-g(x)=x(x-2)(x+2)$, og bekreft b) med fortegnslinje.",
+      "Grafene til $f(x)=x^3-5x+1$ og $g(x)=-x+1$ er tegnet i samme koordinatsystem.<br><br><strong>a)</strong> Les av $x$-verdiene der grafene skjærer. Vis ved regning at $f(x)=g(x)$ har nøyaktig tre løsninger.<br><br><strong>b)</strong> Løs $f(x)\\ge g(x)$ grafisk.<br><br><strong>c)</strong> Vis at $f(x)-g(x)=x(x-2)(x+2)$, og bekreft b) med fortegnslinje.",
       "$f\\ge g$ der den kubiske kurven ligger over eller på linjen. Skjæringspunktene deler $x$-aksen.",
       [
-        "<strong>a)</strong> Skjæring i $x=-2$, $x=0$ og $x=2$. CAS: $x^3-5x+1=-x+1$ $\\Rightarrow$ $x^3-4x=0$ $\\Rightarrow$ $x(x^2-4)=0$.",
+        "<strong>a)</strong> Skjæring i $x=-2$, $x=0$ og $x=2$. Regning: $x^3-5x+1=-x+1$ $\\Rightarrow$ $x^3-4x=0$ $\\Rightarrow$ $x(x^2-4)=0$ $\\Rightarrow$ $x(x-2)(x+2)=0$. Tre ulike faktorer gir tre løsninger.",
         "<strong>b)</strong> Over linjen på $[-2,0]$ og fra $x=2$ og ut: $x\\in[-2,0]\\cup[2,\\infty\\rangle$.",
         "<strong>c)</strong> $f-g=x^3-4x=x(x-2)(x+2)$. Fortegn: minus, pluss, minus, pluss rundt $-2$, $0$, $2$. $\\ge 0$ gir $[-2,0]\\cup[2,\\infty\\rangle$.<br><strong>Svar:</strong> a) $-2$, $0$, $2$ b–c) $[-2,0]\\cup[2,\\infty\\rangle$",
       ],
@@ -524,18 +524,18 @@ const dk5F: Delkapittel = {
   id: "5F",
   tittel: "5F Førstegradsulikheter",
   quiz: [
-    q("Når du ganger en ulikhet med et negativt tall, må du", ["gjøre ingenting", "snue ulikhetstegnet", "legge til 1", "kvadrere"], 1, "$-2<3$ blir $2>-3$ etter ganging med $-1$."),
+    q("Når du ganger en ulikhet med et negativt tall, må du", ["gjøre ingenting", "snue ulikhetstegnet", "legge til 1", "kvadrere"], 1, "$-2\\lt 3$ blir $2>-3$ etter ganging med $-1$."),
     q("$x>4$ som intervall er", ["$[4,\\infty\\rangle$", "$\\langle 4,\\infty\\rangle$", "$\\langle-\\infty,4]$", "$\\{4\\}$"], 1, "Åpen i $4$, åpen mot uendelig."),
-    q("Månedskort $480$ kr mot $60$ kr per økt lønner seg når", ["$480<60x$", "$480>60x$", "$x=480$", "$x<1$"], 0, "Kortet er billigere når drop-in-summen har passert $480$."),
+    q("Månedskort $480$ kr mot $60$ kr per økt lønner seg når", ["$480\\lt 60x$", "$480>60x$", "$x=480$", "$x\\lt 1$"], 0, "Kortet er billigere når drop-in-summen har passert $480$."),
     q("Grafisk er $f(x)>g(x)$ der", ["grafene er parallelle", "$f$ ligger over $g$", "$f$ ligger under $g$", "de skjærer $y$-aksen"], 1, "Høyere $y$-verdi betyr større funksjonsverdi."),
   ],
   oppgaver: [
     o(
       "5.37",
-      "Løs ulikhetene. Oppgi svaret som intervall.<br><br><strong>a)</strong> $3(x-2)<2x+5$<br><br><strong>b)</strong> $7-4x\\ge 2x-5$<br><br><strong>c)</strong> $\\dfrac{x+1}{2}>\\dfrac{2x-3}{5}$",
+      "Løs ulikhetene. Oppgi svaret som intervall.<br><br><strong>a)</strong> $3(x-2)\\lt 2x+5$<br><br><strong>b)</strong> $7-4x\\ge 2x-5$<br><br><strong>c)</strong> $\\dfrac{x+1}{2}>\\dfrac{2x-3}{5}$",
       "Når du ganger eller deler med et negativt tall, snur tegnet.",
       [
-        "<strong>a)</strong> $3x-6<2x+5$, $x<11$. $\\langle-\\infty,11\\rangle$",
+        "<strong>a)</strong> $3x-6\\lt 2x+5$, $x\\lt 11$. $\\langle-\\infty,11\\rangle$",
         "<strong>b)</strong> $12\\ge 6x$, $x\\le 2$. $\\langle-\\infty,2]$",
         "<strong>c)</strong> $5(x+1)>2(2x-3)$, $x>-11$. $\\langle-11,\\infty\\rangle$<br><strong>Svar:</strong> a) $\\langle-\\infty,11\\rangle$ b) $\\langle-\\infty,2]$ c) $\\langle-11,\\infty\\rangle$",
       ],
@@ -554,7 +554,7 @@ const dk5F: Delkapittel = {
       "I klatrehallen koster månedskort $480$ kr (klatre så ofte du vil). Uten kort koster hver økt $60$ kr. La $x$ være antall økter.<br>Grafene til $f(x)=60x$ (drop-in) og $g(x)=480$ (kort) er tegnet under.<br><br><strong>a)</strong> Skriv ulikheten som sier når kortet er billigst.<br><br><strong>b)</strong> Løs, og tolk i hele økter.<br><br><strong>c)</strong> Hva skjer nøyaktig når grafene skjærer?",
       "Kortet vinner når den vannrette linjen ligger under den skrå.",
       [
-        "<strong>a)</strong> $480<60x$",
+        "<strong>a)</strong> $480\\lt 60x$",
         "<strong>b)</strong> $x>8$. Fra og med $9$ økter lønner kortet seg.",
         "<strong>c)</strong> $x=8$: samme pris $480$ kr. Likegyldig.<br><strong>Svar:</strong> kortet lønner seg fra $9$ økter",
       ],
@@ -564,18 +564,18 @@ const dk5F: Delkapittel = {
       "Suppe har temperatur $T(x)=92-2x$ grader etter $x$ minutter. De stiplede nivåene $u(x)=70$ og $v(x)=60$ er tegnet sammen med $T$.<br><br><strong>a)</strong> Hvor lenge er suppa over $70$ °C?<br><br><strong>b)</strong> Når er den under $60$ °C?<br><br><strong>c)</strong> Les av de to tidspunktene også fra grafen.",
       "Ulikhetstegnet snur når du deler på $-2$.",
       [
-        "<strong>a)</strong> $92-2x>70$, $x<11$. De første $11$ minuttene (ikke $x=11$).",
-        "<strong>b)</strong> $92-2x<60$, $x>16$.",
+        "<strong>a)</strong> $92-2x>70$, $x\\lt 11$. De første $11$ minuttene (ikke $x=11$).",
+        "<strong>b)</strong> $92-2x\\lt 60$, $x>16$.",
         "<strong>c)</strong> Grafen krysser $y=70$ ved $x=11$ og $y=60$ ved $x=16$.<br><strong>Svar:</strong> over $70$ når $x\\in[0,11\\rangle$, under $60$ når $x>16$",
       ],
     ),
     o(
       "5.41",
-      "Sesongkort koster $280$ kr, og hver tur koster da $15$ kr. Uten kort koster hver tur $40$ kr. La $x$ være antall turer.<br>Figuren viser grafene til $f(x)=15x+280$ og $g(x)=40x$.<br><br><strong>a)</strong> Hva forteller $15x+280<40x$?<br><br><strong>b)</strong> Løs ulikheten.<br><br><strong>c)</strong> Tolk med hele turer.",
+      "Sesongkort koster $280$ kr, og hver tur koster da $15$ kr. Uten kort koster hver tur $40$ kr. La $x$ være antall turer.<br>Figuren viser grafene til $f(x)=15x+280$ og $g(x)=40x$.<br><br><strong>a)</strong> Hva forteller $15x+280\\lt 40x$?<br><br><strong>b)</strong> Løs ulikheten.<br><br><strong>c)</strong> Tolk med hele turer.",
       "Flytt $x$-ledd til samme side.",
       [
         "<strong>a)</strong> Når sesongkortet gir lavere totalpris.",
-        "<strong>b)</strong> $280<25x$, $x>11{,}2$.",
+        "<strong>b)</strong> $280\\lt 25x$, $x>11{,}2$.",
         "<strong>c)</strong> Fra og med $12$ turer.<br><strong>Svar:</strong> $x>11{,}2$, altså fra $12$ turer",
       ],
     ),
@@ -599,33 +599,33 @@ const dk5F: Delkapittel = {
     ),
     o(
       "5.44",
-      "Skriv om mellom intervall og ulikhet.<br><br><strong>a)</strong> $x\\in\\langle-3,5]$ som ulikhet.<br><br><strong>b)</strong> $-1\\le x<4$ som intervall.<br><br><strong>c)</strong> Løs $3-x\\le 2x+9$ og skriv som intervall.",
+      "Skriv om mellom intervall og ulikhet.<br><br><strong>a)</strong> $x\\in\\langle-3,5]$ som ulikhet.<br><br><strong>b)</strong> $-1\\le x\\lt 4$ som intervall.<br><br><strong>c)</strong> Løs $3-x\\le 2x+9$ og skriv som intervall.",
       "$[$ inkluderer, $\\langle$ inkluderer ikke.",
       [
-        "<strong>a)</strong> $-3<x\\le 5$.",
+        "<strong>a)</strong> $-3\\lt x\\le 5$.",
         "<strong>b)</strong> $[-1,4\\rangle$.",
-        "<strong>c)</strong> $3-9\\le 3x$, $-6\\le 3x$, $x\\ge -2$. $[-2,\\infty\\rangle$.<br><strong>Svar:</strong> a) $-3<x\\le 5$ b) $[-1,4\\rangle$ c) $[-2,\\infty\\rangle$",
+        "<strong>c)</strong> $3-9\\le 3x$, $-6\\le 3x$, $x\\ge -2$. $[-2,\\infty\\rangle$.<br><strong>Svar:</strong> a) $-3\\lt x\\le 5$ b) $[-1,4\\rangle$ c) $[-2,\\infty\\rangle$",
       ],
     ),
 
     o(
       "5F.9",
-      "En dobbel ulikhet sier at et uttrykk ligger mellom to tall.<br><br><strong>a)</strong> Løs $-3<2x+1\\le 5$.<br><br><strong>b)</strong> Skriv svaret som intervall.<br><br><strong>c)</strong> Er $x=-2$ og $x=2$ med i løsningen? Begrunn.",
+      "En dobbel ulikhet sier at et uttrykk ligger mellom to tall.<br><br><strong>a)</strong> Løs $-3\\lt 2x+1\\le 5$.<br><br><strong>b)</strong> Skriv svaret som intervall.<br><br><strong>c)</strong> Er $x=-2$ og $x=2$ med i løsningen? Begrunn.",
       "Gjør det samme med alle tre «sider» samtidig: trekk fra $1$, og del på $2$.",
       [
-        "<strong>a)</strong> $-3-1<2x\\le 5-1$<br>$-4<2x\\le 4$<br>$-2<x\\le 2$.",
+        "<strong>a)</strong> $-3-1\\lt 2x\\le 5-1$<br>$-4\\lt 2x\\le 4$<br>$-2\\lt x\\le 2$.",
         "<strong>b)</strong> $\\langle-2,2]$",
-        "<strong>c)</strong> $x=-2$ gir $2x+1=-3$, og $-3<-3$ er usant, så $-2$ er ikke med. $x=2$ gir $5\\le 5$, som er sant, så $2$ er med.<br><strong>Svar:</strong> $\\langle-2,2]$",
+        "<strong>c)</strong> $x=-2$ gir $2x+1=-3$, og $-3\\lt -3$ er usant, så $-2$ er ikke med. $x=2$ gir $5\\le 5$, som er sant, så $2$ er med.<br><strong>Svar:</strong> $\\langle-2,2]$",
       ],
     ),
     o(
       "5F.10",
-      "<strong>Finn feilen.</strong> Ola løser ulikheten $-2x+6<10$ slik:<br>$-2x<4$<br>$x<-2$<br><br><strong>a)</strong> Test $x=0$ i den opprinnelige ulikheten. Passer det med svaret til Ola?<br><br><strong>b)</strong> Hvilken regel har Ola glemt?<br><br><strong>c)</strong> Skriv riktig løsning som intervall.",
+      "<strong>Finn feilen.</strong> Ola løser ulikheten $-2x+6\\lt 10$ slik:<br>$-2x\\lt 4$<br>$x\\lt -2$<br><br><strong>a)</strong> Test $x=0$ i den opprinnelige ulikheten. Passer det med svaret til Ola?<br><br><strong>b)</strong> Hvilken regel har Ola glemt?<br><br><strong>c)</strong> Skriv riktig løsning som intervall.",
       "Hva skjer med ulikhetstegnet når du deler på et negativt tall?",
       [
-        "<strong>a)</strong> $-2\\cdot 0+6=6<10$, så $x=0$ er en løsning. Men $0<-2$ er usant, så svaret til Ola kan ikke stemme.",
+        "<strong>a)</strong> $-2\\cdot 0+6=6\\lt 10$, så $x=0$ er en løsning. Men $0\\lt -2$ er usant, så svaret til Ola kan ikke stemme.",
         "<strong>b)</strong> Når du deler på $-2$, må ulikhetstegnet snus.",
-        "<strong>c)</strong> $-2x<4$ gir $x>-2$.<br><strong>Svar:</strong> $\\langle-2,\\infty\\rangle$",
+        "<strong>c)</strong> $-2x\\lt 4$ gir $x>-2$.<br><strong>Svar:</strong> $\\langle-2,\\infty\\rangle$",
       ],
     ),
   ],
@@ -636,7 +636,7 @@ const dk5G: Delkapittel = {
   tittel: "5G Fortegnslinje og andregradsulikheter",
   quiz: [
     q("$(x-2)(x-5)\\le 0$ er sann", ["utenfor $[2,5]$", "på $[2,5]$", "bare i $x=0$", "aldri"], 1, "Produktet av to faktorer er $\\le 0$ mellom nullpunktene."),
-    q("Hvis $a<0$ i $a(x+3)(1-x)$, speiles fortegnet til $(x+3)(1-x)$", ["ja", "nei", "bare for $x>0$", "bare i origo"], 0, "Negativ konstant snur alle tegn."),
+    q("Hvis $a\\lt 0$ i $a(x+3)(1-x)$, speiles fortegnet til $(x+3)(1-x)$", ["ja", "nei", "bare for $x>0$", "bare i origo"], 0, "Negativ konstant snur alle tegn."),
     q("Nullproduktregelen sier at $x(x-1)=0$ når", ["$x=0$ eller $x=1$", "bare $x=0$", "bare $x=1$", "$x=\\tfrac{1}{2}$"], 0, "Minst én faktor er null."),
     q("Parabel som vender ned er positiv", ["utenfor nullpunktene", "mellom nullpunktene", "overalt", "ingen steder"], 1, "Positiv der grafen ligger over $x$-aksen: mellom røttene."),
     q("Et uttrykk har faktoren $(x-3)^2$. Hvordan ser fortegnslinja til denne faktoren ut?", ["Stiplet (negativ) før $3$ og hel (positiv) etter $3$", "Hel (positiv) overalt, også i $x=3$", "Hel (positiv) før $3$, null i $3$ og hel (positiv) etter $3$", "Stiplet (negativ) overalt"], 2, "Et kvadrat blir aldri negativt. Faktoren er positiv overalt unntatt i $x=3$, der den er $0$."),
@@ -644,10 +644,10 @@ const dk5G: Delkapittel = {
   oppgaver: [
     o(
       "5.45",
-      `Et andregradsuttrykk $p$ har nullpunkt i $x=-3$ og $x=2$. $p$ er positiv mellom nullpunktene og negativ utenfor. $p(1)=8$.<br><br>${signSvg([{ label: "−3", kind: "zero" }, { label: "2", kind: "zero" }], "−", ["+"], "−")}<br><strong>a)</strong> Hvorfor må $p(x)=a(x+3)(x-2)$ ha $a<0$?<br><br><strong>b)</strong> Bestem $a$. Figuren viser grafen til $p$, så du kan kontrollere svaret.<!-- plot: p(x)=-2(x+3)(x-2) --><br><br><strong>c)</strong> Løs $p(x)\\ge 0$.`,
-      "$(x+3)(x-2)$ er minus i midten. $a<0$ snur dette.",
+      `Et andregradsuttrykk $p$ har nullpunkt i $x=-3$ og $x=2$. $p$ er positiv mellom nullpunktene og negativ utenfor. $p(1)=8$.<br><br>${signSvg([{ label: "−3", kind: "zero" }, { label: "2", kind: "zero" }], "−", ["+"], "−")}<br><strong>a)</strong> Hvorfor må $p(x)=a(x+3)(x-2)$ ha $a\\lt 0$?<br><br><strong>b)</strong> Bestem $a$. Figuren viser grafen til $p$, så du kan kontrollere svaret.<!-- plot: p(x)=-2(x+3)(x-2) --><br><br><strong>c)</strong> Løs $p(x)\\ge 0$.`,
+      "$(x+3)(x-2)$ er minus i midten. $a\\lt 0$ snur dette.",
       [
-        "<strong>a)</strong> Faktorene kommer fra nullpunktene. Produktet er negativt mellom. $a<0$ gir pluss i midten.",
+        "<strong>a)</strong> Faktorene kommer fra nullpunktene. Produktet er negativt mellom. $a\\lt 0$ gir pluss i midten.",
         "<strong>b)</strong> $p(1)=a(4)(-1)=-4a=8$, $a=-2$. $p(x)=-2(x+3)(x-2)$.",
         "<strong>c)</strong> $x\\in[-3,2]$.<br><strong>Svar:</strong> $p(x)=-2(x+3)(x-2)$, $p\\ge 0$ på $[-3,2]$",
       ],
@@ -664,30 +664,30 @@ const dk5G: Delkapittel = {
     ),
     o(
       "5.47",
-      "Figuren viser parabelen $f(x)=-(x+2)(x-5)$ og linjen $g(x)=4$. Parabelen skjærer $x$-aksen i $-2$ og $5$.<br><br><strong>a)</strong> Løs $f(x)>0$.<br><br><strong>b)</strong> Løs $f(x)>4$.<br><br><strong>c)</strong> Løs $f(x)<g(x)$.",
+      "Figuren viser parabelen $f(x)=-(x+2)(x-5)$ og linjen $g(x)=4$. Parabelen skjærer $x$-aksen i $-2$ og $5$.<br><br><strong>a)</strong> Løs $f(x)>0$.<br><br><strong>b)</strong> Løs $f(x)>4$.<br><br><strong>c)</strong> Løs $f(x)\\lt g(x)$.",
       "$f>4$ er der parabelen ligger over den vannrette linja. Finn skjæringene ved å løse $f(x)=4$ med abc-formelen.",
       [
         "<strong>a)</strong> Parabel ned, positiv mellom nullpunktene: $\\langle-2,5\\rangle$",
         "<strong>b)</strong> $-(x+2)(x-5)=4$<br>$-x^2+3x+10=4$<br>$x^2-3x-6=0$<br>$x=\\dfrac{3\\pm\\sqrt{9+24}}{2}=\\dfrac{3\\pm\\sqrt{33}}{2}$.<br>Over $y=4$ mellom skjæringene: $\\langle(3-\\sqrt{33})/2,(3+\\sqrt{33})/2\\rangle$",
-        "<strong>c)</strong> $f<4$ utenfor det intervallet: $\\langle-\\infty,(3-\\sqrt{33})/2\\rangle\\cup\\langle(3+\\sqrt{33})/2,\\infty\\rangle$<br><strong>Svar:</strong> a) $\\langle-2,5\\rangle$ b) $\\langle(3-\\sqrt{33})/2,(3+\\sqrt{33})/2\\rangle$ c) utsiden av det",
+        "<strong>c)</strong> $f\\lt 4$ utenfor det intervallet: $\\langle-\\infty,(3-\\sqrt{33})/2\\rangle\\cup\\langle(3+\\sqrt{33})/2,\\infty\\rangle$<br><strong>Svar:</strong> a) $\\langle-2,5\\rangle$ b) $\\langle(3-\\sqrt{33})/2,(3+\\sqrt{33})/2\\rangle$ c) utsiden av det",
       ],
     ),
     o(
       "5.48",
-      "Løs uten å dele bort en faktor som kan være $0$.<br><br><strong>a)</strong> $x^2+4x>-3$<br><br><strong>b)</strong> $(x-1)(x+3)<(x-1)$<br><br><strong>c)</strong> $2(x+2)(x-3)<x+2$",
+      "Løs uten å dele bort en faktor som kan være $0$.<br><br><strong>a)</strong> $x^2+4x>-3$<br><br><strong>b)</strong> $(x-1)(x+3)\\lt (x-1)$<br><br><strong>c)</strong> $2(x+2)(x-3)\\lt x+2$",
       "Flytt alt til venstre og faktoriser.",
       [
         "<strong>a)</strong> $x^2+4x+3>0$, $(x+1)(x+3)>0$ $\\Rightarrow$ $\\langle-\\infty,-3\\rangle\\cup\\langle-1,\\infty\\rangle$",
-        "<strong>b)</strong> $(x-1)((x+3)-1)<0$, $(x-1)(x+2)<0$ $\\Rightarrow$ $\\langle-2,1\\rangle$",
-        "<strong>c)</strong> $(x+2)(2(x-3)-1)<0$, $(x+2)(2x-7)<0$ $\\Rightarrow$ $\\langle-2,\\dfrac{7}{2}\\rangle$<br><strong>Svar:</strong> a) $\\langle-\\infty,-3\\rangle\\cup\\langle-1,\\infty\\rangle$ b) $\\langle-2,1\\rangle$ c) $\\langle-2,\\frac{7}{2}\\rangle$",
+        "<strong>b)</strong> $(x-1)((x+3)-1)\\lt 0$, $(x-1)(x+2)\\lt 0$ $\\Rightarrow$ $\\langle-2,1\\rangle$",
+        "<strong>c)</strong> $(x+2)(2(x-3)-1)\\lt 0$, $(x+2)(2x-7)\\lt 0$ $\\Rightarrow$ $\\langle-2,\\dfrac{7}{2}\\rangle$<br><strong>Svar:</strong> a) $\\langle-\\infty,-3\\rangle\\cup\\langle-1,\\infty\\rangle$ b) $\\langle-2,1\\rangle$ c) $\\langle-2,\\frac{7}{2}\\rangle$",
       ],
     ),
     o(
       "5.49",
-      `Tegn fortegnslinja for $a(x+3)(1-x)$ når $a<0$. Marker nullpunktene.<br><br>${signSvg([{ label: "−3", kind: "zero" }, { label: "1", kind: "zero" }], "−", ["+"], "−")}<br>Er skissen over riktig for $a<0$? Begrunn, og rett hvis den er feil.`,
-      "Først fortegn uten $a$, deretter speil fordi $a<0$.",
+      `Tegn fortegnslinja for $a(x+3)(1-x)$ når $a\\lt 0$. Marker nullpunktene.<br><br>${signSvg([{ label: "−3", kind: "zero" }, { label: "1", kind: "zero" }], "−", ["+"], "−")}<br>Er skissen over riktig for $a\\lt 0$? Begrunn, og rett hvis den er feil.`,
+      "Først fortegn uten $a$, deretter speil fordi $a\\lt 0$.",
       [
-        "$(x+3)(1-x)$ har nullpunkt $-3$ og $1$. Uten $a$: pluss mellom (testen $x=0$ gir $3\\cdot 1>0$), minus utenfor.<br>$a<0$ snur: minus mellom, pluss utenfor.<br>Skissen viser minus–pluss–minus, som er fortegnet <em>uten</em> $a<0$. Den er altså feil for $a<0$.<br>Riktig: $+$ på $\\langle-\\infty,-3\\rangle$, $-$ på $\\langle-3,1\\rangle$, $+$ på $\\langle 1,\\infty\\rangle$.<br><strong>Svar:</strong> nei — $a<0$ gir pluss utenfor og minus mellom",
+        "$(x+3)(1-x)$ har nullpunkt $-3$ og $1$. Uten $a$: pluss mellom (testen $x=0$ gir $3\\cdot 1>0$), minus utenfor.<br>$a\\lt 0$ snur: minus mellom, pluss utenfor.<br>Skissen viser minus–pluss–minus, som er fortegnet <em>uten</em> $a\\lt 0$. Den er altså feil for $a\\lt 0$.<br>Riktig: $+$ på $\\langle-\\infty,-3\\rangle$, $-$ på $\\langle-3,1\\rangle$, $+$ på $\\langle 1,\\infty\\rangle$.<br><strong>Svar:</strong> nei — $a\\lt 0$ gir pluss utenfor og minus mellom",
       ],
     ),
     o(
@@ -705,26 +705,26 @@ const dk5G: Delkapittel = {
       [
         "<strong>a)</strong> $f(x)=x(x^2+x-2)=x(x-1)(x+2)$. Nullpunkt: $x=0$, $x=1$, $x=-2$.",
         "<strong>b)</strong> Fortegn (ledende koeffisient $+$): $+$ på $[-2,0]$ og $[1,\\infty\\rangle$. Altså $x\\in[-2,0]\\cup[1,\\infty\\rangle$.",
-        "<strong>c)</strong> $x=-3$: $(-3)(-4)(-1)<0$. $x=-1$: $(-1)(-2)(1)>0$. $x=\\tfrac{1}{2}$: pluss · minus · pluss = minus. $x=2$: alle pluss.<br><strong>Svar:</strong> $[-2,0]\\cup[1,\\infty\\rangle$",
+        "<strong>c)</strong> $x=-3$: $(-3)(-4)(-1)\\lt 0$. $x=-1$: $(-1)(-2)(1)>0$. $x=\\tfrac{1}{2}$: pluss · minus · pluss = minus. $x=2$: alle pluss.<br><strong>Svar:</strong> $[-2,0]\\cup[1,\\infty\\rangle$",
       ],
     ),
     o(
       "5.52",
       "Løs $(x-1)(x+4)\\ge(x-1)$ ved å flytte alt til venstre — ikke del på $(x-1)$. Sammenlign med 5.48 b).",
-      "Hvis du deler, må du splitte i tilfeller $x>1$ og $x<1$, og huske $x\\neq 1$.",
+      "Hvis du deler, må du splitte i tilfeller $x>1$ og $x\\lt 1$, og huske $x\\neq 1$.",
       [
-        "$(x-1)(x+4)-(x-1)\\ge 0$<br>$(x-1)(x+4-1)\\ge 0$<br>$(x-1)(x+3)\\ge 0$<br>Nullpunkt $-3$ og $1$ (med). Pluss utenfor: $x\\in\\langle-\\infty,-3]\\cup[1,\\infty\\rangle$.<br>Hvis du hadde delt på $(x-1)$, ville du mistet $x=1$ og måttet snu tegnet for $x<1$.<br><strong>Svar:</strong> $\\langle-\\infty,-3]\\cup[1,\\infty\\rangle$",
+        "$(x-1)(x+4)-(x-1)\\ge 0$<br>$(x-1)(x+4-1)\\ge 0$<br>$(x-1)(x+3)\\ge 0$<br>Nullpunkt $-3$ og $1$ (med). Pluss utenfor: $x\\in\\langle-\\infty,-3]\\cup[1,\\infty\\rangle$.<br>Hvis du hadde delt på $(x-1)$, ville du mistet $x=1$ og måttet snu tegnet for $x\\lt 1$.<br><strong>Svar:</strong> $\\langle-\\infty,-3]\\cup[1,\\infty\\rangle$",
       ],
     ),
 
     o(
       "5G.9",
-      "Noen andregradsuttrykk har ingen nullpunkt.<br><br><strong>a)</strong> Vis at $x^2+2x+5=0$ ikke har reelle løsninger.<br><br><strong>b)</strong> Løs $x^2+2x+5>0$ og $x^2+2x+5\\le 0$.<br><br><strong>c)</strong> Løs $-x^2+4x-5<0$.",
+      "Noen andregradsuttrykk har ingen nullpunkt.<br><br><strong>a)</strong> Vis at $x^2+2x+5=0$ ikke har reelle løsninger.<br><br><strong>b)</strong> Løs $x^2+2x+5>0$ og $x^2+2x+5\\le 0$.<br><br><strong>c)</strong> Løs $-x^2+4x-5\\lt 0$.",
       "Regn ut diskriminanten $b^2-4ac$. Uten nullpunkt skifter uttrykket aldri fortegn.",
       [
-        "<strong>a)</strong> $b^2-4ac=4-20=-16<0$. Ingen reelle løsninger.",
+        "<strong>a)</strong> $b^2-4ac=4-20=-16\\lt 0$. Ingen reelle løsninger.",
         "<strong>b)</strong> Parabelen vender opp ($a=1>0$) og krysser aldri $x$-aksen, så den ligger hele tiden over. $x^2+2x+5>0$ for alle $x$. $x^2+2x+5\\le 0$ har ingen løsning.",
-        "<strong>c)</strong> $b^2-4ac=16-20=-4<0$. Parabelen vender ned ($a=-1$) og ligger hele tiden under $x$-aksen. Ulikheten gjelder for alle $x$.<br><strong>Svar:</strong> a) $D<0$ b) alle $x$; ingen løsning c) alle $x$",
+        "<strong>c)</strong> $b^2-4ac=16-20=-4\\lt 0$. Parabelen vender ned ($a=-1$) og ligger hele tiden under $x$-aksen. Ulikheten gjelder for alle $x$.<br><strong>Svar:</strong> a) $D\\lt 0$ b) alle $x$; ingen løsning c) alle $x$",
       ],
     ),
     o(
@@ -742,7 +742,7 @@ const dk5G: Delkapittel = {
       "Flytt alt til én side og del på $-5$. Husk å snu tegnet.",
       [
         "<strong>a)</strong> $-5t^2+20t+1>16$",
-        "<strong>b)</strong> $-5t^2+20t-15>0$. Del på $-5$ og snu tegnet: $t^2-4t+3<0$, $(t-1)(t-3)<0$. Minus mellom nullpunktene: $t\\in\\langle 1,3\\rangle$. Ballen er over $16$ m mellom $1$ og $3$ sekunder etter kastet.",
+        "<strong>b)</strong> $-5t^2+20t-15>0$. Del på $-5$ og snu tegnet: $t^2-4t+3\\lt 0$, $(t-1)(t-3)\\lt 0$. Minus mellom nullpunktene: $t\\in\\langle 1,3\\rangle$. Ballen er over $16$ m mellom $1$ og $3$ sekunder etter kastet.",
         "<strong>c)</strong> $3-1=2$ sekunder.<br><strong>Svar:</strong> $t\\in\\langle 1,3\\rangle$, altså i $2$ sekunder",
       ],
     ),
@@ -758,7 +758,7 @@ const dk5H: Delkapittel = {
     q("For $\\dfrac{x-6}{x-1}\\le 0$ er $x=6$", ["med", "uten", "en pol", "umulig"], 0, "Nullpunktet i telleren er med når tegnet er $\\le$."),
     q("Å flytte $1$ over i $\\dfrac{3}{x-1}\\ge 1$ gir", ["$\\dfrac{3-(x-1)}{x-1}\\ge 0$", "$3\\ge x-1$", "$x\\ge 4$", "ingenting"], 0, "Felles nevner: $\\dfrac{3}{x-1}-1=\\dfrac{4-x}{x-1}$."),
     q("Du skal løse $\\frac{x-1}{x+3} \\geq 0$. Hvorfor kan du ikke bare gange begge sider med $(x+3)$?", ["Fordi 0 ganger $(x+3)$ ikke er lov", "Fordi vi ikke vet om $(x+3)$ er positivt eller negativt, og derfor vet vi ikke om vi må snu ulikhetstegnet", "Fordi da blir nevneren borte, og det er ikke lov", "Man kan gange med $(x+3)$, det er en helt grei metode"], 1, "I en ulikhet må tegnet snus hvis vi ganger med et negativt tall. Siden vi ikke vet om $x+3$ er positivt eller negativt (det avhenger av $x$), er det tryggest å bruke fortegnsskjema."),
-    q("For å løse $x^2 - 4 > 0$, faktoriserer du til $(x-2)(x+2) > 0$. Hva viser fortegnsskjemaet at løsningen er?", ["$x > 2$", "$-2 < x < 2$", "$x = -2$ og $x = 2$", "$x < -2$ eller $x > 2$"], 3, "Uttrykket har nullpunkter i $x=-2$ og $x=2$. Siden det er en parabel som 'smiler' (positivt $x^2$-ledd), er grafen over x-aksen (positiv) før $-2$ og etter $2$. Løsningen er $x < -2$ eller $x > 2$."),
+    q("For å løse $x^2 - 4 > 0$, faktoriserer du til $(x-2)(x+2) > 0$. Hva viser fortegnsskjemaet at løsningen er?", ["$x > 2$", "$-2\\lt x\\lt 2$", "$x = -2$ og $x = 2$", "$x\\lt -2$ eller $x > 2$"], 3, "Uttrykket har nullpunkter i $x=-2$ og $x=2$. Siden det er en parabel som 'smiler' (positivt $x^2$-ledd), er grafen over x-aksen (positiv) før $-2$ og etter $2$. Løsningen er $x\\lt -2$ eller $x > 2$."),
   ],
   oppgaver: [
     o(
@@ -772,17 +772,17 @@ const dk5H: Delkapittel = {
     ),
     o(
       "5.54",
-      "Løs. Husk at nevneren ikke får være $0$.<br><br><strong>a)</strong> $\\dfrac{x-4}{x+2}\\le 0$<br><br><strong>b)</strong> $\\dfrac{3}{x-1}\\ge 1$<br><br><strong>c)</strong> $\\dfrac{2}{4-x}<1$",
+      "Løs. Husk at nevneren ikke får være $0$.<br><br><strong>a)</strong> $\\dfrac{x-4}{x+2}\\le 0$<br><br><strong>b)</strong> $\\dfrac{3}{x-1}\\ge 1$<br><br><strong>c)</strong> $\\dfrac{2}{4-x}\\lt 1$",
       "Flytt alt til venstre slik at høyre side blir $0$.",
       [
         "<strong>a)</strong> Nullpunkt $4$, pol $-2$. $\\le 0$ mellom: $\\langle-2,4]$",
         "<strong>b)</strong> $\\dfrac{4-x}{x-1}\\ge 0$. Nullpunkt $4$, pol $1$. $x\\in\\langle 1,4]$",
-        "<strong>c)</strong> $\\dfrac{2-(4-x)}{4-x}<0$, $\\dfrac{x-2}{4-x}<0$. Nullpunkt $2$, pol $4$. $x\\in\\langle-\\infty,2\\rangle\\cup\\langle 4,\\infty\\rangle$<br><strong>Svar:</strong> a) $\\langle-2,4]$ b) $\\langle 1,4]$ c) $\\langle-\\infty,2\\rangle\\cup\\langle 4,\\infty\\rangle$",
+        "<strong>c)</strong> $\\dfrac{2-(4-x)}{4-x}\\lt 0$, $\\dfrac{x-2}{4-x}\\lt 0$. Nullpunkt $2$, pol $4$. $x\\in\\langle-\\infty,2\\rangle\\cup\\langle 4,\\infty\\rangle$<br><strong>Svar:</strong> a) $\\langle-2,4]$ b) $\\langle 1,4]$ c) $\\langle-\\infty,2\\rangle\\cup\\langle 4,\\infty\\rangle$",
       ],
     ),
     o(
       "5.55",
-      `Et rasjonalt uttrykk $Q$ har pol i $x=1$ og nullpunkt i $x=3$. Fortegnet er pluss når $x<1$, minus på $\\langle 1,3\\rangle$ og pluss når $x>3$. $Q(0)=6$.<br><br>${signSvg([{ label: "1", kind: "pole" }, { label: "3", kind: "zero" }], "+", ["−"], "+")}<br><strong>a)</strong> Hvorfor passer $a\\dfrac{x-3}{x-1}$ med $a>0$?<br><br><strong>b)</strong> Bestem $a$. Figuren viser grafen til $Q$, så du kan kontrollere svaret.<!-- plot: Q(x)=2\\dfrac{x-3}{x-1} --><br><br><strong>c)</strong> Løs $Q(x)\\ge 0$.`,
+      `Et rasjonalt uttrykk $Q$ har pol i $x=1$ og nullpunkt i $x=3$. Fortegnet er pluss når $x\\lt 1$, minus på $\\langle 1,3\\rangle$ og pluss når $x>3$. $Q(0)=6$.<br><br>${signSvg([{ label: "1", kind: "pole" }, { label: "3", kind: "zero" }], "+", ["−"], "+")}<br><strong>a)</strong> Hvorfor passer $a\\dfrac{x-3}{x-1}$ med $a>0$?<br><br><strong>b)</strong> Bestem $a$. Figuren viser grafen til $Q$, så du kan kontrollere svaret.<!-- plot: Q(x)=2\\dfrac{x-3}{x-1} --><br><br><strong>c)</strong> Løs $Q(x)\\ge 0$.`,
       "Sett $x=0$ inn i faktorformen.",
       [
         "<strong>a)</strong> Polen og nullpunktet gir nevner og teller. For $a>0$ har $Q$ samme fortegn som brøken.",
@@ -810,10 +810,10 @@ const dk5H: Delkapittel = {
     ),
     o(
       "5.58",
-      "Løs $\\dfrac{2-x}{x^2-36}<0$.",
+      "Løs $\\dfrac{2-x}{x^2-36}\\lt 0$.",
       "Faktoriser nevneren: $(x-6)(x+6)$. Nullpunkt i telleren $x=2$.",
       [
-        "Nullpunkt $x=2$, poler $x=\\pm 6$.<br>Fortegn på hvert intervall (teller $2-x$, nevner $(x-6)(x+6)$):<br>$\\langle-\\infty,-6\\rangle$: $+$ over $+$ = $+$<br>$\\langle-6,2\\rangle$: $+$ over $-$ = $-$<br>$\\langle 2,6\\rangle$: $-$ over $-$ = $+$<br>$\\langle 6,\\infty\\rangle$: $-$ over $+$ = $-$<br>Brøken er negativ på $\\langle-6,2\\rangle\\cup\\langle 6,\\infty\\rangle$.<br>(Test: $x=0$ gir $2/(-36)<0$; $x=10$ gir negativ over positiv = negativ; $x=4$ gir negativ over negativ = positiv.)<br><strong>Svar:</strong> $\\langle-6,2\\rangle\\cup\\langle 6,\\infty\\rangle$",
+        "Nullpunkt $x=2$, poler $x=\\pm 6$.<br>Fortegn på hvert intervall (teller $2-x$, nevner $(x-6)(x+6)$):<br>$\\langle-\\infty,-6\\rangle$: $+$ over $+$ = $+$<br>$\\langle-6,2\\rangle$: $+$ over $-$ = $-$<br>$\\langle 2,6\\rangle$: $-$ over $-$ = $+$<br>$\\langle 6,\\infty\\rangle$: $-$ over $+$ = $-$<br>Brøken er negativ på $\\langle-6,2\\rangle\\cup\\langle 6,\\infty\\rangle$.<br>(Test: $x=0$ gir $2/(-36)\\lt 0$; $x=10$ gir negativ over positiv = negativ; $x=4$ gir negativ over negativ = positiv.)<br><strong>Svar:</strong> $\\langle-6,2\\rangle\\cup\\langle 6,\\infty\\rangle$",
       ],
     ),
     o(
@@ -829,17 +829,17 @@ const dk5H: Delkapittel = {
       "Løs $\\dfrac{x^2-9}{x^2-7x+6}\\ge 0$.",
       "Faktoriser: teller $(x-3)(x+3)$, nevner $(x-6)(x-1)$.",
       [
-        "Nullpunkt $\\pm 3$ (med). Poler $1$ og $6$ (uten).<br>Fortegn for $\\dfrac{(x+3)(x-3)}{(x-1)(x-6)}$:<br>$\\langle-\\infty,-3\\rangle$: $+$<br>$\\langle-3,1\\rangle$: $-$<br>$\\langle 1,3\\rangle$: $+$<br>$\\langle 3,6\\rangle$: $-$<br>$\\langle 6,\\infty\\rangle$: $+$<br>(Test: $x=0$ gir $\\dfrac{-9}{6}<0$, $x=2$ gir $\\dfrac{-5}{-4}>0$.)<br>Løsning: $x\\in\\langle-\\infty,-3]\\cup\\langle 1,3]\\cup\\langle 6,\\infty\\rangle$.<br><strong>Svar:</strong> $\\langle-\\infty,-3]\\cup\\langle 1,3]\\cup\\langle 6,\\infty\\rangle$",
+        "Nullpunkt $\\pm 3$ (med). Poler $1$ og $6$ (uten).<br>Fortegn for $\\dfrac{(x+3)(x-3)}{(x-1)(x-6)}$:<br>$\\langle-\\infty,-3\\rangle$: $+$<br>$\\langle-3,1\\rangle$: $-$<br>$\\langle 1,3\\rangle$: $+$<br>$\\langle 3,6\\rangle$: $-$<br>$\\langle 6,\\infty\\rangle$: $+$<br>(Test: $x=0$ gir $\\dfrac{-9}{6}\\lt 0$, $x=2$ gir $\\dfrac{-5}{-4}>0$.)<br>Løsning: $x\\in\\langle-\\infty,-3]\\cup\\langle 1,3]\\cup\\langle 6,\\infty\\rangle$.<br><strong>Svar:</strong> $\\langle-\\infty,-3]\\cup\\langle 1,3]\\cup\\langle 6,\\infty\\rangle$",
       ],
     ),
 
     o(
       "5H.9",
-      "<strong>Finn feilen.</strong> Kari løser $\\dfrac{3}{x}>1$ ved å gange begge sider med $x$:<br>$3>x$, altså $x<3$.<br><br><strong>a)</strong> Test $x=-1$. Er det en løsning?<br><br><strong>b)</strong> Forklar hvorfor det er galt å gange med $x$.<br><br><strong>c)</strong> Løs ulikheten riktig.",
+      "<strong>Finn feilen.</strong> Kari løser $\\dfrac{3}{x}>1$ ved å gange begge sider med $x$:<br>$3>x$, altså $x\\lt 3$.<br><br><strong>a)</strong> Test $x=-1$. Er det en løsning?<br><br><strong>b)</strong> Forklar hvorfor det er galt å gange med $x$.<br><br><strong>c)</strong> Løs ulikheten riktig.",
       "Du vet ikke om $x$ er positiv eller negativ. Flytt heller $1$ over og bruk felles nevner.",
       [
-        "<strong>a)</strong> $\\dfrac{3}{-1}=-3$, og $-3>1$ er usant. Men $-1<3$, så svaret til Kari tar med tall som ikke er løsninger.",
-        "<strong>b)</strong> Hvis $x<0$, må ulikhetstegnet snus når vi ganger med $x$. Kari har ikke delt i tilfeller, og har heller ikke tatt hensyn til at $x\\neq 0$.",
+        "<strong>a)</strong> $\\dfrac{3}{-1}=-3$, og $-3>1$ er usant. Men $-1\\lt 3$, så svaret til Kari tar med tall som ikke er løsninger.",
+        "<strong>b)</strong> Hvis $x\\lt 0$, må ulikhetstegnet snus når vi ganger med $x$. Kari har ikke delt i tilfeller, og har heller ikke tatt hensyn til at $x\\neq 0$.",
         "<strong>c)</strong> $\\dfrac{3}{x}-1>0$<br>$\\dfrac{3-x}{x}>0$<br>Nullpunkt $x=3$, pol $x=0$. Fortegn: $-$ på $\\langle-\\infty,0\\rangle$, $+$ på $\\langle 0,3\\rangle$, $-$ på $\\langle 3,\\infty\\rangle$.<br><strong>Svar:</strong> $\\langle 0,3\\rangle$",
       ],
     ),
@@ -850,7 +850,7 @@ const dk5OP: Delkapittel = {
   id: "5OP",
   tittel: "Øveprøve",
   quiz: [
-    q("$4-3x<x-8$ har løsning", ["$x<3$", "$x>3$", "$x=3$", "$x\\le 3$"], 1, "$12<4x$ gir $x>3$."),
+    q("$4-3x\\lt x-8$ har løsning", ["$x\\lt 3$", "$x>3$", "$x=3$", "$x\\le 3$"], 1, "$12\\lt 4x$ gir $x>3$."),
     q("Settet $x^2+y=5$, $x+y=3$ har", ["én løsning", "to løsninger", "ingen løsning", "uendelig mange"], 1, "Innsetting gir $x^2-x-2=0$, altså $(x-2)(x+1)=0$, med to reelle røtter."),
     q("$\\dfrac{x-2}{x+4}\\le 0$ har løsning", ["$[-4,2]$", "$\\langle-4,2]$", "$\\langle-4,2\\rangle$", "$\\langle-\\infty,-4]$"], 1, "Inkluder nullpunktet $2$, ekskluder polen $-4$."),
     q("To linjer $3x+y=2$ og $kx+2y=7$ er uten felles punkt når", ["$k=3$", "$k=6$", "$k=0$", "aldri"], 1, "$k=6$ gir $6x+2y=7$, altså $3x+y=3{,}5$. Den er parallell med $3x+y=2$ og møter den aldri."),
@@ -860,15 +860,15 @@ const dk5OP: Delkapittel = {
   oppgaver: [
     o(
       "5.OP0",
-      "<strong>Kapittel 5 · Likningssett og ulikheter</strong><br><strong>Tid:</strong> ca. $90$ min (del $1$ ca. $45$ min, del $2$ ca. $45$ min)<br><br>Prøven er bygd opp som en ekte 1T-prøve.<br><br><strong>Del 1 — uten hjelpemidler</strong> (oppgave $1$–$5$): førstegradsulikhet, lineært og ikkelineært sett, andregrads- og rasjonal ulikhet, grafisk avlesning, fortegnslinje baklengs.<br><br><strong>Del 2 — med hjelpemidler</strong> (oppgave $6$–$8$): modellering med rabatt, CAS/graf, parameter uten løsning.<br><br>Vis mellomregning. Oppgaver med bokstaver teller hver for seg.",
+      "<strong>Kapittel 5 · Likningssett og ulikheter</strong><br><strong>Tid:</strong> ca. $90$ min (del $1$ ca. $45$ min, del $2$ ca. $45$ min)<br><br>Prøven er bygd opp som en ekte 1T-prøve.<br><br><strong>Del 1 — uten hjelpemidler</strong> (oppgave $1$–$5$): førstegradsulikhet, lineært og ikkelineært sett, andregrads- og rasjonal ulikhet, grafisk avlesning, fortegnslinje baklengs.<br><br><strong>Del 2 — med hjelpemidler</strong> (oppgave $6$–$8$): modellering med rabatt, graf og regning, parameter uten løsning.<br><br>Vis mellomregning. Oppgaver med bokstaver teller hver for seg.",
       "Start med del 1. Ikke bruk kalkulator før du er ferdig med oppgave $5$.",
       ["Dette er oversiktssiden. Gå videre til oppgave $1$–$8$."],
     ),
     o(
       "5.OP1",
-      "<em>Del 1 · uten hjelpemidler</em><br><br>Løs ulikheten $5-2x<3x-10$. Skriv svaret som et intervall.",
+      "<em>Del 1 · uten hjelpemidler</em><br><br>Løs ulikheten $5-2x\\lt 3x-10$. Skriv svaret som et intervall.",
       "Samle $x$-leddene på én side. Fortegnet snur ikke når du bare flytter ledd.",
-      ["$5+10<3x+2x$, $15<5x$, $x>3$.<br><strong>Svar:</strong> $\\langle 3,\\infty\\rangle$"],
+      ["$5+10\\lt 3x+2x$, $15\\lt 5x$, $x>3$.<br><strong>Svar:</strong> $\\langle 3,\\infty\\rangle$"],
     ),
     o(
       "5.OP2",
@@ -881,10 +881,10 @@ const dk5OP: Delkapittel = {
     ),
     o(
       "5.OP3",
-      "<em>Del 1 · uten hjelpemidler</em><br><br>Løs ulikhetene.<br><br><strong>a)</strong> $x^2-6x<-8$<br><br><strong>b)</strong> $3(x-1)(x+5)>0$<br><br><strong>c)</strong> $\\dfrac{x-3}{x+1}\\le 0$",
+      "<em>Del 1 · uten hjelpemidler</em><br><br>Løs ulikhetene.<br><br><strong>a)</strong> $x^2-6x\\lt -8$<br><br><strong>b)</strong> $3(x-1)(x+5)>0$<br><br><strong>c)</strong> $\\dfrac{x-3}{x+1}\\le 0$",
       "Flytt alt til venstre og faktoriser.",
       [
-        "<strong>a)</strong> $x^2-6x+8<0$, $(x-2)(x-4)<0$, $x\\in\\langle 2,4\\rangle$.",
+        "<strong>a)</strong> $x^2-6x+8\\lt 0$, $(x-2)(x-4)\\lt 0$, $x\\in\\langle 2,4\\rangle$.",
         "<strong>b)</strong> $3>0$, så $(x-1)(x+5)>0$ utenfor nullpunktene: $x\\in\\langle-\\infty,-5\\rangle\\cup\\langle 1,\\infty\\rangle$.",
         "<strong>c)</strong> Nullpunkt $3$ (med), pol $-1$ (uten): $x\\in\\langle-1,3]$.<br><strong>Svar:</strong> a) $\\langle 2,4\\rangle$ b) $\\langle-\\infty,-5\\rangle\\cup\\langle 1,\\infty\\rangle$ c) $\\langle-1,3]$",
       ],
@@ -928,7 +928,7 @@ const dk5OP: Delkapittel = {
     ),
     o(
       "5.OP7",
-      "<em>Del 2 · med hjelpemidler</em><br><br>Figuren viser $f(x)=x^3-9x+4$ og $g(x)=4$. Bruk figuren og CAS/graftegner.<br><br><strong>a)</strong> Finn alle $x$ slik at $f(x)=g(x)$.<br><br><strong>b)</strong> Løs $f(x)\\ge g(x)$ grafisk.<br><br><strong>c)</strong> Bekreft b) ved å faktorisere $f(x)-g(x)$.",
+      "<em>Del 2 · med hjelpemidler</em><br><br>Figuren viser $f(x)=x^3-9x+4$ og $g(x)=4$. Bruk figuren og regning.<br><br><strong>a)</strong> Finn alle $x$ slik at $f(x)=g(x)$.<br><br><strong>b)</strong> Løs $f(x)\\ge g(x)$ grafisk.<br><br><strong>c)</strong> Bekreft b) ved å faktorisere $f(x)-g(x)$.",
       "$f(x)=g(x)$ gir $x^3-9x=0$. Nullpunktene ser du også merket på figuren.",
       [
         "<strong>a)</strong> $x^3-9x+4=4$ $\\Rightarrow$ $x(x-3)(x+3)=0$. $x=-3$, $0$ og $3$.",

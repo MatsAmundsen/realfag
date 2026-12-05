@@ -22,6 +22,7 @@
   <ul class="brok-list">
     <li>å forklare hva regresjon er, og hva minste kvadraters metode går ut på</li>
     <li>å finne lineære, eksponentielle, potens- og andregradsmodeller med <em>RegLin</em>, <em>RegEksp</em>, <em>RegPot</em> og <em>RegPoly</em></li>
+    <li>å lage modeller uten GeoGebra: regresjonslinja med formlene, og eksponentielle, andregrads- og potensmodeller gjennom utvalgte punkter</li>
     <li>å velge modelltype ut fra hvordan punktene ligger og ut fra situasjonen</li>
     <li>å regne ut og tolke avvik (residualer) og forklaringsgraden $R^2$</li>
     <li>å bruke en regresjonsmodell til å interpolere og ekstrapolere, og å kommentere usikkerheten</li>
@@ -306,6 +307,14 @@
 </svg>
     <figcaption>Innenfor dataområdet (x fra 2 til 6) interpolerer vi. Utenfor ekstrapolerer vi, og da er modellen mer usikker.</figcaption>
   </figure>
+  <h5>Modell uten GeoGebra</h5>
+  <p>Har du ikke GeoGebra, kan du likevel lage en god modell. Lineær regresjon regner du ut med formlene i seksjon 4, og mange kalkulatorer har en statistikkmodus som gir den samme linja. For de andre modelltypene lager vi en modell som går nøyaktig gjennom noen utvalgte punkter. Det er ikke regresjon, men når punktene ligger pent, blir modellen nesten den samme.</p>
+  <ul class="brok-list">
+    <li><strong>Eksponentiell:</strong> Bruk det første og det siste punktet. Fra $x_1$ til $x_2$ ganges $y$ med $b$ i alt $x_2-x_1$ ganger, så $b=\left(\dfrac{y_2}{y_1}\right)^{\frac{1}{x_2-x_1}}$. Er $x_1=0$, er $a=y_1$.</li>
+    <li><strong>Andregrads:</strong> Velg tre punkter spredt over dataene, sett dem inn i $ax^2+bx+c$ og løs likningssettet, som i 5D.</li>
+    <li><strong>Potens:</strong> Se hva som skjer med $y$ når $x$ dobles. Blir $y$ omtrent $4$ ganger så stor, er $b\approx 2$, fordi $2^2=4$. Blir den $8$ ganger så stor, er $b\approx 3$. Andre forhold finner du ved å prøve deg fram med kalkulatoren. Er $x=1$ med i tabellen, er $a$ lik $y$-verdien der.</li>
+  </ul>
+  <p>Kontroller alltid modellen i punktene du ikke brukte. Små avvik med ulikt fortegn betyr at modellen passer.</p>
 </section>
 
 <section class="brok-section" id="reg-setninger">
@@ -341,6 +350,11 @@
         <tr><td><em>RegPoly</em>, grad $2$</td><td>$ax^2+bx+c$</td><td>Minst $3$ punkter</td></tr>
       </tbody>
     </table>
+  </div>
+  <div class="brok-box brok-box-ok">
+    <strong>Eksponentiell modell gjennom to punkter</strong>
+    <p>Gjennom punktene $(x_1,y_1)$ og $(x_2,y_2)$ med $y_1,y_2\gt 0$ går nøyaktig én modell $y=a\cdot b^x$, med</p>
+    <div class="brok-math">$b=\left(\dfrac{y_2}{y_1}\right)^{\frac{1}{x_2-x_1}}, \qquad a=\dfrac{y_1}{b^{x_1}}$</div>
   </div>
 </section>
 
@@ -406,6 +420,7 @@
     <div class="brok-math">Avvik: $0{,}00,\;\; 0{,}04,\;\; -0{,}12,\;\; 0{,}12,\;\; -0{,}04$ &nbsp;&nbsp; og &nbsp;&nbsp; $R^2\approx 0{,}9997$</div>
     <div class="brok-math">$T(1{,}2)=-6{,}28\cdot 1{,}2+15{,}2\approx 7{,}7, \qquad T(4)=-6{,}28\cdot 4+15{,}2\approx -9{,}9$</div>
     <p>Avvikene er små og skifter fortegn uten mønster. Verdien for $1{,}2$ km er interpolering og ganske sikker. Verdien for $4$ km er ekstrapolering til dobbelt så høyt som målingene, og vær og luftlag kan endre seg med høyden.</p>
+    <p><em>Uten GeoGebra:</em> Formlene i seksjon 4 gir nøyaktig den samme linja. Med $\bar h=1$ og $\bar T=8{,}92$ er $\sum(h_i-\bar h)^2=2{,}5$ og $\sum(h_i-\bar h)(T_i-\bar T)=-15{,}7$, så $a=\dfrac{-15{,}7}{2{,}5}=-6{,}28$ og $b=8{,}92+6{,}28\cdot 1=15{,}2$.</p>
     <p><strong>Svar:</strong> $T(h)=-6{,}28h+15{,}2$. Temperaturen synker med ca. $6{,}3\,^\circ$C per km, altså ca. $0{,}6\,^\circ$C per $100$ m. Modellen gir ca. $7{,}7\,^\circ$C ved $1{,}2$ km og ca. $-9{,}9\,^\circ$C ved $4$ km, men det siste er usikkert.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -425,6 +440,7 @@
     <div class="brok-math"><em>RegEksp</em>: $N(x)\approx 1198{,}5\cdot 1{,}2457^x$</div>
     <div class="brok-math">$1{,}2457-1=0{,}2457 \;\Rightarrow\;$ ca. $24{,}6\,\%$ per måned</div>
     <div class="brok-math">$1198{,}5\cdot 1{,}2457^x=10\,000 \;\Rightarrow\; x\approx 9{,}66$</div>
+    <p><em>Uten GeoGebra:</em> Modellen gjennom det første og det siste punktet har $a=1200$ og $b=\left(\dfrac{3600}{1200}\right)^{1/5}=3^{0{,}2}\approx 1{,}2457$, altså $N(x)\approx 1200\cdot 1{,}2457^x$. Den er nesten lik regresjonsmodellen. Prøving gir $N(9)\approx 8670$ og $N(10)\approx 10\,800$, så $10\,000$ passeres i måned $10$ også her.</p>
     <p><strong>Svar:</strong> $N(x)\approx 1198{,}5\cdot 1{,}2457^x$. Veksten er ca. $24{,}6\,\%$ per måned, og ifølge modellen passeres $10\,000$ brukere i løpet av måned $10$. Det er ekstrapolering, og så rask vekst holder sjelden lenge.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -443,6 +459,7 @@
     <p><em>Tenk slik:</em> Mengden pizza avhenger av arealet, og arealet er proporsjonalt med $d^2$. Vi venter derfor en eksponent nær $2$.</p>
     <div class="brok-math"><em>RegPot</em>: $p(d)\approx 0{,}197\cdot d^{2{,}006}$</div>
     <div class="brok-math">$p(45)\approx 0{,}197\cdot 45^{2{,}006}\approx 408$</div>
+    <p><em>Uten GeoGebra:</em> Fra $d=20$ til $d=40$ dobles diameteren, og prisen går fra $79$ til $319$ kr. Det er ca. $4{,}04$ ganger så mye. Siden $2^2=4$, er $b\approx 2$. Med $b=2$ gir det første punktet $a=\dfrac{79}{20^2}\approx 0{,}1975$. Modellen $p(d)\approx 0{,}1975\cdot d^2$ gir $p(45)\approx 400$ kr, nesten det samme som regresjonen.</p>
     <p><strong>Svar:</strong> $p(d)\approx 0{,}197\cdot d^{2{,}006}$. Eksponenten er nesten nøyaktig $2$, så prisen følger arealet: dobbel diameter gir omtrent firedobbel pris. En pizza på $45$ cm bør koste ca. $408$ kr.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -474,6 +491,7 @@
     <div class="brok-math">Avvik: $-0{,}01,\;\; -0{,}02,\;\; 0{,}06,\;\; -0{,}02,\;\; 0{,}04,\;\; -0{,}02,\;\; -0{,}03$</div>
     <p>Den lineære modellen har også høy $R^2$, men avvikene er positive i endene og negative i midten. Punktene krummer bort fra linja. De eksponentielle avvikene er små og uten mønster.</p>
     <div class="brok-math">2028 ($x=10$): &nbsp; lineær $\approx 12{,}5$, &nbsp; eksponentiell $\approx 18{,}8$</div>
+    <p><em>Uten GeoGebra:</em> Den lineære modellen regner du ut med formlene i seksjon 4. Den eksponentielle modellen gjennom det første og det siste punktet er $y=3\cdot 3^{x/6}\approx 3\cdot 1{,}2009^x$. Den gir $y\approx 18{,}7$ for 2028, nesten det samme som regresjonen, og avvikene i de andre punktene er under $0{,}1$.</p>
     <p><strong>Svar:</strong> Den eksponentielle modellen passer best, med ca. $20\,\%$ vekst per år. For 2028 gir den ca. $18\,800$ solgte elsykler, mot ca. $12\,500$ for den lineære. Begge er ekstrapolering, og markedet kan bli mettet.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -491,6 +509,7 @@
     <p><em>Tenk slik:</em> Forbruket synker og stiger igjen. En parabel med bunnpunkt passer.</p>
     <div class="brok-math"><em>RegPoly</em> grad $2$: $f(v)\approx 0{,}001440v^2-0{,}2065v+12{,}81$, &nbsp; $R^2\approx 0{,}9993$</div>
     <div class="brok-math">$v=-\dfrac{-0{,}2065}{2\cdot 0{,}001440}\approx 71{,}7, \qquad f(71{,}7)\approx 5{,}41$</div>
+    <p><em>Uten GeoGebra:</em> Velg tre punkter spredt over dataene, for eksempel $(50;\;6{,}1)$, $(70;\;5{,}4)$ og $(110;\;7{,}5)$, og løs settet som i 5D. Det gir $f(v)\approx 0{,}001458v^2-0{,}21v+12{,}95$ med bunnpunkt i $v=\dfrac{0{,}21}{2\cdot 0{,}001458}\approx 72$ og $f(72)\approx 5{,}39$. Svaret blir nesten det samme.</p>
     <p><strong>Svar:</strong> Lavest forbruk, ca. $5{,}4$ L per $100$ km, får bilen ved ca. $72$ km/h. Modellen bør bare brukes mellom $50$ og $110$ km/h. Ved $v=0$ gir parabelen nesten $13$ L, og det har ingen mening for en bil som står stille.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -538,6 +557,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Regresjon er normalt et Del 2-tema. I Del 1 kan du likevel få en ferdig regresjonsmodell å tolke, et avvik å regne ut, eller tre enkle punkter som i eksempel 9. Du kan også bli bedt om å velge modelltype ut fra et punktdiagram.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Lineær regresjon kan du gjøre med formlene i seksjon 4, og mange vanlige kalkulatorer har en statistikkmodus som gir den samme linja. For de andre modelltypene lager du en modell gjennom utvalgte punkter, som forklart i seksjon 3: eksponentiell gjennom det første og det siste punktet, andregrads gjennom tre punkter spredt over dataene, og potens ut fra hva som skjer når $x$ dobles. Skriv hvilke punkter du brukte, og kontroller avvikene i de andre punktene.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra legger du $x$ og $y$ i to kolonner i regnearket, merker dem og velger <em>Regresjonsanalyse</em>. Der velger du modelltype og kan lese av $R^2$. Du kan også skrive en liste med punkter i algebrafeltet:</p>
   <ul class="brok-list">
     <li><code>l1={(0,15.2),(0.5,12.1),(1,8.8),(1.5,5.9),(2,2.6)}</code> og så <code>RegLin(l1)</code> gir $y=-6{,}28x+15{,}2$.</li>
@@ -626,6 +646,13 @@ print(x, round(N))
         <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.13">Oppgave 6.13</a></td><td>Sammenligne lineær og eksponentiell modell</td></tr>
         <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.14">Oppgave 6.14</a></td><td>Reelle data og en modell som slutter å passe</td></tr>
         <tr><td><a href="/oppgaver/kap6/6B#oppgave-6.15">Oppgave 6.15</a></td><td>Avvik og hva fortegnet betyr</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.1">Ekstraøving 1 (6B.1)</a></td><td>Del 1: Avvik og kvadratsum for en gitt modell</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.2">Ekstraøving 2 (6B.2)</a></td><td>Del 2: Mønster i avvikene avslører feil modelltype</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.3">Ekstraøving 3 (6B.3)</a></td><td>Del 2: Velg regresjonstype og vurder modellen</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.4">Ekstraøving 4 (6B.4)</a></td><td>Del 2: Potensmodell for energibehov</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.5">Ekstraøving 5 (6B.5)</a></td><td>Del 1: Regresjonslinja med formlene for hånd</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.6">Ekstraøving 6 (6B.6)</a></td><td>Del 2: Eksponentiell modell gjennom to punkter</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6B#oppgave-6B.7">Ekstraøving 7 (6B.7)</a></td><td>Del 1: Andregradsmodell fra andre differanser</td></tr>
       </tbody>
     </table>
   </div>

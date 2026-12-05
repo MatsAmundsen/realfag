@@ -339,11 +339,11 @@
   </div>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En vannstråle fra en fontene starter $0{,}5$ m over bakken. Den er $2{,}5$ m over bakken $1$ m ut, og den treffer bakken $3$ m ut. Finn en andregradsmodell $h(x)$ for høyden, den største høyden og et gyldighetsområde.</p>
-    <p><em>Tenk slik:</em> Tre punkter: $(0;\,0{,}5)$, $(1;\,2{,}5)$ og $(3;\,0)$. Det første gir $c$ direkte. Resten kan vi løse for hånd eller med CAS.</p>
+    <p><em>Tenk slik:</em> Tre punkter: $(0;\,0{,}5)$, $(1;\,2{,}5)$ og $(3;\,0)$. Det første gir $c$ direkte. Resten løser vi for hånd med addisjonsmetoden.</p>
     <div class="brok-math">$c=0{,}5\qquad a+b+0{,}5=2{,}5\qquad 9a+3b+0{,}5=0$</div>
     <div class="brok-math">$a+b=2\ \text{og}\ 9a+3b=-0{,}5\ \Rightarrow\ (9a+3b)-3(a+b)=-0{,}5-6\ \Rightarrow\ 6a=-6{,}5$</div>
     <div class="brok-math">$a=-\dfrac{13}{12}\qquad b=2-a=\dfrac{37}{12}$</div>
-    <p>I GeoGebra gir <code>h(x)=Polynom({(0,0.5),(1,2.5),(3,0)})</code> den samme funksjonen, og <code>Ekstremalpunkt(h)</code> gir toppunktet.</p>
+    <p>Kontroll: $h(1)=-\dfrac{13}{12}+\dfrac{37}{12}+0{,}5=2{,}5$ og $h(3)=-\dfrac{117}{12}+\dfrac{111}{12}+0{,}5=0$. Toppunktet ligger på symmetrilinja $x=-\dfrac{b}{2a}$.</p>
     <div class="brok-math">$x_0=-\dfrac{b}{2a}=\dfrac{37}{26}\approx 1{,}42\qquad h\left(\dfrac{37}{26}\right)\approx 2{,}69$</div>
     <p>Det andre nullpunktet er $x=-\dfrac{2}{13}\approx -0{,}15$, bak fontenen. Den delen av grafen beskriver ikke strålen. Tallet $a$ er negativt, så parabelen vender ned, slik en stråle skal.</p>
     <p><strong>Svar:</strong> $h(x)=-\dfrac{13}{12}x^2+\dfrac{37}{12}x+0{,}5$. Strålen er høyest omtrent $1{,}4$ m ut, ca. $2{,}7$ m over bakken. Modellen gjelder for $0\leq x\leq 3$.</p>
@@ -398,6 +398,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Her må du kunne sette opp likningene fra punktene og løse dem for hånd, som i eksempel 1, 4 og 9. Se etter snarveier: et punkt med $x=0$ gir $c$, og kjente nullpunkter eller et kjent toppunkt gir bare én ukjent.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Sett punktene inn i $ax^2+bx+c$ og løs settet for hånd, som i eksempel 8. Toppunktet finner du med $x=-\dfrac{b}{2a}$, og nullpunktene med abc-formelen. Kalkulatoren gir kvadratroten.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> Med rotete tall lar vi GeoGebra gjøre regningen. Du må fortsatt vurdere om modellen er rimelig.</p>
   <ul class="brok-list">
     <li><code>Løs({a+b+c=3, 4a+2b+c=6, 9a+3b+c=13},{a,b,c})</code> i CAS gir $\{\{a=2,\ b=-3,\ c=4\}\}$.</li>
@@ -485,6 +486,9 @@ print(*parabel((0, 1), (1, 3), (2, 5)))
         <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.28">Oppgave 5.28</a></td><td>Nullpunktsform når du kjenner nullpunktene</td></tr>
         <tr><td><a href="/oppgaver/kap5/5D#oppgave-5.29">Oppgave 5.29</a></td><td>Hvorfor tre punkter er akkurat nok</td></tr>
         <tr><td><a href="/oppgaver/kap5/5D#oppgave-5D.7">Oppgave 5D.7</a></td><td>Løs likning og ulikheter grafisk</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5D.8">Ekstraøving 1 (5D.8)</a></td><td>Del 1: Andregradsfunksjon fra nullpunkter og ett punkt</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5D.9">Ekstraøving 2 (5D.9)</a></td><td>Del 2: Ballbane gjennom tre målinger</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5D#oppgave-5D.10">Ekstraøving 3 (5D.10)</a></td><td>Del 1: Tredjegradsfunksjon fra dobbelt nullpunkt og fortegn</td></tr>
       </tbody>
     </table>
   </div>

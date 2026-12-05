@@ -25,7 +25,7 @@
     <li>å løse med innsettingsmetoden og med addisjonsmetoden, og å velge den metoden som passer best</li>
     <li>å rydde bort parenteser, brøker og desimaltall før du løser</li>
     <li>å avgjøre om et sett har én, ingen eller uendelig mange løsninger, også når det inneholder en ukjent konstant</li>
-    <li>å begrunne hvorfor metodene gir riktig svar, og å kontrollere svaret for hånd og med CAS</li>
+    <li>å begrunne hvorfor metodene gir riktig svar, og å kontrollere svaret for hånd og med kalkulator</li>
   </ul>
 </section>
 
@@ -301,11 +301,11 @@
     <h4>Gjennomgåtte eksempler</h4>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 2 · med hjelpemidler.</em> Tegn linjene $y=x+1$ og $y=-2x+7$ i GeoGebra, finn skjæringspunktet, og kontroller ved regning.</p>
+    <p><strong>Eksempel 1.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 2 · med hjelpemidler.</em> Tegn linjene $y=x+1$ og $y=-2x+7$ i et koordinatsystem, finn skjæringspunktet, og kontroller ved regning.</p>
     <p><em>Tenk slik:</em> Skjæringspunktet er paret som passer i begge likningene. Begge er allerede løst for $y$, så vi kan sette høyresidene like.</p>
     <div class="brok-math">$x+1=-2x+7 \;\Rightarrow\; 3x=6 \;\Rightarrow\; x=2$</div>
     <div class="brok-math">$y=2+1=3$</div>
-    <p>Kontroll i den andre likningen: $-2\cdot 2+7=3$. GeoGebra viser det samme punktet.</p>
+    <p>Kontroll i den andre likningen: $-2\cdot 2+7=3$. For hånd holder det med to punkter på hver linje: $(0,1)$ og $(3,4)$ på den første, $(0,7)$ og $(3,1)$ på den andre. Linjene krysser i $(2,3)$.</p>
     <p><strong>Svar:</strong> Linjene skjærer hverandre i $(2,3)$, så løsningen er $x=2$ og $y=3$.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -373,12 +373,12 @@
     <p><strong>Svar:</strong> Nøyaktig én løsning når $a\neq 6$. Ingen løsning når $a=6$ og $b\neq 3$. Uendelig mange løsninger når $a=6$ og $b=3$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Løs $0{,}3x+0{,}2y=1{,}9$ og $0{,}5x-0{,}4y=0{,}3$. Gi eksakt svar, og kontroller med CAS.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Løs $0{,}3x+0{,}2y=1{,}9$ og $0{,}5x-0{,}4y=0{,}3$. Gi eksakt svar, og kontroller med kalkulator.</p>
     <p><em>Tenk slik:</em> Gang begge likningene med $10$ for å bli kvitt desimaltallene. Gang deretter den første med $2$, så får $y$ motsatte tall foran seg.</p>
     <div class="brok-math">$3x+2y=19 \qquad 5x-4y=3$</div>
     <div class="brok-math">$(6x+4y)+(5x-4y)=38+3 \;\Rightarrow\; 11x=41 \;\Rightarrow\; x=\dfrac{41}{11}$</div>
     <div class="brok-math">$y=\dfrac{19-3x}{2}=\dfrac{19-\frac{123}{11}}{2}=\dfrac{\frac{86}{11}}{2}=\dfrac{43}{11}$</div>
-    <p>Kontroll: $5\cdot\dfrac{41}{11}-4\cdot\dfrac{43}{11}=\dfrac{205-172}{11}=\dfrac{33}{11}=3$. CAS-kommandoen i seksjon 8 gir det samme. En grafisk løsning ville bare gitt tilnærmede verdier her.</p>
+    <p>Kontroll: $5\cdot\dfrac{41}{11}-4\cdot\dfrac{43}{11}=\dfrac{205-172}{11}=\dfrac{33}{11}=3$. Med kalkulator: $0{,}3\cdot 3{,}727+0{,}2\cdot 3{,}909\approx 1{,}900$. En grafisk løsning ville bare gitt tilnærmede verdier her.</p>
     <p><strong>Svar:</strong> $x=\dfrac{41}{11}\approx 3{,}73$ og $y=\dfrac{43}{11}\approx 3{,}91$.</p>
   </div>
 </section>
@@ -423,6 +423,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> På eksamen må du kunne løse lineære likningssett for hånd med innsetting og addisjon, som i eksempel 2, 4 og 8. Tallene er da valgt slik at regningen går opp. Kontroller alltid paret i begge de opprinnelige likningene.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> På prøver uten GeoGebra løser du settet med innsetting eller addisjon, også i Del 2. Gang først bort desimaltall og brøker, som i eksempel 9, og bruk kalkulatoren til tallregningen. Skal du løse grafisk, tegner du hver linje ut fra to punkter, for eksempel skjæringen med $y$-aksen og ett punkt til. Kontroller paret i begge likningene.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> Her kan du bruke GeoGebra. Skriv opp kommandoen du brukte og svaret du fikk, slik at sensor ser framgangsmåten.</p>
   <ul class="brok-list">
     <li>Skriv <code>2x+y=11</code> og <code>3x-2y=6</code> i algebrafeltet. Linjene får navnene <code>f</code> og <code>g</code>. Kommandoen <code>Skjæring(f, g)</code> gir punktet $(4,3)$.</li>
@@ -507,8 +508,11 @@ print(er_losning(4, 3), er_losning(1, 9))
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.6">Oppgave 5.6</a></td><td>Parallelle linjer og ingen løsning</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.7">Oppgave 5.7</a></td><td>Antall løsninger avhengig av et tall $m$</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5.8">Oppgave 5.8</a></td><td>Løs på to måter og kontroller</td></tr>
-        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.9">Oppgave 5A.9</a></td><td>Løs med CAS og kontroller for hånd</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.9">Oppgave 5A.9</a></td><td>Gang bort desimaltall og løs for hånd</td></tr>
         <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.10">Oppgave 5A.10</a></td><td>Addisjonsmetoden steg for steg</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.11">Ekstraøving 1 (5A.11)</a></td><td>Del 1: Addisjonsmetoden når $y$ forsvinner direkte</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.12">Ekstraøving 2 (5A.12)</a></td><td>Del 1: Finn feilen: glemt parentes ved innsetting</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5A#oppgave-5A.13">Ekstraøving 3 (5A.13)</a></td><td>Del 1: Ingen, én eller uendelig mange løsninger avhengig av $k$</td></tr>
       </tbody>
     </table>
   </div>
@@ -526,10 +530,10 @@ print(er_losning(4, 3), er_losning(1, 9))
         <tr><th>Metode</th><th>Passer når</th><th>Merk deg</th></tr>
       </thead>
       <tbody>
-        <tr><td>Grafisk</td><td>Du vil se løsningen, eller har GeoGebra</td><td>Avlesning er omtrentlig, så kontroller ved regning</td></tr>
+        <tr><td>Grafisk</td><td>Du vil se løsningen, eller får grafene tegnet</td><td>Avlesning er omtrentlig, så kontroller ved regning</td></tr>
         <tr><td>Innsetting</td><td>En ukjent står alene</td><td>Sett uttrykket inn i parentes</td></tr>
         <tr><td>Addisjon</td><td>Tallene foran en ukjent er like eller motsatte</td><td>Gang alle ledd på begge sider</td></tr>
-        <tr><td>CAS</td><td>Tallene er stygge, Del 2</td><td>Skriv opp kommandoen og kontroller svaret</td></tr>
+        <tr><td>Kalkulator eller CAS</td><td>Tallene er stygge, Del 2</td><td>Gang bort desimaltall, løs for hånd og kontroller med kalkulatoren. Med CAS: skriv opp kommandoen</td></tr>
       </tbody>
     </table>
   </div>
