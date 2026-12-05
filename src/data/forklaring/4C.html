@@ -333,7 +333,7 @@
     <p>a) Når er ballen høyest, og hvor høyt er den da? b) Når treffer den bakken? c) Finn $D_h$ og $V_h$ i denne situasjonen.</p>
     <p><em>Tenk slik:</em> Toppunktet ligger på symmetrilinja. Ballen treffer bakken i det positive nullpunktet. Modellen gjelder bare mens ballen er i lufta.</p>
     <div class="brok-math">$t=-\dfrac{14{,}7}{2\cdot(-4{,}9)}=1{,}5 \qquad h(1{,}5)=-4{,}9\cdot 2{,}25+14{,}7\cdot 1{,}5+1{,}6=12{,}625$</div>
-    <p>I GeoGebra: <code>h(x) = -4.9x^2 + 14.7x + 1.6</code>, <code>Ekstremalpunkt(h)</code> gir $(1{,}5,\ 12{,}63)$, og <code>Nullpunkt(h)</code> gir $(-0{,}11,\ 0)$ og $(3{,}11,\ 0)$. I CAS gir <code>NLøs(-4.9t^2 + 14.7t + 1.6 = 0, t)</code> resultatet $t\approx -0{,}105$ og $t\approx 3{,}105$.</p>
+    <div class="brok-math">$t=\dfrac{-14{,}7\pm\sqrt{14{,}7^2-4\cdot(-4{,}9)\cdot 1{,}6}}{2\cdot(-4{,}9)}=\dfrac{-14{,}7\pm\sqrt{247{,}45}}{-9{,}8}\qquad t\approx -0{,}105\ \text{eller}\ t\approx 3{,}105$</div>
     <p>Det negative nullpunktet er før kastet og passer ikke i situasjonen.</p>
     <p><strong>Svar:</strong> Ballen er høyest etter $1{,}5$ s, $12{,}6$ m over bakken. Den treffer bakken etter omtrent $3{,}11$ s. $D_h=[0,\ 3{,}11]$ og $V_h=[0,\ 12{,}6]$.</p>
   </div>
@@ -404,6 +404,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Symmetrilinje, ekstremalpunkt, diskriminant, faktorisering og polynomdivisjon skal du kunne regne for hånd, som i eksempel 2, 4, 7 og 9. Kontroller faktoriseringen ved å sette inn $x=0$ på begge sider.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Topp- og bunnpunkt finner du på symmetrilinja $x=-\dfrac{b}{2a}$, og nullpunkter med abc-formelen. Tegn grafen ved hjelp av disse punktene og en verditabell.</p>
   <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
     <li><code>f(x) = x^2 + 2x - 8</code>, deretter <code>Ekstremalpunkt(f)</code> gir $(-1, -9)$ og <code>Nullpunkt(f)</code> gir $(-4, 0)$ og $(2, 0)$.</li>

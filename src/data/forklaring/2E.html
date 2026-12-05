@@ -252,7 +252,7 @@
     <p><em>Tenk slik:</em> Tid er strekning delt på fart. Legg sammen de to tidene med fellesnevneren $(v-2)(v+2)$. Bare $v\gt 2$ gir mening, ellers kommer ikke båten opp elva.</p>
     <div class="brok-math">$T=\dfrac{30}{v-2}+\dfrac{30}{v+2}=\dfrac{30(v+2)+30(v-2)}{(v-2)(v+2)}=\dfrac{60v}{v^2-4}$</div>
     <p>b) $T=\dfrac{60\cdot 8}{64-4}=\dfrac{480}{60}=8$. Kontroll: $\dfrac{30}{6}+\dfrac{30}{10}=5+3=8$.</p>
-    <p>c) I CAS gir <code>Løs(60v/(v^2-4)=5, v)</code> løsningene $v=6-2\sqrt{10}$ og $v=6+2\sqrt{10}$. Den første er negativ. Den andre er $v\approx 12{,}3$.</p>
+    <p>c) $\dfrac{60v}{v^2-4}=5$ gir $60v=5v^2-20$, altså $v^2-12v-4=0$. Abc-formelen gir $v=\dfrac{12\pm\sqrt{144+16}}{2}=6\pm 2\sqrt{10}$. Den første løsningen er negativ. Den andre er $v\approx 12{,}3$.</p>
     <p><strong>Svar:</strong> a) $T=\dfrac{60v}{v^2-4}$ b) $8$ timer c) $v=6+2\sqrt{10}\approx 12{,}3$ km/h</p>
   </div>
 </section>
@@ -335,6 +335,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Vis faktoriseringen av teller og nevner, fellesnevneren og hvilke verdier som ikke er tillatt. Kontroller gjerne med ett tall som ikke er forbudt, for eksempel $x=3$ i eksempel 8.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Algebraiske brøker forkorter og trekker du sammen for hånd. Faktoriser teller og nevner først. Husk å skrive hvilke verdier som ikke er tillatt. Kontroller ved å sette inn et tall som er tillatt.</p>
   <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
     <li><code>Forenkle((x^2-9)/(x-3))</code> gir $x+3$. CAS skriver ikke $x\neq 3$. Det må du føye til selv.</li>

@@ -11,6 +11,7 @@ import { FIGURE_REPLACES_IMAGE } from "./kap2-figures";
 import { KAP3_OVEPROVE } from "./kap3-oveprove";
 import { KAP4_OVEPROVE } from "./kap4-oveprove";
 import { KAP4_QUIZ } from "./kap4-quiz";
+import { EKSTRA_QUIZ } from "./quiz-ekstra";
 import { KAP5 } from "./kap5";
 import { KAP6 } from "./kap6";
 import { KAP6_EXTRA } from "./kap6-extra";
@@ -73,7 +74,7 @@ function withExtras(dk: Delkapittel): Delkapittel {
   return {
     ...dk,
     tittel: SUB_TITLES[dk.id] || dk.tittel,
-    quiz: extraQuiz?.length ? [...(baseQuiz ?? []), ...extraQuiz] : baseQuiz,
+    quiz: [...(baseQuiz ?? []), ...(extraQuiz ?? []), ...(EKSTRA_QUIZ[dk.id] ?? [])],
     oppgaver: [
       ...dk.oppgaver.map(attachFigure),
       ...extraList.map((op, i, arr) => {

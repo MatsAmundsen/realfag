@@ -283,11 +283,11 @@
   </div>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En ball kastes rett opp. Høyden er $h(t)=-5t^2+30t$ meter etter $t$ sekunder. Når er ballen $40$ m over bakken, når er den $20$ m over bakken, og når den noen gang opp til $50$ m?</p>
-    <p><em>Tenk slik:</em> Sett $h(t)$ lik høyden, flytt alt til én side og del på $-5$ for å få enklere tall. Kontroller med CAS.</p>
+    <p><em>Tenk slik:</em> Sett $h(t)$ lik høyden, flytt alt til én side og del på $-5$ for å få enklere tall. Diskriminanten viser om ballen når høyden.</p>
     <div class="brok-math">$-5t^2+30t=40\ \Rightarrow\ t^2-6t+8=0\ \Rightarrow\ t=\dfrac{6\pm\sqrt{36-32}}{2}=\dfrac{6\pm 2}{2}$</div>
     <div class="brok-math">$-5t^2+30t=20\ \Rightarrow\ t^2-6t+4=0\ \Rightarrow\ t=\dfrac{6\pm\sqrt{20}}{2}=3\pm\sqrt{5}$</div>
     <div class="brok-math">$-5t^2+30t=50\ \Rightarrow\ t^2-6t+10=0\ \Rightarrow\ D=36-40=-4$</div>
-    <p>I GeoGebra CAS gir <code>Løs(-5t^2+30t=20)</code> løsningene $t=3-\sqrt{5}$ og $t=3+\sqrt{5}$, og <code>NLøs(-5t^2+30t=20)</code> gir $t\approx 0{,}76$ og $t\approx 5{,}24$. For $50$ m gir CAS en tom liste.</p>
+    <p>Med kalkulator er $\sqrt{5}\approx 2{,}236$, så $t\approx 0{,}76$ og $t\approx 5{,}24$. For $50$ m er diskriminanten negativ, så likningen har ingen løsning.</p>
     <p><strong>Svar:</strong> Ballen er $40$ m oppe etter $2$ s og $4$ s, og $20$ m oppe etter omtrent $0{,}76$ s og $5{,}24$ s. Den når aldri $50$ m.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -336,6 +336,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Skriv opp $a$, $b$ og $c$, regn ut $D$ for seg og sett inn i formelen med parenteser rundt negative tall. Gi eksakte svar, og forenkle roten. Sum og produkt av løsningene er en rask kontroll, som i eksempel 5.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Med abc-formelen løser du alle andregradslikninger for hånd. Kalkulatoren gir desimalverdien av rota. Diskriminanten $b^2-4ac$ forteller hvor mange løsninger det er før du regner ferdig.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS gir <code>Løs</code> eksakte svar og <code>NLøs</code> desimaltall.</p>
   <ul class="brok-list">
     <li><code>Løs(2x^2-3x-2=0)</code> gir $x=-\dfrac{1}{2}$ og $x=2$, som i eksempel 1.</li>

@@ -228,7 +228,7 @@ export const KAP4_QUIZ: Record<string, QuizQuestion[]> = {
         "$f(x)=x^2+4$",
       ],
       2,
-      "Toppunktform $a(x-1)^2+4$ med $a<0$ fordi den vender ned. $f(3)=0$ gir $a\\cdot 4+4=0$, $a=-1$.",
+      "Toppunktform $a(x-1)^2+4$ med $a\\lt 0$ fordi den vender ned. $f(3)=0$ gir $a\\cdot 4+4=0$, $a=-1$.",
     ),
     q(
       "Tredjegraden med nullpunkt $-2$, $1$ og $3$ og $h(0)=12$ er",
@@ -261,7 +261,7 @@ export const KAP4_QUIZ: Record<string, QuizQuestion[]> = {
         "$5{,}2$",
       ],
       2,
-      "$t=-\\dfrac{b}{2a}=-\\dfrac{5{,}2}{2\\cdot(-0{,}2)}=13$. Siden $a<0$ er det et toppunkt.",
+      "$t=-\\dfrac{b}{2a}=-\\dfrac{5{,}2}{2\\cdot(-0{,}2)}=13$. Siden $a\\lt 0$ er det et toppunkt.",
     ),
     q(
       "Hvis $P(x)=2(x-3)(x-1)^2$, hvor mange ulike nullpunkt har $P$?",
@@ -444,7 +444,7 @@ export const KAP4_QUIZ: Record<string, QuizQuestion[]> = {
       "Hvem som er variabel — basen eller eksponenten — avgjør funksjonstypen.",
     ),
     q(
-      "For $x>0$ og $0<b<1$ er $f(x)=x^b$",
+      "For $x>0$ og $0\\lt b\\lt 1$ er $f(x)=x^b$",
       [
         "avtakende og negativ",
         "voksende, men avtakende stigning (flater ut)",
@@ -501,7 +501,7 @@ export const KAP4_QUIZ: Record<string, QuizQuestion[]> = {
       "$a=f(0)=5$. $5\\cdot b^3=40$, $b^3=8$, $b=2$.",
     ),
     q(
-      "Halveringstid $T$ for $f(t)=a\\cdot b^t$ ($0<b<1$) oppfyller",
+      "Halveringstid $T$ for $f(t)=a\\cdot b^t$ ($0\\lt b\\lt 1$) oppfyller",
       [
         "$b^T=2$",
         "$a=0{,}5$",
@@ -703,7 +703,7 @@ export const KAP4_QUIZ: Record<string, QuizQuestion[]> = {
       "$g'(x)=-2x+4=0$ gir $x=2$. Det er toppunktet.",
     ),
     q(
-      "$f'$ er negativ for $x<-1$, null i $x=-1$, positiv fram til $x=3$, null i $x=3$, og negativ etter. Da har $f$",
+      "$f'$ er negativ for $x\\lt -1$, null i $x=-1$, positiv fram til $x=3$, null i $x=3$, og negativ etter. Da har $f$",
       [
         "toppunkt i $x=-1$ og bunnpunkt i $x=3$",
         "bare nullpunkt i $\\pm 1$",

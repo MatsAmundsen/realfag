@@ -105,7 +105,7 @@
   <h5>Bakover i tid</h5>
   <p>Negative $x$ betyr tid før startpunktet. Fordi $b^{-n}=\dfrac{1}{b^n}$, går du $n$ steg tilbake ved å dele på $b^n$.</p>
   <h5>Doblingstid og halveringstid</h5>
-  <p><strong>Doblingstiden</strong> er tiden det tar før verdien er doblet. <strong>Halveringstiden</strong> er tiden det tar før verdien er halvert. For en eksponentialfunksjon er disse tidene de samme uansett hvor du starter. Du finner doblingstiden $T$ ved å løse $b^T=2$ og halveringstiden ved å løse $b^T=0{,}5$. Med $b=1{,}2$ er $1{,}2^3=1{,}728$ og $1{,}2^4=2{,}0736$. Doblingstiden ligger derfor mellom $3$ og $4$. Digitalt får du $T\approx 3{,}80$.</p>
+  <p><strong>Doblingstiden</strong> er tiden det tar før verdien er doblet. <strong>Halveringstiden</strong> er tiden det tar før verdien er halvert. For en eksponentialfunksjon er disse tidene de samme uansett hvor du starter. Du finner doblingstiden $T$ ved å løse $b^T=2$ og halveringstiden ved å løse $b^T=0{,}5$. Med $b=1{,}2$ er $1{,}2^3=1{,}728$ og $1{,}2^4=2{,}0736$. Doblingstiden ligger derfor mellom $3$ og $4$. Prøver du tideler, får du $1{,}2^{3{,}8}\approx 1{,}999$ og $1{,}2^{3{,}9}\approx 2{,}036$, så $T\approx 3{,}80$.</p>
   <figure class="fm-figur" id="fig-4F-2">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" role="img" aria-labelledby="t-4F-2 d-4F-2" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-4F-2">Eksponentiell vekst med doblingstid og eksponentiell nedgang med halveringstid</title>
@@ -302,9 +302,10 @@
   </div>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 6.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En verdi er $V(t)=100\cdot 1{,}2^t$, der $t$ er antall år. Finn doblingstiden, og vis at verdien er $400$ etter to doblingstider.</p>
-    <p><em>Tenk slik:</em> Doblingstiden løser $1{,}2^T=2$. Prøv deg fram først, og løs så digitalt.</p>
+    <p><em>Tenk slik:</em> Doblingstiden løser $1{,}2^T=2$. Prøv deg fram med kalkulatoren, først med hele tall og så med tideler.</p>
     <div class="brok-math">$1{,}2^3=1{,}728\lt 2\qquad 1{,}2^4=2{,}0736>2$</div>
-    <div class="brok-math">$1{,}2^T=2\ \Rightarrow\ T\approx 3{,}80\qquad V(2T)=100\cdot\left(1{,}2^T\right)^2=100\cdot 2^2=400$</div>
+    <div class="brok-math">$1{,}2^{3{,}8}\approx 1{,}999\lt 2\qquad 1{,}2^{3{,}9}\approx 2{,}036\gt 2\ \Rightarrow\ T\approx 3{,}80$</div>
+    <div class="brok-math">$ V(2T)=100\cdot\left(1{,}2^T\right)^2=100\cdot 2^2=400$</div>
     <p>Etter $T\approx 3{,}80$ år er verdien $200$, og etter $2T\approx 7{,}60$ år er den $400$. Den venstre delen av figuren om doblingstid og halveringstid viser nettopp dette.</p>
     <p><strong>Svar:</strong> Doblingstiden er omtrent $3{,}80$ år.</p>
   </div>
@@ -373,10 +374,11 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Doblingstid og halveringstid kan du anslå ved å prøve hele tall, som $0{,}8^3=0{,}512$ og $0{,}8^4=0{,}4096$. Oppgaver med eksakt svar bruker ofte potenser av $2$, som i eksempel 9.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Likninger som $b^x=k$ løser du ved å prøve deg fram med kalkulatoren. Regn ut $b^x$ for hele $x$ til du har én verdi under og én over $k$. Snevre deretter inn med tideler, som i eksempel 6. Doblings- og halveringstid finner du på samme måte fra $b^T=2$ og $b^T=0{,}5$.</p>
   <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
     <li>Skriv <code>N(x)=400*0.8^x</code> og <code>y=200</code>. Bruk <code>Skjæring</code> for å finne halveringstiden fra eksempel 7. Du får omtrent $x=3{,}11$.</li>
-    <li>I CAS gir <code>NLøs(1.2^T=2)</code> omtrent $T=3{,}8$, som i eksempel 6. Med <code>Løs</code> kan CAS vise et eksakt svar med logaritmer. Logaritmer er ikke en del av 1T, så velg tilnærmet svar.</li>
+    <li>I CAS gir <code>NLøs(1.2^T=2)</code> omtrent $T=3{,}8$, som i eksempel 6.</li>
     <li>I CAS gir <code>Løs({a*b^2=18, a*b^4=162},{a,b})</code> to løsninger, $b=3$ og $b=-3$, begge med $a=2$. Bare $b=3$ er gyldig, fordi vekstfaktoren må være positiv.</li>
     <li>Eksponentialmodeller fra målinger lager du med regresjon i kapittel 6.</li>
   </ul>
@@ -478,7 +480,7 @@ print(finn_tid(0.8, 0.5))      # 3.11</code></pre>
         <tr><td>To punkter</td><td>$(2, 18)$ og $(4, 162)$</td><td>Del likningene, $a$ forsvinner</td></tr>
         <tr><td>Bakover i tid</td><td>Del på $b^n$</td><td>Samme som å gange med $b^{-n}$</td></tr>
         <tr><td>Doblingstid</td><td>$1{,}2^T=2$ gir $T\approx 3{,}80$</td><td>Samme for alle startpunkter</td></tr>
-        <tr><td>Halveringstid</td><td>$0{,}8^T=0{,}5$ gir $T\approx 3{,}11$</td><td>Løs digitalt eller ved prøving</td></tr>
+        <tr><td>Halveringstid</td><td>$0{,}8^T=0{,}5$ gir $T\approx 3{,}11$</td><td>Løs ved prøving med kalkulator</td></tr>
       </tbody>
     </table>
   </div>
