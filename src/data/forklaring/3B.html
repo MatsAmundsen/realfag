@@ -213,11 +213,11 @@
     <p><strong>Svar:</strong> $x=\dfrac{y-c}{a+b}$ når $a+b\neq 0$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Med enkel rente $r$ per år vokser et beløp $K_0$ til $K=K_0(1+rt)$ etter $t$ år. Renten regnes da hvert år av startbeløpet. Hvor mange år tar det å gå fra $1000$ kr til $1200$ kr når $r=0{,}04$? Bruk CAS.</p>
-    <p><em>Tenk slik:</em> Isoler $t$ for hånd, og la CAS kontrollere både formelen og tallsvaret.</p>
+    <p><strong>Eksempel 8.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Med enkel rente $r$ per år vokser et beløp $K_0$ til $K=K_0(1+rt)$ etter $t$ år. Renten regnes da hvert år av startbeløpet. Hvor mange år tar det å gå fra $1000$ kr til $1200$ kr når $r=0{,}04$?</p>
+    <p><em>Tenk slik:</em> Isoler $t$ først, og sett deretter inn tallene. Kontroller med den opprinnelige formelen.</p>
     <div class="brok-math">$\dfrac{K}{K_0}=1+rt\ \Rightarrow\ \dfrac{K}{K_0}-1=rt\ \Rightarrow\ t=\dfrac{K-K_0}{K_0r}$</div>
     <div class="brok-math">$t=\dfrac{1200-1000}{1000\cdot 0{,}04}=\dfrac{200}{40}=5$</div>
-    <p>I GeoGebra CAS gir <code>Løs(K=K_0(1+r t), t)</code> et uttrykk som er lik $\dfrac{K-K_0}{K_0r}$, og <code>Løs(1200=1000(1+0.04t))</code> gir $t=5$.</p>
+    <p>Kontroll: $1000\cdot(1+0{,}04\cdot 5)=1000\cdot 1{,}2=1200$.</p>
     <p><strong>Svar:</strong> Det tar $5$ år.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -274,6 +274,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Du snur formelen for hånd og viser hvert steg. Skriv opp betingelser som $g\neq 0$ når du deler på en bokstav, og avslutt gjerne med en tallkontroll, som i eksempel 3 og 10.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Formler løser du med hensyn på en bokstav for hånd. Kontroller ved å sette inn tall i både den opprinnelige og den omskrevne formelen.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra CAS skriver du formelen og hvilken bokstav du vil isolere.</p>
   <ul class="brok-list">
     <li><code>Løs(s=v_0 t+1/2 a t^2, a)</code> gir et uttrykk som er lik $a=\dfrac{2(s-v_0t)}{t^2}$, som i eksempel 3.</li>

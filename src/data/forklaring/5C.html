@@ -318,10 +318,9 @@
   <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En butikk blander $10$ kg nøtter av tre slag: mandler til $180$ kr/kg, cashewnøtter til $220$ kr/kg og hasselnøtter til $140$ kr/kg. Blandingen skal være verdt $180$ kr/kg, og vekten av mandler skal være lik vekten av de to andre slagene til sammen. Hvor mange kilogram av hvert slag trengs?</p>
-    <p><em>Tenk slik:</em> La $m$, $c$ og $h$ være antall kilogram. Prisen for hele blandingen er $10\cdot 180=1800$ kr. Vi setter opp settet og lar CAS løse det.</p>
+    <p><em>Tenk slik:</em> La $m$, $c$ og $h$ være antall kilogram. Prisen for hele blandingen er $10\cdot 180=1800$ kr. Vi setter opp settet. Den tredje likningen gir $m$ uttrykt ved $c$ og $h$, så vi løser med innsetting.</p>
     <div class="brok-math">$m+c+h=10\qquad 180m+220c+140h=1800\qquad m=c+h$</div>
-    <p>I GeoGebra CAS skriver vi <code>Løs({m+c+h=10, 180m+220c+140h=1800, m=c+h},{m,c,h})</code>. Svaret er $m=5$, $c=\dfrac{5}{2}$ og $h=\dfrac{5}{2}$.</p>
-    <p>Vi kan også se det for hånd. Innsetting av $m=c+h$ i den første likningen gir $2m=10$, så $m=5$ og $c+h=5$. Den andre likningen gir da $220c+140h=900$. Med $h=5-c$ blir det $80c+700=900$, altså $c=2{,}5$.</p>
+    <p>Innsetting av $m=c+h$ i den første likningen gir $2m=10$, så $m=5$ og $c+h=5$. Den andre likningen gir da $220c+140h=900$. Med $h=5-c$ blir det $80c+700=900$, altså $c=2{,}5$.</p>
     <p>Kontroll: $5+2{,}5+2{,}5=10$ og $900+550+350=1800$.</p>
     <p><strong>Svar:</strong> Butikken trenger $5$ kg mandler, $2{,}5$ kg cashewnøtter og $2{,}5$ kg hasselnøtter.</p>
   </div>
@@ -388,6 +387,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> På Del 1 er tallene valgt slik at eliminasjonen går greit for hånd, som i eksempel 3, 5 og 9. Nummerer likningene, skriv hva du kombinerer, og kontroller i alle tre likningene til slutt.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Eliminer den samme ukjente fra to par av likninger, slik at du får to likninger med to ukjente, som i eksempel 3. Står én ukjent alene, som $m=c+h$ i eksempel 7, setter du den inn først. Kontroller alle tre likningene med kalkulatoren.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> Med desimaltall eller store tall er CAS raskest. Det viktigste arbeidet er fortsatt ditt: å velge ukjente, sette opp settet riktig og tolke svaret.</p>
   <ul class="brok-list">
     <li><code>Løs({x+y+z=4, x-y+2z=9, 2x+y-z=0},{x,y,z})</code> i GeoGebra CAS gir $\{\{x=2,\ y=-1,\ z=3\}\}$.</li>
@@ -477,6 +477,9 @@ for rad in rader:
         <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.20">Oppgave 5.20</a></td><td>Symmetrisk sett, som i eksempel 4</td></tr>
         <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.21">Oppgave 5.21</a></td><td>Eliminasjon av den samme ukjente to ganger, som i eksempel 3</td></tr>
         <tr><td><a href="/oppgaver/kap5/5C#oppgave-5.22">Oppgave 5.22</a></td><td>Uendelig mange eller ingen løsninger, tolket som plan</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5C.8">Ekstraøving 1 (5C.8)</a></td><td>Del 1: Tre ukjente med innsetting</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5C.9">Ekstraøving 2 (5C.9)</a></td><td>Del 1: Billettsalg med tre billettyper</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5C#oppgave-5C.10">Ekstraøving 3 (5C.10)</a></td><td>Del 1: Parameter som avgjør antall løsninger</td></tr>
       </tbody>
     </table>
   </div>

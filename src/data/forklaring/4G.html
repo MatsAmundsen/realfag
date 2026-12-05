@@ -24,7 +24,7 @@
     <li>å forklare at gjennomsnittlig vekstfart er stigningstallet til en sekant</li>
     <li>å forklare at momentan vekstfart er stigningstallet til tangenten, og grenseverdien når $\Delta x\to 0$</li>
     <li>å regne ut momentan vekstfart med differansekvotienten for enkle polynomfunksjoner</li>
-    <li>å anslå momentan vekstfart med et lite intervall, grafisk eller digitalt</li>
+    <li>å anslå momentan vekstfart med et lite intervall eller med en tangent</li>
     <li>å bruke en tangent til å anslå funksjonsverdier nær punktet</li>
   </ul>
 </section>
@@ -223,7 +223,7 @@
       <tbody>
         <tr><td>Gjelder</td><td>Et intervall</td><td>Ett punkt</td></tr>
         <tr><td>Linje</td><td>Sekant</td><td>Tangent</td></tr>
-        <tr><td>Finnes ved</td><td>Differansekvotienten</td><td>Grenseverdi, lite intervall, tangent eller digitalt</td></tr>
+        <tr><td>Finnes ved</td><td>Differansekvotienten</td><td>Grenseverdi, lite intervall eller tangent</td></tr>
       </tbody>
     </table>
   </div>
@@ -308,7 +308,7 @@
   </div>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Temperaturen i en kopp te er $T(t)=20+70\cdot 0{,}9^t$ grader etter $t$ minutter. a) Finn den gjennomsnittlige vekstfarten de første $5$ minuttene. b) Anslå den momentane vekstfarten når $t=5$. Tolk svarene.</p>
-    <p><em>Tenk slik:</em> I a) deler du endringen på $5$. I b) bruker du et lite intervall, fra $t=5$ til $t=5{,}01$, eller tangenten i GeoGebra.</p>
+    <p><em>Tenk slik:</em> I a) deler du endringen på $5$. I b) bruker du et lite intervall, fra $t=5$ til $t=5{,}01$.</p>
     <div class="brok-math">$T(0)=90\qquad T(5)=20+70\cdot 0{,}9^5\approx 61{,}33\qquad \dfrac{61{,}33-90}{5-0}\approx -5{,}7$</div>
     <div class="brok-math">$\dfrac{T(5{,}01)-T(5)}{0{,}01}\approx -4{,}35$</div>
     <p>Minustegnet betyr at temperaturen synker. Etter $5$ minutter synker den saktere enn i snitt de første minuttene, fordi teen nærmer seg romtemperaturen.</p>
@@ -370,6 +370,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Du regner ut gjennomsnittlig vekstfart med brøken og momentan vekstfart med differansekvotienten for enkle polynomer, som i eksempel 4 og 9. Skriv alltid hvilke punkter du bruker.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Gjennomsnittlig vekstfart regner du ut med $\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$. Momentan vekstfart anslår du med et lite intervall rundt punktet, for eksempel fra $x-0{,}1$ til $x+0{,}1$, eller med den deriverte når du har lært den.</p>
   <p><strong>Del 2: GeoGebra.</strong></p>
   <ul class="brok-list">
     <li>Skriv <code>f(x)=0.5x^2</code> og så <code>t=Tangent(1,f)</code>. Da tegnes tangenten $y=x-0{,}5$ fra figuren over.</li>
@@ -419,7 +420,7 @@ print(round(sekant(2, 0.001), 4))   # 12.006</code></pre>
   </details>
   <details class="brok-sjekk">
     <summary><span class="brok-sjekk-nr">6</span><span class="brok-sjekk-q">Du har en tabell med målinger hver time og vil vite hvor fort temperaturen steg akkurat klokka $12$. Hvilken metode velger du?</span></summary>
-    <div class="brok-sjekk-svar">Med bare målinger har du ingen formel å ta grenseverdien av. Bruk gjennomsnittlig vekstfart over et lite intervall rundt klokka $12$, for eksempel fra $11$ til $13$, som et anslag. Med en modell kan du i stedet tegne tangenten i GeoGebra.</div>
+    <div class="brok-sjekk-svar">Med bare målinger har du ingen formel å ta grenseverdien av. Bruk gjennomsnittlig vekstfart over et lite intervall rundt klokka $12$, for eksempel fra $11$ til $13$, som et anslag. Med en modell kan du i stedet regne med et mindre intervall eller bruke den deriverte.</div>
   </details>
 </section>
 

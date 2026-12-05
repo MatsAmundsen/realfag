@@ -283,7 +283,7 @@
     <p><em>Tenk slik:</em> Faktorsetningen gir $P(1)=0$, og restsetningen gir $P(2)=12$. Det blir to likninger med to ukjente.</p>
     <div class="brok-math">$P(1)=1+p+q-6=0\ \Leftrightarrow\ p+q=5$</div>
     <div class="brok-math">$P(2)=8+4p+2q-6=12\ \Leftrightarrow\ 2p+q=5$</div>
-    <p>Trekker vi den første likningen fra den andre, får vi $p=0$ og dermed $q=5$. I CAS gir <code>Løs({1+p+q-6=0, 8+4p+2q-6=12}, {p, q})</code> det samme. Da er $P(x)=x^3+5x-6$. Divisjon med $x-1$ gir kvotienten $x^2+x+6$, som har diskriminant $1-24=-23\lt 0$.</p>
+    <p>Trekker vi den første likningen fra den andre, får vi $p=0$ og dermed $q=5$. Da er $P(x)=x^3+5x-6$. Divisjon med $x-1$ gir kvotienten $x^2+x+6$, som har diskriminant $1-24=-23\lt 0$.</p>
     <p><strong>Svar:</strong> $p=0$ og $q=5$, og $P(x)=(x-1)(x^2+x+6)$ kan ikke faktoriseres videre.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -337,6 +337,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Polynomdivisjon og prøving av nullpunkter gjør du for hånd. Vis hvert steg, og kontroller til slutt ved å gange kvotienten med divisoren og legge til resten. Du skal få tilbake polynomet du startet med.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Polynomdivisjon fører du for hånd. Gjett et nullpunkt blant faktorene i konstantleddet, og sjekk det med faktorsetningen før du deler. Finn ukjente konstanter, som $d$, ved å sette nullpunktet inn i polynomet.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> GeoGebra CAS kan dividere, faktorisere og løse.</p>
   <ul class="brok-list">
     <li><code>Divisjon(x^3+2x^2-5x-6, x+1)</code> gir kvotienten $x^2+x-6$ og resten $0$.</li>

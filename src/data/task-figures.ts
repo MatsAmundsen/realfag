@@ -1203,7 +1203,7 @@ export const TASK_FIGURES: Record<string, string> = {
   "3.10": figRect("x + 10", "x", "Sauegjerde formet som rektangel med areal $144\\,\\mathrm{m}^2$."),
   "3.13": figRect("x + 4", "x", "Rektangel med areal $45\\,\\mathrm{cm}^2$. Lengden er $4$ cm lenger enn bredden."),
   "3.24": figRectPerimeter54("Omkrets $54$ cm. Lengde er $3$ mer enn dobbel bredde."),
-  "3.29": figRect("x + 2", "x", "Rektangel med areal $48$. Den ene siden er $2$ lenger enn den andre."),
+  "3.29": figRect("x + 2", "x", "Rektangel med areal $48\\,\\mathrm{cm}^2$. Den ene siden er $2$ cm lenger enn den andre."),
   "3.34": figProportion(
     "4 personer",
     "3 dl fløte",
@@ -1443,7 +1443,7 @@ export const TASK_FASIT_FIGURES: Record<string, Record<number, string>> = {
       to: 4,
       openFrom: true,
       openTo: true,
-      caption: "Løsningen for a): $x<4$ er strålen $\\langle\\leftarrow,4\\rangle$.",
+      caption: "Løsningen for a): $x\\lt 4$ er strålen $\\langle\\leftarrow,4\\rangle$.",
     }),
     1: figNumberLine({
       min: -7,

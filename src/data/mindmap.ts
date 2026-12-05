@@ -450,7 +450,7 @@ export const CHAPTER_MAPS: Record<string, ChapterDetail> = {
         layout: "stack",
         nodes: [
           n("4F-exp", "f(x) = a · bˣ", "4F"),
-          n("4F-log", "Logaritmer log og ln (valgfritt)", "4F", "Valgfritt i 1T. Likninger som bˣ = k kan løses grafisk eller digitalt (skjæring i GeoGebra)."),
+          n("4F-log", "Løse bˣ = k ved prøving", "4F", "Prøv hele x med kalkulatoren til du har én verdi under og én over k. Snevre så inn med tideler."),
         ],
       },
       {

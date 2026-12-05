@@ -259,7 +259,7 @@
     <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En stein kastes opp, og høyden etter $t$ sekunder er $h(t)=-5t^2+15t$ meter. Når er steinen høyere enn $10$ m?</p>
     <p><em>Tenk slik:</em> Skriv ulikheten $h(t)\gt 10$, få $0$ på høyre side og del på $-5$. Da snus tegnet.</p>
     <div class="brok-math">$-5t^2+15t-10\gt 0 \quad\Leftrightarrow\quad t^2-3t+2\lt 0 \quad\Leftrightarrow\quad (t-1)(t-2)\lt 0$</div>
-    <p>Produktet er negativt mellom nullpunktene, det vil si når $1\lt t\lt 2$. Kontroll: $h(1)=-5+15=10$ og $h(2)=-20+30=10$. I GeoGebra gir <code>Løs(-5t^2+15t&gt;10)</code> det samme.</p>
+    <p>Produktet er negativt mellom nullpunktene, det vil si når $1\lt t\lt 2$. Kontroll: $h(1)=-5+15=10$ og $h(2)=-20+30=10$.</p>
     <p><strong>Svar:</strong> Steinen er høyere enn $10$ m mellom $t=1$ s og $t=2$ s.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -335,6 +335,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Vis faktoriseringen og fortegnslinja, med nullpunktene markert. Skriv svaret som intervall eller union av intervaller. En skisse av parabelen er en rask kontroll.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Finn nullpunktene med faktorisering eller abc-formelen, og lag fortegnslinje. Kalkulatoren gir kvadratroten og hjelper deg å teste ett tall i hvert intervall.</p>
   <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
     <li><code>Løs(x^2+x-12&gt;=0)</code> gir $\{x\le -4, x\ge 3\}$. Kommaet betyr «eller» her.</li>
@@ -412,6 +413,9 @@ print([f(t) &gt; 0 for t in [-2, 0, 3]])   # [False, True, True]</code></pre>
         <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.9">Oppgave 5G.9</a></td><td>Uttrykk uten nullpunkter</td></tr>
         <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.10">Oppgave 5G.10</a></td><td>Eksakte nullpunkter med abc-formelen</td></tr>
         <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.11">Oppgave 5G.11</a></td><td>Del 2: ball som kastes opp</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.12">Ekstraøving 1 (5G.12)</a></td><td>Del 1: Andregradsulikhet med fortegnslinje</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.13">Ekstraøving 2 (5G.13)</a></td><td>Del 2: Når gir bedriften overskudd?</td></tr>
+        <tr><td><a href="/oppgaver/kap5/5G#oppgave-5G.14">Ekstraøving 3 (5G.14)</a></td><td>Del 1: Positiv for alle $x$: parameter og diskriminant</td></tr>
         <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP3">Øveprøve 5.OP3</a></td><td>Del 1: andregradsulikheter</td></tr>
         <tr><td><a href="/oppgaver/kap5/5OP#oppgave-5.OP5">Øveprøve 5.OP5</a></td><td>Del 1: uttrykk fra fortegnslinje</td></tr>
       </tbody>

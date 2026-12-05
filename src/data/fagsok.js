@@ -11,122 +11,122 @@ export const fagsok = [
                     {
                         "id": "1.10",
                         "tittel": "Oppgave 1.10",
-                        "tekst": "I matematikken bruker vi ulike typer parenteser og klammer. Hver type har sin egen betydning.<br><br><strong>a)</strong> Hva bruker vi vanlige parenteser $( \\ )$ til i matematikken? Gi et eksempel.<br><br><strong>b)</strong> Hva betyr vinkelparentesene $< \\ >$ (også kalt «mindre enn» og «større enn»)?<br><br><strong>c)</strong> Hva bruker vi hakeparenteser $[ \\ ]$ til i intervallnotasjon?<br><br><strong>d)</strong> Hva bruker vi krøllparenteser $\\{ \\ \\}$ til i matematikken?",
+                        "tekst": "I matematikken bruker vi flere typer parenteser. Hver type har sin egen betydning.<br><br><strong>a)</strong> Hva bruker vi vanlige parenteser $(\\ )$ til? Gi et eksempel der parentesen endrer svaret.<br><br><strong>b)</strong> Hva betyr vinkelparentesene i intervallet $\\langle 2, 5\\rangle$? Hva er forskjellen på dem og ulikhetstegnene $\\lt$ og $\\gt$?<br><br><strong>c)</strong> Hva betyr hakeparentesene i intervallet $[2, 5]$?<br><br><strong>d)</strong> Hva bruker vi krøllparenteser $\\{\\ \\}$ til? Gi et eksempel.",
                         "bilde": null,
-                        "hint": "Tenk på hva som skjer når du regner ut $2 \\cdot (3 + 4)$ kontra $2 \\cdot 3 + 4$. Hver type parentes har sitt eget bruksområde i matematikken.",
+                        "hint": "Regn ut $2\\cdot(3+4)$ og $2\\cdot 3+4$ og sammenlign. Tenk på om endepunktene er med i et intervall.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vanlige parenteser $( \\ )$ brukes for å <strong>gruppere uttrykk</strong> og bestemme regnerekkefølgen.<br><br>Eksempel: $2 \\cdot (3 + 4) = 2 \\cdot 7 = 14$<br><br>Uten parenteser: $2 \\cdot 3 + 4 = 6 + 4 = 10$<br><br>Parentesene forteller oss at addisjonen skal utføres <strong>før</strong> multiplikasjonen.<br><br><strong>Svar:</strong> Vanlige parenteser brukes til å gruppere uttrykk og bestemme rekkefølgen på regneoperasjonene.",
-                            "<strong>b)</strong><br>Vinkelparentesene $<$ og $>$ brukes for å uttrykke <strong>ulikheter</strong> – altså å sammenligne verdier.<br><br>$<$ betyr «er mindre enn», f.eks. $3 < 5$<br><br>$>$ betyr «er større enn», f.eks. $7 > 2$<br><br>Vi har også $\\leq$ (mindre eller lik) og $\\geq$ (større eller lik).<br><br>I intervallnotasjon brukes $\\langle$ og $\\rangle$ for å markere at en grenseverdi <strong>ikke</strong> er inkludert, f.eks. $\\langle 2, 5 \\rangle$ betyr alle tall mellom 2 og 5, men ikke 2 og 5 selv.<br><br><strong>Svar:</strong> Vinkelparentesene uttrykker ulikheter (sammenligning av verdier) og brukes i intervallnotasjon for åpne grenser.",
+                            "<strong>b)</strong><br>I intervallnotasjon betyr $\\langle$ og $\\rangle$ at endepunktet <strong>ikke</strong> er med. $\\langle 2, 5\\rangle$ er alle tall mellom $2$ og $5$, men ikke $2$ og $5$ selv. Det kan også skrives $2\\lt x\\lt 5$.<br><br>Ulikhetstegnene $\\lt$ («er mindre enn») og $\\gt$ («er større enn») sammenligner to tall, for eksempel $3\\lt 5$. De er ikke parenteser.<br><br><strong>Svar:</strong> $\\langle\\ \\rangle$ viser at endepunktene ikke er med i intervallet. $\\lt$ og $\\gt$ er ulikhetstegn som sammenligner tall.",
                             "<strong>c)</strong><br>Hakeparenteser $[ \\ ]$ brukes i <strong>intervallnotasjon</strong> for å markere at en grenseverdi <strong>er inkludert</strong>.<br><br>Eksempel: $[2, 5]$ betyr alle tall fra og med $2$ til og med $5$.<br><br>Vi kan kombinere med vinkelhake: $[2, 5\\rangle$ betyr fra og med $2$ til (men ikke med) $5$.<br><br><strong>Svar:</strong> Hakeparenteser brukes i intervallnotasjon for å vise at grenseverdien er inkludert.",
-                            "<strong>d)</strong><br>Krøllparenteser $\\{ \\ \\}$ brukes for å angi <strong>mengder</strong> – en samling av spesifikke verdier.<br><br>Eksempel: Mengden av alle partall under 10 skrives $\\{2, 4, 6, 8\\}$<br><br>Vi bruker det også for å beskrive mengder med en regel: $\\{x \\in \\mathbb{N} \\ | \\ x < 10\\}$ betyr «alle naturlige tall som er mindre enn 10».<br><br><strong>Svar:</strong> Krøllparenteser brukes for å definere mengder (en samling av bestemte verdier)."
+                            "<strong>d)</strong><br>Krøllparenteser $\\{ \\ \\}$ brukes for å angi <strong>mengder</strong> – en samling av spesifikke verdier.<br><br>Eksempel: Mengden av alle partall under 10 skrives $\\{2, 4, 6, 8\\}$<br><br>Vi bruker det også for å beskrive mengder med en regel: $\\{x \\in \\mathbb{N} \\ | \\ x\\lt 10\\}$ betyr «alle naturlige tall som er mindre enn 10».<br><br><em>Vanlig feil:</em> å blande sammen vinkelparentesene $\\langle\\ \\rangle$ med ulikhetstegnene $\\lt$ og $\\gt$.<br><br><strong>Svar:</strong> Krøllparenteser brukes for å definere mengder (en samling av bestemte verdier)."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.11",
                         "tittel": "Oppgave 1.11",
-                        "tekst": "Gitt følgende liste med tall: $-5$, $\\sqrt{16}$, $\\frac{3}{4}$, $\\pi$, $0.333...$, $\\sqrt{7}$<br><br><strong>a)</strong> Hvilke av disse tallene hører til i mengden av rasjonale tall ($\\mathbb{Q}$)?<br><br><strong>b)</strong> Hvilket av de rasjonale tallene ligger i den minste tallmengden, og hvilken mengde er det?<br><br><strong>c)</strong> Sett tallene i stigende rekkefølge.",
+                        "tekst": "Her er seks tall: $-5$, $\\sqrt{16}$, $\\frac{3}{4}$, $\\pi$, $0{,}333\\ldots$, $\\sqrt{7}$<br><br><strong>a)</strong> Hvilke av disse tallene hører til i mengden av rasjonale tall ($\\mathbb{Q}$)?<br><br><strong>b)</strong> Hvilket av tallene er et naturlig tall?<br><br><strong>c)</strong> Sett tallene i stigende rekkefølge.",
                         "bilde": null,
-                        "hint": "Rasjonale tall er alle tall som kan skrives som en brøk av to heltall. Naturlige tall er de positive heltallene vi bruker til å telle. For c): sammenlign ved å skrive om $\\sqrt{16}$ og $0.333\\ldots$, og plasser $\\sqrt{7}$ mellom 2 og 3 (altså under $\\pi$).",
+                        "hint": "Rasjonale tall er alle tall som kan skrives som en brøk av to heltall. Naturlige tall er de positive heltallene vi bruker til å telle. For c): sammenlign ved å skrive om $\\sqrt{16}$ og $0{,}333\\ldots$, og plasser $\\sqrt{7}$ mellom 2 og 3 (altså under $\\pi$).",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong> <br>Rasjonale tall er tall som kan skrives som en brøk $\\frac{a}{b}$ der $a$ og $b$ er heltall.<br><br>Gjennomgang av tallene for å sjekke om de er rasjonale:<br><br>$-5 \\rightarrow$ kan skrives som $\\frac{-5}{1}$ (rasjonalt)<br><br>$\\sqrt{16} \\rightarrow$ er lik $4$, som kan skrives som $\\frac{4}{1}$ (rasjonalt)<br><br>$\\frac{3}{4} \\rightarrow$ er allerede en brøk av to heltall (rasjonalt)<br><br>$\\pi \\rightarrow$ er et uendelig desimaltall uten gjentagende mønster (irrasjonalt)<br><br>$0.333... \\rightarrow$ er uendelig periodisk, og tilsvarer brøken $\\frac{1}{3}$ (rasjonalt)<br><br>$\\sqrt{7} \\rightarrow$ kvadratroten av et tall som ikke er et perfekt kvadrat blir uendelig uten mønster (irrasjonalt)<br><br><strong>Svar:</strong> De rasjonale tallene er $-5$, $\\sqrt{16}$, $\\frac{3}{4}$ og $0.333...$",
+                            "<strong>a)</strong> <br>Rasjonale tall er tall som kan skrives som en brøk $\\frac{a}{b}$ der $a$ og $b$ er heltall.<br><br>Gjennomgang av tallene for å sjekke om de er rasjonale:<br><br>$-5 \\rightarrow$ kan skrives som $\\frac{-5}{1}$ (rasjonalt)<br><br>$\\sqrt{16} \\rightarrow$ er lik $4$, som kan skrives som $\\frac{4}{1}$ (rasjonalt)<br><br>$\\frac{3}{4} \\rightarrow$ er allerede en brøk av to heltall (rasjonalt)<br><br>$\\pi \\rightarrow$ er et uendelig desimaltall uten gjentagende mønster (irrasjonalt)<br><br>$0{,}333\\ldots \\rightarrow$ er uendelig periodisk, og tilsvarer brøken $\\frac{1}{3}$ (rasjonalt)<br><br>$\\sqrt{7} \\rightarrow$ kvadratroten av et tall som ikke er et perfekt kvadrat blir uendelig uten mønster (irrasjonalt)<br><br><strong>Svar:</strong> De rasjonale tallene er $-5$, $\\sqrt{16}$, $\\frac{3}{4}$ og $0{,}333\\ldots$",
                             "<strong>b)</strong> <br>Vi ser på de rasjonale tallene vi fant i oppgave a: $-5$, $4$, $\\frac{3}{4}$ og $\\frac{1}{3}$.<br><br>$-5 \\in \\mathbb{Z}$, men $\\mathbb{N}$ er en mindre mengde enn $\\mathbb{Z}$.<br><br>Tallet $\\sqrt{16} = 4$ er et naturlig tall, så $\\sqrt{16} = 4 \\in \\mathbb{N}$.<br><br><strong>Svar:</strong> $\\sqrt{16} = 4 \\in \\mathbb{N}$.",
-                            "<strong>c)</strong> <br>Vi sammenligner verdiene:<br><br>$-5$ er negativt, altså minst.<br><br>$0.333\\ldots = \\dfrac{1}{3} \\approx 0{,}33$<br><br>$\\dfrac{3}{4} = 0{,}75$<br><br>$\\sqrt{7} \\approx 2{,}65$ (siden $2{,}5^2=6{,}25$ og $2{,}7^2=7{,}29$)<br><br>$\\pi \\approx 3{,}14$<br><br>$\\sqrt{16}=4$<br><br>Stigende: $-5 < \\dfrac{1}{3} < \\dfrac{3}{4} < \\sqrt{7} < \\pi < 4$.<br><br><strong>Svar:</strong> $-5$, $0.333\\ldots$, $\\dfrac{3}{4}$, $\\sqrt{7}$, $\\pi$, $\\sqrt{16}$"
+                            "<strong>c)</strong> <br>Vi sammenligner verdiene:<br><br>$-5$ er negativt, altså minst.<br><br>$0{,}333\\ldots = \\dfrac{1}{3} \\approx 0{,}33$<br><br>$\\dfrac{3}{4} = 0{,}75$<br><br>$\\sqrt{7} \\approx 2{,}65$ (siden $2{,}5^2=6{,}25$ og $2{,}7^2=7{,}29$)<br><br>$\\pi \\approx 3{,}14$<br><br>$\\sqrt{16}=4$<br><br>Stigende: $-5\\lt \\dfrac{1}{3}\\lt \\dfrac{3}{4}\\lt \\sqrt{7}\\lt \\pi\\lt 4$.<br><br><em>Vanlig feil:</em> å tro at $\\sqrt{16}$ er irrasjonalt fordi det står et rottegn. $\\sqrt{16}=4$ er et naturlig tall.<br><br><strong>Svar:</strong> $-5$, $0{,}333\\ldots$, $\\dfrac{3}{4}$, $\\sqrt{7}$, $\\pi$, $\\sqrt{16}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.12",
                         "tittel": "Oppgave 1.12",
-                        "tekst": "Fyll inn $\\in$ (element i) eller $\\notin$ (ikke element i) slik at påstandene blir sanne.<br><br><strong>a)</strong> $4.2 \\quad \\square \\quad \\mathbb{Q}$<br><br><strong>b)</strong> $-3 \\quad \\square \\quad \\mathbb{N}$<br><br><strong>c)</strong> $\\sqrt{2} \\quad \\square \\quad \\mathbb{R}$",
+                        "tekst": "Sett inn $\\in$ (er element i) eller $\\notin$ (er ikke element i) slik at påstandene blir sanne.<br><br><strong>a)</strong> $4{,}2 \\quad \\square \\quad \\mathbb{Q}$<br><br><strong>b)</strong> $-3 \\quad \\square \\quad \\mathbb{N}$<br><br><strong>c)</strong> $\\sqrt{2} \\quad \\square \\quad \\mathbb{R}$",
                         "bilde": null,
                         "hint": "Husk: $\\mathbb{Q}$ = rasjonale tall, $\\mathbb{N}$ = naturlige tall (positive heltall), $\\mathbb{R}$ = reelle tall.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong> <br>Tallet $4.2$ er et desimaltall som kan skrives som en brøk: <br><br>$4.2 = \\frac{42}{10} = \\frac{21}{5}$ (skrevet som en brøk av to heltall)<br><br>Dette betyr at tallet er rasjonalt ($\\mathbb{Q}$).<br><br><strong>Svar:</strong> $4.2 \\in \\mathbb{Q}$",
+                            "<strong>a)</strong> <br>Tallet $4{,}2$ er et desimaltall som kan skrives som en brøk: <br><br>$4{,}2 = \\frac{42}{10} = \\frac{21}{5}$ (skrevet som en brøk av to heltall)<br><br>Dette betyr at tallet er rasjonalt ($\\mathbb{Q}$).<br><br><strong>Svar:</strong> $4{,}2 \\in \\mathbb{Q}$",
                             "<strong>b)</strong> <br>Mengden av naturlige tall ($\\mathbb{N}$) inneholder kun positive heltall: $1, 2, 3, ...$<br><br>Siden $-3$ er et negativt tall, tilhører det ikke denne mengden.<br><br><strong>Svar:</strong> $-3 \\notin \\mathbb{N}$",
-                            "<strong>c)</strong> <br>Tallet $\\sqrt{2}$ er et irrasjonalt tall (det kan ikke skrives som en brøk av to heltall). <br><br>De reelle tallene ($\\mathbb{R}$) er samlingen av absolutt alle tall på tallinjen, både rasjonale og irrasjonale. Derfor er $\\sqrt{2}$ et reelt tall.<br><br><strong>Svar:</strong> $\\sqrt{2} \\in \\mathbb{R}$"
+                            "<strong>c)</strong> <br>Tallet $\\sqrt{2}$ er et irrasjonalt tall (det kan ikke skrives som en brøk av to heltall). <br><br>De reelle tallene ($\\mathbb{R}$) er samlingen av absolutt alle tall på tallinjen, både rasjonale og irrasjonale. Derfor er $\\sqrt{2}$ et reelt tall.<br><br><em>Vanlig feil:</em> å tro at desimaltall ikke er rasjonale. Alle avsluttede desimaltall kan skrives som brøk, for eksempel $4{,}2=\\dfrac{21}{5}$.<br><br><strong>Svar:</strong> $\\sqrt{2} \\in \\mathbb{R}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.13",
                         "tittel": "Oppgave 1.13",
-                        "tekst": "La oss utforske intervaller på tallinjen.<br><br><strong>a)</strong> Skriv ulikheten $-2 \\leq x < 8$ ved hjelp av intervallnotasjon.<br><br><strong>b)</strong> Tegn en tallinje og marker intervallet du fant i oppgave a).",
+                        "tekst": "<strong>a)</strong> Skriv ulikheten $-2 \\leq x\\lt 8$ ved hjelp av intervallnotasjon.<br><br><strong>b)</strong> Tegn en tallinje og marker intervallet fra a).",
                         "bilde": null,
-                        "hint": "Bruk klammeparentes $[$ for 'mindre eller lik', og vinkelhake $\\rangle$ for 'mindre enn'.",
+                        "hint": "Bruk klammeparentes $[$ for «mindre eller lik», og vinkelhake $\\rangle$ for «mindre enn».",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong><br>Vi skal omgjøre ulikheten $-2 \\leq x < 8$ til et intervall:<br><br>$-2 \\leq x \\rightarrow$ betyr at $x$ kan være lik $-2$, så vi bruker lukket klamme $[$<br><br>$x < 8 \\rightarrow$ betyr at $x$ ikke kan være helt lik $8$, så vi bruker åpen vinkelhake $\\rangle$<br><br><strong>Svar:</strong> $x \\in [-2, 8\\rangle$",
-                            "<strong>b)</strong><br>Tallinjen for intervallet $[-2, 8\\rangle$ har følgende egenskaper:<br><br>- Ved $x = -2$: Fylt sirkel fordi $-2$ er <strong>inkludert</strong> i intervallet ($\\leq$)<br>- Ved $x = 8$: Åpen sirkel fordi $8$ er <strong>ikke inkludert</strong> i intervallet ($<$)<br>- Den markerte linjen mellom $-2$ og $8$ viser alle verdier $x$ kan ta<br><br><strong>Svar:</strong> Tallinjen viser at $x$ kan ta alle verdier fra og med $-2$ til (men ikke med) $8$."
+                            "<strong>a)</strong><br>Vi skal omgjøre ulikheten $-2 \\leq x\\lt 8$ til et intervall:<br><br>$-2 \\leq x \\rightarrow$ betyr at $x$ kan være lik $-2$, så vi bruker lukket klamme $[$<br><br>$x\\lt 8 \\rightarrow$ betyr at $x$ ikke kan være helt lik $8$, så vi bruker åpen vinkelhake $\\rangle$<br><br><strong>Svar:</strong> $x \\in [-2, 8\\rangle$",
+                            "<strong>b)</strong><br>Tallinjen for intervallet $[-2, 8\\rangle$ har følgende egenskaper:<br><br>- Ved $x = -2$: Fylt sirkel fordi $-2$ er <strong>inkludert</strong> i intervallet ($\\leq$)<br>- Ved $x = 8$: Åpen sirkel fordi $8$ er <strong>ikke inkludert</strong> i intervallet ($\\lt $)<br>- Den markerte linjen mellom $-2$ og $8$ viser alle verdier $x$ kan ta<br><br><em>Vanlig feil:</em> å bruke hakeparentes ved $8$. Siden $x\\lt 8$, er $8$ ikke med, og vi må bruke $\\rangle$.<br><br><strong>Svar:</strong> Tallinjen viser at $x$ kan ta alle verdier fra og med $-2$ til (men ikke med) $8$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.14",
                         "tittel": "Oppgave 1.14",
-                        "tekst": "Vi har et ukjent tall $x$. Vi vet at absoluttverdien til tallet er tolv ($|x| = 12$), og at tallet ikke er et naturlig tall ($x \\notin \\mathbb{N}$).<br><br><strong>a)</strong> Skriv opp de to mulige verdiene $x$ kan ha.<br><br><strong>b)</strong> Bruk den siste opplysningen til å avgjøre hva $x$ må være.",
+                        "tekst": "Om tallet $x$ vet vi at $|x| = 12$ og $x \\notin \\mathbb{N}$.<br><br><strong>a)</strong> Skriv opp de to mulige verdiene $x$ kan ha.<br><br><strong>b)</strong> Bruk opplysningen $x \\notin \\mathbb{N}$ til å avgjøre hva $x$ er.",
                         "bilde": null,
                         "hint": "Absoluttverdi betyr avstanden til null på tallinjen, uavhengig av fortegn.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Likningen $|x| = 12$ forteller oss at avstanden fra $x$ til $0$ på tallinjen er nøyaktig $12$.<br><br>Man kan gå $12$ skritt til høyre for null: $x = 12$<br><br>Man kan gå $12$ skritt til venstre for null: $x = -12$<br><br><strong>Svar:</strong> De mulige verdiene er $x = 12$ og $x = -12$",
-                            "<strong>b)</strong> <br>Oppgaven sier at $x \\notin \\mathbb{N}$ (det vil si at $x$ er \"ikke et element i\" de naturlige tallene). <br>De naturlige tallene er de positive heltallene ($1, 2, 3, ...$).<br><br>Vi sjekker de to alternativene vi fant i oppgave a:<br><br>$x = 12 \\rightarrow$ dette er et positivt heltall (tilhører $\\mathbb{N}$)<br><br>$x = -12 \\rightarrow$ dette er et negativt tall (tilhører *ikke* $\\mathbb{N}$)<br><br>Siden $x$ ikke kan være i $\\mathbb{N}$, må det være det negative alternativet.<br><br><strong>Svar:</strong> $x = -12$"
+                            "<strong>b)</strong> <br>Oppgaven sier at $x \\notin \\mathbb{N}$ (det vil si at $x$ er «ikke et element i» de naturlige tallene). <br>De naturlige tallene er de positive heltallene ($1, 2, 3, ...$).<br><br>Vi sjekker de to alternativene vi fant i oppgave a:<br><br>$x = 12 \\rightarrow$ dette er et positivt heltall (tilhører $\\mathbb{N}$)<br><br>$x = -12 \\rightarrow$ dette er et negativt tall (tilhører <em>ikke</em> $\\mathbb{N}$)<br><br>Siden $x$ ikke kan være i $\\mathbb{N}$, må det være det negative alternativet.<br><br><em>Vanlig feil:</em> å glemme den negative løsningen. Både $12$ og $-12$ ligger $12$ fra null.<br><br><strong>Svar:</strong> $x = -12$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.15",
                         "tittel": "Oppgave 1.15",
-                        "tekst": "Skriv intervallet $x \\in \\langle \\leftarrow, 5]$ ved hjelp av ulikhetstegn.",
+                        "tekst": "Skriv $x \\in \\langle \\leftarrow, 5]$ som en ulikhet.",
                         "bilde": null,
                         "hint": "Pilen $\\leftarrow$ indikerer at intervallet går mot minus uendelig (alle tall som er mindre enn...).",
                         "fasit": null,
                         "fasitSteg": [
                             "Intervallet $\\langle \\leftarrow, 5]$ beskriver en mengde tall på tallinjen. Vi analyserer grensene:<br><br>$\\leftarrow \\rightarrow$ pilen betyr at intervallet går uendelig langt mot venstre. Det er ingen nedre grense for hvor lite tallet kan være.",
-                            "$5] \\rightarrow$ den lukkede klammeparentesen betyr at $5$ er den øvre grensen for intervallet, og at tallet $5$ er inkludert.<br><br>Dette betyr at $x$ kan være alle tall som er mindre enn eller lik $5$.<br><br><strong>Svar:</strong> $x \\leq 5$"
+                            "$5] \\rightarrow$ den lukkede klammeparentesen betyr at $5$ er den øvre grensen for intervallet, og at tallet $5$ er inkludert.<br><br>Dette betyr at $x$ kan være alle tall som er mindre enn eller lik $5$.<br><br><em>Vanlig feil:</em> å skrive $x\\lt 5$. Hakeparentesen viser at $5$ er med, så det skal være $x\\le 5$.<br><br><strong>Svar:</strong> $x \\leq 5$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.16",
                         "tittel": "Oppgave 1.16",
-                        "tekst": "Bruk et fornuftig intervall til å beskrive høydene (målt i cm) til alle voksne menn i Norge.",
+                        "tekst": "Lag et rimelig intervall for høyden, målt i cm, til voksne menn i Norge. Forklar hvorfor du valgte endepunktene.",
                         "bilde": null,
                         "hint": "Tenk på realistiske høyder. Hva er den laveste og den høyeste høyden som gir mening i den virkelige verden?",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal sette opp et intervall $[a, b]$ der $a$ er laveste forventede høyde og $b$ er høyeste forventede høyde i centimeter.<br><br>Nedre grense ($a$): En fornuftig nedre grense kan være rundt $150$ cm (det finnes få voksne menn lavere enn dette, selv om det er mulig).<br><br>Øvre grense ($b$): En fornuftig øvre grense kan anslås til rundt $220$ cm (svært få eller ingen er høyere enn dette i Norge).",
-                            "Siden personer kan ha nøyaktig disse høydene, bruker vi lukkede parenteser for å inkludere grensene i intervallet. <br><br>*(Merk: Dette er et estimat. Alle logiske og realistiske anslag for ytterpunktene godtas som riktig svar i denne typen oppgaver).*<br><br><strong>Svar:</strong> Et fornuftig intervall er $[150, 220]$"
+                            "Siden personer kan ha nøyaktig disse høydene, bruker vi lukkede parenteser for å inkludere grensene i intervallet. <br><br><em>Merk:</em> Dette er et anslag. Andre rimelige endepunkter er også riktige når de er begrunnet.<br><br><em>Vanlig feil:</em> å velge endepunkter som ikke er realistiske, for eksempel $[0, 300]$. Intervallet skal beskrive høyder som faktisk forekommer.<br><br><strong>Svar:</strong> Et fornuftig intervall er $[150, 220]$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.17",
                         "tittel": "Oppgave 1.17",
-                        "tekst": "<strong>a)</strong> Regn ut absoluttverdien: $|-5|$<br><br><strong>b)</strong> Regn ut: $|-3| + |4|$<br><br><strong>c)</strong> Regn ut: $|2 - 7|$",
+                        "tekst": "Regn ut.<br><br><strong>a)</strong> $|-5|$<br><br><strong>b)</strong> $|-3| + |4|$<br><br><strong>c)</strong> $|2 - 7|$",
                         "bilde": null,
                         "hint": "Absoluttverdien $|x|$ betyr avstanden fra $0$ til $x$ på tallinjen. Avstander er alltid positive.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$|-5|$ betyr avstanden fra $0$ til $-5$ på tallinjen.<br>Avstanden er $5$.<br><br><strong>Svar:</strong> $5$",
                             "<strong>b)</strong><br>$|-3| + |4|$<br>$= 3 + 4$ (vi gjør om absoluttverdiene til positive tall)<br>$= 7$<br><br><strong>Svar:</strong> $7$",
-                            "<strong>c)</strong><br>$|2 - 7|$<br>$= |-5|$ (vi regner ut uttrykket inni absoluttverditegnet først)<br>$= 5$<br><br><strong>Svar:</strong> $5$"
+                            "<strong>c)</strong><br>$|2 - 7|$<br>$= |-5|$ (vi regner ut uttrykket inni absoluttverditegnet først)<br>$= 5$<br><br><em>Vanlig feil:</em> i c) å regne $|2|-|7|=-5$. Regn først ut det som står inni, $2-7=-5$, og ta så absoluttverdien.<br><br><strong>Svar:</strong> $5$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.18",
                         "tittel": "Oppgave 1.18",
-                        "tekst": "Løs likningen: $|x - 2| = 5$",
+                        "tekst": "Løs likningen $|x - 2| = 5$.",
                         "bilde": null,
                         "hint": "Siden absoluttverdien er $5$, kan uttrykket inni ($x - 2$) være enten $5$ eller $-5$.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal løse $|x - 2| = 5$.<br>Dette gir to muligheter for uttrykket inni:<br>1) $x - 2 = 5$<br>2) $x - 2 = -5$",
-                            "Vi løser begge:<br>1) $x - 2 = 5 \\implies x = 5 + 2 \\implies x = 7$<br>2) $x - 2 = -5 \\implies x = -5 + 2 \\implies x = -3$<br><br><strong>Svar:</strong> Løsningene er $x = 7$ og $x = -3$."
+                            "Vi løser begge:<br>1) $x - 2 = 5 \\implies x = 5 + 2 \\implies x = 7$<br>2) $x - 2 = -5 \\implies x = -5 + 2 \\implies x = -3$<br><br><em>Vanlig feil:</em> å bare finne $x=7$. Uttrykket $x-2$ kan også være $-5$, som gir $x=-3$.<br><br><strong>Svar:</strong> Løsningene er $x = 7$ og $x = -3$."
                         ],
                         "starter": ""
                     }
@@ -174,12 +174,12 @@ export const fagsok = [
                             "Bare heltallene 2, 3 og 4"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "Klammeparentes $[ $ betyr at endepunktet er med. Vinkelparentes $\\rangle$ betyr at endepunktet ikke er med. Altså $2 \\le x < 5$."
+                        "forklaring": "Klammeparentes $[ $ betyr at endepunktet er med. Vinkelparentes $\\rangle$ betyr at endepunktet ikke er med. Altså $2 \\le x\\lt 5$."
                     },
                     {
-                        "sporsmal": "Hvilket av følgende tall tilhører mengden irrasjonale tall?",
+                        "sporsmal": "Hvilket av tallene er irrasjonalt?",
                         "alternativer": [
-                            "$3.14$",
+                            "$3{,}14$",
                             "$\\sqrt{16}$",
                             "$\\frac{22}{7}$",
                             "$\\pi$"
@@ -199,7 +199,7 @@ export const fagsok = [
                         "forklaring": "Først regner vi ut innholdet: $3 - 8 = -5$. Deretter tar vi absoluttverdien: $|-5| = 5$."
                     },
                     {
-                        "sporsmal": "Hvilken mengde beskrives av $x \\in \\mathbb{Z}$ og $-2 < x \\le 1$?",
+                        "sporsmal": "Hvilken mengde beskrives av $x \\in \\mathbb{Z}$ og $-2\\lt x \\le 1$?",
                         "alternativer": [
                             "$\\{-1, 0, 1\\}$",
                             "$\\{-2, -1, 0, 1\\}$",
@@ -210,7 +210,7 @@ export const fagsok = [
                         "forklaring": "$\\mathbb{Z}$ betyr at vi bare ser på heltall. Ulikheten betyr at $x$ må være større enn -2 (altså fra -1) og opp til og med 1."
                     },
                     {
-                        "sporsmal": "Hvilken skrivemåte tilsvarer ulikheten $-2 \\le x < 8$?",
+                        "sporsmal": "Hvilken skrivemåte tilsvarer ulikheten $-2 \\le x\\lt 8$?",
                         "alternativer": [
                             "$[-2, 8]$",
                             "$\\langle -2, 8\\rangle$",
@@ -232,7 +232,7 @@ export const fagsok = [
                         "forklaring": "Enten er $x - 2 = 5$ (gir $x=7$) eller så er $x - 2 = -5$ (gir $x=-3$)."
                     },
                     {
-                        "sporsmal": "Hvilket av følgende utsagn er **usant**?",
+                        "sporsmal": "Hvilket av utsagnene er <strong>usant</strong>?",
                         "alternativer": [
                             "$\\mathbb{N} \\subset \\mathbb{Z}$",
                             "$\\mathbb{Z} \\subset \\mathbb{Q}$",
@@ -243,7 +243,7 @@ export const fagsok = [
                         "forklaring": "Alle rasjonale tall er reelle tall ($\\mathbb{Q} \\subset \\mathbb{R}$), men ikke alle reelle tall er rasjonale (f.eks. $\\sqrt{2}$)."
                     },
                     {
-                        "sporsmal": "Hvor mange heltall finnes i intervallet $[-3.5, 2.1]$?",
+                        "sporsmal": "Hvor mange hele tall ligger i intervallet $[-3{,}5;\\ 2{,}1]$?",
                         "alternativer": [
                             "4",
                             "5",
@@ -273,66 +273,66 @@ export const fagsok = [
                     {
                         "id": "1.28",
                         "tittel": "Oppgave 1.28",
-                        "tekst": "Se på tallfølgen: $1, 8, 27, 64, \\dots$<br><br><strong>a)</strong> Hva kalles disse tallene i matematikken?<br><br><strong>b)</strong> Hva blir det neste tallet i følgen?<br><br><strong>c)</strong> Prøv å finne en generell formel for det $n$-te tallet i denne følgen.",
+                        "tekst": "Her er starten på en tallfølge: $1, 8, 27, 64, \\dots$<br><br><strong>a)</strong> Hva kalles disse tallene i matematikken?<br><br><strong>b)</strong> Hva blir det neste tallet i følgen?<br><br><strong>c)</strong> Finn en formel for tall nummer $n$ i følgen.",
                         "bilde": null,
-                        "hint": "Prøv å skrive tallene som kuber $n^3$.",
+                        "hint": "Skriv hvert tall som et tall ganget med seg selv tre ganger.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Vi observerer tallfølgen og ser på sammenhengen mellom posisjonen til tallet og selve tallet:<br>$1 = 1 \\cdot 1 \\cdot 1 = 1^3$<br>$8 = 2 \\cdot 2 \\cdot 2 = 2^3$<br>$27 = 3 \\cdot 3 \\cdot 3 = 3^3$<br>$64 = 4 \\cdot 4 \\cdot 4 = 4^3$<br><br>Siden hvert tall kan skrives som et heltall opphøyd i $3$, er de kuber av heltall.<br><br><strong>Svar:</strong> Tallene kalles kubikktall.",
                             "<strong>b)</strong> <br>Vi ser fra forrige deloppgave at mønsteret er at tall i posisjon $n$ er $n^3$.<br>For å finne det femte tallet i følgen (neste tall), setter vi inn $5$:<br>$5^3 = 5 \\cdot 5 \\cdot 5 = 125$<br><br><strong>Svar:</strong> $125$",
-                            "<strong>c)</strong> <br>Som vi allerede har etablert ved å skrive ut de første tallene:<br>Posisjon 1: $1^3$<br>Posisjon 2: $2^3$<br>Posisjon $n$: $n^3$<br><br><strong>Svar:</strong> $n^3$"
+                            "<strong>c)</strong> <br>Som vi allerede har etablert ved å skrive ut de første tallene:<br>Posisjon 1: $1^3$<br>Posisjon 2: $2^3$<br>Posisjon $n$: $n^3$<br><br><em>Vanlig feil:</em> å tro at følgen øker med en fast differanse. Differansene $7, 19, 37$ er ikke like, så formelen er ikke lineær.<br><br><strong>Svar:</strong> $n^3$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.29",
                         "tittel": "Oppgave 1.29",
-                        "tekst": "<strong>a)</strong> Primtallsfaktoriser tallet $126$.<br><br><strong>b)</strong> Bruk faktoriseringen fra oppgave a) til å forklare hvorfor $126$ er delelig med $9$.",
+                        "tekst": "<strong>a)</strong> Primtallsfaktoriser tallet $126$.<br><br><strong>b)</strong> Bruk faktoriseringen i a) til å forklare hvorfor $126$ er delelig med $9$.",
                         "bilde": null,
                         "hint": "Del tallet på $2$, deretter på $3$, inntil du kun står igjen med primtall.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Vi primtallsfaktoriserer ved å dele på de minste primtallene først.<br>$126$ er et partall, så vi kan dele på $2$:<br>$126 = 2 \\cdot 63$ (deler på $2$)<br><br>$63$ er delelig med $3$ (tverrsummen er $6+3=9$):<br>$63 = 3 \\cdot 21$ (deler på $3$)<br><br>$21$ er også delelig med $3$:<br>$21 = 3 \\cdot 7$ (deler på $3$)<br><br>Vi setter dette sammen:<br>$126 = 2 \\cdot 3 \\cdot 3 \\cdot 7$<br><br>Vi forenkler uttrykket ved å skrive like faktorer som en potens:<br>$126 = 2 \\cdot 3^2 \\cdot 7$<br><br><strong>Svar:</strong> $126 = 2 \\cdot 3^2 \\cdot 7$",
-                            "<strong>b)</strong> <br>Vi skal sjekke om $126$ er delelig med $9$. Vi kjenner faktoriseringen fra forrige oppgave:<br>$126 = 2 \\cdot 3^2 \\cdot 7$<br><br>Vi vet at $3^2 = 9$, så vi kan skrive faktoriseringen som:<br>$126 = 2 \\cdot 9 \\cdot 7$<br><br>Dette betyr at $9$ er en faktor i tallet $126$. Ettersom $126$ er bygd opp av blant annet faktoren $9$, vil divisjonen $\\frac{126}{9}$ gå opp og gi et heltall som svar ($2 \\cdot 7 = 14$).<br><br><strong>Svar:</strong> Siden primtallsfaktoriseringen inneholder $3^2$, som er lik $9$, er $9$ en faktor i $126$, og tallet er dermed delelig med $9$."
+                            "<strong>b)</strong> <br>Vi skal sjekke om $126$ er delelig med $9$. Vi kjenner faktoriseringen fra forrige oppgave:<br>$126 = 2 \\cdot 3^2 \\cdot 7$<br><br>Vi vet at $3^2 = 9$, så vi kan skrive faktoriseringen som:<br>$126 = 2 \\cdot 9 \\cdot 7$<br><br>Dette betyr at $9$ er en faktor i tallet $126$. Ettersom $126$ er bygd opp av blant annet faktoren $9$, vil divisjonen $\\frac{126}{9}$ gå opp og gi et heltall som svar ($2 \\cdot 7 = 14$).<br><br><em>Vanlig feil:</em> å stoppe ved $126=2\\cdot 63$. Faktoriseringen er ikke ferdig før alle faktorene er primtall.<br><br><strong>Svar:</strong> Siden primtallsfaktoriseringen inneholder $3^2$, som er lik $9$, er $9$ en faktor i $126$, og tallet er dermed delelig med $9$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.30",
                         "tittel": "Oppgave 1.30",
-                        "tekst": "Nedenfor ser du en visuell representasjon av kvadratiske prikkmønstre. Figur 1 har $1$ prikk, Figur 2 har $4$, Figur 3 har $9$.<br><br><strong>a)</strong> Tegn Figur 4 basert på samme mønster.<br><br><strong>b)</strong> Hvor mange prikker vil Figur 7 bestå av totalt?",
+                        "tekst": "Prikkene i en figurserie danner kvadrater. Figur 1 har $1$ prikk, figur 2 har $4$ prikker og figur 3 har $9$ prikker.<br><br><strong>a)</strong> Tegn figur 4. Hvor mange prikker har den?<br><br><strong>b)</strong> Hvor mange prikker har figur 7?<br><br><strong>c)</strong> Finn en formel for antall prikker i figur $n$.",
                         "bilde": "/images/kvadratmonster1.30.jpg",
                         "hint": "Antall prikker øker med kvadratet av figurnummeret.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi ser på mønsteret fra de første figurene:<br><br>Figur 1 har $1$ prikk ($1 \\cdot 1$)<br><br>Figur 2 har $4$ prikker, fordelt i et $2 \\times 2$ rutenett ($2 \\cdot 2$)<br><br>Figur 3 har $9$ prikker, fordelt i et $3 \\times 3$ rutenett ($3 \\cdot 3$)<br><br>For å tegne Figur 4, fortsetter vi mønsteret med et $4 \\times 4$ rutenett:<br><br>$4 \\cdot 4 = 16$<br><br><strong>Svar:</strong> Figur 4 vil være et kvadratisk $4 \\times 4$ rutenett med totalt $16$ prikker.",
-                            "<strong>b)</strong><br>Fra deloppgave a) ser vi at antall prikker i Figur $n$ er $n^2$.<br><br>Vi setter inn $n = 7$:<br><br>$n^2 = 7^2 = 7 \\cdot 7 = 49$<br><br><strong>Svar:</strong> Figur 7 vil bestå av $49$ prikker totalt."
+                            "<strong>b)</strong><br>Fra deloppgave a) ser vi at antall prikker i Figur $n$ er $n^2$.<br><br>Vi setter inn $n = 7$:<br><br>$n^2 = 7^2 = 7 \\cdot 7 = 49$<br><br><em>Vanlig feil:</em> å tro at antallet øker med like mye hver gang. Økningen er $3, 5, 7, \\dots$, så formelen er $n^2$, ikke lineær.<br><br><strong>Svar:</strong> b) Figur 7 har $49$ prikker. c) Figur $n$ har $n^2$ prikker."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.31",
                         "tittel": "Oppgave 1.31",
-                        "tekst": "En bonde monterer solcellepaneler på et jorde formet som en trekant. I rad 1 legger hun $1$ panel. I rad 2 legger hun $3$ paneler. I rad 3 legger hun $5$ paneler.<br><table style=\"width:100%; border-collapse:collapse; margin:1rem 0; text-align:left;\"><tr><th style=\"border:1px solid var(--border); padding:0.75rem; background:rgba(255,255,255,0.05);\">Radnummer ($n$)</th><th style=\"border:1px solid var(--border); padding:0.75rem; background:rgba(255,255,255,0.05);\">Paneler i denne raden</th><th style=\"border:1px solid var(--border); padding:0.75rem; background:rgba(255,255,255,0.05);\">Totalt antall paneler</th></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">1</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">1</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">1</td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">2</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">3</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">4</td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">3</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">5</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">9</td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">4</td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">5</td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td></tr></table><br><strong>a)</strong> Fyll ut tabellen for rad 4 og 5 (antall i raden og totalt antall).<br><br><strong>b)</strong> Hvilken matematisk sammenheng ser du mellom radnummeret ($n$) og det totale antallet paneler?",
+                        "tekst": "En bonde monterer solcellepaneler på et jorde formet som en trekant. I rad 1 legger hun $1$ panel. I rad 2 legger hun $3$ paneler. I rad 3 legger hun $5$ paneler.<br><table style=\"width:100%; border-collapse:collapse; margin:1rem 0; text-align:left;\"><tr><th style=\"border:1px solid var(--border); padding:0.75rem; background:rgba(255,255,255,0.05);\">Radnummer ($n$)</th><th style=\"border:1px solid var(--border); padding:0.75rem; background:rgba(255,255,255,0.05);\">Paneler i denne raden</th><th style=\"border:1px solid var(--border); padding:0.75rem; background:rgba(255,255,255,0.05);\">Totalt antall paneler</th></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">1</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">1</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">1</td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">2</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">3</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">4</td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">3</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">5</td><td style=\"border:1px solid var(--border); padding:0.75rem;\">9</td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">4</td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td></tr><tr><td style=\"border:1px solid var(--border); padding:0.75rem;\">5</td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td><td style=\"border:1px solid var(--border); padding:0.75rem;\"></td></tr></table><br><strong>a)</strong> Fyll ut tabellen for rad 4 og 5 (antall i raden og totalt antall).<br><br><strong>b)</strong> Finn en formel for det totale antallet paneler når det er $n$ rader.",
                         "bilde": null,
                         "hint": "Legg sammen oddetallene opp til radnummeret.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Vi observerer mønsteret for antall paneler i hver rad:<br>Rad 1: $1$ panel (Totalt: $1$)<br>Rad 2: $3$ paneler (Totalt: $1 + 3 = 4$)<br>Rad 3: $5$ paneler (Totalt: $4 + 5 = 9$)<br><br>Mønsteret er at hver ny rad har $2$ flere paneler enn den forrige raden. Dette er en rekke med oddetall.<br>For rad 4 legger vi til $2$ paneler til rad 3:<br>$5 + 2 = 7$ paneler i rad 4.<br><br>For å finne totalt antall paneler etter rad 4, legger vi rad 4 til forrige total:<br>$9 + 7 = 16$ paneler totalt.<br><br>For rad 5 legger vi til $2$ paneler til rad 4:<br>$7 + 2 = 9$ paneler i rad 5.<br><br>For å finne totalt antall paneler etter rad 5, legger vi rad 5 til forrige total:<br>$16 + 9 = 25$ paneler totalt.<br><br><strong>Svar:</strong> Rad 4 har $7$ paneler (totalt $16$). Rad 5 har $9$ paneler (totalt $25$).",
-                            "<strong>b)</strong> <br>Vi sammenligner radnummeret ($n$) med det totale antallet paneler:<br>$n = 1 \\rightarrow$ Totalt: $1$<br>$n = 2 \\rightarrow$ Totalt: $4$<br>$n = 3 \\rightarrow$ Totalt: $9$<br>$n = 4 \\rightarrow$ Totalt: $16$<br>$n = 5 \\rightarrow$ Totalt: $25$<br><br>Vi ser at tallene i kolonnen for totalt antall er kvadrattall. De kan skrives som kvadratet av radnummeret:<br>$1 = 1^2$<br>$4 = 2^2$<br>$9 = 3^2$<br>$16 = 4^2$<br>$25 = 5^2$<br><br>Summen av de første $n$ oddetallene er alltid lik $n^2$.<br><br><strong>Svar:</strong> Det totale antallet paneler er lik radnummeret opphøyd i andre, $n^2$."
+                            "<strong>b)</strong> <br>Vi sammenligner radnummeret ($n$) med det totale antallet paneler:<br>$n = 1 \\rightarrow$ Totalt: $1$<br>$n = 2 \\rightarrow$ Totalt: $4$<br>$n = 3 \\rightarrow$ Totalt: $9$<br>$n = 4 \\rightarrow$ Totalt: $16$<br>$n = 5 \\rightarrow$ Totalt: $25$<br><br>Vi ser at tallene i kolonnen for totalt antall er kvadrattall. De kan skrives som kvadratet av radnummeret:<br>$1 = 1^2$<br>$4 = 2^2$<br>$9 = 3^2$<br>$16 = 4^2$<br>$25 = 5^2$<br><br>Summen av de første $n$ oddetallene er alltid lik $n^2$.<br><br><em>Vanlig feil:</em> å blande sammen antallet i rad $n$, som er $2n-1$, med det totale antallet, som er $n^2$.<br><br><strong>Svar:</strong> Det totale antallet paneler er lik radnummeret opphøyd i andre, $n^2$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.32",
                         "tittel": "Oppgave 1.32",
-                        "tekst": "<a class=\"hint-btn\" href=\"/ressurser\">Lær rot-regler i fagbiblioteket</a><br><br>Skriv så enkelt som mulig: $\\sqrt{45} - \\sqrt{20}$",
+                        "tekst": "Skriv så enkelt som mulig: $\\sqrt{45} - \\sqrt{20}$<br><br><a class=\"hint-btn\" href=\"/ressurser\">Repeter rot-regler i fagbiblioteket</a>",
                         "bilde": null,
                         "hint": "Skriv $45$ og $20$ som produkt av to tall, der det ene tallet er et kvadrattall (f.eks. $9$ eller $4$).",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal forenkle uttrykket:<br>$\\sqrt{45} - \\sqrt{20}$<br><br>Vi begynner med å faktorisere tallene under rottegnet. Målet er å finne en faktor som er et kvadrattall, slik at vi kan trekke den utenfor kvadratroten.<br>$45 = 9 \\cdot 5$ (hvor $9$ er et kvadrattall, $3^2$)<br>$20 = 4 \\cdot 5$ (hvor $4$ er et kvadrattall, $2^2$)<br><br>Vi setter dette inn i uttrykket:<br>$\\sqrt{9 \\cdot 5} - \\sqrt{4 \\cdot 5}$ (erstatter med faktoriserte tall)<br><br>Vi bruker produktregelen for røtter, $\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$:<br>$\\sqrt{9} \\cdot \\sqrt{5} - \\sqrt{4} \\cdot \\sqrt{5}$ (deler opp røttene)",
-                            "Vi vet at $\\sqrt{9} = 3$ og $\\sqrt{4} = 2$. Vi setter dette inn:<br>$3 \\cdot \\sqrt{5} - 2 \\cdot \\sqrt{5}$ (forenkler uttrykket)<br><br>Nå har vi to ledd med samme faktor, $\\sqrt{5}$. Vi kan trekke dem sammen:<br>$(3 - 2) \\sqrt{5}$ (trekker sammen like ledd)<br><br>$1 \\sqrt{5}$ (forenkler koeffisienten)<br><br>$\\sqrt{5}$ (siste forenkling)<br><br><strong>Svar:</strong> $\\sqrt{5}$"
+                            "Vi vet at $\\sqrt{9} = 3$ og $\\sqrt{4} = 2$. Vi setter dette inn:<br>$3 \\cdot \\sqrt{5} - 2 \\cdot \\sqrt{5}$ (forenkler uttrykket)<br><br>Nå har vi to ledd med samme faktor, $\\sqrt{5}$. Vi kan trekke dem sammen:<br>$(3 - 2) \\sqrt{5}$ (trekker sammen like ledd)<br><br>$1 \\sqrt{5}$ (forenkler koeffisienten)<br><br>$\\sqrt{5}$ (siste forenkling)<br><br><em>Vanlig feil:</em> å skrive $\\sqrt{45}-\\sqrt{20}=\\sqrt{25}=5$. Røtter kan ikke trekkes fra hverandre under rottegnet.<br><br><strong>Svar:</strong> $\\sqrt{5}$"
                         ],
                         "starter": ""
                     }
@@ -479,78 +479,78 @@ export const fagsok = [
                     {
                         "id": "1.37",
                         "tittel": "Oppgave 1.37",
-                        "tekst": "<strong>a)</strong><br>Forklar Euklids algoritme.<br><br><strong>b)</strong><br>Finn største felles faktor (SFF) for tallene $60$ og $24$.",
+                        "tekst": "<strong>a)</strong> Forklar med egne ord hvordan Euklids algoritme virker.<br><br><strong>b)</strong> Bruk Euklids algoritme til å finne største felles faktor (SFF) for $60$ og $24$.",
                         "bilde": null,
                         "hint": "Del det største tallet med det minste. Hvis det blir en rest, deler du det minste tallet med resten. Fortsett til resten er null.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Euklids algoritme er en systematisk metode for å finne den største felles faktoren (SFF) til to heltall. Den går ut på at man deler det største tallet på det minste og finner resten. Deretter deler man det minste tallet på resten. Man gjentar dette ved å alltid dele den forrige divisoren på resten, helt til resten blir null. Den siste divisoren (tallet man delte på) før resten ble null, er den største felles faktoren.",
-                            "<strong>b)</strong><br>Vi skal finne SFF for $60$ og $24$ ved hjelp av Euklids algoritme.<br><br>$60 = 2 \\cdot 24 + 12$ (vi deler det største tallet, $60$, med det minste, $24$. Resten er $12$)<br>$\\downarrow$<br>$24 = 2 \\cdot 12 + 0$ (vi deler forrige divisor, $24$, på forrige rest, $12$. Resten er $0$)<br><br>Siden resten nå er $0$, er den største felles faktoren den siste divisoren vi brukte (tallet før resten ble null).<br><br><strong>Svar:</strong> $12$"
+                            "<strong>b)</strong><br>Vi skal finne SFF for $60$ og $24$ ved hjelp av Euklids algoritme.<br><br>$60 = 2 \\cdot 24 + 12$ (vi deler det største tallet, $60$, med det minste, $24$. Resten er $12$)<br>$\\downarrow$<br>$24 = 2 \\cdot 12 + 0$ (vi deler forrige divisor, $24$, på forrige rest, $12$. Resten er $0$)<br><br>Siden resten nå er $0$, er den største felles faktoren den siste divisoren vi brukte (tallet før resten ble null).<br><br><em>Vanlig feil:</em> å stoppe når resten er $0$ og svare med den siste divisoren delt på noe. SFF er den siste resten som ikke er $0$, her $12$.<br><br><strong>Svar:</strong> $12$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.38",
                         "tittel": "Oppgave 1.38",
-                        "tekst": "Regn ut: $7 + 3 \\cdot (16 - 10)$",
+                        "tekst": "Regn ut $7 + 3 \\cdot (16 - 10)$ uten kalkulator.",
                         "bilde": null,
                         "hint": "Husk regnerekkefølgen: Parentes først, så ganging, så pluss.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal regne ut $7 + 3 \\cdot (16 - 10)$<br><br>$7 + 3 \\cdot (16 - 10)$<br><br>$7 + 3 \\cdot 6$ (regn ut innholdet i parentesen først: $16 - 10 = 6$)",
-                            "$7 + 18$ (utfør multiplikasjonen: $3 \\cdot 6 = 18$)<br><br>$25$ (utfør addisjonen)<br><br><strong>Svar:</strong> $25$"
+                            "$7 + 18$ (utfør multiplikasjonen: $3 \\cdot 6 = 18$)<br><br>$25$ (utfør addisjonen)<br><br><em>Vanlig feil:</em> å regne fra venstre mot høyre: $(7+3)\\cdot 6=60$. Ganging kommer før pluss, så svaret er $7+18=25$.<br><br><strong>Svar:</strong> $25$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.39",
                         "tittel": "Oppgave 1.39",
-                        "tekst": "Vi har følgende tall-algoritme:<ol><li>Velg et heltall.</li><li>Legg til 4.</li><li>Multipliser resultatet med 2.</li><li>Trekk fra 8.</li></ol><br><strong>a)</strong> Utfør algoritmen med starttallet $5$. Hva blir svaret?<br><br><strong>b)</strong> Sett opp et algebraisk uttrykk med variabelen $x$ for å bevise hva sluttresultatet alltid vil bli.",
+                        "tekst": "En tallregel har fire steg:<ol><li>Velg et heltall.</li><li>Legg til 4.</li><li>Gang svaret med 2.</li><li>Trekk fra 8.</li></ol><br><strong>a)</strong> Følg regelen med starttallet $5$. Hva blir svaret?<br><br><strong>b)</strong> La starttallet være $x$. Skriv regelen som ett uttrykk, og forenkle det. Hva blir svaret uansett hvilket tall du starter med?",
                         "bilde": null,
                         "hint": "Pass på å sette parentes rundt $(x + 4)$ før du ganger uttrykket med $2$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi følger stegene i algoritmen med tallet $5$:<br><br>1. Starttall: $5$<br>2. Legg til $4$: $5 + 4 = 9$<br>3. Multipliser med $2$: $9 \\cdot 2 = 18$<br>4. Trekk fra $8$: $18 - 8 = 10$<br><br><strong>Svar:</strong> $10$",
-                            "<strong>b)</strong><br>Vi bytter ut det valgte tallet med variabelen $x$ og setter opp et uttrykk.<br><br>Starttall: $x$<br><br>Legg til $4$: $(x + 4)$ (vi må sette parentes for å vise at hele uttrykket skal ganges i neste steg)<br><br>Multipliser med $2$: $(x + 4) \\cdot 2$<br><br>Trekk fra $8$: $(x + 4) \\cdot 2 - 8$<br><br>Nå kan vi forenkle uttrykket:<br><br>$(x + 4) \\cdot 2 - 8$<br><br>$2x + 8 - 8$ (gang $2$ inn i parentesen: $x \\cdot 2 = 2x$ og $4 \\cdot 2 = 8$)<br><br>$2x$ (regn ut tallene: $8 - 8 = 0$)<br><br><strong>Svar:</strong> Uttrykket blir $2x$, noe som viser at algoritmen alltid vil gi det dobbelte av starttallet."
+                            "<strong>b)</strong><br>Vi bytter ut det valgte tallet med variabelen $x$ og setter opp et uttrykk.<br><br>Starttall: $x$<br><br>Legg til $4$: $(x + 4)$ (vi må sette parentes for å vise at hele uttrykket skal ganges i neste steg)<br><br>Multipliser med $2$: $(x + 4) \\cdot 2$<br><br>Trekk fra $8$: $(x + 4) \\cdot 2 - 8$<br><br>Nå kan vi forenkle uttrykket:<br><br>$(x + 4) \\cdot 2 - 8$<br><br>$2x + 8 - 8$ (gang $2$ inn i parentesen: $x \\cdot 2 = 2x$ og $4 \\cdot 2 = 8$)<br><br>$2x$ (regn ut tallene: $8 - 8 = 0$)<br><br><em>Vanlig feil:</em> å skrive $x+4\\cdot 2-8$ uten parentes. Da ganges bare $4$ med $2$, og uttrykket blir feil.<br><br><strong>Svar:</strong> Uttrykket blir $2x$, noe som viser at algoritmen alltid vil gi det dobbelte av starttallet."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.40",
                         "tittel": "Oppgave 1.40",
-                        "tekst": "Regn ut: $\\frac{27 + 5}{16 - 8}$",
+                        "tekst": "Regn ut $\\dfrac{27 + 5}{16 - 8}$ uten kalkulator.",
                         "bilde": null,
-                        "hint": "Regn ut innholdet i parentesene (både teller og nevner) først før du deler.",
+                        "hint": "Brøkstreken virker som en parentes rundt telleren og rundt nevneren. Regn ut hver av dem før du deler.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal regne ut $\\frac{27 + 5}{16 - 8}$<br><br>$\\frac{27 + 5}{16 - 8}$<br><br>$\\frac{32}{16 - 8}$ (regn ut telleren: $27 + 5 = 32$)",
-                            "$\\frac{32}{8}$ (regn ut nevneren: $16 - 8 = 8$)<br><br>$4$ (utfør divisjonen: $32 / 8 = 4$)<br><br><strong>Svar:</strong> $4$"
+                            "$\\frac{32}{8}$ (regn ut nevneren: $16 - 8 = 8$)<br><br>$4$ (utfør divisjonen: $32 / 8 = 4$)<br><br><em>Vanlig feil:</em> å dele bare ett av leddene, for eksempel $27+\\dfrac{5}{16}-8$. Brøkstreken gjelder hele telleren og hele nevneren.<br><br><strong>Svar:</strong> $4$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.41",
                         "tittel": "Oppgave 1.41",
-                        "tekst": "<strong>a)</strong><br>Oversett teksten til et matematisk regnestykke, og regn ut: Kvadratet av differansen mellom ti og fire.<br><br><strong>b)</strong><br>Hva blir resultatet dersom teksten i stedet var: Differansen mellom kvadratet av ti og kvadratet av fire?",
+                        "tekst": "Skriv teksten som et regnestykke, og regn ut.<br><br><strong>a)</strong> Kvadratet av differansen mellom ti og fire.<br><br><strong>b)</strong> Differansen mellom kvadratet av ti og kvadratet av fire.",
                         "bilde": null,
                         "hint": "Differanse betyr minus. Kvadrat betyr å opphøye i andre ($x^2$).",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong><br>Vi skal finne \"kvadratet av differansen mellom ti og fire\".<br><br>Differansen mellom $10$ og $4$ skrives som $(10 - 4)$.<br>Kvadratet av dette betyr at hele uttrykket skal opphøyes i andre potens:<br><br>$(10 - 4)^2$<br><br>$6^2$ (regn ut innholdet i parentesen først: $10 - 4 = 6$)<br><br>$36$ (regn ut kvadratet: $6 \\cdot 6 = 36$)<br><br><strong>Svar:</strong> $36$",
-                            "<strong>b)</strong><br>Vi skal finne \"differansen mellom kvadratet av ti og kvadratet av fire\".<br><br>Kvadratet av $10$ er $10^2$.<br>Kvadratet av $4$ er $4^2$.<br>Differansen mellom dem betyr at vi skal trekke dem fra hverandre:<br><br>$10^2 - 4^2$<br><br>$100 - 4^2$ (regn ut det første kvadratet: $10 \\cdot 10 = 100$)<br><br>$100 - 16$ (regn ut det andre kvadratet: $4 \\cdot 4 = 16$)<br><br>$84$ (utfør subtraksjonen)<br><br><strong>Svar:</strong> $84$"
+                            "<strong>a)</strong><br>Vi skal finne «kvadratet av differansen mellom ti og fire».<br><br>Differansen mellom $10$ og $4$ skrives som $(10 - 4)$.<br>Kvadratet av dette betyr at hele uttrykket skal opphøyes i andre potens:<br><br>$(10 - 4)^2$<br><br>$6^2$ (regn ut innholdet i parentesen først: $10 - 4 = 6$)<br><br>$36$ (regn ut kvadratet: $6 \\cdot 6 = 36$)<br><br><strong>Svar:</strong> $36$",
+                            "<strong>b)</strong><br>Vi skal finne «differansen mellom kvadratet av ti og kvadratet av fire».<br><br>Kvadratet av $10$ er $10^2$.<br>Kvadratet av $4$ er $4^2$.<br>Differansen mellom dem betyr at vi skal trekke dem fra hverandre:<br><br>$10^2 - 4^2$<br><br>$100 - 4^2$ (regn ut det første kvadratet: $10 \\cdot 10 = 100$)<br><br>$100 - 16$ (regn ut det andre kvadratet: $4 \\cdot 4 = 16$)<br><br>$84$ (utfør subtraksjonen)<br><br><em>Vanlig feil:</em> å tro at a) og b) er det samme. $(10-4)^2=36$, mens $10^2-4^2=84$.<br><br><strong>Svar:</strong> $84$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.42",
                         "tittel": "Oppgave 1.42",
-                        "tekst": "Regn ut uten hjelpemidler: $-5 - (-6) - 16$",
+                        "tekst": "Regn ut $-5 - (-6) - 16$ uten kalkulator.",
                         "bilde": null,
                         "hint": "Husk at to minustegn rett etter hverandre blir til pluss.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal regne ut $-5 - (-6) - 16$<br><br>$-5 - (-6) - 16$<br><br>$-5 + 6 - 16$ (løs opp parentesen: minus foran minus blir pluss, $-(-6) = +6$)",
-                            "$1 - 16$ (regn fra venstre mot høyre: $-5 + 6 = 1$)<br><br>$-15$ (utfør siste subtraksjon: $1 - 16 = -15$)<br><br><strong>Svar:</strong> $-15$"
+                            "$1 - 16$ (regn fra venstre mot høyre: $-5 + 6 = 1$)<br><br>$-15$ (utfør siste subtraksjon: $1 - 16 = -15$)<br><br><em>Vanlig feil:</em> å regne $-5-(-6)$ som $-11$. Å trekke fra et negativt tall er det samme som å legge til: $-5+6=1$.<br><br><strong>Svar:</strong> $-15$"
                         ],
                         "starter": ""
                     },
@@ -563,33 +563,33 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Faktorisering av $12$:<br>$12 = 2 \\cdot 6 = 2 \\cdot 2 \\cdot 3$<br><br>Faktorisering av $18$:<br>$18 = 2 \\cdot 9 = 2 \\cdot 3 \\cdot 3$<br><br><strong>Svar:</strong> $12 = 2 \\cdot 2 \\cdot 3$ og $18 = 2 \\cdot 3 \\cdot 3$.",
-                            "<strong>b)</strong><br>For å finne MFM ser vi på hvor mange ganger hver primfaktor forekommer *maksimalt* i ett tall.<br>- Tallet $2$ forekommer to ganger i faktoriseringen av $12$.<br>- Tallet $3$ forekommer to ganger i faktoriseringen av $18$.<br><br>MFM blir dermed å gange disse sammen:<br>$MFM = 2 \\cdot 2 \\cdot 3 \\cdot 3 = 4 \\cdot 9 = 36$<br><br><strong>Svar:</strong> Minste felles multiplum er $36$."
+                            "<strong>b)</strong><br>For å finne MFM ser vi på hvor mange ganger hver primfaktor forekommer <em>maksimalt</em> i ett tall.<br>- Tallet $2$ forekommer to ganger i faktoriseringen av $12$.<br>- Tallet $3$ forekommer to ganger i faktoriseringen av $18$.<br><br>MFM blir dermed å gange disse sammen:<br>$MFM = 2 \\cdot 2 \\cdot 3 \\cdot 3 = 4 \\cdot 9 = 36$<br><br><em>Vanlig feil:</em> å gange tallene, $12\\cdot 18=216$. Det er et felles multiplum, men ikke det minste. MFM er $2^2\\cdot 3^2=36$.<br><br><strong>Svar:</strong> Minste felles multiplum er $36$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.44",
                         "tittel": "Oppgave 1.44",
-                        "tekst": "<a class=\"hint-btn\" href=\"/ressurser\">Lær brøkregning i fagbiblioteket</a><br><br>Regn ut og forkort svaret så mye som mulig:<br>$\\frac{5}{12} + \\frac{1}{18}$",
+                        "tekst": "Regn ut, og forkort svaret så mye som mulig.<br>$\\frac{5}{12} + \\frac{1}{18}$<br><br><a class=\"hint-btn\" href=\"/ressurser\">Repeter brøkregning i fagbiblioteket</a>",
                         "bilde": null,
-                        "hint": "Bruk minste felles multiplum (MFM) for $12$ og $18$ som du fant i forrige oppgave, for å finne fellesnevneren.",
+                        "hint": "Den minste fellesnevneren er MFM av $12$ og $18$. Den fant du i oppgave 1.43.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal regne ut $\\frac{5}{12} + \\frac{1}{18}$.<br><br>Fra forrige oppgave vet vi at minste felles multiplum (fellesnevneren) for $12$ og $18$ er $36$.<br>Vi må utvide begge brøkene slik at nevneren blir $36$:<br>- For den første brøken må vi gange med $3$ ($12 \\cdot 3 = 36$).<br>- For den andre brøken må vi gange med $2$ ($18 \\cdot 2 = 36$).<br><br>$\\frac{5 \\cdot 3}{12 \\cdot 3} + \\frac{1 \\cdot 2}{18 \\cdot 2}$<br><br>$= \\frac{15}{36} + \\frac{2}{36}$",
-                            "$= \\frac{15 + 2}{36}$<br><br>$= \\frac{17}{36}$<br><br>Tallet $17$ er et primtall og deler ikke $36$, så brøken kan ikke forkortes mer.<br><br><strong>Svar:</strong> $\\frac{17}{36}$"
+                            "$= \\frac{15 + 2}{36}$<br><br>$= \\frac{17}{36}$<br><br>Tallet $17$ er et primtall og deler ikke $36$, så brøken kan ikke forkortes mer.<br><br><em>Vanlig feil:</em> å legge sammen tellerne og nevnerne hver for seg: $\\dfrac{5+1}{12+18}$. Brøkene må ha samme nevner før tellerne legges sammen.<br><br><strong>Svar:</strong> $\\frac{17}{36}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.45",
                         "tittel": "Oppgave 1.45",
-                        "tekst": "<a class=\"hint-btn\" href=\"/ressurser\">Lær brøkregning i fagbiblioteket</a><br><br>Regn ut:<br><strong>a)</strong> $\\frac{3}{4} \\cdot \\frac{2}{5}$<br><br><strong>b)</strong> $\\frac{4}{7} : \\frac{2}{3}$",
+                        "tekst": "Regn ut, og forkort svarene.<br><strong>a)</strong> $\\frac{3}{4} \\cdot \\frac{2}{5}$<br><br><strong>b)</strong> $\\frac{4}{7} : \\frac{2}{3}$<br><br><a class=\"hint-btn\" href=\"/ressurser\">Repeter brøkregning i fagbiblioteket</a>",
                         "bilde": null,
                         "hint": "Når vi ganger brøker, ganger vi teller med teller og nevner med nevner. <br>Når vi deler brøker, snur vi den bakerste brøken på hodet og ganger i stedet.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi ganger teller med teller og nevner med nevner:<br>$\\frac{3 \\cdot 2}{4 \\cdot 5}$<br>$= \\frac{6}{20}$<br><br>Vi forkorter brøken ved å dele på $2$ oppe og nede:<br>$= \\frac{3}{10}$<br><br><strong>Svar:</strong> $\\frac{3}{10}$",
-                            "<strong>b)</strong><br>For å dele to brøker, ganger vi den første med den omvendte av den andre:<br>$\\frac{4}{7} \\cdot \\frac{3}{2}$<br><br>Ganger teller og nevner:<br>$= \\frac{4 \\cdot 3}{7 \\cdot 2}$<br>$= \\frac{12}{14}$<br><br>Vi forkorter brøken ved å dele på $2$ oppe og nede:<br>$= \\frac{6}{7}$<br><br><strong>Svar:</strong> $\\frac{6}{7}$"
+                            "<strong>b)</strong><br>For å dele to brøker, ganger vi den første med den omvendte av den andre:<br>$\\frac{4}{7} \\cdot \\frac{3}{2}$<br><br>Ganger teller og nevner:<br>$= \\frac{4 \\cdot 3}{7 \\cdot 2}$<br>$= \\frac{12}{14}$<br><br>Vi forkorter brøken ved å dele på $2$ oppe og nede:<br>$= \\frac{6}{7}$<br><br><em>Vanlig feil:</em> i b) å snu den første brøken. Det er divisoren, altså brøken bak deletegnet, som skal snus.<br><br><strong>Svar:</strong> $\\frac{6}{7}$"
                         ],
                         "starter": ""
                     }
@@ -618,15 +618,15 @@ export const fagsok = [
                         "forklaring": "Gangen for 4: 4, 8, 12, 16... Gangen for 6: 6, 12, 18... Det minste felles multiplumet er 12."
                     },
                     {
-                        "sporsmal": "Hvordan regner man ut $\\frac{2}{3} + \\frac{1}{4}$?",
+                        "sporsmal": "Regn ut $\\frac{3}{4} - \\frac{1}{6}$.",
                         "alternativer": [
-                            "$\\frac{3}{7}$",
+                            "$\\frac{1}{2}$",
+                            "$\\frac{7}{12}$",
                             "$\\frac{2}{12}$",
-                            "$\\frac{11}{12}$",
-                            "$\\frac{8}{3}$"
+                            "$\\frac{5}{12}$"
                         ],
-                        "riktigSvar": 2,
-                        "forklaring": "Vi må finne fellesnevner, som er 12. $\\frac{2 \\cdot 4}{3 \\cdot 4} + \\frac{1 \\cdot 3}{4 \\cdot 3} = \\frac{8}{12} + \\frac{3}{12} = \\frac{11}{12}$."
+                        "riktigSvar": 1,
+                        "forklaring": "Fellesnevneren er $12$: $\\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$. Tellere og nevnere kan ikke trekkes fra hverandre hver for seg."
                     },
                     {
                         "sporsmal": "Hva er største felles faktor (SFF) for 18 og 24?",
@@ -736,104 +736,104 @@ export const fagsok = [
                     {
                         "id": "1.54",
                         "tittel": "Oppgave 1.54",
-                        "tekst": "<strong>a)</strong> $x^3 \\cdot x^5$<br><br><strong>b)</strong> $\\frac{y^8}{y^2}$",
+                        "tekst": "Skriv så enkelt som mulig.<br><br><strong>a)</strong> $x^3 \\cdot x^5$<br><br><strong>b)</strong> $\\frac{y^8}{y^2}$",
                         "bilde": null,
                         "hint": "Når man ganger sammen potenser med samme grunntall, adderes eksponentene.<br>Når man deler, subtraheres eksponentene.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Vi skal forenkle $x^3 \\cdot x^5$<br><br>$x^3 \\cdot x^5$<br><br>$= x^{3+5}$ (når vi multipliserer potenser med samme grunntall, adderer vi eksponentene)<br><br>$= x^8$<br><br><strong>Svar:</strong> $x^8$",
-                            "<strong>b)</strong> <br>Vi skal forenkle $\\frac{y^8}{y^2}$<br><br>$\\frac{y^8}{y^2}$<br><br>$= y^{8-2}$ (når vi dividerer potenser med samme grunntall, subtraherer vi eksponentene)<br><br>$= y^6$<br><br><strong>Svar:</strong> $y^6$"
+                            "<strong>b)</strong> <br>Vi skal forenkle $\\frac{y^8}{y^2}$<br><br>$\\frac{y^8}{y^2}$<br><br>$= y^{8-2}$ (når vi dividerer potenser med samme grunntall, subtraherer vi eksponentene)<br><br>$= y^6$<br><br><em>Vanlig feil:</em> å gange eksponentene: $x^3\\cdot x^5=x^{15}$. Ved ganging med samme grunntall legger vi sammen eksponentene.<br><br><strong>Svar:</strong> $y^6$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.55",
                         "tittel": "Oppgave 1.55",
-                        "tekst": "Skriv tallene i stigende rekkefølge: $-3^2$, $3^{-1}$, $2^0$, $(-2)^2$",
+                        "tekst": "Skriv tallene i stigende rekkefølge uten kalkulator: $-3^2$, $3^{-1}$, $2^0$, $(-2)^2$.",
                         "bilde": null,
                         "hint": "Husk at ethvert tall ulikt $0$ opphøyd i $0$ er lik $1$ ($a^0 = 1$ for $a \\neq 0$). <br>$(-2)^2$ betyr $(-2) \\cdot (-2)$.<br>Legg merke til forskjellen på $-3^2$ og $(-3)^2$.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi beregner verdien av hvert enkelt uttrykk:<br><br>$-3^2$ <br>$= -(3 \\cdot 3)$ (fortegnet er ikke med i potensen når det ikke er parentes)<br>$= -9$<br><br>$3^{-1}$<br>$= \\frac{1}{3^1}$ (negativ eksponent betyr at tallet flyttes under brøkstreken)<br>$= \\frac{1}{3} \\approx 0.33$",
-                            "$2^0$<br>$= 1$ (ethvert tall ulikt null opphøyd i null er lik én)<br><br>$(-2)^2$<br>$= (-2) \\cdot (-2)$ (minus ganger minus gir pluss)<br>$= 4$<br><br>Nå sorterer vi verdiene fra minst til størst:<br>$-9$ er minst.<br>Deretter kommer $\\frac{1}{3}$.<br>Så kommer $1$.<br>Til slutt kommer $4$.<br><br><strong>Svar:</strong> $-3^2$, $3^{-1}$, $2^0$, $(-2)^2$"
+                            "$2^0$<br>$= 1$ (ethvert tall ulikt null opphøyd i null er lik én)<br><br>$(-2)^2$<br>$= (-2) \\cdot (-2)$ (minus ganger minus gir pluss)<br>$= 4$<br><br>Nå sorterer vi verdiene fra minst til størst:<br>$-9$ er minst.<br>Deretter kommer $\\frac{1}{3}$.<br>Så kommer $1$.<br>Til slutt kommer $4$.<br><br><em>Vanlig feil:</em> å regne $-3^2=9$. Potensen gjelder bare $3$, så $-3^2=-9$.<br><br><strong>Svar:</strong> $-3^2$, $3^{-1}$, $2^0$, $(-2)^2$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.56",
                         "tittel": "Oppgave 1.56",
-                        "tekst": "Regn ut: <br><br><strong>a)</strong> $4^{-2} \\cdot 2^3$  <br><br><strong>b)</strong> $\\left(\\frac{3}{2}\\right)^{-2}$",
+                        "tekst": "Regn ut uten kalkulator.<br><br><strong>a)</strong> $4^{-2} \\cdot 2^3$  <br><br><strong>b)</strong> $\\left(\\frac{3}{2}\\right)^{-2}$",
                         "bilde": null,
                         "hint": "Negativ eksponent betyr at tallet flyttes under brøkstreken, eller at brøken snus på hodet.<br>Bruk potensreglene til å forenkle.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal regne ut $4^{-2} \\cdot 2^3$<br><br>$4^{-2} \\cdot 2^3$<br><br>$= \\frac{1}{4^2} \\cdot 2^3$ (negativ eksponent betyr $\\frac{1}{a^n}$)<br><br>$= \\frac{1}{16} \\cdot 8$ (regner ut potensene: $4^2 = 16$ og $2^3 = 8$)<br><br>$= \\frac{8}{16}$ (ganger inn $8$ i telleren)<br><br>$= \\frac{1}{2}$ (forkorter brøken ved å dele på $8$ oppe og nede)<br><br><strong>Svar:</strong> $\\frac{1}{2}$",
-                            "<strong>b)</strong><br>Vi skal regne ut $\\left(\\frac{3}{2}\\right)^{-2}$<br><br>$\\left(\\frac{3}{2}\\right)^{-2}$<br><br>$= \\left(\\frac{2}{3}\\right)^2$ (en negativ eksponent på en brøk betyr at vi kan snu brøken på hodet og gjøre eksponenten positiv)<br><br>$= \\frac{2^2}{3^2}$ (potensen gjelder for både teller og nevner)<br><br>$= \\frac{4}{9}$ (regner ut potensene)<br><br><strong>Svar:</strong> $\\frac{4}{9}$"
+                            "<strong>b)</strong><br>Vi skal regne ut $\\left(\\frac{3}{2}\\right)^{-2}$<br><br>$\\left(\\frac{3}{2}\\right)^{-2}$<br><br>$= \\left(\\frac{2}{3}\\right)^2$ (en negativ eksponent på en brøk betyr at vi kan snu brøken på hodet og gjøre eksponenten positiv)<br><br>$= \\frac{2^2}{3^2}$ (potensen gjelder for både teller og nevner)<br><br>$= \\frac{4}{9}$ (regner ut potensene)<br><br><em>Vanlig feil:</em> å tro at negativ eksponent gir et negativt tall. $4^{-2}=\\dfrac{1}{16}$ er positivt.<br><br><strong>Svar:</strong> $\\frac{4}{9}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.57",
                         "tittel": "Oppgave 1.57",
-                        "tekst": "Forenkle uttrykket: <br>$2^3 \\cdot (a^2 \\cdot b^{-1})^3 \\cdot a^{-4} \\cdot b^2$",
+                        "tekst": "Skriv så enkelt som mulig.<br>$2^3 \\cdot (a^2 \\cdot b^{-1})^3 \\cdot a^{-4} \\cdot b^2$",
                         "bilde": null,
                         "hint": "Løs opp parentesen først ved å gange eksponenten utenfor med eksponentene inni.<br>Deretter samler du opp potenser med samme grunntall ved å legge sammen eksponentene.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal forenkle $2^3 \\cdot (a^2 \\cdot b^{-1})^3 \\cdot a^{-4} \\cdot b^2$<br><br>$2^3 \\cdot (a^2 \\cdot b^{-1})^3 \\cdot a^{-4} \\cdot b^2$<br><br>$= 8 \\cdot (a^{2 \\cdot 3} \\cdot b^{-1 \\cdot 3}) \\cdot a^{-4} \\cdot b^2$ (regner ut $2^3 = 8$, og løser opp parentesen ved å multiplisere eksponentene med $3$)<br><br>$= 8 \\cdot a^6 \\cdot b^{-3} \\cdot a^{-4} \\cdot b^2$ (forenkler eksponentene i parentesen)",
-                            "$= 8 \\cdot a^{6 + (-4)} \\cdot b^{-3 + 2}$ (samler ledd med likt grunntall ved å addere eksponentene)<br><br>$= 8 \\cdot a^2 \\cdot b^{-1}$ (forenkler eksponentene)<br><br>$= 8 \\cdot a^2 \\cdot \\frac{1}{b}$ (skriver om $b^{-1}$ for å få en brøk med positiv eksponent)<br><br>$= \\frac{8a^2}{b}$ (ganger $8a^2$ inn i telleren)<br><br><strong>Svar:</strong> $\\frac{8a^2}{b}$"
+                            "$= 8 \\cdot a^{6 + (-4)} \\cdot b^{-3 + 2}$ (samler ledd med likt grunntall ved å addere eksponentene)<br><br>$= 8 \\cdot a^2 \\cdot b^{-1}$ (forenkler eksponentene)<br><br>$= 8 \\cdot a^2 \\cdot \\frac{1}{b}$ (skriver om $b^{-1}$ for å få en brøk med positiv eksponent)<br><br>$= \\frac{8a^2}{b}$ (ganger $8a^2$ inn i telleren)<br><br><em>Vanlig feil:</em> å glemme å opphøye tallet $2^3$ riktig eller å glemme at eksponenten $3$ også treffer $b^{-1}$, som gir $b^{-3}$.<br><br><strong>Svar:</strong> $\\frac{8a^2}{b}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.58",
                         "tittel": "Oppgave 1.58",
-                        "tekst": "I klasserommet ser du to ulike løsningsforslag på tavla for uttrykket: $\\frac{(x^3)^2}{x^{-1}}$<br><br>Løsning A ender med $x^6$. <br>Løsning B ender med $x^5$.<br><br>Læreren sier at begge inneholder feil. Finn feilene og vis korrekt utregning.",
+                        "tekst": "To elever har forenklet uttrykket $\\dfrac{(x^3)^2}{x^{-1}}$.<br><br>Elev A fikk $x^6$, og elev B fikk $x^5$. Begge svarene er feil.<br><br>Forklar hvilke feil elevene kan ha gjort, og vis riktig utregning.",
                         "bilde": null,
                         "hint": "Potens av en potens regnes ut ved å multiplisere eksponentene, ikke addere. <br>Husk at når du deler med en negativ eksponent, trekker du fra et negativt tall, som blir pluss.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>Feil i Løsning A:</strong> <br>Eleven har trolig klart divisjonen riktig og tenkt at eksponenten oppe minus eksponenten nede gir pluss, men har feilet på regelen for potens av en potens. I stedet for å multiplisere eksponentene i telleren, har de addert dem. <br>De har regnet $(x^3)^2 = x^{3+2} = x^5$, og deretter utført divisjonen $\\frac{x^5}{x^{-1}} = x^{5 - (-1)} = x^6$. <br>Dette er feil; man må *multiplisere* eksponentene når man tar en potens av en potens: $(x^3)^2 = x^{3 \\cdot 2} = x^6$.<br><br><strong>Feil i Løsning B:</strong> <br>Eleven har klart å regne ut telleren riktig som $(x^3)^2 = x^6$, men har gjort feil i brøkdivisjonen. <br>I nevneren står det $x^{-1}$. Når vi trekker fra eksponenten, blir det $6 - (-1) = 6 + 1 = 7$.<br>Eleven har antageligvis regnet $\\frac{x^6}{x^{-1}}$ som $x^{6 - 1} = x^5$, og dermed glemt at man trekker fra et negativt tall.<br><br><strong>Korrekt utregning:</strong><br>Vi skal forenkle $\\frac{(x^3)^2}{x^{-1}}$<br><br>$\\frac{(x^3)^2}{x^{-1}}$<br><br>$= \\frac{x^{3 \\cdot 2}}{x^{-1}}$ (regel for potens av en potens: eksponentene multipliseres)",
-                            "$= \\frac{x^6}{x^{-1}}$ (forenkler telleren)<br><br>$= x^{6 - (-1)}$ (ved divisjon av potenser med likt grunntall, subtraherer vi eksponentene)<br><br>$= x^{6 + 1}$ (minus minus blir pluss)<br><br>$= x^7$<br><br><strong>Svar:</strong> Feilene er forklart over, og korrekt svar er $x^7$."
+                            "<strong>Feil i Løsning A:</strong> <br>Eleven har trolig klart divisjonen riktig og tenkt at eksponenten oppe minus eksponenten nede gir pluss, men har feilet på regelen for potens av en potens. I stedet for å multiplisere eksponentene i telleren, har de addert dem. <br>De har regnet $(x^3)^2 = x^{3+2} = x^5$, og deretter utført divisjonen $\\frac{x^5}{x^{-1}} = x^{5 - (-1)} = x^6$. <br>Dette er feil; man må <em>multiplisere</em> eksponentene når man tar en potens av en potens: $(x^3)^2 = x^{3 \\cdot 2} = x^6$.<br><br><strong>Feil i Løsning B:</strong> <br>Eleven har klart å regne ut telleren riktig som $(x^3)^2 = x^6$, men har gjort feil i brøkdivisjonen. <br>I nevneren står det $x^{-1}$. Når vi trekker fra eksponenten, blir det $6 - (-1) = 6 + 1 = 7$.<br>Eleven har antageligvis regnet $\\frac{x^6}{x^{-1}}$ som $x^{6 - 1} = x^5$, og dermed glemt at man trekker fra et negativt tall.<br><br><strong>Korrekt utregning:</strong><br>Vi skal forenkle $\\frac{(x^3)^2}{x^{-1}}$<br><br>$\\frac{(x^3)^2}{x^{-1}}$<br><br>$= \\frac{x^{3 \\cdot 2}}{x^{-1}}$ (regel for potens av en potens: eksponentene multipliseres)",
+                            "$= \\frac{x^6}{x^{-1}}$ (forenkler telleren)<br><br>$= x^{6 - (-1)}$ (ved divisjon av potenser med likt grunntall, subtraherer vi eksponentene)<br><br>$= x^{6 + 1}$ (minus minus blir pluss)<br><br>$= x^7$<br><br><em>Vanlig feil:</em> å gjøre om $\\dfrac{1}{x^{-1}}$ til $x^{-1}$. Å dele på $x^{-1}$ er det samme som å gange med $x$.<br><br><strong>Svar:</strong> Feilene er forklart over, og korrekt svar er $x^7$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.59",
                         "tittel": "Oppgave 1.59",
-                        "tekst": "Bruk potensreglene til å bevise algebraisk at likningen stemmer: <br>$4^{x+1} - 4^x = 3 \\cdot 4^x$",
+                        "tekst": "Bruk potensreglene til å vise at likheten gjelder for alle $x$.<br>$4^{x+1} - 4^x = 3 \\cdot 4^x$",
                         "bilde": null,
                         "hint": "Bruk regelen for multiplikasjon av potenser baklengs for å splitte opp $4^{x+1}$ til $4^x \\cdot 4^1$.<br>Da kan du faktorisere ut $4^x$.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal bevise at $4^{x+1} - 4^x = 3 \\cdot 4^x$. Vi starter med venstre side (V.S) og viser at den er lik høyre side (H.S).<br><br><strong>V.S:</strong><br>$4^{x+1} - 4^x$<br><br>$= (4^x \\cdot 4^1) - 4^x$ (bruker potensregelen $a^{n+m} = a^n \\cdot a^m$ til å splitte opp det første leddet)<br><br>$= 4 \\cdot 4^x - 1 \\cdot 4^x$ (omorganiserer litt og gjør det tydelig at vi har fire $4^x$ og trekker fra én $4^x$)<br><br>$= 4^x \\cdot (4 - 1)$ (faktoriserer ut felles faktor, $4^x$)",
-                            "$= 4^x \\cdot 3$ (regner ut parentesen)<br><br>$= 3 \\cdot 4^x$ (bytter rekkefølge på faktorene)<br><br>Dette er nøyaktig det som står på høyre side av likningen.<br><br>V.S $=$ H.S<br><br><strong>Svar:</strong> Beviset er fullført, likningen stemmer."
+                            "$= 4^x \\cdot 3$ (regner ut parentesen)<br><br>$= 3 \\cdot 4^x$ (bytter rekkefølge på faktorene)<br><br>Dette er nøyaktig det som står på høyre side av likningen.<br><br>V.S $=$ H.S<br><br><em>Vanlig feil:</em> å tro at $4^{x+1}-4^x=4^1$. Eksponentene kan ikke trekkes fra hverandre når potensene står med minus mellom.<br><br><strong>Svar:</strong> Beviset er fullført, likningen stemmer."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.60",
                         "tittel": "Oppgave 1.60",
-                        "tekst": "<a class=\"hint-btn\" href=\"/ressurser\">Lær rot-regler i fagbiblioteket</a><br><br>Regn ut og skriv svaret så enkelt som mulig:<br><strong>a)</strong> $\\sqrt{2} \\cdot \\sqrt{8}$<br><br><strong>b)</strong> $\\frac{\\sqrt{50}}{\\sqrt{2}}$",
+                        "tekst": "Regn ut uten kalkulator.<br><strong>a)</strong> $\\sqrt{2} \\cdot \\sqrt{8}$<br><br><strong>b)</strong> $\\frac{\\sqrt{50}}{\\sqrt{2}}$<br><br><a class=\"hint-btn\" href=\"/ressurser\">Repeter rot-regler i fagbiblioteket</a>",
                         "bilde": null,
                         "hint": "Bruk rotreglene: $\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}$ og $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi bruker regelen for multiplikasjon av røtter:<br>$\\sqrt{2} \\cdot \\sqrt{8}$<br>$= \\sqrt{2 \\cdot 8}$<br>$= \\sqrt{16}$<br>$= 4$<br><br><strong>Svar:</strong> $4$",
-                            "<strong>b)</strong><br>Vi bruker regelen for divisjon av røtter:<br>$\\frac{\\sqrt{50}}{\\sqrt{2}}$<br>$= \\sqrt{\\frac{50}{2}}$<br>$= \\sqrt{25}$<br>$= 5$<br><br><strong>Svar:</strong> $5$"
+                            "<strong>b)</strong><br>Vi bruker regelen for divisjon av røtter:<br>$\\frac{\\sqrt{50}}{\\sqrt{2}}$<br>$= \\sqrt{\\frac{50}{2}}$<br>$= \\sqrt{25}$<br>$= 5$<br><br><em>Vanlig feil:</em> å la svaret stå som $\\sqrt{16}$ eller $\\sqrt{25}$. Røtter av kvadrattall skal regnes ut.<br><br><strong>Svar:</strong> $5$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.61",
                         "tittel": "Oppgave 1.61",
-                        "tekst": "<a class=\"hint-btn\" href=\"/ressurser\">Lær rot-regler i fagbiblioteket</a><br><br>Forenkle uttrykket: $\\sqrt{72}$",
+                        "tekst": "Skriv $\\sqrt{72}$ så enkelt som mulig.<br><br><a class=\"hint-btn\" href=\"/ressurser\">Repeter rot-regler i fagbiblioteket</a>",
                         "bilde": null,
                         "hint": "Prøv å skrive $72$ som et produkt av et kvadrattall og et annet tall. Kvadratallene er $1, 4, 9, 16, 25, 36, \\dots$",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal skrive $\\sqrt{72}$ så enkelt som mulig. Vi leter etter det største kvadrattallet som går opp i $72$.<br>Vi vet at $72 = 36 \\cdot 2$, og $36$ er et kvadrattall.<br><br>$\\sqrt{72} = \\sqrt{36 \\cdot 2}$",
-                            "Vi kan splitte roten opp:<br>$= \\sqrt{36} \\cdot \\sqrt{2}$<br><br>Siden $\\sqrt{36} = 6$, får vi:<br>$= 6\\sqrt{2}$<br><br><strong>Svar:</strong> $6\\sqrt{2}$"
+                            "Vi kan splitte roten opp:<br>$= \\sqrt{36} \\cdot \\sqrt{2}$<br><br>Siden $\\sqrt{36} = 6$, får vi:<br>$= 6\\sqrt{2}$<br><br><em>Vanlig feil:</em> å trekke ut et kvadrattall som ikke er det største, for eksempel $\\sqrt{72}=2\\sqrt{18}$. Da er svaret ikke ferdig forenklet. Riktig er $6\\sqrt 2$.<br><br><strong>Svar:</strong> $6\\sqrt{2}$"
                         ],
                         "starter": ""
                     }
@@ -909,7 +909,7 @@ export const fagsok = [
                         "sporsmal": "Hva blir $\\frac{y^5}{y^2}$?",
                         "alternativer": [
                             "$y^{10}$",
-                            "$y^{2.5}$",
+                            "$y^{2{,}5}$",
                             "$y^3$",
                             "$y^7$"
                         ],
@@ -985,73 +985,73 @@ export const fagsok = [
                         "hint": "Flytt kommaet slik at det står et tall mellom $1$ og $10$ foran $10$-potensen.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong><br>Vi skal skrive $0{,}00000042$ på standardform.<br><br>Standardform skrives som $a \\cdot 10^n$, der $1 \\le a < 10$.<br><br>Vi flytter kommaet $7$ plasser til høyre for å få tallet $4{,}2$ (som er mellom $1$ og $10$).<br><br>Siden vi flytter kommaet til høyre for et tall som er mindre enn $1$, blir eksponenten negativ.<br><br>$0{,}00000042 = 4{,}2 \\cdot 10^{-7}$<br><br><strong>Svar:</strong> $4{,}2 \\cdot 10^{-7}$",
-                            "<strong>b)</strong><br>Vi skal regne ut $\\frac{9 \\cdot 10^8}{3 \\cdot 10^2}$<br><br>$$ \\frac{9 \\cdot 10^8}{3 \\cdot 10^2} $$<br><br>$$= \\frac{9}{3} \\cdot \\frac{10^8}{10^2} $$ (skiller tall og potenser)<br><br>$$= 3 \\cdot 10^{8 - 2} $$ (deler tallene og trekker fra eksponentene for potensene med samme grunntall)<br><br>$$= 3 \\cdot 10^6 $$ (forenkler)<br><br><strong>Svar:</strong> $3 \\cdot 10^6$"
+                            "<strong>a)</strong><br>Vi skal skrive $0{,}00000042$ på standardform.<br><br>Standardform skrives som $a \\cdot 10^n$, der $1 \\le a\\lt 10$.<br><br>Vi flytter kommaet $7$ plasser til høyre for å få tallet $4{,}2$ (som er mellom $1$ og $10$).<br><br>Siden vi flytter kommaet til høyre for et tall som er mindre enn $1$, blir eksponenten negativ.<br><br>$0{,}00000042 = 4{,}2 \\cdot 10^{-7}$<br><br><strong>Svar:</strong> $4{,}2 \\cdot 10^{-7}$",
+                            "<strong>b)</strong><br>Vi skal regne ut $\\frac{9 \\cdot 10^8}{3 \\cdot 10^2}$<br><br>$$ \\frac{9 \\cdot 10^8}{3 \\cdot 10^2} $$<br><br>$$= \\frac{9}{3} \\cdot \\frac{10^8}{10^2} $$ (skiller tall og potenser)<br><br>$$= 3 \\cdot 10^{8 - 2} $$ (deler tallene og trekker fra eksponentene for potensene med samme grunntall)<br><br>$$= 3 \\cdot 10^6 $$ (forenkler)<br><br><em>Vanlig feil:</em> å flytte kommaet feil vei og få $4{,}2\\cdot 10^{7}$. Tall mellom $0$ og $1$ har negativ eksponent.<br><br><strong>Svar:</strong> $3 \\cdot 10^6$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.75",
                         "tittel": "Oppgave 1.75",
-                        "tekst": "Skriv tallene i synkende rekkefølge (fra størst til minst): $4 \\cdot 10^5$, $0{,}005$, $350 000$, $6 \\cdot 10^{-4}$",
+                        "tekst": "Skriv tallene i synkende rekkefølge, fra størst til minst, uten kalkulator: $4 \\cdot 10^5$, $0{,}005$, $350\\,000$, $6 \\cdot 10^{-4}$",
                         "bilde": null,
                         "hint": "Gjør om alle tallene til vanlige desimaltall før du sammenligner dem.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal skrive tallene i synkende rekkefølge (fra størst til minst). <br><br>For å gjøre det enklere å sammenligne, gjør vi først om alle tallene til vanlige desimaltall:<br><br>$4 \\cdot 10^5 = 400 000$ (flytter komma $5$ plasser til høyre)<br><br>$0{,}005 = 0{,}005$ (allerede et vanlig desimaltall)",
-                            "$350 000 = 350 000$ (allerede et vanlig desimaltall)<br><br>$6 \\cdot 10^{-4} = 0{,}0006$ (flytter komma $4$ plasser til venstre)<br><br>Nå sammenligner vi de vanlige desimaltallene:<br>$400 000 > 350 000 > 0{,}005 > 0{,}0006$<br><br>Til slutt bytter vi tilbake til de opprinnelige formene:<br>$4 \\cdot 10^5 > 350 000 > 0{,}005 > 6 \\cdot 10^{-4}$<br><br><strong>Svar:</strong> $4 \\cdot 10^5$, $350 000$, $0{,}005$, $6 \\cdot 10^{-4}$"
+                            "$350 000 = 350 000$ (allerede et vanlig desimaltall)<br><br>$6 \\cdot 10^{-4} = 0{,}0006$ (flytter komma $4$ plasser til venstre)<br><br>Nå sammenligner vi de vanlige desimaltallene:<br>$400 000 > 350 000 > 0{,}005 > 0{,}0006$<br><br>Til slutt bytter vi tilbake til de opprinnelige formene:<br>$4 \\cdot 10^5 > 350 000 > 0{,}005 > 6 \\cdot 10^{-4}$<br><br><em>Vanlig feil:</em> å tro at $6\\cdot 10^{-4}$ er større enn $0{,}005$ fordi $6\\gt 5$. Sammenlign eksponentene først: $10^{-4}$ er mindre enn $10^{-3}$.<br><br><strong>Svar:</strong> $4 \\cdot 10^5$, $350\\,000$, $0{,}005$, $6 \\cdot 10^{-4}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.76",
                         "tittel": "Oppgave 1.76",
-                        "tekst": "Gjør om målingen slik at du kan bruke et passende prefiks: $0{,}000007$ meter.",
+                        "tekst": "En lengde er $0{,}000007$ m. Skriv lengden på standardform, og bruk deretter et passende prefiks.",
                         "bilde": null,
                         "hint": "Prefikset for $10^{-3}$ er milli, og for $10^{-6}$ er det mikro.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal gjøre om $0{,}000007$ meter til en enhet med et passende prefiks.<br><br>Først skriver vi tallet på standardform:<br><br>$0{,}000007 \\text{ m} = 7 \\cdot 10^{-6} \\text{ m}$ (flytter komma $6$ plasser til høyre)",
-                            "Vi vet at prefikset for $10^{-6}$ er mikro ($\\mu$).<br><br>Derfor kan vi erstatte $10^{-6}$ med $\\mu$:<br><br>$7 \\cdot 10^{-6} \\text{ m} = 7 \\text{ } \\mu\\text{m}$<br><br><strong>Svar:</strong> $7 \\text{ } \\mu\\text{m}$ (mikrometer)"
+                            "Vi vet at prefikset for $10^{-6}$ er mikro ($\\mu$).<br><br>Derfor kan vi erstatte $10^{-6}$ med $\\mu$:<br><br>$7 \\cdot 10^{-6} \\text{ m} = 7 \\text{ } \\mu\\text{m}$<br><br><em>Vanlig feil:</em> å velge milli. $0{,}000007\\ \\text{m}=7\\cdot 10^{-6}\\ \\text{m}$, og prefikset for $10^{-6}$ er mikro.<br><br><strong>Svar:</strong> $7 \\text{ } \\mu\\text{m}$ (mikrometer)"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.77",
                         "tittel": "Oppgave 1.77",
-                        "tekst": "Menneskets hjerte slår omtrent $3{,}5 \\cdot 10^7$ ganger i året.<br><br><strong>a)</strong> Omtrent hvor mange ganger slår det på en måned?<br><br><strong>b)</strong> Dersom et menneske lever i $80$ år, hvor mange slag blir det totalt på standardform?",
+                        "tekst": "Menneskets hjerte slår omtrent $3{,}5 \\cdot 10^7$ ganger i året.<br><br><strong>a)</strong> Omtrent hvor mange ganger slår hjertet i løpet av en måned?<br><br><strong>b)</strong> Hvor mange ganger slår hjertet i løpet av et liv på $80$ år? Skriv svaret på standardform.",
                         "bilde": null,
                         "hint": "Husk å justere desimaltallet slik at det er mellom $1$ og $10$ for at det skal være ekte standardform.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal finne antall hjerteslag på en måned.<br><br>Antall hjerteslag i løpet av et år er $3{,}5 \\cdot 10^7$. Det er $12$ måneder i et år.<br><br>Vi deler årsforbruket på antall måneder:<br><br>$$ \\frac{3.5 \\cdot 10^7}{12} $$<br><br>$$= \\frac{3.5}{12} \\cdot 10^7 $$ (skiller brøken)<br><br>$\\approx 0{,}2917 \\cdot 10^7$ (utfører divisjonen)<br><br>Dette er ikke på standardform. For å få standardform må tallet foran $10$-potensen være mellom $1$ og $10$. Vi flytter komma én plass til høyre, som betyr at vi må minske eksponenten med $1$:<br><br>$0{,}2917 \\cdot 10^7 = 2{,}917 \\cdot 10^{-1} \\cdot 10^7$<br><br>$= 2{,}917 \\cdot 10^{7 - 1}$<br><br>$= 2{,}917 \\cdot 10^6$<br><br>Vi runder av til én desimal for å matche antall gjeldende siffer i oppgaveteksten:<br>$\\approx 2{,}9 \\cdot 10^6$<br><br><strong>Svar:</strong> Hjertet slår omtrent $2{,}9 \\cdot 10^6$ ganger på en måned.",
-                            "<strong>b)</strong><br>Vi skal finne totalt antall hjerteslag i løpet av $80$ år.<br><br>Vi multipliserer hjerteslag per år med antall år:<br><br>$3{,}5 \\cdot 10^7 \\cdot 80$<br><br>$= 3{,}5 \\cdot 80 \\cdot 10^7$ (endrer rekkefølgen)<br><br>$= 280 \\cdot 10^7$ (utfører multiplikasjonen)<br><br>Dette er ikke på standardform. Tallet foran $10$-potensen må være mellom $1$ og $10$. Vi flytter komma to plasser til venstre, som betyr at vi må øke eksponenten med $2$:<br><br>$280 \\cdot 10^7 = 2{,}80 \\cdot 10^2 \\cdot 10^7$<br><br>$= 2{,}8 \\cdot 10^{7 + 2}$<br><br>$= 2{,}8 \\cdot 10^9$<br><br><strong>Svar:</strong> I løpet av $80$ år slår hjertet omtrent $2{,}8 \\cdot 10^9$ ganger."
+                            "<strong>b)</strong><br>Vi skal finne totalt antall hjerteslag i løpet av $80$ år.<br><br>Vi multipliserer hjerteslag per år med antall år:<br><br>$3{,}5 \\cdot 10^7 \\cdot 80$<br><br>$= 3{,}5 \\cdot 80 \\cdot 10^7$ (endrer rekkefølgen)<br><br>$= 280 \\cdot 10^7$ (utfører multiplikasjonen)<br><br>Dette er ikke på standardform. Tallet foran $10$-potensen må være mellom $1$ og $10$. Vi flytter komma to plasser til venstre, som betyr at vi må øke eksponenten med $2$:<br><br>$280 \\cdot 10^7 = 2{,}80 \\cdot 10^2 \\cdot 10^7$<br><br>$= 2{,}8 \\cdot 10^{7 + 2}$<br><br>$= 2{,}8 \\cdot 10^9$<br><br><em>Vanlig feil:</em> å skrive $280\\cdot 10^7$ som svar. På standardform skal tallet foran tierpotensen ligge mellom $1$ og $10$: $2{,}8\\cdot 10^9$.<br><br><strong>Svar:</strong> I løpet av $80$ år slår hjertet omtrent $2{,}8 \\cdot 10^9$ ganger."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.78",
                         "tittel": "Oppgave 1.78",
-                        "tekst": "Massen til et elektron er ca. $9{,}1 \\cdot 10^{-31}$ kg. Gjør om dette tallet til gram, og oppgi svaret på standardform.",
+                        "tekst": "Massen til et elektron er ca. $9{,}1 \\cdot 10^{-31}$ kg. Skriv massen i gram på standardform.",
                         "bilde": null,
                         "hint": "$1$ kg er $10^3$ gram.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal gjøre om fra kilogram (kg) til gram (g).<br><br>Vi vet at $1 \\text{ kg} = 1000 \\text{ g} = 10^3 \\text{ g}$.<br><br>For å gjøre om fra kilogram til gram må vi multiplisere massen med $10^3$:<br><br>$9{,}1 \\cdot 10^{-31} \\text{ kg} \\cdot 10^3 \\text{ g/kg}$",
-                            "$= 9{,}1 \\cdot 10^{-31} \\cdot 10^3 \\text{ g}$ (setter sammen uttrykket)<br><br>$= 9{,}1 \\cdot 10^{-31 + 3} \\text{ g}$ (bruker regneregelen for multiplikasjon av potenser med samme grunntall: vi adderer eksponentene)<br><br>$= 9{,}1 \\cdot 10^{-28} \\text{ g}$ (forenkler eksponenten)<br><br>Svaret er allerede på standardform fordi $9{,}1$ er mellom $1$ og $10$.<br><br><strong>Svar:</strong> $9{,}1 \\cdot 10^{-28} \\text{ g}$"
+                            "$= 9{,}1 \\cdot 10^{-31} \\cdot 10^3 \\text{ g}$ (setter sammen uttrykket)<br><br>$= 9{,}1 \\cdot 10^{-31 + 3} \\text{ g}$ (bruker regneregelen for multiplikasjon av potenser med samme grunntall: vi adderer eksponentene)<br><br>$= 9{,}1 \\cdot 10^{-28} \\text{ g}$ (forenkler eksponenten)<br><br>Svaret er allerede på standardform fordi $9{,}1$ er mellom $1$ og $10$.<br><br><em>Vanlig feil:</em> å dele på $1000$ i stedet for å gange. Det går $1000$ g på $1$ kg, så tallet i gram blir større: $9{,}1\\cdot 10^{-28}$ g.<br><br><strong>Svar:</strong> $9{,}1 \\cdot 10^{-28} \\text{ g}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.79",
                         "tittel": "Oppgave 1.79",
-                        "tekst": "Avstanden fra jorda til sola er omtrent $1{,}5 \\cdot 10^{11}$ meter. Lysets hastighet er ca. $3{,}0 \\cdot 10^8$ m/s. Hvor mange sekunder bruker lyset fra sola til jorda?",
+                        "tekst": "Avstanden fra jorda til sola er omtrent $1{,}5 \\cdot 10^{11}$ meter. Lysets hastighet er ca. $3{,}0 \\cdot 10^8$ m/s. Hvor mange sekunder bruker lyset fra sola til jorda? Hvor mange minutter er det?",
                         "bilde": null,
                         "hint": "Bruk formelen for tid: $t = \\frac{s}{v}$ (tid = strekning delt på fart).",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal finne tiden ($t$) lyset bruker, gitt strekningen ($s$) og farten ($v$).<br><br>Formelen for tid er:<br>$$ t = \\frac{s}{v} $$<br><br>Vi setter inn de oppgitte verdiene ($s = 1{,}5 \\cdot 10^{11}$ m og $v = 3{,}0 \\cdot 10^8$ m/s):<br><br>$$ t = \\frac{1.5 \\cdot 10^{11}}{3.0 \\cdot 10^8} $$<br><br>$$= \\frac{1.5}{3.0} \\cdot \\frac{10^{11}}{10^8} $$ (skiller tall og potenser for å regne ut hver for seg)",
-                            "$$= 0{,}5 \\cdot 10^{11 - 8} $$ (utfører divisjonen $1{,}5 / 3{,}0 = 0{,}5$ og bruker potensregelen $\\frac{a^n}{a^m} = a^{n-m}$)<br><br>$$= 0{,}5 \\cdot 10^3 $$ (forenkler eksponenten)<br><br>Dette gir oss svaret på standardform hvis vi vil:<br>$0{,}5 \\cdot 10^3 = 5 \\cdot 10^{-1} \\cdot 10^3 = 5 \\cdot 10^2$<br><br>Eller som et vanlig desimaltall:<br>$0{,}5 \\cdot 10^3 = 0{,}5 \\cdot 1000 = 500$<br><br><strong>Svar:</strong> Lyset bruker $500$ sekunder."
+                            "$$= 0{,}5 \\cdot 10^{11 - 8} $$ (utfører divisjonen $1{,}5 / 3{,}0 = 0{,}5$ og bruker potensregelen $\\frac{a^n}{a^m} = a^{n-m}$)<br><br>$$= 0{,}5 \\cdot 10^3 $$ (forenkler eksponenten)<br><br>Dette gir oss svaret på standardform hvis vi vil:<br>$0{,}5 \\cdot 10^3 = 5 \\cdot 10^{-1} \\cdot 10^3 = 5 \\cdot 10^2$<br><br>Eller som et vanlig desimaltall:<br>$0{,}5 \\cdot 10^3 = 0{,}5 \\cdot 1000 = 500$<br><br><em>Vanlig feil:</em> å gange avstanden med farten. Tid er strekning delt på fart.<br><br><strong>Svar:</strong> Lyset bruker $500$ sekunder.<br>I minutter: $\\dfrac{500}{60}\\approx 8{,}3$ minutter."
                         ],
                         "starter": ""
                     },
@@ -1060,25 +1060,25 @@ export const fagsok = [
                         "tittel": "Oppgave 1.80",
                         "tekst": "Hvor mange gjeldende siffer har disse tallene?<br><strong>a)</strong> $4{,}50$<br><strong>b)</strong> $0{,}007$<br><strong>c)</strong> $1{,}002$",
                         "bilde": null,
-                        "hint": "Nuller på slutten av et desimaltall teller som gjeldende siffer. Nuller foran det første tallet over null teller *ikke*.",
+                        "hint": "Nuller på slutten av et desimaltall teller som gjeldende siffer. Nuller foran det første tallet over null teller <em>ikke</em>.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$4{,}50$ har tre siffer, og siden nullen står på slutten av et desimaltall betyr det at tallet er målt med en nøyaktighet på to desimaler. Nullen er derfor gjeldende.<br><strong>Svar:</strong> 3 gjeldende siffer.",
                             "<strong>b)</strong><br>$0{,}007$ har bare ett tall som ikke er null. Nullene foran 7-tallet angir bare størrelsesordenen, og teller ikke som gjeldende siffer.<br><strong>Svar:</strong> 1 gjeldende siffer.",
-                            "<strong>c)</strong><br>$1{,}002$ har tall på begge sider av nullene. Nuller mellom to gjeldende siffer er alltid gjeldende. <br><strong>Svar:</strong> 4 gjeldende siffer."
+                            "<strong>c)</strong><br>$1{,}002$ har tall på begge sider av nullene. Nuller mellom to gjeldende siffer er alltid gjeldende.<br><br><em>Vanlig feil:</em> å telle nullene foran det første sifferet som ikke er null. I $0{,}007$ er bare $7$ gjeldende siffer.<br><br><strong>Svar:</strong> 4 gjeldende siffer."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.81",
                         "tittel": "Oppgave 1.81",
-                        "tekst": "Du måler lengden av et rom til $4{,}3$ meter, og bredden til $3{,}25$ meter. <br>Regn ut arealet og oppgi svaret med riktig antall gjeldende siffer.",
+                        "tekst": "Et rom er målt til $4{,}3$ m langt og $3{,}25$ m bredt.<br>Regn ut arealet av gulvet. Oppgi svaret med riktig antall gjeldende siffer.",
                         "bilde": null,
-                        "hint": "Ved multiplikasjon skal svaret ha like mange gjeldende siffer som det tallet i regnestykket som har *færrest* gjeldende siffer.",
+                        "hint": "Ved multiplikasjon skal svaret ha like mange gjeldende siffer som det tallet i regnestykket som har <em>færrest</em> gjeldende siffer.",
                         "fasit": null,
                         "fasitSteg": [
                             "Arealet av et rektangel er lengde ganger bredde:<br>$A = 4{,}3 \\text{ m} \\cdot 3{,}25 \\text{ m} = 13{,}975 \\text{ m}^2$<br><br>Nå må vi runde av svaret. Regelen for multiplikasjon sier at svaret ikke kan oppgis med større nøyaktighet (flere gjeldende siffer) enn den mest unøyaktige faktoren.<br>- $4{,}3$ har <strong>2</strong> gjeldende siffer.<br>- $3{,}25$ har <strong>3</strong> gjeldende siffer.",
-                            "Dette betyr at svaret vårt kun kan ha <strong>2</strong> gjeldende siffer.<br>Vi runder av $13{,}975$ til to siffer, noe som gir $14$.<br><br><strong>Svar:</strong> Arealet er $14 \\text{ m}^2$."
+                            "Dette betyr at svaret vårt kun kan ha <strong>2</strong> gjeldende siffer.<br>Vi runder av $13{,}975$ til to siffer, noe som gir $14$.<br><br><em>Vanlig feil:</em> å oppgi alle sifrene fra kalkulatoren, $13{,}975$ m$^2$. Målingen med færrest gjeldende siffer har to, så svaret skal ha to: $14$ m$^2$.<br><br><strong>Svar:</strong> Arealet er $14 \\text{ m}^2$."
                         ],
                         "starter": ""
                     }
@@ -1087,8 +1087,8 @@ export const fagsok = [
                     {
                         "sporsmal": "Hva er formatet for et tall skrevet på standardform?",
                         "alternativer": [
-                            "$a \\cdot 10^n$, hvor $1 \\le a < 10$",
-                            "$a \\cdot 10^n$, hvor $0 \\le a < 100$",
+                            "$a \\cdot 10^n$, hvor $1 \\le a\\lt 10$",
+                            "$a \\cdot 10^n$, hvor $0 \\le a\\lt 100$",
                             "$a + 10^n$, hvor $a$ er et desimaltall",
                             "$a \\cdot n^{10}$"
                         ],
@@ -1221,46 +1221,46 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Vi vurderer påstanden $x = 5 \\quad \\square \\quad x^2 = 25$<br><br>Hvis $x = 5$, vil $x^2 = 5^2 = 25$ (Påstanden gjelder mot høyre)<br><br>Hvis $x^2 = 25$, kan $x = \\sqrt{25} = 5$ eller $x = -\\sqrt{25} = -5$ (Påstanden gjelder ikke nødvendigvis mot venstre)<br><br>Siden det bare er sant den ene veien, bruker vi implikasjonspil mot høyre.<br><br><strong>Svar:</strong> $x = 5 \\Rightarrow x^2 = 25$",
                             "<strong>b)</strong> <br>Vi vurderer påstanden: Trekant $ABC$ er likesidet $\\quad \\square \\quad$ Trekant $ABC$ er likebeint.<br><br>En likesidet trekant har 3 like sider, og oppfyller da kravet for å være likebeint (som er minst to like sider). (Påstanden gjelder mot høyre)<br><br>En likebeint trekant har minst to like sider, men trenger ikke ha tre like sider. (Påstanden gjelder ikke mot venstre)<br><br>Siden det bare er sant den ene veien, bruker vi implikasjonspil mot høyre.<br><br><strong>Svar:</strong> Trekant $ABC$ er likesidet $\\Rightarrow$ Trekant $ABC$ er likebeint.",
-                            "<strong>c)</strong> <br>Vi vurderer påstanden $x + 3 = 7 \\quad \\square \\quad 2x = 8$<br><br>Vi løser første likning:<br>$x + 3 = 7$<br><br>$x = 7 - 3$ (flytt $3$ til høyre)<br><br>$x = 4$<br><br>Vi løser andre likning:<br>$2x = 8$<br><br>$x = \\frac{8}{2}$ (del på $2$)<br><br>$x = 4$<br><br>Siden begge likningene gir nøyaktig samme løsning ($x = 4$), medfører de hverandre. De er ekvivalente.<br><br><strong>Svar:</strong> $x + 3 = 7 \\Leftrightarrow 2x = 8$"
+                            "<strong>c)</strong> <br>Vi vurderer påstanden $x + 3 = 7 \\quad \\square \\quad 2x = 8$<br><br>Vi løser første likning:<br>$x + 3 = 7$<br><br>$x = 7 - 3$ (flytt $3$ til høyre)<br><br>$x = 4$<br><br>Vi løser andre likning:<br>$2x = 8$<br><br>$x = \\frac{8}{2}$ (del på $2$)<br><br>$x = 4$<br><br>Siden begge likningene gir nøyaktig samme løsning ($x = 4$), medfører de hverandre. De er ekvivalente.<br><br><em>Vanlig feil:</em> å bruke $\\Leftrightarrow$ i a). Fra $x^2=25$ følger ikke $x=5$, fordi $x=-5$ også gir $25$.<br><br><strong>Svar:</strong> $x + 3 = 7 \\Leftrightarrow 2x = 8$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.89",
                         "tittel": "Oppgave 1.89",
-                        "tekst": "Bevis med et moteksempel at følgende påstand er usann: «For alle reelle tall $x$, gjelder det at $x^2 > x$».",
+                        "tekst": "Vis med et moteksempel at påstanden er usann: «For alle reelle tall $x$ er $x^2 \\gt x$.»",
                         "bilde": null,
-                        "hint": "Test påstanden med et desimaltall mellom $0$ og $1$, for eksempel $0.5$.",
+                        "hint": "Prøv et tall mellom $0$ og $1$, for eksempel $x=0{,}5$.",
                         "fasit": null,
                         "fasitSteg": [
-                            "Vi skal motbevise påstanden om at $x^2 > x$ for alle reelle tall. <br><br>For å motbevise påstanden, trenger vi bare å finne ett tall (et moteksempel) der ulikheten ikke stemmer.<br><br>Vi velger å teste for $x = 0.5$:<br><br>$(0.5)^2 > 0.5$ (sett inn $x = 0.5$)",
-                            "$0.5 \\cdot 0.5 > 0.5$ (skriv ut kvadratet)<br><br>$0.25 > 0.5$ (regn ut venstre side)<br><br>Dette stemmer åpenbart ikke, siden $0.25$ er mindre enn $0.5$. <br><br><strong>Svar:</strong> Vi har funnet et moteksempel ($x = 0.5$) som gjør at $x^2 > x$ blir $0.25 > 0.5$. Påstanden er dermed usann."
+                            "For å vise at en «for alle»-påstand er usann, holder det å finne ett tall der den ikke stemmer. Det kalles et moteksempel.<br><br>Vi prøver $x = 0{,}5$:<br><br>$x^2 = 0{,}5^2 = 0{,}25$ (gang $0{,}5$ med seg selv)",
+                            "Nå sammenligner vi med $x$:<br><br>$0{,}25 \\lt 0{,}5$, altså er $x^2 \\lt x$ for $x=0{,}5$.<br><br>Ulikheten $x^2 \\gt x$ stemmer altså ikke for dette tallet.<br><br><em>Vanlig feil:</em> å vise at påstanden stemmer for noen tall, for eksempel $x=3$. Ett tall som gjør påstanden usann, er nok til å motbevise den.<br><br><strong>Svar:</strong> $x=0{,}5$ er et moteksempel, fordi $0{,}5^2=0{,}25$ er mindre enn $0{,}5$. Påstanden er usann. (Også $x=0$ og $x=1$ er moteksempler, fordi da er $x^2=x$.)"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.90",
                         "tittel": "Oppgave 1.90",
-                        "tekst": "Vurder påstanden: \"Dersom $n$ er et primtall, så vil også $n + 2$ være et primtall.\" Finn et moteksempel som beviser at påstanden er feil.",
+                        "tekst": "Påstand: «Hvis $n$ er et primtall, er også $n + 2$ et primtall.» Finn et moteksempel som viser at påstanden er usann.",
                         "bilde": null,
                         "hint": "Et primtall er et naturlig tall større enn $1$ som kun kan deles på $1$ og seg selv. Prøv å sette inn primtallet $7$.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal finne et moteksempel som beviser at påstanden \"Dersom $n$ er et primtall, så vil også $n + 2$ være et primtall\" er feil.<br><br>Vi tester med primtallet $n = 7$:<br><br>$n + 2$",
-                            "$7 + 2 = 9$ (regn ut uttrykket)<br><br>Vi må nå vurdere om $9$ er et primtall. <br>Et primtall kan kun deles på $1$ og seg selv. Tallet $9$ kan deles på $3$ ($3 \\cdot 3 = 9$), og er dermed ikke et primtall.<br><br>Siden $n = 7$ er et primtall, men $n + 2 = 9$ ikke er det, har vi funnet et moteksempel som motbeviser påstanden.<br><br><strong>Svar:</strong> Et moteksempel er $n = 7$, fordi $7 + 2 = 9$, og $9$ er ikke et primtall."
+                            "$7 + 2 = 9$ (regn ut uttrykket)<br><br>Vi må nå vurdere om $9$ er et primtall. <br>Et primtall kan kun deles på $1$ og seg selv. Tallet $9$ kan deles på $3$ ($3 \\cdot 3 = 9$), og er dermed ikke et primtall.<br><br>Siden $n = 7$ er et primtall, men $n + 2 = 9$ ikke er det, har vi funnet et moteksempel som motbeviser påstanden.<br><br><em>Vanlig feil:</em> å vise eksempler der påstanden stemmer, som $n=3$ og $n=5$. Det beviser ingenting. Ett moteksempel, som $n=7$, er nok.<br><br><strong>Svar:</strong> Et moteksempel er $n = 7$, fordi $7 + 2 = 9$, og $9$ er ikke et primtall."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.91",
                         "tittel": "Oppgave 1.91",
-                        "tekst": "Et oddetall kan skrives som $2k + 1$ og et partall kan skrives som $2m$, der $k$ og $m$ er heltall. <br><br>Bruk algebra til å føre et direkte bevis for at summen av et oddetall og et partall alltid resulterer i et oddetall.",
+                        "tekst": "Et oddetall kan skrives som $2k + 1$ og et partall kan skrives som $2m$, der $k$ og $m$ er heltall. <br><br>Bevis at summen av et oddetall og et partall alltid er et oddetall.",
                         "bilde": null,
                         "hint": "Legg uttrykkene sammen og prøv å faktorisere ut tallet $2$.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal bevise at: oddetall + partall = oddetall<br><br>Vi vet at:<br>Oddetall = $2k + 1$<br>Partall = $2m$<br><br>Vi setter opp summen av dem:<br>$(2k + 1) + 2m$<br><br>$2k + 2m + 1$ (omorganiser leddene for å samle de som inneholder $2$)",
-                            "$2(k + m) + 1$ (faktoriser ut $2$ fra de to første leddene)<br><br>Siden $k$ og $m$ er heltall, må summen av dem ($k + m$) også være et heltall. La oss kalle dette nye heltallet for $c$.<br><br>Dette gir oss uttrykket:<br>$2c + 1$ (sett inn variabelen $c$)<br><br>Et hvilket som helst heltall multiplisert med $2$, pluss $1$, er den matematiske definisjonen på et oddetall. Beviset er dermed fullført.<br><br><strong>Svar:</strong> $(2k + 1) + 2m = 2(k + m) + 1$. Siden $k+m$ er et heltall, er $2(k+m)+1$ per definisjon et oddetall."
+                            "$2(k + m) + 1$ (faktoriser ut $2$ fra de to første leddene)<br><br>Siden $k$ og $m$ er heltall, må summen av dem ($k + m$) også være et heltall. La oss kalle dette nye heltallet for $c$.<br><br>Dette gir oss uttrykket:<br>$2c + 1$ (sett inn variabelen $c$)<br><br>Et hvilket som helst heltall multiplisert med $2$, pluss $1$, er den matematiske definisjonen på et oddetall. Beviset er dermed fullført.<br><br><em>Vanlig feil:</em> å bruke samme bokstav for begge tallene, $2k+1$ og $2k$. Da beviser du bare påstanden for to tall som følger etter hverandre.<br><br><strong>Svar:</strong> $(2k + 1) + 2m = 2(k + m) + 1$. Siden $k+m$ er et heltall, er $2(k+m)+1$ per definisjon et oddetall."
                         ],
                         "starter": ""
                     },
@@ -1273,7 +1273,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Uttrykket <code>tall % i == 0</code> bruker modulo-operatoren (<code>%</code>). Modulo gir oss <strong>resten</strong> etter en divisjon.<br>Når <code>tall % i == 0</code>, betyr det at <code>tall</code> kan deles på <code>i</code> uten at vi får en rest. Det betyr at <code>i</code> er en faktor (divisor) til <code>tall</code>. Hvis vi finner en faktor, betyr det at tallet ikke er et primtall (siden et primtall bare kan deles på 1 og seg selv).<br><br><strong>Svar:</strong> Det sjekker om <code>tall</code> er delelig med <code>i</code> uten å gi en rest, altså om <code>i</code> er en faktor i tallet.",
-                            "<strong>b)</strong><br>Man trenger ikke å sjekke alle tall opp til <code>tall</code>. Faktorer opptrer alltid i par, og det største tallet man trenger å sjekke er <strong>kvadratroten</strong> av tallet man sjekker.<br>For eksempel, hvis vi sjekker 36, er kvadratroten 6 ($6 \\cdot 6 = 36$). Hver faktor større enn 6 vil ha en partner som er mindre enn 6. Finner vi ingen faktorer opp til kvadratroten, vet vi med sikkerhet at tallet er et primtall.<br><br>Vi kan forbedre løkken i Python ved å importere <code>math</code>-modulen og bare sjekke opp til kvadratroten (<code>int()</code> kutter bort desimalene, altså runder ned, så vi legger til 1 for at <code>range</code> skal få med seg selve rottallet).<br><br><pre class=\"prog-code\"><code>import math<br><br>def er_primtall(tall):<br>    if tall &lt;= 1:<br>        return False<br>    <br>    grense = int(math.sqrt(tall)) + 1<br>    for i in range(2, grense):<br>        if tall % i == 0:<br>            return False<br>            <br>    return True</code></pre><br><br><strong>Svar:</strong> Man trenger bare å sjekke opp til kvadratroten av tallet. Løkken kan forbedres ved å endre den til <code>range(2, int(math.sqrt(tall)) + 1)</code>."
+                            "<strong>b)</strong><br>Man trenger ikke å sjekke alle tall opp til <code>tall</code>. Faktorer opptrer alltid i par, og det største tallet man trenger å sjekke er <strong>kvadratroten</strong> av tallet man sjekker.<br>For eksempel, hvis vi sjekker 36, er kvadratroten 6 ($6 \\cdot 6 = 36$). Hver faktor større enn 6 vil ha en partner som er mindre enn 6. Finner vi ingen faktorer opp til kvadratroten, vet vi med sikkerhet at tallet er et primtall.<br><br>Vi kan forbedre løkken i Python ved å importere <code>math</code>-modulen og bare sjekke opp til kvadratroten (<code>int()</code> kutter bort desimalene, altså runder ned, så vi legger til 1 for at <code>range</code> skal få med seg selve rottallet).<br><br><pre class=\"prog-code\"><code>import math<br><br>def er_primtall(tall):<br>    if tall &lt;= 1:<br>        return False<br>    <br>    grense = int(math.sqrt(tall)) + 1<br>    for i in range(2, grense):<br>        if tall % i == 0:<br>            return False<br>            <br>    return True</code></pre><br><br><em>Vanlig feil:</em> å la løkka gå til <code>range(2, int(math.sqrt(tall)))</code> uten <code>+ 1</code>. Da blir selve kvadratroten ikke testet, og et tall som $49$ regnes som primtall.<br><br><strong>Svar:</strong> Man trenger bare å sjekke opp til kvadratroten av tallet. Løkken kan forbedres ved å endre den til <code>range(2, int(math.sqrt(tall)) + 1)</code>."
                         ],
                         "starter": ""
                     }
@@ -1288,7 +1288,7 @@ export const fagsok = [
                             "Tilnærmet lik"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "Symbolet $\\Rightarrow$ leses som 'medfører' og kalles implikasjon. Det betyr at hvis det første utsagnet er sant, så må det andre også være sant."
+                        "forklaring": "Symbolet $\\Rightarrow$ leses som «medfører» og kalles implikasjon. Det betyr at hvis det første utsagnet er sant, så må det andre også være sant."
                     },
                     {
                         "sporsmal": "Hva betyr symbolet $\\Leftrightarrow$?",
@@ -1299,10 +1299,10 @@ export const fagsok = [
                             "Snitt"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "Symbolet $\\Leftrightarrow$ leses som 'er ekvivalent med'. Det betyr at begge utsagnene betyr nøyaktig det samme (implikasjonen går begge veier)."
+                        "forklaring": "Symbolet $\\Leftrightarrow$ leses som «er ekvivalent med». Det betyr at begge utsagnene betyr nøyaktig det samme (implikasjonen går begge veier)."
                     },
                     {
-                        "sporsmal": "Hvis utsagn P er 'x = 3' og utsagn Q er '$x^2 = 9$', hvilken relasjon er riktig?",
+                        "sporsmal": "Utsagn $P$ er «$x = 3$», og utsagn $Q$ er «$x^2 = 9$». Hvilken sammenheng er riktig?",
                         "alternativer": [
                             "P $\\Rightarrow$ Q",
                             "Q $\\Rightarrow$ P",
@@ -1324,7 +1324,7 @@ export const fagsok = [
                         "forklaring": "For å bevise at en generell påstand er falsk, holder det å finne ett tilfelle der den ikke stemmer. Dette kalles et moteksempel."
                     },
                     {
-                        "sporsmal": "Finn moteksempelet til påstanden: 'Alle primtall er oddetall'.",
+                        "sporsmal": "Hvilket tall er et moteksempel til påstanden «Alle primtall er oddetall»?",
                         "alternativer": [
                             "1",
                             "2",
@@ -1357,7 +1357,7 @@ export const fagsok = [
                         "forklaring": "Et direkte bevis går ut på å vise at $A \\Rightarrow B$ ved å bruke logiske steg og kjente regler fra A til B."
                     },
                     {
-                        "sporsmal": "Vurder: P: 'Du er i Oslo'. Q: 'Du er i Norge'. Hva er sant?",
+                        "sporsmal": "$P$: «Du er i Oslo». $Q$: «Du er i Norge». Hva er riktig?",
                         "alternativer": [
                             "P $\\Rightarrow$ Q",
                             "Q $\\Rightarrow$ P",
@@ -1368,7 +1368,7 @@ export const fagsok = [
                         "forklaring": "Hvis du er i Oslo, er du i Norge (P $\\Rightarrow$ Q). Du kan være i Norge uten å være i Oslo (f.eks. i Bergen), så Q $\\Rightarrow$ P er feil."
                     },
                     {
-                        "sporsmal": "Hva betyr uttrykket 'Hvis A, så B' i matematikk?",
+                        "sporsmal": "Hva betyr «Hvis A, så B» i matematikken?",
                         "alternativer": [
                             "A og B er alltid sanne samtidig",
                             "B er en forutsetning for A",
@@ -1376,7 +1376,7 @@ export const fagsok = [
                             "A $\\Leftrightarrow$ B"
                         ],
                         "riktigSvar": 2,
-                        "forklaring": "'Hvis A, så B' er den vanlige måten å lese en implikasjon A $\\Rightarrow$ B på i dagligtale."
+                        "forklaring": "«Hvis A, så B» er den vanlige måten å lese implikasjonen A $\\Rightarrow$ B på."
                     },
                     {
                         "sporsmal": "Hvilken logisk slutning kan trekkes hvis vi vet at P $\\Rightarrow$ Q, og at P er usann?",
@@ -1387,10 +1387,10 @@ export const fagsok = [
                             "Q må være et primtall"
                         ],
                         "riktigSvar": 2,
-                        "forklaring": "Hvis P er falsk, gir ikke implikasjonen P $\\Rightarrow$ Q oss noen informasjon om Q. (F.eks: 'Hvis det regner, blir bakken våt'. Bakken kan bli våt av andre grunner, selv om det ikke regner)."
+                        "forklaring": "Hvis P er falsk, gir ikke implikasjonen P $\\Rightarrow$ Q oss noen informasjon om Q. (F.eks: «Hvis det regner, blir bakken våt». Bakken kan bli våt av andre grunner, selv om det ikke regner)."
                     },
                     {
-                        "sporsmal": "I et bevis for at 'summen av to partall er et partall', hva er et lurt sted å starte?",
+                        "sporsmal": "Du skal bevise at summen av to partall er et partall. Hvordan bør du starte?",
                         "alternativer": [
                             "Prøv med tallene 2 og 4",
                             "Skriv de to partallene som $2n$ og $2m$",
@@ -1426,7 +1426,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$-\\dfrac{1}{2}$ er en brøk, ikke et heltall, så $-\\dfrac{1}{2} \\notin \\mathbb{Z}$.<br><br>$\\sqrt{16} = 4$, og $4$ er et naturlig tall, så $\\sqrt{16} \\in \\mathbb{N}$.<br><br>$0{,}75 = \\dfrac{3}{4}$, som er en brøk av to heltall, så $0{,}75 \\in \\mathbb{Q}$.<br><br><strong>Svar:</strong> $\\notin$ · $\\in$ · $\\in$",
                             "<strong>b)</strong><br>$\\mathbb{N}$ er mengden av <strong>naturlige tall</strong> (de positive heltallene, uten $0$): $1, 2, 3, \\ldots$<br><br>$\\mathbb{Z}$ er mengden av <strong>hele tall</strong>, som også inkluderer null og de negative: $\\ldots, -2, -1, 0, 1, 2, \\ldots$<br><br>Altså: alle naturlige tall er hele tall, men $\\mathbb{Z}$ er «større» fordi den også inneholder $0$ og negative tall.<br><br><strong>Svar:</strong> $\\mathbb{N}$ er de naturlige (positive) tallene; $\\mathbb{Z}$ er alle hele tall, inkludert negative og $0$.",
-                            "<strong>c)</strong><br>Et tall i $\\mathbb{R}$ men ikke i $\\mathbb{Q}$ er et <strong>irrasjonalt tall</strong>, for eksempel $\\sqrt{2}$ eller $\\pi$.<br><br>$\\sqrt{2}$ kan ikke skrives som brøk $\\dfrac{p}{q}$ der $p$ og $q$ er heltall og $q \\neq 0$. Derfor ligger $\\sqrt{2}$ i $\\mathbb{R}$, men ikke i $\\mathbb{Q}$.<br><br><strong>Svar:</strong> F.eks. $\\sqrt{2}$ (eller $\\pi$) — irrasjonalt tall som ikke kan skrives som brøk av to heltall."
+                            "<strong>c)</strong><br>Et tall i $\\mathbb{R}$ men ikke i $\\mathbb{Q}$ er et <strong>irrasjonalt tall</strong>, for eksempel $\\sqrt{2}$ eller $\\pi$.<br><br>$\\sqrt{2}$ kan ikke skrives som brøk $\\dfrac{p}{q}$ der $p$ og $q$ er heltall og $q \\neq 0$. Derfor ligger $\\sqrt{2}$ i $\\mathbb{R}$, men ikke i $\\mathbb{Q}$.<br><br><em>Vanlig feil:</em> å tro at $\\sqrt{16}$ ikke er et naturlig tall fordi det står et rottegn. $\\sqrt{16}=4$.<br><br><strong>Svar:</strong> F.eks. $\\sqrt{2}$ (eller $\\pi$) — irrasjonalt tall som ikke kan skrives som brøk av to heltall."
                         ],
                         "starter": ""
                     },
@@ -1440,7 +1440,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Først parentes: $3 + 1 = 4$<br><br>Deretter potens: $4^2 = 16$<br><br>Til slutt: $8 - 16 = -8$<br><br><strong>Svar:</strong> $-8$",
                             "<strong>b)</strong><br>$(-4)^2 = 16$ (negativ base i annen potens gir positivt tall)<br><br>$2 \\cdot 16 = 32$<br><br>$(-3)^3 = -27$ (negativ base i oddetallspotens forblir negativ)<br><br>$32 - (-27) = 32 + 27 = 59$<br><br><strong>Svar:</strong> $59$",
-                            "<strong>c)</strong><br>Teller: $(-2)^3 = -8$ og $2^2 = 4$<br><br>$-8 - 4 = -12$<br><br>$\\dfrac{-12}{2} = -6$<br><br><strong>Svar:</strong> $-6$"
+                            "<strong>c)</strong><br>Teller: $(-2)^3 = -8$ og $2^2 = 4$<br><br>$-8 - 4 = -12$<br><br>$\\dfrac{-12}{2} = -6$<br><br><em>Vanlig feil:</em> å regne $(-3)^3=27$. Oddetallseksponent gir negativt svar: $(-3)^3=-27$, og $-(-27)=+27$.<br><br><strong>Svar:</strong> $-6$"
                         ],
                         "starter": ""
                     },
@@ -1454,21 +1454,21 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Differansene mellom leddene:<br>$8 - 5 = 3$<br>$12 - 8 = 4$<br>$17 - 12 = 5$<br>$23 - 17 = 6$<br><br>Neste differanse er $7$, deretter $8$:<br>$23 + 7 = 30$<br>$30 + 8 = 38$<br><br><strong>Svar:</strong> $30$ og $38$",
                             "<strong>b)</strong><br>Hvert ledd øker med et tall som er $1$ større enn forrige økning. Differansene er $3, 4, 5, 6, \\ldots$ — altså påfølgende hele tall som starter på $3$.<br><br><strong>Svar:</strong> Differansen mellom leddene øker med $1$ for hvert steg (starter på $+3$).",
-                            "<strong>c)</strong><br>Første ledd er $5$. For å komme til ledd $n$ legger vi til differansene $3 + 4 + \\ldots + (n+1)$.<br><br>Summen av differansene fra ledd $1$ til ledd $n$ er:<br>$\\sum_{k=1}^{n-1} (k + 2) = \\sum_{k=1}^{n-1} k + 2(n-1) = \\dfrac{(n-1)n}{2} + 2n - 2$<br><br>Da blir:<br>$a_n = 5 + \\dfrac{(n-1)n}{2} + 2n - 2 = \\dfrac{n^2 - n}{2} + 2n + 3 = \\dfrac{n^2 + 3n + 6}{2}$<br><br>Sjekk: $n=1$ gir $\\dfrac{1+3+6}{2} = 5$, $n=2$ gir $\\dfrac{4+6+6}{2} = 8$. Stemmer.<br><br><strong>Svar:</strong> $a_n = \\dfrac{n^2 + 3n + 6}{2}$"
+                            "<strong>c)</strong><br>Første ledd er $5$. For å komme til ledd $n$ legger vi til differansene $3 + 4 + \\ldots + (n+1)$.<br><br>Summen av differansene fra ledd $1$ til ledd $n$ er:<br>$\\sum_{k=1}^{n-1} (k + 2) = \\sum_{k=1}^{n-1} k + 2(n-1) = \\dfrac{(n-1)n}{2} + 2n - 2$<br><br>Da blir:<br>$a_n = 5 + \\dfrac{(n-1)n}{2} + 2n - 2 = \\dfrac{n^2 - n}{2} + 2n + 3 = \\dfrac{n^2 + 3n + 6}{2}$<br><br>Sjekk: $n=1$ gir $\\dfrac{1+3+6}{2} = 5$, $n=2$ gir $\\dfrac{4+6+6}{2} = 8$. Stemmer.<br><br><em>Vanlig feil:</em> å anta at differansen er fast. Differansene er $3, 4, 5, 6$, så formelen er av andre grad.<br><br><strong>Svar:</strong> $a_n = \\dfrac{n^2 + 3n + 6}{2}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.OP4",
                         "tittel": "Oppgave 4 — Primtall og delbarhet",
-                        "tekst": "<strong>a)</strong> Primtallsfaktoriser $120$.<br><br><strong>b)</strong> Bruk faktoriseringen til å finne SFF$(120, 84)$.<br><br><strong>c)</strong> Er $121$ et primtall? Begrunn uten å bare svare «ja/nei».",
+                        "tekst": "<strong>a)</strong> Primtallsfaktoriser $120$.<br><br><strong>b)</strong> Bruk faktoriseringen til å finne SFF$(120, 84)$.<br><br><strong>c)</strong> Er $121$ et primtall? Begrunn svaret.",
                         "bilde": null,
                         "hint": "Del på minste primtall til du bare har primtall igjen. SFF = produkt av felles primfaktorer med laveste eksponent.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$120 = 12 \\cdot 10 = (2^2 \\cdot 3) \\cdot (2 \\cdot 5) = 2^3 \\cdot 3 \\cdot 5$<br><br>Steg for steg:<br>$120 \\div 2 = 60$<br>$60 \\div 2 = 30$<br>$30 \\div 2 = 15$<br>$15 \\div 3 = 5$<br>$5 \\div 5 = 1$<br><br><strong>Svar:</strong> $120 = 2^3 \\cdot 3 \\cdot 5$",
                             "<strong>b)</strong><br>$84 = 2^2 \\cdot 3 \\cdot 7$<br><br>Felles primfaktorer: $2$ og $3$. Laveste eksponent for $2$ er $2$, for $3$ er $1$.<br><br>SFF$(120, 84) = 2^2 \\cdot 3 = 4 \\cdot 3 = 12$<br><br><strong>Svar:</strong> $12$",
-                            "<strong>c)</strong><br>$121 = 11 \\cdot 11 = 11^2$.<br><br>Siden $121$ har en positiv divisor forskjellig fra $1$ og seg selv (nemlig $11$), er $121$ <strong>ikke</strong> et primtall. Det er et kvadrattall.<br><br><strong>Svar:</strong> Nei — $121 = 11^2$, så tallet er ikke et primtall."
+                            "<strong>c)</strong><br>$121 = 11 \\cdot 11 = 11^2$.<br><br>Siden $121$ har en positiv divisor forskjellig fra $1$ og seg selv (nemlig $11$), er $121$ <strong>ikke</strong> et primtall. Det er et kvadrattall.<br><br><em>Vanlig feil:</em> å tro at $121$ er et primtall fordi det er oddetall og ikke delelig med $3$. $121=11\\cdot 11$.<br><br><strong>Svar:</strong> Nei — $121 = 11^2$, så tallet er ikke et primtall."
                         ],
                         "starter": ""
                     },
@@ -1477,12 +1477,12 @@ export const fagsok = [
                         "tittel": "Oppgave 5 — Brøk",
                         "tekst": "<strong>a)</strong> Regn ut $\\dfrac{2}{3} + \\dfrac{1}{6}$.<br><br><strong>b)</strong> Regn ut $\\dfrac{3}{4} \\cdot \\dfrac{8}{9}$.<br><br><strong>c)</strong> En tank er $\\dfrac{2}{5}$ full. Det tømmes $\\dfrac{1}{4}$ av innholdet. Hvilken brøkdel av tanken er igjen?",
                         "bilde": null,
-                        "hint": "I c): «$\\dfrac{1}{4}$ av innholdet» betyr $\\dfrac{1}{4}$ av det som *er i* tanken, ikke $\\dfrac{1}{4}$ av hele tanken.",
+                        "hint": "I c): «$\\dfrac{1}{4}$ av innholdet» betyr $\\dfrac{1}{4}$ av det som <em>er i</em> tanken, ikke $\\dfrac{1}{4}$ av hele tanken.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Fellesnevner $6$: $\\dfrac{2}{3} = \\dfrac{4}{6}$<br><br>$\\dfrac{4}{6} + \\dfrac{1}{6} = \\dfrac{5}{6}$<br><br><strong>Svar:</strong> $\\dfrac{5}{6}$",
                             "<strong>b)</strong><br>$\\dfrac{3}{4} \\cdot \\dfrac{8}{9} = \\dfrac{3 \\cdot 8}{4 \\cdot 9} = \\dfrac{24}{36} = \\dfrac{2}{3}$<br><br>(Eventuelt forkort før multiplikasjon: $4$ og $8$ gir $1$ og $2$; $3$ og $9$ gir $1$ og $3$: $\\dfrac{1}{1} \\cdot \\dfrac{2}{3} = \\dfrac{2}{3}$.)<br><br><strong>Svar:</strong> $\\dfrac{2}{3}$",
-                            "<strong>c)</strong><br>Tanken er $\\dfrac{2}{5}$ full. Vi tømmer $\\dfrac{1}{4}$ av *innholdet*, så andelen som blir igjen av innholdet er $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$.<br><br>Igjen av hele tanken: $\\dfrac{2}{5} \\cdot \\dfrac{3}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}$<br><br><strong>Svar:</strong> $\\dfrac{3}{10}$"
+                            "<strong>c)</strong><br>Tanken er $\\dfrac{2}{5}$ full. Vi tømmer $\\dfrac{1}{4}$ av <em>innholdet</em>, så andelen som blir igjen av innholdet er $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$.<br><br>Igjen av hele tanken: $\\dfrac{2}{5} \\cdot \\dfrac{3}{4} = \\dfrac{6}{20} = \\dfrac{3}{10}$<br><br><em>Vanlig feil:</em> i c) å regne $\\dfrac{2}{5}-\\dfrac{1}{4}$. Det er en fjerdedel av <em>innholdet</em> som tømmes, så det som er igjen, er $\\dfrac{3}{4}\\cdot\\dfrac{2}{5}$.<br><br><strong>Svar:</strong> $\\dfrac{3}{10}$"
                         ],
                         "starter": ""
                     },
@@ -1496,7 +1496,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$a^5 \\cdot a^{-2} = a^{5 + (-2)} = a^3$<br><br><strong>Svar:</strong> $a^3$",
                             "<strong>b)</strong><br>$(2x)^3 = 2^3 \\cdot x^3 = 8x^3$<br><br>Nevner: $2x^{-1} = 2 \\cdot \\dfrac{1}{x} = \\dfrac{2}{x}$<br><br>$\\dfrac{8x^3}{\\frac{2}{x}} = 8x^3 \\cdot \\dfrac{x}{2} = 4x^4$<br><br><strong>Svar:</strong> $4x^4$",
-                            "<strong>c)</strong><br>$(y^{-2})^3 = y^{-6}$<br><br>$y^{-6} \\cdot y^5 = y^{-6 + 5} = y^{-1} = \\dfrac{1}{y}$<br><br><strong>Svar:</strong> $\\dfrac{1}{y}$ (eller $y^{-1}$)"
+                            "<strong>c)</strong><br>$(y^{-2})^3 = y^{-6}$<br><br>$y^{-6} \\cdot y^5 = y^{-6 + 5} = y^{-1} = \\dfrac{1}{y}$<br><br><em>Vanlig feil:</em> i b) å glemme å opphøye $2$ i $(2x)^3$, slik at telleren blir $2x^3$ i stedet for $8x^3$.<br><br><strong>Svar:</strong> $\\dfrac{1}{y}$ (eller $y^{-1}$)"
                         ],
                         "starter": ""
                     },
@@ -1510,35 +1510,35 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$\\sqrt{50} = \\sqrt{25 \\cdot 2} = \\sqrt{25} \\cdot \\sqrt{2} = 5\\sqrt{2}$<br><br><strong>Svar:</strong> $5\\sqrt{2}$",
                             "<strong>b)</strong><br>$\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{12 \\cdot 3} = \\sqrt{36} = 6$<br><br>(Eventuelt: $\\sqrt{12} = 2\\sqrt{3}$, så $2\\sqrt{3} \\cdot \\sqrt{3} = 2 \\cdot 3 = 6$.)<br><br><strong>Svar:</strong> $6$",
-                            "<strong>c)</strong><br>$\\sqrt{28} = \\sqrt{4 \\cdot 7} = 2\\sqrt{7}$<br><br>$5\\sqrt{7} - 2\\sqrt{7} + 2\\sqrt{7} = (5 - 2 + 2)\\sqrt{7} = 5\\sqrt{7}$<br><br><strong>Svar:</strong> $5\\sqrt{7}$"
+                            "<strong>c)</strong><br>$\\sqrt{28} = \\sqrt{4 \\cdot 7} = 2\\sqrt{7}$<br><br>$5\\sqrt{7} - 2\\sqrt{7} + 2\\sqrt{7} = (5 - 2 + 2)\\sqrt{7} = 5\\sqrt{7}$<br><br><em>Vanlig feil:</em> å la $\\sqrt{28}$ stå. $\\sqrt{28}=2\\sqrt 7$, og da kan alle leddene trekkes sammen.<br><br><strong>Svar:</strong> $5\\sqrt{7}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.OP8",
                         "tittel": "Oppgave 8 — Standardform",
-                        "tekst": "<strong>a)</strong> Skriv $0{,}00048$ på standardform.<br><br><strong>b)</strong> Regn ut $4{,}0 \\cdot 10^5 + 3{,}0 \\cdot 10^4$. Oppgi svaret på standardform.<br><br><strong>c)</strong> Sett inn $>$, $=$ eller $<$: $6 \\cdot 10^{-2}$ _____ $0{,}06$",
+                        "tekst": "<strong>a)</strong> Skriv $0{,}00048$ på standardform.<br><br><strong>b)</strong> Regn ut $4{,}0 \\cdot 10^5 + 3{,}0 \\cdot 10^4$. Oppgi svaret på standardform.<br><br><strong>c)</strong> Sett inn $>$, $=$ eller $\\lt $: $6 \\cdot 10^{-2}$ _____ $0{,}06$",
                         "bilde": null,
-                        "hint": "Standardform: $a \\cdot 10^n$ der $1 \\le |a| < 10$. Ved addisjon: lag like eksponenter først.",
+                        "hint": "Standardform: $a \\cdot 10^n$ der $1 \\le |a|\\lt 10$. Ved addisjon: lag like eksponenter først.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$0{,}00048 = 4{,}8 \\cdot 10^{-4}$<br>(komma flyttes $4$ plasser til høyre)<br><br><strong>Svar:</strong> $4{,}8 \\cdot 10^{-4}$",
                             "<strong>b)</strong><br>$4{,}0 \\cdot 10^5 = 40 \\cdot 10^4$<br><br>$40 \\cdot 10^4 + 3{,}0 \\cdot 10^4 = 43 \\cdot 10^4 = 4{,}3 \\cdot 10^5$<br><br><strong>Svar:</strong> $4{,}3 \\cdot 10^5$",
-                            "<strong>c)</strong><br>$6 \\cdot 10^{-2} = 0{,}06$<br><br>Altså $6 \\cdot 10^{-2} = 0{,}06$<br><br><strong>Svar:</strong> $=$"
+                            "<strong>c)</strong><br>$6 \\cdot 10^{-2} = 0{,}06$<br><br>Altså $6 \\cdot 10^{-2} = 0{,}06$<br><br><em>Vanlig feil:</em> i b) å legge sammen $4{,}0+3{,}0$ og beholde én av tierpotensene. Gjør eksponentene like først: $3{,}0\\cdot 10^4=0{,}3\\cdot 10^5$.<br><br><strong>Svar:</strong> $=$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "1.OP9",
                         "tittel": "Oppgave 9 — Intervall",
-                        "tekst": "<strong>a)</strong> Skriv $-3 \\le x < 2$ som intervall.<br><br><strong>b)</strong> Skriv intervallet $\\langle 0, 5]$ som ulikhet.<br><br><strong>c)</strong> Sett inn $\\in$ eller $\\notin$: $5$ _____ $\\langle 1, 5\\rangle$ · $5$ _____ $[1, 5]$",
+                        "tekst": "<strong>a)</strong> Skriv $-3 \\le x\\lt 2$ som intervall.<br><br><strong>b)</strong> Skriv intervallet $\\langle 0, 5]$ som ulikhet.<br><br><strong>c)</strong> Sett inn $\\in$ eller $\\notin$: $5$ _____ $\\langle 1, 5\\rangle$ · $5$ _____ $[1, 5]$",
                         "bilde": null,
-                        "hint": "$[a, b]$ inkluderer endepunktene, $\\langle a, b\\rangle$ ekskluderer dem. Blandede intervaller bruker én av hver.",
+                        "hint": "$[a, b]$ betyr at endepunktene er med. $\\langle a, b\\rangle$ betyr at de ikke er med. Et intervall kan ha én av hver.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong><br>$-3$ er inkludert (≤), $2$ er ikke inkludert (<).<br><br><strong>Svar:</strong> $[-3, 2\\rangle$",
-                            "<strong>b)</strong><br>$\\langle 0, 5]$ betyr større enn $0$ og mindre enn eller lik $5$.<br><br><strong>Svar:</strong> $0 < x \\le 5$",
-                            "<strong>c)</strong><br>I $\\langle 1, 5\\rangle$ er $5$ <strong>ikke</strong> inkludert, så $5 \\notin \\langle 1, 5\\rangle$.<br><br>I $[1, 5]$ er $5$ inkludert, så $5 \\in [1, 5]$.<br><br><strong>Svar:</strong> $\\notin$ · $\\in$"
+                            "<strong>a)</strong><br>$-3$ er med ($\\le$), $2$ er ikke med ($\\lt$).<br><br><strong>Svar:</strong> $[-3, 2\\rangle$",
+                            "<strong>b)</strong><br>$\\langle 0, 5]$ betyr større enn $0$ og mindre enn eller lik $5$.<br><br><strong>Svar:</strong> $0\\lt x \\le 5$",
+                            "<strong>c)</strong><br>I $\\langle 1, 5\\rangle$ er $5$ <strong>ikke</strong> inkludert, så $5 \\notin \\langle 1, 5\\rangle$.<br><br>I $[1, 5]$ er $5$ inkludert, så $5 \\in [1, 5]$.<br><br><em>Vanlig feil:</em> å bruke hakeparentes ved et endepunkt som ikke er med.<br><br><strong>Svar:</strong> $\\notin$ · $\\in$"
                         ],
                         "starter": ""
                     },
@@ -1552,7 +1552,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Hvis $x = -2$, så er $x^2 = 4$. Men $x^2 = 4$ har to løsninger: $x = 2$ og $x = -2$.<br><br>Implikasjonen går bare én vei: $x = -2 \\Rightarrow x^2 = 4$, men ikke motsatt.<br><br><strong>Svar:</strong> $\\Rightarrow$",
                             "<strong>b)</strong><br>Ja, påstanden er sann. Hvis $n$ er delelig med $6$, kan vi skrive $n = 6k$ for et heltall $k$.<br><br>Da er $n = 3 \\cdot (2k)$, så $n$ er også delelig med $3$.<br><br><strong>Svar:</strong> Ja — alt som er delelig med $6$, er automatisk delelig med $3$.",
-                            "<strong>c)</strong><br>Vi trenger et oddetall $n$ der $n + 2$ <strong>ikke</strong> er primtall.<br><br>La $n = 9$ (oddetall). Da er $n + 2 = 11$, som *er* primtall — dårlig eksempel.<br><br>La $n = 15$ (oddetall). Da er $n + 2 = 17$ (primtall) — fortsatt dårlig.<br><br>La $n = 23$ (oddetall). Da er $n + 2 = 25 = 5^2$, som <strong>ikke</strong> er et primtall.<br><br><strong>Svar:</strong> F.eks. $n = 23$ (da er $n + 2 = 25$, som ikke er primtall). Andre mulige: $n = 7$ gir $9$, $n = 25$ gir $27$, osv."
+                            "<strong>c)</strong><br>Vi trenger et oddetall $n$ der $n + 2$ <strong>ikke</strong> er primtall.<br><br>La $n = 9$ (oddetall). Da er $n + 2 = 11$, som <em>er</em> primtall — dårlig eksempel.<br><br>La $n = 15$ (oddetall). Da er $n + 2 = 17$ (primtall) — fortsatt dårlig.<br><br>La $n = 23$ (oddetall). Da er $n + 2 = 25 = 5^2$, som <strong>ikke</strong> er et primtall.<br><br><em>Vanlig feil:</em> i c) å finne et oddetall der påstanden stemmer. Et moteksempel må gjøre påstanden usann, for eksempel $n=7$, som gir $9$.<br><br><strong>Svar:</strong> F.eks. $n = 23$ (da er $n + 2 = 25$, som ikke er primtall). Andre mulige: $n = 7$ gir $9$, $n = 25$ gir $27$, osv."
                         ],
                         "starter": ""
                     }
@@ -1572,28 +1572,28 @@ export const fagsok = [
                     {
                         "id": "2.1",
                         "tittel": "Oppgave 2.1",
-                        "tekst": "Forenkle følgende uttrykk ved å trekke sammen like ledd:<br><br><strong>a)</strong> $1 + 2x + 3 - 3x$<br><br><strong>b)</strong> $4x + 3y - 2x + 5y$<br><br><strong>c)</strong> $4(-x + 4)$",
+                        "tekst": "Skriv så enkelt som mulig.<br><br><strong>a)</strong> $1 + 2x + 3 - 3x$<br><br><strong>b)</strong> $4x + 3y - 2x + 5y$<br><br><strong>c)</strong> $4(-x + 4)$",
                         "bilde": null,
                         "hint": "Samle alle $x$-ene for seg og tallene for seg. Når det er et tall foran en parentes, må det ganges inn med alle leddene inni.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal forenkle $1 + 2x + 3 - 3x$<br><br>$1 + 2x + 3 - 3x$<br><br>$= 2x - 3x + 1 + 3$ (samle like ledd)<br><br>$= -x + 4$ (trekk sammen)<br><br><strong>Svar:</strong> $-x + 4$",
                             "<strong>b)</strong><br>Vi skal forenkle $4x + 3y - 2x + 5y$<br><br>$4x + 3y - 2x + 5y$<br><br>$= 4x - 2x + 3y + 5y$ (samle like ledd)<br><br>$= 2x + 8y$ (trekk sammen)<br><br><strong>Svar:</strong> $2x + 8y$",
-                            "<strong>c)</strong><br>Vi skal forenkle $4(-x + 4)$<br><br>$4(-x + 4)$<br><br>$= 4 \\cdot (-x) + 4 \\cdot 4$ (multipliser $4$ med begge ledd inni parentesen)<br><br>$= -4x + 16$ (regn ut)<br><br><strong>Svar:</strong> $-4x + 16$"
+                            "<strong>c)</strong><br>Vi skal forenkle $4(-x + 4)$<br><br>$4(-x + 4)$<br><br>$= 4 \\cdot (-x) + 4 \\cdot 4$ (multipliser $4$ med begge ledd inni parentesen)<br><br>$= -4x + 16$ (regn ut)<br><br><em>Vanlig feil:</em> å trekke sammen $x$-ledd og tall, for eksempel $4+2x=6x$. Bare ledd av samme type kan legges sammen.<br><br><strong>Svar:</strong> $-4x + 16$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.2",
                         "tittel": "Oppgave 2.2",
-                        "tekst": "Løs opp parentesene og trekk sammen:<br><br><strong>a)</strong> $3(a - 2) - 2(a + 4)$<br><br><strong>b)</strong> $5(b^4 - 3a) + 10$<br><br><strong>c)</strong> Finn feilen i $2x(x - 3) = 2x^2 - 3$. Hva er riktig svar?",
+                        "tekst": "Løs opp parentesene, og trekk sammen.<br><br><strong>a)</strong> $3(a - 2) - 2(a + 4)$<br><br><strong>b)</strong> $5(b^4 - 3a) + 10$<br><br><strong>c)</strong> Finn feilen i $2x(x - 3) = 2x^2 - 3$. Hva er riktig svar?",
                         "bilde": null,
-                        "hint": "Husk fortegnsreglene (minus og pluss blir minus).",
+                        "hint": "Tallet foran parentesen skal ganges med <em>alle</em> leddene inni. Et minustegn foran tallet følger med: $-2\\cdot 4=-8$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal løse opp parentesene og trekke sammen:<br><br>$3(a - 2) - 2(a + 4)$<br><br>$= 3 \\cdot a - 3 \\cdot 2 - 2 \\cdot a - 2 \\cdot 4$ (gange inn i parentesene)<br><br>$= 3a - 6 - 2a - 8$ (regne ut produktene)<br><br>$= 3a - 2a - 6 - 8$ (samle like ledd)<br><br>$= a - 14$ (trekke sammen)<br><br><strong>Svar:</strong> $a - 14$",
                             "<strong>b)</strong><br>Vi skal løse opp parentesene og trekke sammen:<br><br>$5(b^4 - 3a) + 10$<br><br>$= 5 \\cdot b^4 - 5 \\cdot 3a + 10$ (gange inn i parentesen)<br><br>$= 5b^4 - 15a + 10$ (regne ut produktene)<br><br><strong>Svar:</strong> $5b^4 - 15a + 10$",
-                            "<strong>c)</strong><br>Likningen som er oppgitt er: $2x(x - 3) = 2x^2 - 3$<br><br>Feilen er at $2x$ kun er multiplisert med $x$, og ikke med $-3$. <br><br>Riktig utregning:<br><br>$2x(x - 3)$<br><br>$= 2x \\cdot x - 2x \\cdot 3$ (multipliser $2x$ med hvert ledd inni parentesen)<br><br>$= 2x^2 - 6x$<br><br><strong>Svar:</strong> Feilen er at det mangler å multiplisere med $-3$. Riktig svar er $2x^2 - 6x$"
+                            "<strong>c)</strong><br>Likningen som er oppgitt er: $2x(x - 3) = 2x^2 - 3$<br><br>Feilen er at $2x$ kun er multiplisert med $x$, og ikke med $-3$. <br><br>Riktig utregning:<br><br>$2x(x - 3)$<br><br>$= 2x \\cdot x - 2x \\cdot 3$ (multipliser $2x$ med hvert ledd inni parentesen)<br><br>$= 2x^2 - 6x$<br><br><em>Vanlig feil:</em> i a) å regne $-2(a+4)=-2a+8$. Minustegnet skal ganges med begge leddene, så det blir $-2a-8$.<br><br><strong>Svar:</strong> Feilen er at det mangler å multiplisere med $-3$. Riktig svar er $2x^2 - 6x$"
                         ],
                         "starter": ""
                     },
@@ -1608,7 +1608,7 @@ export const fagsok = [
                             "Vi skal løse opp og trekke sammen:<br><br>$(3x - 1)(2x + 4) - (x + 2)(x - 2)$",
                             "Først ganger vi ut de to første parentesene:<br>$(3x \\cdot 2x + 3x \\cdot 4 - 1 \\cdot 2x - 1 \\cdot 4)$<br>$= (6x^2 + 12x - 2x - 4)$<br>$= (6x^2 + 10x - 4)$ (gange ut og forenkle)",
                             "Så regner vi ut det siste leddet ved å bruke konjugatsetningen $(a + b)(a - b) = a^2 - b^2$:<br>$(x + 2)(x - 2)$<br>$= (x^2 - 2^2)$<br>$= (x^2 - 4)$",
-                            "Sett det hele sammen med minustegnet mellom:<br>$(6x^2 + 10x - 4) - (x^2 - 4)$<br><br>$= 6x^2 + 10x - 4 - x^2 + 4$ (hev parentesene, husk å snu fortegn etter minus)<br><br>$= 6x^2 - x^2 + 10x - 4 + 4$ (samle like ledd)<br><br>$= 5x^2 + 10x$ (trekk sammen)<br><br><strong>Svar:</strong> $5x^2 + 10x$"
+                            "Sett det hele sammen med minustegnet mellom:<br>$(6x^2 + 10x - 4) - (x^2 - 4)$<br><br>$= 6x^2 + 10x - 4 - x^2 + 4$ (hev parentesene, husk å snu fortegn etter minus)<br><br>$= 6x^2 - x^2 + 10x - 4 + 4$ (samle like ledd)<br><br>$= 5x^2 + 10x$ (trekk sammen)<br><br><em>Vanlig feil:</em> å glemme parentesen rundt $(x+2)(x-2)$ når den trekkes fra. $-(x^2-4)=-x^2+4$, ikke $-x^2-4$.<br><br><strong>Svar:</strong> $5x^2 + 10x$"
                         ],
                         "starter": ""
                     }
@@ -1637,7 +1637,7 @@ export const fagsok = [
                         "forklaring": "Et minustegn foran en parentes tilsvarer å gange med -1. Derfor bytter alle leddene inni parentesen fortegn: $-(a - b) = -a + b$."
                     },
                     {
-                        "sporsmal": "Hvilke av disse er 'like ledd' som kan trekkes sammen?",
+                        "sporsmal": "Hvilke av disse er like ledd som kan trekkes sammen?",
                         "alternativer": [
                             "$2x$ og $3y$",
                             "$4x^2$ og $5x$",
@@ -1725,7 +1725,7 @@ export const fagsok = [
                         "forklaring": "Når $-2$ ganges med $-4$, blir det $+8$. Eleven har skrevet $-8$. Riktig svar er $-x + 8$."
                     },
                     {
-                        "sporsmal": "Hvilket av følgende uttrykk er IKKE lik de andre?",
+                        "sporsmal": "Hvilket av uttrykkene er <strong>ikke</strong> lik de andre?",
                         "alternativer": [
                             "$2(x - 1) + 2$",
                             "$2x$",
@@ -1788,7 +1788,7 @@ export const fagsok = [
                     {
                         "id": "2.4",
                         "tittel": "Oppgave 2.4",
-                        "tekst": "<strong>a)</strong> Skriv ned alle kvadratsetningene.<br><br><strong>b)</strong> Vis med eksempel de ulike kvadratsetningene.",
+                        "tekst": "<strong>a)</strong> Skriv opp første og andre kvadratsetning og konjugatsetningen.<br><br><strong>b)</strong> Velg tall for $a$ og $b$, og vis at begge sidene gir samme svar i hver av de tre setningene.",
                         "bilde": null,
                         "hint": "Det finnes to kvadratsetninger og én konjugatsetning.",
                         "fasit": null,
@@ -1796,21 +1796,21 @@ export const fagsok = [
                             "<strong>a)</strong><br><br>Første kvadratsetning:<br>$(a + b)^2 = a^2 + 2ab + b^2$<br><br>Andre kvadratsetning:<br>$(a - b)^2 = a^2 - 2ab + b^2$<br><br>Tredje kvadratsetning (Konjugatsetningen):<br>$(a + b)(a - b) = a^2 - b^2$",
                             "<strong>b)</strong><br><br>Første kvadratsetning:<br>Eksempel med $(x + 3)^2$:<br>$(x + 3)^2 = x^2 + 2 \\cdot x \\cdot 3 + 3^2$<br><strong>Svar:</strong> $x^2 + 6x + 9$",
                             "Andre kvadratsetning:<br>Eksempel med $(x - 4)^2$:<br>$(x - 4)^2 = x^2 - 2 \\cdot x \\cdot 4 + 4^2$<br><strong>Svar:</strong> $x^2 - 8x + 16$",
-                            "Tredje kvadratsetning (Konjugatsetningen):<br>Eksempel med $(x + 5)(x - 5)$:<br>$(x + 5)(x - 5) = x^2 - 5^2$<br><strong>Svar:</strong> $x^2 - 25$"
+                            "Tredje kvadratsetning (Konjugatsetningen):<br>Eksempel med $(x + 5)(x - 5)$:<br>$(x + 5)(x - 5) = x^2 - 5^2$<br><br><em>Vanlig feil:</em> å skrive $(a+b)^2=a^2+b^2$. Midtleddet $2ab$ kommer fra de to rektanglene $a\\cdot b$.<br><br><strong>Svar:</strong> $x^2 - 25$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.5",
                         "tittel": "Oppgave 2.5",
-                        "tekst": "Bruk kvadratsetningene til å regne ut eksakt:<br><br><strong>a)</strong> $(v + 5)^2$<br><br><strong>b)</strong> $(3a - 2)^2$<br><br><strong>c)</strong> $(4y + 3)(4y - 3)$",
+                        "tekst": "Bruk kvadratsetningene og konjugatsetningen til å skrive uttrykkene uten parentes.<br><br><strong>a)</strong> $(v + 5)^2$<br><br><strong>b)</strong> $(3a - 2)^2$<br><br><strong>c)</strong> $(4y + 3)(4y - 3)$",
                         "bilde": null,
-                        "hint": "Oppgave c er konjugatsetningen (3. kvadratsetning). Den gir deg differansen mellom to kvadrater.",
+                        "hint": "Oppgave c) er konjugatsetningen. Den gir deg differansen mellom to kvadrater.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi bruker 1. kvadratsetning: $(a + b)^2 = a^2 + 2ab + b^2$<br>Her er $a = v$ og $b = 5$.<br><br>$(v + 5)^2 = v^2 + 2 \\cdot v \\cdot 5 + 5^2$ (setter inn i formelen)<br>$v^2 + 10v + 25$ (forenkler)<br><br><strong>Svar:</strong> $v^2 + 10v + 25$",
                             "<strong>b)</strong><br>Vi bruker 2. kvadratsetning: $(a - b)^2 = a^2 - 2ab + b^2$<br>Her er $a = 3a$ og $b = 2$.<br><br>$(3a - 2)^2 = (3a)^2 - 2 \\cdot (3a) \\cdot 2 + 2^2$ (setter inn i formelen)<br>$9a^2 - 12a + 4$ (forenkler og passer på at både $3$ og $a$ kvadreres)<br><br><strong>Svar:</strong> $9a^2 - 12a + 4$",
-                            "<strong>c)</strong><br>Vi bruker 3. kvadratsetning (konjugatsetningen): $(a + b)(a - b) = a^2 - b^2$<br>Her er $a = 4y$ og $b = 3$.<br><br>$(4y + 3)(4y - 3) = (4y)^2 - 3^2$ (setter inn i formelen)<br>$16y^2 - 9$ (forenkler og passer på at både $4$ og $y$ kvadreres)<br><br><strong>Svar:</strong> $16y^2 - 9$"
+                            "<strong>c)</strong><br>Vi bruker 3. kvadratsetning (konjugatsetningen): $(a + b)(a - b) = a^2 - b^2$<br>Her er $a = 4y$ og $b = 3$.<br><br>$(4y + 3)(4y - 3) = (4y)^2 - 3^2$ (setter inn i formelen)<br>$16y^2 - 9$ (forenkler og passer på at både $4$ og $y$ kvadreres)<br><br><em>Vanlig feil:</em> i b) å glemme å opphøye $3$: $(3a-2)^2=3a^2-12a+4$ er feil. Riktig er $9a^2-12a+4$.<br><br><strong>Svar:</strong> $16y^2 - 9$"
                         ],
                         "starter": ""
                     },
@@ -1819,12 +1819,12 @@ export const fagsok = [
                         "tittel": "Oppgave 2.6",
                         "tekst": "Regn ut og forenkle:<br><br><strong>a)</strong> $(\\sqrt{10} + b)(\\sqrt{10} - b)$<br><br><strong>b)</strong> $-(v + 5)^2 + (v - 5)^2$<br><br><strong>c)</strong> $(b^2 + a^3)^2$",
                         "bilde": null,
-                        "hint": "Kvadratroten av 10 ganget med kvadratroten av 10 er bare 10.",
+                        "hint": "$\\sqrt{10}\\cdot\\sqrt{10}=10$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi bruker 3. kvadratsetning (konjugatsetningen): $(a + b)(a - b) = a^2 - b^2$<br>Her er $a = \\sqrt{10}$ og $b = b$.<br><br>$(\\sqrt{10} + b)(\\sqrt{10} - b) = (\\sqrt{10})^2 - b^2$ (setter inn i formelen)<br>$10 - b^2$ (siden $(\\sqrt{10})^2 = 10$)<br><br><strong>Svar:</strong> $10 - b^2$",
                             "<strong>b)</strong><br>Vi løser hvert ledd for seg med kvadratsetningene.<br>For første ledd bruker vi 1. kvadratsetning, for det andre bruker vi 2. kvadratsetning.<br><br>$-(v + 5)^2 + (v - 5)^2$<br>$-(v^2 + 2 \\cdot v \\cdot 5 + 5^2) + (v^2 - 2 \\cdot v \\cdot 5 + 5^2)$ (bruker kvadratsetningene, beholder parentesene)<br>$-(v^2 + 10v + 25) + (v^2 - 10v + 25)$ (forenkler inni parentesene)<br>$-v^2 - 10v - 25 + v^2 - 10v + 25$ (løser opp parentesene, endrer fortegn på det første uttrykket)<br>$-10v - 10v$ (alle andre ledd kansellerer hverandre: $-v^2 + v^2 = 0$ og $-25 + 25 = 0$)<br>$-20v$ (legger sammen)<br><br><strong>Svar:</strong> $-20v$",
-                            "<strong>c)</strong><br>Vi bruker 1. kvadratsetning: $(a + b)^2 = a^2 + 2ab + b^2$<br>Her er første ledd $b^2$ og andre ledd $a^3$.<br><br>$(b^2 + a^3)^2 = (b^2)^2 + 2 \\cdot (b^2) \\cdot (a^3) + (a^3)^2$ (setter inn i formelen)<br>$b^{2 \\cdot 2} + 2a^3b^2 + a^{3 \\cdot 2}$ (bruker potensregelen $(x^n)^m = x^{n \\cdot m}$)<br>$b^4 + 2a^3b^2 + a^6$ (forenkler)<br><br><strong>Svar:</strong> $b^4 + 2a^3b^2 + a^6$"
+                            "<strong>c)</strong><br>Vi bruker 1. kvadratsetning: $(a + b)^2 = a^2 + 2ab + b^2$<br>Her er første ledd $b^2$ og andre ledd $a^3$.<br><br>$(b^2 + a^3)^2 = (b^2)^2 + 2 \\cdot (b^2) \\cdot (a^3) + (a^3)^2$ (setter inn i formelen)<br>$b^{2 \\cdot 2} + 2a^3b^2 + a^{3 \\cdot 2}$ (bruker potensregelen $(x^n)^m = x^{n \\cdot m}$)<br>$b^4 + 2a^3b^2 + a^6$ (forenkler)<br><br><em>Vanlig feil:</em> i b) å glemme minustegnet foran $(v+5)^2$. Hele kvadratet skal trekkes fra: $-(v^2+10v+25)$.<br><br><strong>Svar:</strong> $b^4 + 2a^3b^2 + a^6$"
                         ],
                         "starter": ""
                     }
@@ -1842,7 +1842,7 @@ export const fagsok = [
                         "forklaring": "1. kvadratsetning brukes når vi har summen av to tall opphøyd i andre: $(a + b)^2 = a^2 + 2ab + b^2$."
                     },
                     {
-                        "sporsmal": "Hvilken setning kalles også 'Konjugatsetningen'?",
+                        "sporsmal": "Hvilken setning kalles også konjugatsetningen?",
                         "alternativer": [
                             "1. kvadratsetning",
                             "2. kvadratsetning",
@@ -1982,15 +1982,15 @@ export const fagsok = [
                     {
                         "id": "2.7",
                         "tittel": "Oppgave 2.7",
-                        "tekst": "Faktoriser:<br><br><strong>a)</strong> $4$<br><br><strong>b)</strong> $36$<br><br><strong>c)</strong> $16a^2$<br><br><strong>d)</strong> $\\pi x + 2\\pi$",
+                        "tekst": "Faktoriser så langt som mulig.<br><br><strong>a)</strong> $4$<br><br><strong>b)</strong> $36$<br><br><strong>c)</strong> $16a^2$<br><br><strong>d)</strong> $\\pi x + 2\\pi$",
                         "bilde": null,
-                        "hint": "Bryt tallene helt ned til sine minste byggesteiner (primtall).",
+                        "hint": "Skriv tallene som produkt av primtall. I d) har begge leddene en felles faktor.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal faktorisere $4$.<br><br>$4 = 2 \\cdot 2$ (primtallsfaktorisering)<br><br><strong>Svar:</strong> $2 \\cdot 2$",
                             "<strong>b)</strong><br>Vi skal faktorisere $36$.<br><br>$36 = 6 \\cdot 6$ (finne to faktorer)<br><br>$6 \\cdot 6 = (2 \\cdot 3) \\cdot (2 \\cdot 3)$ (bryte ned til primtall)<br><br>$2 \\cdot 2 \\cdot 3 \\cdot 3$ (sortere faktorene)<br><br><strong>Svar:</strong> $2 \\cdot 2 \\cdot 3 \\cdot 3$",
                             "<strong>c)</strong><br>Vi skal faktorisere $16a^2$.<br><br>$16a^2 = 16 \\cdot a^2$ (skille tall og variabler)<br><br>$16 \\cdot a^2 = 4 \\cdot 4 \\cdot a \\cdot a$ (faktorisere 16 til $4 \\cdot 4$ og $a^2$ til $a \\cdot a$)<br><br>$4 \\cdot 4 \\cdot a \\cdot a = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot a \\cdot a$ (primtallsfaktorisere 4 til $2 \\cdot 2$)<br><br><strong>Svar:</strong> $2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot a \\cdot a$",
-                            "<strong>d)</strong><br>Vi skal faktorisere $\\pi x + 2\\pi$.<br><br>$\\pi x + 2\\pi$<br><br>$\\pi \\cdot x + 2 \\cdot \\pi$ (skrive ut leddene med gangetegn)<br><br>$\\pi(x + 2)$ (sette den felles faktoren $\\pi$ utenfor parentes)<br><br><strong>Svar:</strong> $\\pi(x + 2)$"
+                            "<strong>d)</strong><br>Vi skal faktorisere $\\pi x + 2\\pi$.<br><br>$\\pi x + 2\\pi$<br><br>$\\pi \\cdot x + 2 \\cdot \\pi$ (skrive ut leddene med gangetegn)<br><br>$\\pi(x + 2)$ (sette den felles faktoren $\\pi$ utenfor parentes)<br><br><em>Vanlig feil:</em> i d) å sette bare $x$ utenfor. Den felles faktoren er $\\pi$: $\\pi x+2\\pi=\\pi(x+2)$.<br><br><strong>Svar:</strong> $\\pi(x + 2)$"
                         ],
                         "starter": ""
                     },
@@ -2005,20 +2005,20 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi skal vise at $\\sqrt{20} - \\sqrt{5} = \\sqrt{5}$.<br><br>$\\sqrt{20} - \\sqrt{5}$ (starter med venstre side)<br><br>$\\sqrt{4 \\cdot 5} - \\sqrt{5}$ (faktoriserer 20 til $4 \\cdot 5$)<br><br>$\\sqrt{4} \\cdot \\sqrt{5} - \\sqrt{5}$ (deler opp roten)<br><br>$2\\sqrt{5} - \\sqrt{5}$ (siden $\\sqrt{4} = 2$)<br><br>$(2 - 1)\\sqrt{5}$ (trekker sammen like røtter ved å faktorisere ut $\\sqrt{5}$)<br><br>$1\\sqrt{5} = \\sqrt{5}$ (forenkler)<br><br><strong>Svar:</strong> Vi har vist at $\\sqrt{20} - \\sqrt{5} = \\sqrt{5}$.",
                             "<strong>b)</strong><br>Vi skal faktorisere $15x^2 - 5x$.<br><br>$15x^2 - 5x$<br><br>$5 \\cdot 3 \\cdot x \\cdot x - 5 \\cdot x$ (faktoriserer hvert ledd for å se felles faktorer)<br><br>$5x(3x - 1)$ (setter felles faktor $5x$ utenfor parentes)<br><br><strong>Svar:</strong> $5x(3x - 1)$",
                             "<strong>c)</strong><br>Vi skal faktorisere $8a^2b + 12ab^2$.<br><br>$8a^2b + 12ab^2$<br><br>$4 \\cdot 2 \\cdot a \\cdot a \\cdot b + 4 \\cdot 3 \\cdot a \\cdot b \\cdot b$ (faktoriserer ut største felles divisor for tall og ut variabler)<br><br>$4ab(2a + 3b)$ (setter felles faktor $4ab$ utenfor parentes)<br><br><strong>Svar:</strong> $4ab(2a + 3b)$",
-                            "<strong>d)</strong><br>Vi skal vise at $\\sqrt{12} + \\sqrt{16} = 2(\\sqrt{3} + 2)$.<br><br>$\\sqrt{12} + \\sqrt{16}$ (starter med venstre side)<br><br>$\\sqrt{4 \\cdot 3} + 4$ (faktoriserer 12, og løser $\\sqrt{16} = 4$)<br><br>$\\sqrt{4} \\cdot \\sqrt{3} + 4$ (deler opp roten av 12)<br><br>$2\\sqrt{3} + 4$ (siden $\\sqrt{4} = 2$)<br><br>$2\\sqrt{3} + 2 \\cdot 2$ (skriver 4 som $2 \\cdot 2$ for å se felles faktor)<br><br>$2(\\sqrt{3} + 2)$ (setter felles faktor 2 utenfor parentes)<br><br><strong>Svar:</strong> Vi har vist at $\\sqrt{12} + \\sqrt{16} = 2(\\sqrt{3} + 2)$."
+                            "<strong>d)</strong><br>Vi skal vise at $\\sqrt{12} + \\sqrt{16} = 2(\\sqrt{3} + 2)$.<br><br>$\\sqrt{12} + \\sqrt{16}$ (starter med venstre side)<br><br>$\\sqrt{4 \\cdot 3} + 4$ (faktoriserer 12, og løser $\\sqrt{16} = 4$)<br><br>$\\sqrt{4} \\cdot \\sqrt{3} + 4$ (deler opp roten av 12)<br><br>$2\\sqrt{3} + 4$ (siden $\\sqrt{4} = 2$)<br><br>$2\\sqrt{3} + 2 \\cdot 2$ (skriver 4 som $2 \\cdot 2$ for å se felles faktor)<br><br>$2(\\sqrt{3} + 2)$ (setter felles faktor 2 utenfor parentes)<br><br><em>Vanlig feil:</em> i b) å sette bare $5$ utenfor, slik at svaret blir $5(3x^2-x)$. Også $x$ er en felles faktor: $5x(3x-1)$.<br><br><strong>Svar:</strong> Vi har vist at $\\sqrt{12} + \\sqrt{16} = 2(\\sqrt{3} + 2)$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.9",
                         "tittel": "Oppgave 2.9",
-                        "tekst": "Forklar om summen av to partall er et oddetall eller partall. Vis med eksempel.",
+                        "tekst": "Er summen av to partall et partall eller et oddetall? Vis med et eksempel, og forklar ved hjelp av algebra hvorfor det alltid er slik.",
                         "bilde": null,
-                        "hint": "Husk at ethvert tall som kan deles på $2$ er et partall, og kan skrives på formen $2n$.",
+                        "hint": "Et partall kan skrives som $2n$, der $n$ er et helt tall. Bruk ulike bokstaver for de to partallene.",
                         "fasit": null,
                         "fasitSteg": [
                             "Vi skal vise om summen av to vilkårlige partall blir et partall eller oddetall.<br><br><strong>Generelt bevis:</strong><br><br>Et partall er definert som et heltall som er delelig med $2$. Derfor kan et partall skrives som $2n$ der $n$ er et heltall.<br><br>La $2n$ og $2m$ være to partall, der $n$ og $m$ er heltall.<br><br>$2n + 2m$ (summen av de to partallene)<br><br>$2(n + m)$ (setter felles faktor $2$ utenfor parentes)<br><br>La $k = n + m$. Siden summen av to heltall er et nytt heltall, er $k$ et heltall.<br><br>$2k$ (uttrykket kan da skrives som $2k$)<br><br>Siden summen kan skrives som $2$ ganger et heltall, må summen være delelig på $2$. Dermed er summen av to partall alltid et partall.",
-                            "<strong>Eksempel:</strong><br><br>$4 + 8$ (vi velger to partall)<br><br>$12$ (summerer tallene)<br><br>$2 \\cdot 6$ ($12$ kan deles på $2$ og er derfor et partall)<br><br><strong>Svar:</strong> Summen av to partall er alltid et partall."
+                            "<strong>Eksempel:</strong><br><br>$4 + 8$ (vi velger to partall)<br><br>$12$ (summerer tallene)<br><br>$2 \\cdot 6$ ($12$ kan deles på $2$ og er derfor et partall)<br><br><em>Vanlig feil:</em> å vise bare ett eksempel. Et eksempel viser at det kan stemme, men ikke at det alltid stemmer.<br><br><strong>Svar:</strong> Summen av to partall er alltid et partall."
                         ],
                         "starter": ""
                     }
@@ -2143,10 +2143,10 @@ export const fagsok = [
                             "Det stemmer ikke alltid, noen ganger blir det oddetall"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "For et gyldig bevis for *alle* oddetall må vi bruke variabler (f.eks. $n$ og $m$). Siden summen inneholder 2 som faktor, er den alltid delelig på 2, og dermed et partall."
+                        "forklaring": "For et gyldig bevis for <em>alle</em> oddetall må vi bruke variabler (f.eks. $n$ og $m$). Siden summen inneholder 2 som faktor, er den alltid delelig på 2, og dermed et partall."
                     },
                     {
-                        "sporsmal": "Faktoriser uttrykket $x^2 - 9$. (Hint: tenk baklengs på kvadratsetningene)",
+                        "sporsmal": "Faktoriser uttrykket $x^2 - 9$.",
                         "alternativer": [
                             "$(x - 3)^2$",
                             "$(x + 3)^2$",
@@ -2165,7 +2165,7 @@ export const fagsok = [
                     {
                         "id": "2.10",
                         "tittel": "Oppgave 2.10",
-                        "tekst": "Faktoriser uttrykkene:<br><strong>a)</strong> $x^2 + 10x + 25$<br><br><strong>b)</strong> $9y^2 - 16$<br><br><strong>c)</strong> $a^2 - 2a$<br><br><strong>d)</strong> Hvilket tall mangler for at uttrykket skal bli et fullstendig kvadrat? $x^2 + 8x + \\dots$",
+                        "tekst": "Faktoriser uttrykkene.<br><strong>a)</strong> $x^2 + 10x + 25$<br><br><strong>b)</strong> $9y^2 - 16$<br><br><strong>c)</strong> $a^2 - 2a$<br><br><strong>d)</strong> Hvilket tall må stå på den tomme plassen i $x^2 + 8x + \\dots$ for at uttrykket skal bli et fullstendig kvadrat?",
                         "bilde": null,
                         "hint": "For <strong>d)</strong>, ta halvparten av tallet foran $x$, og opphøy det i andre.",
                         "fasit": null,
@@ -2173,21 +2173,21 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi skal faktorisere uttrykket $x^2 + 10x + 25$.<br>Vi ser om dette passer med første kvadratsetning, som er $a^2 + 2ab + b^2 = (a + b)^2$.<br>Her er første ledd $x^2$, så $a = x$.<br>Siste ledd er $25$, så $b^2 = 25 \\rightarrow b = 5$.<br>Vi sjekker det midterste leddet: $2ab = 2 \\cdot x \\cdot 5 = 10x$. Dette stemmer overens med uttrykket vårt.<br>Dermed kan vi skrive uttrykket som $(x + 5)^2$.<br><br><strong>Svar:</strong> $(x + 5)^2$",
                             "<strong>b)</strong><br>Vi skal faktorisere uttrykket $9y^2 - 16$.<br>Dette er en differanse mellom to kvadrater, så vi kan bruke konjugatsetningen: $a^2 - b^2 = (a + b)(a - b)$.<br>Første ledd er $9y^2$, som kan skrives som $(3y)^2$. Altså er $a = 3y$.<br>Andre ledd er $16$, som er $4^2$. Altså er $b = 4$.<br>Vi setter inn i konjugatsetningen og får $(3y + 4)(3y - 4)$.<br><br><strong>Svar:</strong> $(3y + 4)(3y - 4)$",
                             "<strong>c)</strong><br>Vi skal faktorisere uttrykket $a^2 - 2a$.<br>Her er det felles faktorer i begge leddene.<br>Første ledd består av $a \\cdot a$, og andre ledd er $2 \\cdot a$.<br>Vi kan trekke $a$ utenfor en parentes:<br>$a(a - 2)$<br><br><strong>Svar:</strong> $a(a - 2)$",
-                            "<strong>d)</strong><br>Vi har uttrykket $x^2 + 8x + \\dots$ og skal gjøre det til et fullstendig kvadrat.<br>Dette skal passe med første kvadratsetning: $a^2 + 2ab + b^2 = (a + b)^2$.<br>Her er $a = x$. Da må midtleddet $2xb = 8x$.<br>Vi finner $b$ ved å dele på $2x$:<br>$b = \\frac{8x}{2x} = 4$<br>Det manglende tallet er siste ledd, som skal være $b^2$.<br>Vi regner ut: $b^2 = 4^2 = 16$.<br><br><strong>Svar:</strong> $16$"
+                            "<strong>d)</strong><br>Vi har uttrykket $x^2 + 8x + \\dots$ og skal gjøre det til et fullstendig kvadrat.<br>Dette skal passe med første kvadratsetning: $a^2 + 2ab + b^2 = (a + b)^2$.<br>Her er $a = x$. Da må midtleddet $2xb = 8x$.<br>Vi finner $b$ ved å dele på $2x$:<br>$b = \\frac{8x}{2x} = 4$<br>Det manglende tallet er siste ledd, som skal være $b^2$.<br>Vi regner ut: $b^2 = 4^2 = 16$.<br><br><em>Vanlig feil:</em> i d) å svare $8$ eller $64$. Halvparten av $8$ er $4$, og $4^2=16$.<br><br><strong>Svar:</strong> $16$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.11",
                         "tittel": "Oppgave 2.11",
-                        "tekst": "Faktoriser med hele tall hvis det er mulig:<br><br><strong>a)</strong> $-b + \\frac{63}{7}$<br><br><strong>b)</strong> $a^2 - 6a - 12$<br><br><strong>c)</strong> $15 - 10v + v^2$",
+                        "tekst": "Faktoriser med hele tall hvis det er mulig. Forklar hvis det ikke går.<br><br><strong>a)</strong> $-b + \\frac{63}{7}$<br><br><strong>b)</strong> $a^2 - 6a - 12$<br><br><strong>c)</strong> $15 - 10v + v^2$",
                         "bilde": null,
                         "hint": "Husk at fullstendige kvadrater krever at siste tall er kvadratet av halve det midterste tallet.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal faktorisere uttrykket $-b + \\frac{63}{7}$.<br>Først forenkler vi brøken, siden $63$ delt på $7$ er $9$:<br>$-b + 9$<br>Dette uttrykket har ingen felles faktorer, og det passer ikke med noen av kvadratsetningene. Vi kan likevel sette $-1$ utenfor: $-b + 9 = -(b - 9)$, eller skrive det som $9 - b$.<br><br><strong>Svar:</strong> $-(b - 9)$, altså $9 - b$",
                             "<strong>b)</strong><br>Vi skal faktorisere uttrykket $a^2 - 6a - 12$.<br>Vi sjekker om det kan være et fullstendig kvadrat. Da måtte vi brukt andre kvadratsetning: $a^2 - 2ab + b^2$.<br>Midtleddet er $-6a$, noe som betyr at $2b = 6 \\rightarrow b = 3$.<br>Da burde det siste leddet vært $b^2 = 3^2 = 9$.<br>I stedet for $9$, er siste ledd $-12$. Uttrykket er derfor ikke et fullstendig kvadrat.<br>Siden vi heller ikke lett kan finne to heltall som har produkt $-12$ og sum $-6$, kan ikke uttrykket faktoriseres med hele tall.<br>(Med fullstendig kvadrat og konjugatsetningen går det likevel: $a^2-6a-12=(a-3)^2-21=(a-3-\\sqrt{21})(a-3+\\sqrt{21})$.)<br><br><strong>Svar:</strong> Kan ikke faktoriseres med hele tall",
-                            "<strong>c)</strong><br>Vi skal faktorisere uttrykket $15 - 10v + v^2$.<br>Først omskriver vi uttrykket slik at vi får potenser av $v$ i synkende rekkefølge:<br>$v^2 - 10v + 15$<br>Vi sjekker om dette kan være et fullstendig kvadrat ved å bruke andre kvadratsetning.<br>Her er midtleddet $-10v$, så vi tar halvparten av dette for å finne $b$: $\\frac{10}{2} = 5$.<br>Kvadratet av dette tallet er $5^2 = 25$.<br>Siden det siste leddet i uttrykket vårt er $15$ og ikke $25$, er ikke uttrykket et fullstendig kvadrat.<br>Vi finner heller ikke to hele tall som gir produkt $15$ og sum $-10$.<br>(Med fullstendig kvadrat og konjugatsetningen går det likevel: $v^2-10v+15=(v-5)^2-10=(v-5-\\sqrt{10})(v-5+\\sqrt{10})$.)<br><br><strong>Svar:</strong> Kan ikke faktoriseres med hele tall"
+                            "<strong>c)</strong><br>Vi skal faktorisere uttrykket $15 - 10v + v^2$.<br>Først omskriver vi uttrykket slik at vi får potenser av $v$ i synkende rekkefølge:<br>$v^2 - 10v + 15$<br>Vi sjekker om dette kan være et fullstendig kvadrat ved å bruke andre kvadratsetning.<br>Her er midtleddet $-10v$, så vi tar halvparten av dette for å finne $b$: $\\frac{10}{2} = 5$.<br>Kvadratet av dette tallet er $5^2 = 25$.<br>Siden det siste leddet i uttrykket vårt er $15$ og ikke $25$, er ikke uttrykket et fullstendig kvadrat.<br>Vi finner heller ikke to hele tall som gir produkt $15$ og sum $-10$.<br>(Med fullstendig kvadrat og konjugatsetningen går det likevel: $v^2-10v+15=(v-5)^2-10=(v-5-\\sqrt{10})(v-5+\\sqrt{10})$.)<br><br><em>Vanlig feil:</em> i b) å tvinge fram en faktorisering. Ingen hele tall har produkt $-12$ og sum $-6$, så det går ikke med hele tall.<br><br><strong>Svar:</strong> Kan ikke faktoriseres med hele tall"
                         ],
                         "starter": ""
                     }
@@ -2329,38 +2329,38 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Vi gjør først alle tallene om til desimaltall for å enklere kunne sammenligne dem:<br><br>$-\\frac{14}{7} = -2$<br><br>$2{,}5 = 2{,}5$<br><br>$\\frac{1}{2} = 0{,}5$<br><br>$\\frac{3}{4} = 0{,}75$<br><br>$\\sqrt{1} = 1$<br><br>$\\sqrt{25} = 5$<br><br>$\\frac{12}{5} = \\frac{24}{10} = 2{,}4$",
-                            "Nå kan vi sortere desimaltallene i stigende rekkefølge (fra minst til størst):<br>$-2 < 0{,}5 < 0{,}75 < 1 < 2{,}4 < 2{,}5 < 5$",
-                            "Til slutt bytter vi tilbake til de opprinnelige formene.<br><br><strong>Svar:</strong> $-\\frac{14}{7}$, $\\frac{1}{2}$, $\\frac{3}{4}$, $\\sqrt{1}$, $\\frac{12}{5}$, $2{,}5$, $\\sqrt{25}$"
+                            "Nå kan vi sortere desimaltallene i stigende rekkefølge (fra minst til størst):<br>$-2\\lt 0{,}5\\lt 0{,}75\\lt 1\\lt 2{,}4\\lt 2{,}5\\lt 5$",
+                            "Til slutt bytter vi tilbake til de opprinnelige formene.<br><br><em>Vanlig feil:</em> å tro at $\\dfrac{12}{5}$ er større enn $2{,}5$ fordi telleren er stor. $\\dfrac{12}{5}=2{,}4$.<br><br><strong>Svar:</strong> $-\\frac{14}{7}$, $\\frac{1}{2}$, $\\frac{3}{4}$, $\\sqrt{1}$, $\\frac{12}{5}$, $2{,}5$, $\\sqrt{25}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.13",
                         "tittel": "Oppgave 2.13",
-                        "tekst": "Hvis det er mulig, forkort brøkene:<br><br><strong>a)</strong> $\\frac{10a - 5}{5}$<br><br><strong>b)</strong> $\\frac{12 - 6v}{6v}$<br><br><strong>c)</strong> $\\frac{36 - a^2}{6 + a}$",
+                        "tekst": "Forkort brøkene hvis det er mulig.<br><br><strong>a)</strong> $\\frac{10a - 5}{5}$<br><br><strong>b)</strong> $\\frac{12 - 6v}{6v}$<br><br><strong>c)</strong> $\\frac{36 - a^2}{6 + a}$",
                         "bilde": null,
                         "hint": "Faktoriser teller (sett utenfor parentes) før du stryker noe mot nevner.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal forkorte brøken $\\frac{10a - 5}{5}$<br><br>$\\frac{10a - 5}{5}$<br><br>$\\rightarrow \\frac{5(2a - 1)}{5}$ (faktoriser ut 5 i telleren)<br><br>$\\rightarrow 2a - 1$ (stryk 5 i teller mot 5 i nevner)<br><br><strong>Svar:</strong> $2a - 1$",
                             "<strong>b)</strong><br>Vi skal forkorte brøken $\\frac{12 - 6v}{6v}$<br><br>$\\frac{12 - 6v}{6v}$<br><br>$\\rightarrow \\frac{6(2 - v)}{6v}$ (faktoriser ut 6 i telleren)<br><br>$\\rightarrow \\frac{2 - v}{v}$ (stryk 6 i teller mot 6 i nevner)<br><br><strong>Svar:</strong> $\\frac{2 - v}{v}$, $v \\neq 0$",
-                            "<strong>c)</strong><br>Vi skal forkorte brøken $\\frac{36 - a^2}{6 + a}$<br><br>$\\frac{36 - a^2}{6 + a}$<br><br>$\\rightarrow \\frac{6^2 - a^2}{6 + a}$ (skriv 36 som $6^2$)<br><br>$\\rightarrow \\frac{(6 - a)(6 + a)}{6 + a}$ (bruk konjugatsetningen (3. kvadratsetning) $x^2 - y^2 = (x-y)(x+y)$)<br><br>$\\rightarrow 6 - a$ (stryk $6 + a$ i teller mot $6 + a$ i nevner)<br><br><strong>Svar:</strong> $6 - a$, $a \\neq -6$"
+                            "<strong>c)</strong><br>Vi skal forkorte brøken $\\frac{36 - a^2}{6 + a}$<br><br>$\\frac{36 - a^2}{6 + a}$<br><br>$\\rightarrow \\frac{6^2 - a^2}{6 + a}$ (skriv 36 som $6^2$)<br><br>$\\rightarrow \\frac{(6 - a)(6 + a)}{6 + a}$ (bruk konjugatsetningen (3. kvadratsetning) $x^2 - y^2 = (x-y)(x+y)$)<br><br>$\\rightarrow 6 - a$ (stryk $6 + a$ i teller mot $6 + a$ i nevner)<br><br><em>Vanlig feil:</em> å stryke ledd i stedet for faktorer, for eksempel $\\dfrac{10a-5}{5}=10a$. Begge leddene må deles på $5$: $2a-1$.<br><br><strong>Svar:</strong> $6 - a$, $a \\neq -6$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.14",
                         "tittel": "Oppgave 2.14",
-                        "tekst": "Trekk sammen og forkort mest mulig:<br><br><strong>a)</strong> $\\frac{2x}{3} + \\frac{x - 1}{4}$<br><br><strong>b)</strong> $\\frac{1}{b^2} \\cdot \\frac{3b}{6}$<br><br><strong>c)</strong> $\\frac{2 - z}{6} + \\frac{3 + z}{2}$<br><br><strong>d)</strong> $\\frac{\\frac{3}{4b}}{\\frac{2}{4}}$<br><br><strong>e)</strong> $\\frac{2}{b + 4} - \\frac{2b - 8}{b^2 - 16} + 4$",
+                        "tekst": "Trekk sammen, og forkort så mye som mulig.<br><br><strong>a)</strong> $\\frac{2x}{3} + \\frac{x - 1}{4}$<br><br><strong>b)</strong> $\\frac{1}{b^2} \\cdot \\frac{3b}{6}$<br><br><strong>c)</strong> $\\frac{2 - z}{6} + \\frac{3 + z}{2}$<br><br><strong>d)</strong> $\\frac{\\frac{3}{4b}}{\\frac{2}{4}}$<br><br><strong>e)</strong> $\\frac{2}{b + 4} - \\frac{2b - 8}{b^2 - 16} + 4$",
                         "bilde": null,
-                        "hint": "Ved addisjon av brøk, finn fellesnevner. Ved divisjon av brøk, snu den siste brøken på hodet og multipliser.",
+                        "hint": "Ved addisjon av brøk, finn fellesnevner. Ved divisjon av brøk, snu den siste brøken og gang.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal trekke sammen $\\frac{2x}{3} + \\frac{x - 1}{4}$<br><br>Fellesnevner for 3 og 4 er 12.<br><br>$\\frac{2x \\cdot 4}{3 \\cdot 4} + \\frac{(x - 1) \\cdot 3}{4 \\cdot 3}$ (utvid begge brøkene for å få fellesnevner)<br><br>$\\rightarrow \\frac{8x}{12} + \\frac{3x - 3}{12}$ (gang ut i tellerne)<br><br>$\\rightarrow \\frac{8x + 3x - 3}{12}$ (sett på felles brøkstrek)<br><br>$\\rightarrow \\frac{11x - 3}{12}$ (trekk sammen like ledd i telleren)<br><br><strong>Svar:</strong> $\\frac{11x - 3}{12}$",
                             "<strong>b)</strong><br>Vi skal regne ut $\\frac{1}{b^2} \\cdot \\frac{3b}{6}$<br><br>$\\frac{1 \\cdot 3b}{b^2 \\cdot 6}$ (gang teller med teller og nevner med nevner)<br><br>$\\rightarrow \\frac{3b}{6b^2}$ (trekk sammen)<br><br>$\\rightarrow \\frac{3 \\cdot b}{2 \\cdot 3 \\cdot b \\cdot b}$ (faktoriser teller og nevner)<br><br>$\\rightarrow \\frac{1}{2b}$ (stryk 3 og $b$ i teller og nevner)<br><br><strong>Svar:</strong> $\\frac{1}{2b}$, $b \\neq 0$",
                             "<strong>c)</strong><br>Vi skal trekke sammen $\\frac{2 - z}{6} + \\frac{3 + z}{2}$<br><br>Fellesnevner for 6 og 2 er 6.<br><br>$\\frac{2 - z}{6} + \\frac{(3 + z) \\cdot 3}{2 \\cdot 3}$ (utvid den andre brøken med 3 for å få fellesnevner 6)<br><br>$\\rightarrow \\frac{2 - z}{6} + \\frac{9 + 3z}{6}$ (gang ut parentesen)<br><br>$\\rightarrow \\frac{2 - z + 9 + 3z}{6}$ (sett på felles brøkstrek)<br><br>$\\rightarrow \\frac{2z + 11}{6}$ (trekk sammen like ledd)<br><br><strong>Svar:</strong> $\\frac{2z + 11}{6}$",
                             "<strong>d)</strong><br>Vi skal regne ut $\\frac{\\frac{3}{4b}}{\\frac{2}{4}}$<br><br>$\\frac{3}{4b} \\cdot \\frac{4}{2}$ (når vi deler på en brøk, snur vi den på hodet og multipliserer)<br><br>$\\rightarrow \\frac{3 \\cdot 4}{4b \\cdot 2}$ (gang teller med teller og nevner med nevner)<br><br>$\\rightarrow \\frac{12}{8b}$ (trekk sammen)<br><br>$\\rightarrow \\frac{3 \\cdot 4}{2b \\cdot 4}$ (faktoriser for å finne felles faktorer)<br><br>$\\rightarrow \\frac{3}{2b}$ (stryk 4 i teller og nevner)<br><br><strong>Svar:</strong> $\\frac{3}{2b}$, $b \\neq 0$",
-                            "<strong>e)</strong><br>Vi skal trekke sammen $\\frac{2}{b + 4} - \\frac{2b - 8}{b^2 - 16} + 4$<br><br>Vi starter med å forenkle den midterste brøken:<br>$\\frac{2b - 8}{b^2 - 16}$<br><br>$\\rightarrow \\frac{2(b - 4)}{(b - 4)(b + 4)}$ (faktoriser ut 2 i teller, bruk konjugatsetningen (3. kvadratsetning) i nevner)<br><br>$\\rightarrow \\frac{2}{b + 4}$ (stryk $b - 4$ oppe og nede)<br><br>Nå setter vi dette inn i det opprinnelige uttrykket:<br>$\\frac{2}{b + 4} - \\frac{2}{b + 4} + 4$<br><br>$\\rightarrow 0 + 4 = 4$ (de to første brøkene er like og opphever hverandre)<br><br>Uttrykket er bare definert når $b \\neq 4$ og $b \\neq -4$.<br><br><strong>Svar:</strong> $4$, $b \\neq \\pm 4$"
+                            "<strong>e)</strong><br>Vi skal trekke sammen $\\frac{2}{b + 4} - \\frac{2b - 8}{b^2 - 16} + 4$<br><br>Vi starter med å forenkle den midterste brøken:<br>$\\frac{2b - 8}{b^2 - 16}$<br><br>$\\rightarrow \\frac{2(b - 4)}{(b - 4)(b + 4)}$ (faktoriser ut 2 i teller, bruk konjugatsetningen (3. kvadratsetning) i nevner)<br><br>$\\rightarrow \\frac{2}{b + 4}$ (stryk $b - 4$ oppe og nede)<br><br>Nå setter vi dette inn i det opprinnelige uttrykket:<br>$\\frac{2}{b + 4} - \\frac{2}{b + 4} + 4$<br><br>$\\rightarrow 0 + 4 = 4$ (de to første brøkene er like og opphever hverandre)<br><br>Uttrykket er bare definert når $b \\neq 4$ og $b \\neq -4$.<br><br><em>Vanlig feil:</em> i a) å glemme parentes rundt $x-1$ når brøken utvides: $\\dfrac{3(x-1)}{12}$, ikke $\\dfrac{3x-1}{12}$.<br><br><strong>Svar:</strong> $4$, $b \\neq \\pm 4$"
                         ],
                         "starter": ""
                     }
@@ -2502,7 +2502,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Arealet av en trekant er gitt ved formelen:<br>$A = \\frac{g \\cdot h}{2}$<br><br>Vi vet at grunnlinjen $g$ er dobbelt så lang som høyden $h$:<br>$g = 2h$<br><br>Vi setter dette inn i formelen for arealet:<br>$A = \\frac{2h \\cdot h}{2}$ (erstatter $g$ med $2h$)<br><br>$A = \\frac{2h^2}{2}$ (ganger ut telleren)<br><br>$A = h^2$ (forkorter brøken ved å dele på $2$)<br><br><strong>Svar:</strong> $A = h^2$",
-                            "<strong>b)</strong><br>Vi tar utgangspunkt i svaret fra forrige oppgave:<br>$A = h^2$<br><br>For å få $h$ alene må vi ta kvadratroten på begge sider:<br>$\\sqrt{A} = \\sqrt{h^2}$<br><br>$\\sqrt{A} = h$<br><br>$h = \\sqrt{A}$ (bytter om på sidene)<br><br><strong>Svar:</strong> $h = \\sqrt{A}$"
+                            "<strong>b)</strong><br>Vi tar utgangspunkt i svaret fra forrige oppgave:<br>$A = h^2$<br><br>For å få $h$ alene må vi ta kvadratroten på begge sider:<br>$\\sqrt{A} = \\sqrt{h^2}$<br><br>$\\sqrt{A} = h$<br><br>$h = \\sqrt{A}$ (bytter om på sidene)<br><br><em>Vanlig feil:</em> i a) å glemme halvparten i arealformelen for en trekant: $A=\\dfrac{g\\cdot h}{2}=\\dfrac{2h\\cdot h}{2}=h^2$.<br><br><strong>Svar:</strong> $h = \\sqrt{A}$"
                         ],
                         "starter": ""
                     },
@@ -2516,7 +2516,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi finner først tallene for de fire første:<br>$C_1 = 1$<br>$C_2 = 7$<br>$C_3 = 19$<br>$C_4 = 37$<br><br>Vi ser på økningen mellom hvert ledd:<br>$7 - 1 = 6$ (økning fra 1. til 2. ledd)<br>$19 - 7 = 12$ (økning fra 2. til 3. ledd)<br>$37 - 19 = 18$ (økning fra 3. til 4. ledd)<br><br>Økningen er $6$-gangen: $6, 12, 18$. Neste økning må derfor være $24$.<br><br>Vi legger $24$ til det fjerde tallet:<br>$C_5 = 37 + 24$<br><br>$C_5 = 61$<br><br><strong>Svar:</strong> $C_5 = 61$",
                             "<strong>b)</strong><br>Vi tester formelen $C_n = 3n^2 - 3n + 1$ for $n = 1, 2, 3, 4$:<br><br>For $n = 1$:<br>$C_1 = 3 \\cdot 1^2 - 3 \\cdot 1 + 1$<br>$C_1 = 3 \\cdot 1 - 3 + 1 = 1$ (stemmer overens med første tall)<br><br>For $n = 2$:<br>$C_2 = 3 \\cdot 2^2 - 3 \\cdot 2 + 1$<br>$C_2 = 3 \\cdot 4 - 6 + 1$<br>$C_2 = 12 - 6 + 1 = 7$ (stemmer overens med andre tall)<br><br>For $n = 3$:<br>$C_3 = 3 \\cdot 3^2 - 3 \\cdot 3 + 1$<br>$C_3 = 3 \\cdot 9 - 9 + 1$<br>$C_3 = 27 - 9 + 1 = 19$ (stemmer overens med tredje tall)<br><br>For $n = 4$:<br>$C_4 = 3 \\cdot 4^2 - 3 \\cdot 4 + 1$<br>$C_4 = 3 \\cdot 16 - 12 + 1$<br>$C_4 = 48 - 12 + 1 = 37$ (stemmer overens med fjerde tall)<br><br><strong>Svar:</strong> Formelen stemmer for alle de fire første tallene.",
-                            "<strong>c)</strong><br>Vi skal finne tall nummer 10, altså $C_{10}$. Vi setter inn $n = 10$ i formelen:<br><br>$C_{10} = 3 \\cdot 10^2 - 3 \\cdot 10 + 1$<br><br>$C_{10} = 3 \\cdot 100 - 30 + 1$ (regner ut potens og ganging)<br><br>$C_{10} = 300 - 30 + 1$<br><br>$C_{10} = 270 + 1$ (trekker fra)<br><br>$C_{10} = 271$<br><br><strong>Svar:</strong> $C_{10} = 271$"
+                            "<strong>c)</strong><br>Vi skal finne tall nummer 10, altså $C_{10}$. Vi setter inn $n = 10$ i formelen:<br><br>$C_{10} = 3 \\cdot 10^2 - 3 \\cdot 10 + 1$<br><br>$C_{10} = 3 \\cdot 100 - 30 + 1$ (regner ut potens og ganging)<br><br>$C_{10} = 300 - 30 + 1$<br><br>$C_{10} = 270 + 1$ (trekker fra)<br><br>$C_{10} = 271$<br><br><em>Vanlig feil:</em> å regne $3n^2$ som $(3n)^2$. For $n=2$ er $3\\cdot 2^2=12$, ikke $36$.<br><br><strong>Svar:</strong> $C_{10} = 271$"
                         ],
                         "starter": ""
                     }
@@ -2669,21 +2669,21 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$x$-ledd: $5x + 2x = 7x$<br><br>$y$-ledd: $-3y + y = -2y$<br><br><strong>Svar:</strong> $7x - 2y$",
                             "<strong>b)</strong><br>$4(a - 2) = 4a - 8$<br><br>$3(a + 1) = 3a + 3$<br><br>$4a - 8 - (3a + 3) = 4a - 8 - 3a - 3 = a - 11$<br><br><strong>Svar:</strong> $a - 11$",
-                            "<strong>c)</strong><br>$2(x + 3y) = 2x + 6y$<br><br>$-(x - y) = -x + y$<br><br>$2x + 6y - x + y = x + 7y$<br><br><strong>Svar:</strong> $x + 7y$"
+                            "<strong>c)</strong><br>$2(x + 3y) = 2x + 6y$<br><br>$-(x - y) = -x + y$<br><br>$2x + 6y - x + y = x + 7y$<br><br><em>Vanlig feil:</em> i c) å regne $-(x-y)=-x-y$. Riktig er $-x+y$.<br><br><strong>Svar:</strong> $x + 7y$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.OP2",
                         "tittel": "Oppgave 2 — Løse opp parenteser",
-                        "tekst": "<strong>a)</strong> $3(2x - 1) + 4$<br><br><strong>b)</strong> $(x + 5)(x - 2)$<br><br><strong>c)</strong> $2x(x - 3) - (x - 3)(x + 1)$",
+                        "tekst": "Løs opp parentesene, og trekk sammen.<br><br><strong>a)</strong> $3(2x - 1) + 4$<br><br><strong>b)</strong> $(x + 5)(x - 2)$<br><br><strong>c)</strong> $2x(x - 3) - (x - 3)(x + 1)$",
                         "bilde": null,
                         "hint": "Ved produkt av to parenteser: hvert ledd i den første multipliseres med hvert ledd i den andre. Se etter felles faktor i c).",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$3(2x - 1) + 4 = 6x - 3 + 4 = 6x + 1$<br><br><strong>Svar:</strong> $6x + 1$",
                             "<strong>b)</strong><br>$(x + 5)(x - 2) = x \\cdot x + x \\cdot (-2) + 5 \\cdot x + 5 \\cdot (-2)$<br><br>$= x^2 - 2x + 5x - 10 = x^2 + 3x - 10$<br><br><strong>Svar:</strong> $x^2 + 3x - 10$",
-                            "<strong>c)</strong><br>$2x(x - 3) = 2x^2 - 6x$<br><br>$(x - 3)(x + 1) = x^2 + x - 3x - 3 = x^2 - 2x - 3$<br><br>$2x^2 - 6x - (x^2 - 2x - 3) = 2x^2 - 6x - x^2 + 2x + 3 = x^2 - 4x + 3$<br><br><strong>Svar:</strong> $x^2 - 4x + 3$"
+                            "<strong>c)</strong><br>$2x(x - 3) = 2x^2 - 6x$<br><br>$(x - 3)(x + 1) = x^2 + x - 3x - 3 = x^2 - 2x - 3$<br><br>$2x^2 - 6x - (x^2 - 2x - 3) = 2x^2 - 6x - x^2 + 2x + 3 = x^2 - 4x + 3$<br><br><em>Vanlig feil:</em> i c) å glemme parentes rundt $(x-3)(x+1)$ når det trekkes fra. Gang ut først: $-(x^2-2x-3)$.<br><br><strong>Svar:</strong> $x^2 - 4x + 3$"
                         ],
                         "starter": ""
                     },
@@ -2697,49 +2697,49 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$(x + 4)^2 = x^2 + 2 \\cdot x \\cdot 4 + 4^2 = x^2 + 8x + 16$<br><br><strong>Svar:</strong> $x^2 + 8x + 16$",
                             "<strong>b)</strong><br>$(3 - a)^2 = 3^2 - 2 \\cdot 3 \\cdot a + a^2 = 9 - 6a + a^2$<br><br><strong>Svar:</strong> $a^2 - 6a + 9$ (eller $9 - 6a + a^2$)",
-                            "<strong>c)</strong><br>$(2b + 5)(2b - 5) = (2b)^2 - 5^2 = 4b^2 - 25$<br><br><strong>Svar:</strong> $4b^2 - 25$"
+                            "<strong>c)</strong><br>$(2b + 5)(2b - 5) = (2b)^2 - 5^2 = 4b^2 - 25$<br><br><em>Vanlig feil:</em> å glemme midtleddet: $(x+4)^2=x^2+16$ er feil.<br><br><strong>Svar:</strong> $4b^2 - 25$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.OP4",
                         "tittel": "Oppgave 4 — Kvadratsetninger med rot",
-                        "tekst": "<strong>a)</strong> $(7 - \\sqrt{2})(7 + \\sqrt{2})$<br><br><strong>b)</strong> $(\\sqrt{5} + 3)^2$<br><br><strong>c)</strong> $(x - \\sqrt{3})^2 - (x + \\sqrt{3})(x - \\sqrt{3})$",
+                        "tekst": "Regn ut, og skriv svaret så enkelt som mulig.<br><br><strong>a)</strong> $(7 - \\sqrt{2})(7 + \\sqrt{2})$<br><br><strong>b)</strong> $(\\sqrt{5} + 3)^2$<br><br><strong>c)</strong> $(x - \\sqrt{3})^2 - (x + \\sqrt{3})(x - \\sqrt{3})$",
                         "bilde": null,
                         "hint": "Samme regler som vanlige kvadratsetninger — roten oppfører seg som et vanlig ledd.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$(7 - \\sqrt{2})(7 + \\sqrt{2}) = 7^2 - (\\sqrt{2})^2 = 49 - 2 = 47$<br><br><strong>Svar:</strong> $47$",
                             "<strong>b)</strong><br>$(\\sqrt{5} + 3)^2 = (\\sqrt{5})^2 + 2 \\cdot \\sqrt{5} \\cdot 3 + 3^2 = 5 + 6\\sqrt{5} + 9 = 14 + 6\\sqrt{5}$<br><br><strong>Svar:</strong> $14 + 6\\sqrt{5}$",
-                            "<strong>c)</strong><br>$(x - \\sqrt{3})^2 = x^2 - 2x\\sqrt{3} + 3$<br><br>$(x + \\sqrt{3})(x - \\sqrt{3}) = x^2 - 3$<br><br>Differanse:<br>$x^2 - 2x\\sqrt{3} + 3 - (x^2 - 3) = x^2 - 2x\\sqrt{3} + 3 - x^2 + 3 = -2x\\sqrt{3} + 6$<br><br><strong>Svar:</strong> $6 - 2x\\sqrt{3}$"
+                            "<strong>c)</strong><br>$(x - \\sqrt{3})^2 = x^2 - 2x\\sqrt{3} + 3$<br><br>$(x + \\sqrt{3})(x - \\sqrt{3}) = x^2 - 3$<br><br>Differanse:<br>$x^2 - 2x\\sqrt{3} + 3 - (x^2 - 3) = x^2 - 2x\\sqrt{3} + 3 - x^2 + 3 = -2x\\sqrt{3} + 6$<br><br><em>Vanlig feil:</em> i b) å skrive $(\\sqrt5+3)^2=5+9$. Midtleddet $2\\cdot 3\\sqrt 5=6\\sqrt 5$ må med.<br><br><strong>Svar:</strong> $6 - 2x\\sqrt{3}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.OP5",
                         "tittel": "Oppgave 5 — Tallprodukt uten kalkulator",
-                        "tekst": "<strong>a)</strong> $52 \\cdot 48$<br><br><strong>b)</strong> $61^2$<br><br><strong>c)</strong> $101 \\cdot 99$",
+                        "tekst": "Regn ut uten kalkulator. Bruk kvadratsetningene eller konjugatsetningen.<br><br><strong>a)</strong> $52 \\cdot 48$<br><br><strong>b)</strong> $61^2$<br><br><strong>c)</strong> $101 \\cdot 99$",
                         "bilde": null,
                         "hint": "Skriv tallene som $(a+b)(a-b)$ eller $(a+b)^2$ for å bruke kvadratsetninger.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>$52 \\cdot 48 = (50 + 2)(50 - 2) = 50^2 - 2^2 = 2500 - 4 = 2496$<br><br><strong>Svar:</strong> $2496$",
                             "<strong>b)</strong><br>$61^2 = (60 + 1)^2 = 60^2 + 2 \\cdot 60 \\cdot 1 + 1^2 = 3600 + 120 + 1 = 3721$<br><br><strong>Svar:</strong> $3721$",
-                            "<strong>c)</strong><br>$101 \\cdot 99 = (100 + 1)(100 - 1) = 100^2 - 1^2 = 10000 - 1 = 9999$<br><br><strong>Svar:</strong> $9999$"
+                            "<strong>c)</strong><br>$101 \\cdot 99 = (100 + 1)(100 - 1) = 100^2 - 1^2 = 10000 - 1 = 9999$<br><br><em>Vanlig feil:</em> i b) å regne $61^2=3600+1$. Midtleddet $2\\cdot 60\\cdot 1=120$ må med: $3721$.<br><br><strong>Svar:</strong> $9999$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "2.OP6",
                         "tittel": "Oppgave 6 — Faktorisering",
-                        "tekst": "Faktoriser:<br><br><strong>a)</strong> $8x - 12$<br><br><strong>b)</strong> $x^2 - 36$<br><br><strong>c)</strong> $x(x - 4) + 3(x - 4)$",
+                        "tekst": "Faktoriser.<br><br><strong>a)</strong> $8x - 12$<br><br><strong>b)</strong> $x^2 - 36$<br><br><strong>c)</strong> $x(x - 4) + 3(x - 4)$",
                         "bilde": null,
                         "hint": "Trekk ut felles faktor. $a^2 - b^2 = (a+b)(a-b)$. I c) er $(x-4)$ felles.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Felles faktor $4$: $8x - 12 = 4(2x - 3)$<br><br><strong>Svar:</strong> $4(2x - 3)$",
                             "<strong>b)</strong><br>$x^2 - 36 = x^2 - 6^2 = (x + 6)(x - 6)$<br><br><strong>Svar:</strong> $(x + 6)(x - 6)$",
-                            "<strong>c)</strong><br>Felles faktor $(x - 4)$:<br>$x(x - 4) + 3(x - 4) = (x - 4)(x + 3)$<br><br><strong>Svar:</strong> $(x - 4)(x + 3)$"
+                            "<strong>c)</strong><br>Felles faktor $(x - 4)$:<br>$x(x - 4) + 3(x - 4) = (x - 4)(x + 3)$<br><br><em>Vanlig feil:</em> i a) å ta ut $2$ i stedet for $4$. Den største felles faktoren er $4$: $4(2x-3)$.<br><br><strong>Svar:</strong> $(x - 4)(x + 3)$"
                         ],
                         "starter": ""
                     },
@@ -2753,7 +2753,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$x^2 - 10x + 25 = x^2 - 2 \\cdot x \\cdot 5 + 5^2 = (x - 5)^2$<br><br><strong>Svar:</strong> $(x - 5)^2$",
                             "<strong>b)</strong><br>Vi trenger $x^2 + 14x + k^2 = (x + k)^2$, der $2k = 14$, så $k = 7$.<br><br>Da er $k^2 = 49$.<br><br><strong>Svar:</strong> $49$",
-                            "<strong>c)</strong><br>Hvis det var et fullstendig kvadrat, måtte konstantleddet være $\\left(\\dfrac{6}{2}\\right)^2 = 9$.<br><br>Her er konstantleddet $8$, ikke $9$. Vi kan også sjekke:<br>$x^2 + 6x + 8 = (x + 2)(x + 4)$, som ikke er et kvadrat av ett binomial.<br><br><strong>Svar:</strong> Nei — konstantleddet skulle vært $9$ for at det skulle bli $(x + 3)^2$."
+                            "<strong>c)</strong><br>Hvis det var et fullstendig kvadrat, måtte konstantleddet være $\\left(\\dfrac{6}{2}\\right)^2 = 9$.<br><br>Her er konstantleddet $8$, ikke $9$. Vi kan også sjekke:<br>$x^2 + 6x + 8 = (x + 2)(x + 4)$, som ikke er et kvadrat av ett binomial.<br><br><em>Vanlig feil:</em> i c) å tro at alle uttrykk med tre ledd er fullstendige kvadrater. $x^2+6x+9$ er det, men $x^2+6x+8$ er ikke.<br><br><strong>Svar:</strong> Nei — konstantleddet skulle vært $9$ for at det skulle bli $(x + 3)^2$."
                         ],
                         "starter": ""
                     },
@@ -2767,7 +2767,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$\\dfrac{10x - 15}{5} = \\dfrac{5(2x - 3)}{5} = 2x - 3$<br><br><strong>Svar:</strong> $2x - 3$",
                             "<strong>b)</strong><br>Fellesnevner $3x$:<br>$\\dfrac{1}{x} = \\dfrac{3}{3x}$<br><br>$\\dfrac{3}{3x} + \\dfrac{4}{3x} = \\dfrac{7}{3x}$<br><br><strong>Svar:</strong> $\\dfrac{7}{3x}$",
-                            "<strong>c)</strong><br>Feilen er at eleven deler bare $4$ i telleren på $4$, men lar $x$ stå urørt. Man kan ikke forkorte ett ledd i en sum.<br><br>Riktig:<br>$\\dfrac{x + 4}{4} = \\dfrac{x}{4} + \\dfrac{4}{4} = \\dfrac{x}{4} + 1$<br><br>Moteksempel: Sett inn $x = 4$. Da er $\\dfrac{4 + 4}{4} = 2$, men elevens svar gir $4 + 1 = 5$. Siden $2 \\neq 5$, er omformingen feil.<br><br><strong>Svar:</strong> Feil fordi man ikke kan forkorte ledd i en sum. Riktig: $\\dfrac{x}{4} + 1$."
+                            "<strong>c)</strong><br>Feilen er at eleven deler bare $4$ i telleren på $4$, men lar $x$ stå urørt. Man kan ikke forkorte ett ledd i en sum.<br><br>Riktig:<br>$\\dfrac{x + 4}{4} = \\dfrac{x}{4} + \\dfrac{4}{4} = \\dfrac{x}{4} + 1$<br><br>Moteksempel: Sett inn $x = 4$. Da er $\\dfrac{4 + 4}{4} = 2$, men elevens svar gir $4 + 1 = 5$. Siden $2 \\neq 5$, er omformingen feil.<br><br><em>Vanlig feil:</em> i c) å stryke $4$ mot $4$. $4$ er et ledd i telleren, ikke en faktor, så det kan ikke forkortes.<br><br><strong>Svar:</strong> Feil fordi man ikke kan forkorte ledd i en sum. Riktig: $\\dfrac{x}{4} + 1$."
                         ],
                         "starter": ""
                     },
@@ -2781,7 +2781,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>$A = l \\cdot b$<br><br>Del begge sider på $l$ (forutsatt $l \\neq 0$):<br>$b = \\dfrac{A}{l}$<br><br><strong>Svar:</strong> $b = \\dfrac{A}{l}$",
                             "<strong>b)</strong><br>$b = \\dfrac{48}{12} = 4$<br><br><strong>Svar:</strong> $b = 4$",
-                            "<strong>c)</strong><br>$v = \\dfrac{s}{t}$<br><br>Multipliser begge sider med $t$: $v \\cdot t = s$<br><br>Del begge sider på $v$ (forutsatt $v \\neq 0$): $t = \\dfrac{s}{v}$<br><br><strong>Svar:</strong> $t = \\dfrac{s}{v}$"
+                            "<strong>c)</strong><br>$v = \\dfrac{s}{t}$<br><br>Multipliser begge sider med $t$: $v \\cdot t = s$<br><br>Del begge sider på $v$ (forutsatt $v \\neq 0$): $t = \\dfrac{s}{v}$<br><br><em>Vanlig feil:</em> i c) å skrive $t=v\\cdot s$. Fra $v=\\dfrac{s}{t}$ får vi $v\\cdot t=s$ og $t=\\dfrac{s}{v}$.<br><br><strong>Svar:</strong> $t = \\dfrac{s}{v}$"
                         ],
                         "starter": ""
                     },
@@ -2795,7 +2795,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Det 8. kvadrattallet er $8^2 = 64$.<br><br><strong>Svar:</strong> $64$",
                             "<strong>b)</strong><br><strong>Svar:</strong> $n^2$",
-                            "<strong>c)</strong><br>Det $n$-te kvadrattallet: $n^2$<br><br>Det $(n-1)$-te: $(n-1)^2 = n^2 - 2n + 1$<br><br>Differanse:<br>$n^2 - (n^2 - 2n + 1) = n^2 - n^2 + 2n - 1 = 2n - 1$<br><br><strong>Svar:</strong> Vist algebraisk: $n^2 - (n-1)^2 = 2n - 1$."
+                            "<strong>c)</strong><br>Det $n$-te kvadrattallet: $n^2$<br><br>Det $(n-1)$-te: $(n-1)^2 = n^2 - 2n + 1$<br><br>Differanse:<br>$n^2 - (n^2 - 2n + 1) = n^2 - n^2 + 2n - 1 = 2n - 1$<br><br><em>Vanlig feil:</em> i c) å regne $n^2-(n-1)^2=n^2-n^2-1$. Riktig er $n^2-(n^2-2n+1)=2n-1$.<br><br><strong>Svar:</strong> Vist algebraisk: $n^2 - (n-1)^2 = 2n - 1$."
                         ],
                         "starter": ""
                     }
@@ -2815,7 +2815,7 @@ export const fagsok = [
                     {
                         "id": "3.1",
                         "tittel": "Oppgave 3.1",
-                        "tekst": "Løs likningene og sett prøve på svaret:<br><br><strong>a)</strong> $x + 2 = -x - 2$<br><br><strong>b)</strong> $24 + 2a = 1 + a$<br><br><strong>c)</strong> $4x - (2x + 5) = 11$<br><br><strong>d)</strong> $\\frac{x}{2} + \\frac{x}{3} = 10$<br><br><strong>e)</strong> $\\frac{7}{4} + \\frac{2}{4} + 2b = 4$<br><br><strong>f)</strong> Hvorfor setter man prøve på svaret?",
+                        "tekst": "Løs likningene, og sett prøve.<br><br><strong>a)</strong> $x + 2 = -x - 2$<br><br><strong>b)</strong> $24 + 2a = 1 + a$<br><br><strong>c)</strong> $4x - (2x + 5) = 11$<br><br><strong>d)</strong> $\\frac{x}{2} + \\frac{x}{3} = 10$<br><br><strong>e)</strong> $\\frac{7}{4} + \\frac{2}{4} + 2b = 4$<br><br><strong>f)</strong> Hvorfor setter vi prøve på svaret?",
                         "bilde": null,
                         "hint": "Førstegradslikninger løses ved å samle alle variabler på én side, og tall på den andre. Husk å bytte fortegn når du flytter over likhetstegnet.",
                         "fasit": null,
@@ -2830,30 +2830,30 @@ export const fagsok = [
                             "<strong>Prøve:</strong> Sett $x = 12$ inn i venstre side:<br><br>V.S: $\\frac{12}{2} + \\frac{12}{3} = 6 + 4 = 10$<br><br>H.S: $10$<br><br>V.S $=$ H.S ✓<br><br><strong>Svar:</strong> $x = 12$",
                             "<strong>e)</strong><br>Vi skal løse $\\frac{7}{4} + \\frac{2}{4} + 2b = 4$<br><br>$\\frac{9}{4} + 2b = 4$ (legg sammen brøkene med lik nevner)<br><br>$2b = 4 - \\frac{9}{4}$ (flytt brøken over)<br><br>$2b = \\frac{16}{4} - \\frac{9}{4}$ (finn felles nevner for tallene på høyre side)<br><br>$2b = \\frac{7}{4}$ (trekk sammen brøkene)<br><br>$b = \\frac{7}{4 \\cdot 2} = \\frac{7}{8}$ (del på $2$)",
                             "<strong>Prøve:</strong> Sett $b = \\frac{7}{8}$ inn i venstre side:<br><br>V.S: $\\frac{9}{4} + 2 \\cdot \\frac{7}{8} = \\frac{9}{4} + \\frac{14}{8} = \\frac{18}{8} + \\frac{14}{8} = \\frac{32}{8} = 4$<br><br>H.S: $4$<br><br>V.S $=$ H.S ✓<br><br><strong>Svar:</strong> $b = \\frac{7}{8}$",
-                            "<strong>f)</strong><br>Vi setter prøve for å sjekke at vi ikke har gjort regnefeil underveis. For mer avanserte likninger (f.eks. med ukjent i nevner) avslører det også falske løsninger, altså svar som ikke faktisk fungerer i den opprinnelige likningen."
+                            "<strong>f)</strong><br>Vi setter prøve for å sjekke at vi ikke har gjort regnefeil underveis. For mer avanserte likninger (f.eks. med ukjent i nevner) avslører det også falske løsninger, altså svar som ikke faktisk fungerer i den opprinnelige likningen.<br><br><em>Vanlig feil:</em> i c) å regne $-(2x+5)=-2x+5$. Minus foran parentesen skifter fortegn på begge leddene."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.2",
                         "tittel": "Oppgave 3.2",
-                        "tekst": "<strong>a)</strong> En fotballbane har omkrets på $350$ meter. Bredden på banen er $35$ meter kortere enn lengden. Hvor lang er lengden på fotballbanen?<br><br><strong>b)</strong> Regn ut areal av fotballbanen.",
+                        "tekst": "<strong>a)</strong> En fotballbane har omkrets $350$ m. Bredden er $35$ m kortere enn lengden. Hvor lang er banen?<br><br><strong>b)</strong> Regn ut arealet av banen.",
                         "bilde": null,
                         "hint": "La lengden være $l$. Da er bredden $b = l - 35$. Formelen for omkrets er $O = 2l + 2b$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>La lengden være $l$. Siden bredden er $35$ meter kortere enn lengden, uttrykker vi bredden som $l - 35$.<br><br>Omkretsen til et rektangel er gitt ved $O = 2 \\cdot \\text{lengde} + 2 \\cdot \\text{bredde}$<br><br>Vi vet at omkretsen er $350$ meter. Da kan vi sette opp likningen:<br><br>$350 = 2l + 2(l - 35)$<br><br>$350 = 2l + 2l - 70$ (gang ut parentesen)<br><br>$350 = 4l - 70$ (trekk sammen $l$-leddene)<br><br>$350 + 70 = 4l$ (flytt tallene på samme side)<br><br>$420 = 4l$ (forenkle)<br><br>$l = \\frac{420}{4} = 105$ (del på $4$)<br><br><strong>Svar:</strong> Lengden på fotballbanen er $105$ meter.",
-                            "<strong>b)</strong><br>Først må vi finne bredden. Vi vet at bredden er $l - 35$:<br><br>$\\text{bredde} = 105 - 35 = 70$<br><br>Arealet til et rektangel er gitt ved $A = \\text{lengde} \\cdot \\text{bredde}$<br><br>$A = 105 \\cdot 70 = 7350$<br><br><strong>Svar:</strong> Arealet av fotballbanen er $7350$ m²."
+                            "<strong>b)</strong><br>Først må vi finne bredden. Vi vet at bredden er $l - 35$:<br><br>$\\text{bredde} = 105 - 35 = 70$<br><br>Arealet til et rektangel er gitt ved $A = \\text{lengde} \\cdot \\text{bredde}$<br><br>$A = 105 \\cdot 70 = 7350$<br><br><em>Vanlig feil:</em> å sette $2l+b=350$. Omkretsen har to lengder og to bredder: $2l+2(l-35)=350$.<br><br><strong>Svar:</strong> Arealet av fotballbanen er $7350$ m²."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.3",
                         "tittel": "Oppgave 3.3",
-                        "tekst": "Olav, Kari og Ali har til sammen $120$ abonnenter på sin YouTube-kanal. Olav har dobbelt så mange som Kari. Ali har $20$ flere enn Kari. Hvor mange abonnenter har hver av dem?",
+                        "tekst": "Olav, Kari og Ali har til sammen $120$ abonnenter på YouTube-kanalene sine. Olav har dobbelt så mange som Kari. Ali har $20$ flere enn Kari. Hvor mange abonnenter har hver av dem?",
                         "bilde": null,
                         "hint": "La Kari ha $K$ abonnenter. Sett opp uttrykk for Olav og Ali ved hjelp av $K$.",
-                        "fasit": "Vi skal finne antall abonnenter for hver person, og uttrykker dem ved hjelp av én felles variabel.<br><br>La $K$ være antall abonnenter Kari har.<br><br>Olav har dobbelt så mange som Kari: $\\text{Olav} = 2K$<br><br>Ali har $20$ flere enn Kari: $\\text{Ali} = K + 20$<br><br>Til sammen har de $120$ abonnenter. Vi setter opp en likning:<br><br>$K + 2K + (K + 20) = 120$<br><br>$3K + K + 20 = 120$ (trekk sammen Kari og Olavs abonnenter)<br><br>$4K + 20 = 120$ (trekk sammen $K$-leddene)<br><br>$4K = 120 - 20$ (flytt over $20$ og bytt fortegn)<br><br>$4K = 100$ (forenkle)<br><br>$K = \\frac{100}{4} = 25$ (del på $4$)<br><br>Nå vet vi at Kari har $25$ abonnenter. Vi regner ut de andre:<br><br>$\\text{Olav} = 2 \\cdot 25 = 50$<br><br>$\\text{Ali} = 25 + 20 = 45$<br><br><strong>Svar:</strong> Kari har $25$, Olav har $50$ og Ali har $45$ abonnenter.",
+                        "fasit": "Vi skal finne antall abonnenter for hver person, og uttrykker dem ved hjelp av én felles variabel.<br><br>La $K$ være antall abonnenter Kari har.<br><br>Olav har dobbelt så mange som Kari: $\\text{Olav} = 2K$<br><br>Ali har $20$ flere enn Kari: $\\text{Ali} = K + 20$<br><br>Til sammen har de $120$ abonnenter. Vi setter opp en likning:<br><br>$K + 2K + (K + 20) = 120$<br><br>$3K + K + 20 = 120$ (trekk sammen Kari og Olavs abonnenter)<br><br>$4K + 20 = 120$ (trekk sammen $K$-leddene)<br><br>$4K = 120 - 20$ (flytt over $20$ og bytt fortegn)<br><br>$4K = 100$ (forenkle)<br><br>$K = \\frac{100}{4} = 25$ (del på $4$)<br><br>Nå vet vi at Kari har $25$ abonnenter. Vi regner ut de andre:<br><br>$\\text{Olav} = 2 \\cdot 25 = 50$<br><br>$\\text{Ali} = 25 + 20 = 45$<br><br><em>Vanlig feil:</em> å la Ali ha $20$ flere enn Olav. Teksten sier at Ali har $20$ flere enn <em>Kari</em>, altså $K+20$.<br><br><strong>Svar:</strong> Kari har $25$, Olav har $50$ og Ali har $45$ abonnenter.",
                         "fasitSteg": null,
                         "starter": ""
                     }
@@ -2890,7 +2890,7 @@ export const fagsok = [
                             "Man kan bare flytte tall, ikke bokstaver"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "Når vi 'flytter over' et ledd, er det en snarvei for å legge til (eller trekke fra) det samme leddet på begge sider. Dermed bytter leddet fortegn når det bytter side."
+                        "forklaring": "Når vi «flytter over» et ledd, er det en snarvei for å legge til (eller trekke fra) det samme leddet på begge sider. Dermed bytter leddet fortegn når det bytter side."
                     },
                     {
                         "sporsmal": "Hva er riktig første steg for å løse $x - 5 = 12$?",
@@ -2992,7 +2992,7 @@ export const fagsok = [
                         "forklaring": "Likningen blir: $x + (x + 4) = 28$. Dette gir $2x + 4 = 28$, som videre gir $2x = 24$ og dermed $x = 12$. Espen er $12$ år (og Pål er $16$ år)."
                     },
                     {
-                        "sporsmal": "Hvilken av disse likningene har **ingen** løsning?",
+                        "sporsmal": "Hvilken av likningene har <strong>ingen</strong> løsning?",
                         "alternativer": [
                             "$2x = 0$",
                             "$x + 2 = x + 3$",
@@ -3033,40 +3033,40 @@ export const fagsok = [
                     {
                         "id": "3.4",
                         "tittel": "Oppgave 3.4",
-                        "tekst": "Den kinetiske energien ($E$) til et legeme er gitt ved formelen $E = \\frac{1}{2} \\cdot m \\cdot v^2$.<br>Finn en formel for farten $v$ uttrykt ved $E$ og $m$.",
+                        "tekst": "Den kinetiske energien $E$ til et legeme er gitt ved $E = \\frac{1}{2} \\cdot m \\cdot v^2$.<br>Løs formelen med hensyn på farten $v$.",
                         "bilde": null,
                         "hint": "Få $v^2$ til å stå alene ved å gange med $2$ og dele på $m$. Ta til slutt kvadratroten.",
-                        "fasit": "Vi starter med formelen for kinetisk energi:<br>$E = \\frac{1}{2} \\cdot m \\cdot v^2$<br><br>$2 \\cdot E = 2 \\cdot \\frac{1}{2} \\cdot m \\cdot v^2$ (gang med $2$ på begge sider for å fjerne brøken)<br><br>$2E = m \\cdot v^2$ (forenkle)<br><br>$\\frac{2E}{m} = \\frac{m \\cdot v^2}{m}$ (del på $m$ for å isolere $v^2$)<br><br>$v^2 = \\frac{2E}{m}$ (forenkle)<br><br>$v = \\sqrt{\\frac{2E}{m}}$ (ta kvadratroten på begge sider, vi regner farten som positiv)<br><br><strong>Svar:</strong> $v = \\sqrt{\\frac{2E}{m}}$",
+                        "fasit": "Vi starter med formelen for kinetisk energi:<br>$E = \\frac{1}{2} \\cdot m \\cdot v^2$<br><br>$2 \\cdot E = 2 \\cdot \\frac{1}{2} \\cdot m \\cdot v^2$ (gang med $2$ på begge sider for å fjerne brøken)<br><br>$2E = m \\cdot v^2$ (forenkle)<br><br>$\\frac{2E}{m} = \\frac{m \\cdot v^2}{m}$ (del på $m$ for å isolere $v^2$)<br><br>$v^2 = \\frac{2E}{m}$ (forenkle)<br><br>$v = \\sqrt{\\frac{2E}{m}}$ (ta kvadratroten på begge sider, vi regner farten som positiv)<br><br><em>Vanlig feil:</em> å glemme kvadratroten til slutt og svare $v=\\dfrac{2E}{m}$. Det er $v^2$ som er lik $\\dfrac{2E}{m}$.<br><br><strong>Svar:</strong> $v = \\sqrt{\\frac{2E}{m}}$",
                         "fasitSteg": null,
                         "starter": ""
                     },
                     {
                         "id": "3.5",
                         "tittel": "Oppgave 3.5",
-                        "tekst": "Formelen nedenfor er en oppdiktet formel for et baseball-kast. Den er ikke en ekte fysikkformel, men brukes her for å øve på å regne med og skrive om formler: $V_b = 2a + \\frac{m \\cdot k}{3}$. Her er $a$ = akselerasjon, $m$ = masse, $k$ = kraft. En spiller kaster med hastighet 100 km/t ($V_b = 100$), ballen veier 0,15 kg ($m = 0{,}15$), og kraften er 30 N ($k = 30$). (Se bort fra enheter i utregningen).<br><br><strong>a)</strong> Hvor fort akselererer ballen?<br><br><strong>b)</strong> Skriv om formelen slik at den viser kraft ($k$).",
+                        "tekst": "Et bilutleiefirma regner ut prisen $P$ (i kroner) med formelen<br><br>$P = 450d + \\dfrac{s\\cdot p}{10}$<br><br>der $d$ er antall døgn, $s$ er antall kilometer du kjører, og $p$ er bensinprisen i kroner per liter. Bilen bruker $1$ liter per $10$ km.<br><br><strong>a)</strong> En leie kostet $1500$ kr. Bilen kjørte $300$ km, og bensinprisen var $20$ kr per liter. Hvor mange døgn ble bilen leid?<br><br><strong>b)</strong> Løs formelen med hensyn på $p$.",
                         "bilde": null,
-                        "hint": "Sett de oppgitte tallene inn i formelen og løs for den ukjente for å finne akselerasjonen. Når du skal skrive om formelen, må du isolere leddet med $k$ først.",
+                        "hint": "I a) setter du inn tallene og løser likningen for $d$. I b) får du leddet med $p$ alene på én side først.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong> <br>Vi skal finne akselerasjonen $a$ ved å sette inn de kjente verdiene $V_b = 100$, $m = 0{,}15$ og $k = 30$ i formelen:<br><br>$V_b = 2a + \\frac{m \\cdot k}{3}$<br><br>$100 = 2a + \\frac{0{,}15 \\cdot 30}{3}$ (sett inn verdiene)<br><br>$100 = 2a + \\frac{4{,}5}{3}$ (regn ut telleren: $0{,}15 \\cdot 30 = 4{,}5$)<br><br>$100 = 2a + 1{,}5$ (regn ut brøken: $\\frac{4{,}5}{3} = 1{,}5$)<br><br>$100 - 1{,}5 = 2a$ (flytt $1{,}5$ over til venstre side)<br><br>$98{,}5 = 2a$ (trekk fra)<br><br>$a = \\frac{98{,}5}{2}$ (del på $2$ for å isolere $a$)<br><br>$a = 49{,}25$<br><br><strong>Svar:</strong> $a = 49{,}25$",
-                            "<strong>b)</strong> <br>Vi skal skrive om formelen for å uttrykke kraften $k$ ved de andre variablene.<br><br>$V_b = 2a + \\frac{m \\cdot k}{3}$<br><br>$V_b - 2a = \\frac{m \\cdot k}{3}$ (flytt leddet med $a$ over for å samle leddet med $k$)<br><br>$3 \\cdot (V_b - 2a) = m \\cdot k$ (gang med $3$ på begge sider for å fjerne brøken)<br><br>$3V_b - 6a = m \\cdot k$ (gang inn $3$ i parentesen)<br><br>$k = \\frac{3V_b - 6a}{m}$ (del med $m$ for å isolere $k$)<br><br>Alternativt kan man skrive svaret med parentesen:<br>$k = \\frac{3(V_b - 2a)}{m}$<br><br><strong>Svar:</strong> $k = \\frac{3(V_b - 2a)}{m}$"
+                            "<strong>a)</strong><br>Vi setter inn $P=1500$, $s=300$ og $p=20$:<br><br>$1500 = 450d + \\dfrac{300\\cdot 20}{10}$<br><br>$1500 = 450d + 600$ (regn ut brøken: $6000:10=600$)<br><br>$900 = 450d$ (trekk fra $600$ på begge sider)<br><br>$d = 2$ (del på $450$)<br><br><strong>Svar:</strong> Bilen ble leid i $2$ døgn.",
+                            "<strong>b)</strong><br>$P = 450d + \\dfrac{s\\cdot p}{10}$<br><br>$P - 450d = \\dfrac{s\\cdot p}{10}$ (trekk fra $450d$ på begge sider)<br><br>$10(P-450d) = s\\cdot p$ (gang begge sider med $10$)<br><br>$p = \\dfrac{10(P-450d)}{s}$ (del på $s$)<br><br>Kontroll med tallene fra a): $\\dfrac{10(1500-900)}{300}=\\dfrac{6000}{300}=20$ ✓<br><br><em>Vanlig feil:</em> i b) å gange bare $P$ med $10$. Hele venstresiden skal ganges: $10(P-450d)$.<br><br><strong>Svar:</strong> $p = \\dfrac{10(P-450d)}{s}$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.6",
                         "tittel": "Oppgave 3.6",
-                        "tekst": "$\\frac{1}{T} = \\frac{2}{T_A} + \\frac{2}{T_B}$. Finn en formel for $T$.",
+                        "tekst": "Gitt formelen<br><br>$\\dfrac{1}{T} = \\dfrac{2}{T_A} + \\dfrac{2}{T_B}$<br><br>Løs formelen med hensyn på $T$.",
                         "bilde": null,
                         "hint": "Finn fellesnevner ($T_A \\cdot T_B$) for brøkene på høyre side og sett dem på felles brøkstrek.",
-                        "fasit": "Vi skal løse ut for $T$. Det første vi gjør er å utvide brøkene på høyre side slik at vi kan slå dem sammen. Fellesnevneren er $T_A \\cdot T_B$.<br><br>$\\frac{1}{T} = \\frac{2}{T_A} + \\frac{2}{T_B}$<br><br>$\\frac{1}{T} = \\frac{2 \\cdot T_B}{T_A \\cdot T_B} + \\frac{2 \\cdot T_A}{T_B \\cdot T_A}$ (utvid første brøk med $T_B$ og andre med $T_A$)<br><br>$\\frac{1}{T} = \\frac{2T_B + 2T_A}{T_A \\cdot T_B}$ (sett på felles brøkstrek)<br><br>Nå står det én brøk på hver side. Når to brøker er like, er også de omvendte brøkene like (så lenge ingen av dem er $0$). Vi snur derfor begge brøkene:<br><br>$T = \\frac{T_A \\cdot T_B}{2T_B + 2T_A}$<br><br>Trekker vi ut $2$ fra leddene i nevneren (faktorisering), får vi et enda ryddigere uttrykk:<br><br>$T = \\frac{T_A \\cdot T_B}{2(T_A + T_B)}$<br><br><strong>Svar:</strong> $T = \\frac{T_A \\cdot T_B}{2(T_A + T_B)}$",
+                        "fasit": "Vi skal løse ut for $T$. Det første vi gjør er å utvide brøkene på høyre side slik at vi kan slå dem sammen. Fellesnevneren er $T_A \\cdot T_B$.<br><br>$\\frac{1}{T} = \\frac{2}{T_A} + \\frac{2}{T_B}$<br><br>$\\frac{1}{T} = \\frac{2 \\cdot T_B}{T_A \\cdot T_B} + \\frac{2 \\cdot T_A}{T_B \\cdot T_A}$ (utvid første brøk med $T_B$ og andre med $T_A$)<br><br>$\\frac{1}{T} = \\frac{2T_B + 2T_A}{T_A \\cdot T_B}$ (sett på felles brøkstrek)<br><br>Nå står det én brøk på hver side. Når to brøker er like, er også de omvendte brøkene like (så lenge ingen av dem er $0$). Vi snur derfor begge brøkene:<br><br>$T = \\frac{T_A \\cdot T_B}{2T_B + 2T_A}$<br><br>Trekker vi ut $2$ fra leddene i nevneren (faktorisering), får vi et enda ryddigere uttrykk:<br><br>$T = \\frac{T_A \\cdot T_B}{2(T_A + T_B)}$<br><br><em>Vanlig feil:</em> å snu hvert ledd for seg og skrive $T=\\dfrac{T_A}{2}+\\dfrac{T_B}{2}$. Høyresiden må samles til én brøk før den kan snus.<br><br><strong>Svar:</strong> $T = \\frac{T_A \\cdot T_B}{2(T_A + T_B)}$",
                         "fasitSteg": null,
                         "starter": ""
                     }
                 ],
                 "quiz": [
                     {
-                        "sporsmal": "Hva innebærer \"formelregning\"?",
+                        "sporsmal": "Hva innebærer «formelregning»?",
                         "alternativer": [
                             "Å alltid bytte ut alle bokstavene med tall",
                             "Å snu om på en formel for å få en bestemt variabel alene på den ene siden av likhetstegnet",
@@ -3184,7 +3184,7 @@ export const fagsok = [
                             "Det er ikke noe feil, svaret er riktig"
                         ],
                         "riktigSvar": 0,
-                        "forklaring": "Når man deler på $a$ må man dele *hele* den andre siden på $a$. Riktig rekkefølge er å først trekke fra $b$, slik at vi får $y - b = a x$. Deretter deler vi alt på $a$, noe som gir $x = \\frac{y - b}{a}$."
+                        "forklaring": "Når man deler på $a$ må man dele <em>hele</em> den andre siden på $a$. Riktig rekkefølge er å først trekke fra $b$, slik at vi får $y - b = a x$. Deretter deler vi alt på $a$, noe som gir $x = \\frac{y - b}{a}$."
                     },
                     {
                         "sporsmal": "Volumet av en sylinder er gitt ved $V = \\pi r^2 h$. Isolér høyden $h$.",
@@ -3228,20 +3228,20 @@ export const fagsok = [
                     {
                         "id": "3.7",
                         "tittel": "Oppgave 3.7",
-                        "tekst": "<strong>a)</strong> Forklar hva som skiller andregradslikninger fra førstegradslikninger. Vis med eksempel.<br><br><strong>b)</strong> Forklar produktregelen og vis med eksempel.",
+                        "tekst": "<strong>a)</strong> Forklar hva som skiller andregradslikninger fra førstegradslikninger. Gi et eksempel på hver.<br><br><strong>b)</strong> Forklar produktregelen, og vis den med et eksempel.",
                         "bilde": null,
                         "hint": "Hvilken potens står den ukjente variabelen opphøyd i?",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>Forskjellen ligger i den høyeste potensen til den ukjente variabelen (som oftest $x$).<br><br>I en førstegradslikning er den høyeste potensen til den ukjente $1$. Siden $x^1 = x$, skrives det vanligvis bare som $x$. Slike likninger har nøyaktig én løsning, så lenge $x$-leddet ikke faller bort.<br><br>Eksempel på førstegradslikning:<br>$2x + 4 = 10$<br><br>I en andregradslikning er den ukjente variabelen opphøyd i andre potens, $x^2$. Dette betyr at likningen kan ha opptil to løsninger.<br><br>Eksempel på andregradslikning:<br>$x^2 - 4 = 0$<br><br><strong>Svar:</strong> En andregradslikning inneholder en ukjent variabel opphøyd i andre potens ($x^2$) og kan ha inntil to løsninger, mens en førstegradslikning kun inneholder variabelen i første potens ($x$) og har nøyaktig én løsning (så lenge $x$-leddet ikke faller bort).",
-                            "<strong>b)</strong> <br>Produktregelen er en veldig nyttig regel når man skal løse likninger. Den sier at hvis produktet av to (eller flere) faktorer er lik null, så må minst én av faktorene være lik null.<br><br>Matematisk skrives dette slik: <br>Hvis $a \\cdot b = 0$, så er $a = 0$ eller $b = 0$.<br><br>Eksempel:<br>Vi har likningen $x(x - 3) = 0$<br><br>Her har vi to faktorer: $x$ og $(x - 3)$. Siden de multipliseres og blir null, bruker vi produktregelen.<br><br>Enten er den første faktoren lik null:<br>$x = 0$<br><br>Eller så er den andre faktoren lik null:<br>$x - 3 = 0$<br>$x = 3$ (flytt $-3$ over og bytt fortegn)<br><br><strong>Svar:</strong> Produktregelen sier at hvis produktet av faktorer er null, må minst én faktor være null. For eksempel i likningen $x(x-3) = 0$, er løsningene $x = 0$ eller $x = 3$."
+                            "<strong>b)</strong> <br>Produktregelen er en veldig nyttig regel når man skal løse likninger. Den sier at hvis produktet av to (eller flere) faktorer er lik null, så må minst én av faktorene være lik null.<br><br>Matematisk skrives dette slik: <br>Hvis $a \\cdot b = 0$, så er $a = 0$ eller $b = 0$.<br><br>Eksempel:<br>Vi har likningen $x(x - 3) = 0$<br><br>Her har vi to faktorer: $x$ og $(x - 3)$. Siden de multipliseres og blir null, bruker vi produktregelen.<br><br>Enten er den første faktoren lik null:<br>$x = 0$<br><br>Eller så er den andre faktoren lik null:<br>$x - 3 = 0$<br>$x = 3$ (flytt $-3$ over og bytt fortegn)<br><br><em>Vanlig feil:</em> å bruke produktregelen når høyresiden ikke er $0$. $(x-2)(x+1)=4$ gir <em>ikke</em> $x-2=4$ eller $x+1=4$.<br><br><strong>Svar:</strong> Produktregelen sier at hvis produktet av faktorer er null, må minst én faktor være null. For eksempel i likningen $x(x-3) = 0$, er løsningene $x = 0$ eller $x = 3$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.8",
                         "tittel": "Oppgave 3.8",
-                        "tekst": "Løs likningene:<br><br><strong>a)</strong> $y^2 = 16$<br><br><strong>b)</strong> $y^2 = 9$<br><br><strong>c)</strong> $2x^2 = 4$<br><br><strong>d)</strong> $k^2 = -6$<br><br><strong>e)</strong> $5k^2 = 0$",
+                        "tekst": "Løs likningene.<br><br><strong>a)</strong> $y^2 = 16$<br><br><strong>b)</strong> $y^2 = 9$<br><br><strong>c)</strong> $2x^2 = 4$<br><br><strong>d)</strong> $k^2 = -6$<br><br><strong>e)</strong> $5k^2 = 0$",
                         "bilde": null,
                         "hint": "Når du tar kvadratroten av et tall, må du huske at svaret kan være både positivt og negativt ($\\pm$).",
                         "fasit": null,
@@ -3250,14 +3250,14 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi skal løse $y^2 = 9$<br><br>$y^2 = 9$<br><br>$y = \\pm \\sqrt{9}$ (ta kvadratroten på begge sider)<br><br>$y = \\pm 3$<br><br><strong>Svar:</strong> $y = 3$ eller $y = -3$",
                             "<strong>c)</strong><br>Vi skal løse $2x^2 = 4$<br><br>$2x^2 = 4$<br><br>$x^2 = \\frac{4}{2}$ (del på $2$ for å få $x^2$ alene)<br><br>$x^2 = 2$ (forenkle høyre side)<br><br>$x = \\pm \\sqrt{2}$ (ta kvadratroten på begge sider)<br><br><strong>Svar:</strong> $x = \\sqrt{2}$ eller $x = -\\sqrt{2}$",
                             "<strong>d)</strong><br>Vi skal løse $k^2 = -6$<br><br>$k^2 = -6$<br><br>Her står det at et tall ganget med seg selv skal bli et negativt tall. Siden ethvert reelt tall opphøyd i andre potens enten er positivt eller null (for eksempel $(-2) \\cdot (-2) = 4$), finnes det ingen reelle tall som oppfyller dette.<br><br><strong>Svar:</strong> Likningen har ingen løsning.",
-                            "<strong>e)</strong><br>Vi skal løse $5k^2 = 0$<br><br>$5k^2 = 0$<br><br>$k^2 = \\frac{0}{5}$ (del på $5$ på begge sider)<br><br>$k^2 = 0$<br><br>$k = \\sqrt{0}$ (det finnes ikke noe $\\pm$ null)<br><br>$k = 0$<br><br><strong>Svar:</strong> $k = 0$"
+                            "<strong>e)</strong><br>Vi skal løse $5k^2 = 0$<br><br>$5k^2 = 0$<br><br>$k^2 = \\frac{0}{5}$ (del på $5$ på begge sider)<br><br>$k^2 = 0$<br><br>$k = \\sqrt{0}$ (det finnes ikke noe $\\pm$ null)<br><br>$k = 0$<br><br><em>Vanlig feil:</em> å glemme den negative løsningen. $y^2=16$ gir $y=4$ eller $y=-4$.<br><br><strong>Svar:</strong> $k = 0$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.9",
                         "tittel": "Oppgave 3.9",
-                        "tekst": "Løs andregradslikningene. Bruk produktregelen der det er mulig:<br><br><strong>a)</strong> $x(x - 4) = 0$<br><br><strong>b)</strong> $0 = -25 + k^2$<br><br><strong>c)</strong> $x^2 + 6x = 0$<br><br><strong>d)</strong> $16b + b^2 = 0$<br><br><strong>e)</strong> $(k - 3)(k + 8) = 0$",
+                        "tekst": "Løs andregradslikningene. Bruk produktregelen der det er mulig.<br><br><strong>a)</strong> $x(x - 4) = 0$<br><br><strong>b)</strong> $0 = -25 + k^2$<br><br><strong>c)</strong> $x^2 + 6x = 0$<br><br><strong>d)</strong> $16b + b^2 = 0$<br><br><strong>e)</strong> $(k - 3)(k + 8) = 0$",
                         "bilde": null,
                         "hint": "For å bruke produktregelen må du ofte faktorisere uttrykket først, for eksempel ved å trekke ut en felles $x$. Hvis produktet av to faktorer er lik null, må minst én av faktorene være null.",
                         "fasit": null,
@@ -3266,7 +3266,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi skal løse $0 = -25 + k^2$<br><br>Her har vi ikke faktorer, så vi isolerer $k^2$:<br><br>$0 = -25 + k^2$<br><br>$25 = k^2$ (flytt $-25$ til venstre side og bytt fortegn)<br><br>$k^2 = 25$ (bytt om sidene for å få $k$ på venstre side)<br><br>$k = \\pm \\sqrt{25}$ (ta kvadratroten på begge sider)<br><br>$k = \\pm 5$<br><br><strong>Svar:</strong> $k = 5$ eller $k = -5$",
                             "<strong>c)</strong><br>Vi skal løse $x^2 + 6x = 0$<br><br>Her har vi to ledd med $x$. For å kunne bruke produktregelen, må vi faktorisere ved å trekke ut en felles faktor, som er $x$:<br><br>$x(x + 6) = 0$ (faktoriser)<br><br>Nå kan vi bruke produktregelen:<br><br>$x = 0$<br><br>eller<br><br>$x + 6 = 0$<br>$x = -6$ (flytt $6$ til høyre side og bytt fortegn)<br><br><strong>Svar:</strong> $x = 0$ eller $x = -6$",
                             "<strong>d)</strong><br>Vi skal løse $16b + b^2 = 0$<br><br>Vi må faktorisere for å bruke produktregelen. Begge ledd har felles faktor $b$:<br><br>$b(16 + b) = 0$ (trekk ut $b$)<br><br>Bruk produktregelen:<br><br>$b = 0$<br><br>eller<br><br>$16 + b = 0$<br>$b = -16$ (flytt $16$ til høyre side og bytt fortegn)<br><br><strong>Svar:</strong> $b = 0$ eller $b = -16$",
-                            "<strong>e)</strong><br>Vi skal løse $(k - 3)(k + 8) = 0$<br><br>Her har vi allerede to ferdige faktorer som multipliseres og blir null. Vi bruker produktregelen direkte:<br><br>Enten:<br>$k - 3 = 0$<br>$k = 3$ (flytt $-3$ til høyre side)<br><br>Eller:<br>$k + 8 = 0$<br>$k = -8$ (flytt $8$ til høyre side)<br><br><strong>Svar:</strong> $k = 3$ eller $k = -8$"
+                            "<strong>e)</strong><br>Vi skal løse $(k - 3)(k + 8) = 0$<br><br>Her har vi allerede to ferdige faktorer som multipliseres og blir null. Vi bruker produktregelen direkte:<br><br>Enten:<br>$k - 3 = 0$<br>$k = 3$ (flytt $-3$ til høyre side)<br><br>Eller:<br>$k + 8 = 0$<br>$k = -8$ (flytt $8$ til høyre side)<br><br><em>Vanlig feil:</em> i c) å dele på $x$. Da mister du løsningen $x=0$. Faktoriser i stedet: $x(x+6)=0$.<br><br><strong>Svar:</strong> $k = 3$ eller $k = -8$"
                         ],
                         "starter": ""
                     }
@@ -3317,7 +3317,7 @@ export const fagsok = [
                         "forklaring": "Deler vi på $2$ på begge sider, får vi $x^2 = 25$. Tar vi kvadratroten, får vi løsningene $x = 5$ og $x = -5$."
                     },
                     {
-                        "sporsmal": "Hva går 'produktregelen' ut på?",
+                        "sporsmal": "Hva sier produktregelen?",
                         "alternativer": [
                             "Når man ganger to tall, blir svaret alltid større",
                             "Hvis et produkt av to faktorer er $0$, må minst én av faktorene være $0$",
@@ -3435,30 +3435,30 @@ export const fagsok = [
                     {
                         "id": "3.10",
                         "tittel": "Oppgave 3.10",
-                        "tekst": "En bonde har inngjerdet sauene sine på et område formet som et rektangel med et areal på $144 \\text{ m}^2$. Bredden er ukjent, vi kaller den $x$. Lengden er bredden pluss $10$ meter. <br><br>Regn ut bredden og lengden.",
+                        "tekst": "En bonde har gjerdet inn et rektangulært beite til sauene. Arealet er $144\\ \\text{m}^2$, og lengden er $10$ m mer enn bredden.<br><br>Kall bredden $x$, og regn ut bredden og lengden.",
                         "bilde": null,
                         "hint": "Areal av et rektangel = lengde $\\cdot$ bredde. Sett opp en likning med informasjonen du har, og løs den som en andregradslikning.",
-                        "fasit": "Vi vet at arealet av et rektangel er lengde multiplisert med bredde.<br><br>Bredde: $x$<br>Lengde: $x + 10$<br>Areal: $144$<br><br>Vi setter opp en likning for arealet:<br><br>$x \\cdot (x + 10) = 144$ (areal $=$ bredde $\\cdot$ lengde)<br><br>$x^2 + 10x = 144$ (gang $x$ inn i parentesen)<br><br>$x^2 + 10x - 144 = 0$ (flytt $144$ til venstre side for å få en andregradslikning på formen $ax^2 + bx + c = 0$)<br><br>Vi bruker abc-formelen med $a = 1$, $b = 10$ og $c = -144$:<br><br>$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$<br><br>$x = \\frac{-10 \\pm \\sqrt{10^2 - 4 \\cdot 1 \\cdot (-144)}}{2 \\cdot 1}$ (sett inn verdiene)<br><br>$x = \\frac{-10 \\pm \\sqrt{100 + 576}}{2}$ (regn ut inni roten)<br><br>$x = \\frac{-10 \\pm \\sqrt{676}}{2}$<br><br>$x = \\frac{-10 \\pm 26}{2}$ (siden $26^2 = 676$)<br><br>Dette gir to løsninger:<br><br>$x_1 = \\frac{-10 + 26}{2} = \\frac{16}{2} = 8$<br><br>$x_2 = \\frac{-10 - 26}{2} = \\frac{-36}{2} = -18$<br><br>En bredde kan ikke være negativ, så vi forkaster $x_2 = -18$.<br><br>Bredden er $8$ meter.<br>Lengden er $x + 10 = 8 + 10 = 18$ meter.<br><br>Kontroll: $8 \\cdot 18 = 144$.<br><br><strong>Svar:</strong> Bredden er $8$ meter og lengden er $18$ meter.",
+                        "fasit": "Vi vet at arealet av et rektangel er lengde multiplisert med bredde.<br><br>Bredde: $x$<br>Lengde: $x + 10$<br>Areal: $144$<br><br>Vi setter opp en likning for arealet:<br><br>$x \\cdot (x + 10) = 144$ (areal $=$ bredde $\\cdot$ lengde)<br><br>$x^2 + 10x = 144$ (gang $x$ inn i parentesen)<br><br>$x^2 + 10x - 144 = 0$ (flytt $144$ til venstre side for å få en andregradslikning på formen $ax^2 + bx + c = 0$)<br><br>Vi bruker abc-formelen med $a = 1$, $b = 10$ og $c = -144$:<br><br>$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$<br><br>$x = \\frac{-10 \\pm \\sqrt{10^2 - 4 \\cdot 1 \\cdot (-144)}}{2 \\cdot 1}$ (sett inn verdiene)<br><br>$x = \\frac{-10 \\pm \\sqrt{100 + 576}}{2}$ (regn ut inni roten)<br><br>$x = \\frac{-10 \\pm \\sqrt{676}}{2}$<br><br>$x = \\frac{-10 \\pm 26}{2}$ (siden $26^2 = 676$)<br><br>Dette gir to løsninger:<br><br>$x_1 = \\frac{-10 + 26}{2} = \\frac{16}{2} = 8$<br><br>$x_2 = \\frac{-10 - 26}{2} = \\frac{-36}{2} = -18$<br><br>En bredde kan ikke være negativ, så vi forkaster $x_2 = -18$.<br><br>Bredden er $8$ meter.<br>Lengden er $x + 10 = 8 + 10 = 18$ meter.<br><br>Kontroll: $8 \\cdot 18 = 144$.<br><br><em>Vanlig feil:</em> å skrive arealet som $x+(x+10)=144$. Arealet er lengde ganger bredde: $x(x+10)=144$.<br><br><strong>Svar:</strong> Bredden er $8$ meter og lengden er $18$ meter.",
                         "fasitSteg": null,
                         "starter": ""
                     },
                     {
                         "id": "3.11",
                         "tittel": "Oppgave 3.11",
-                        "tekst": "<strong>a)</strong> Skriv opp ABC-formelen og vis et regneeksempel.<br><br><strong>b)</strong> Når har ABC-formelen ulikt antall løsninger?",
+                        "tekst": "<strong>a)</strong> Skriv opp abc-formelen, og vis hvordan den brukes på et eksempel.<br><br><strong>b)</strong> Hvordan kan du avgjøre om en andregradslikning har to, én eller ingen løsninger?",
                         "bilde": null,
                         "hint": "Se på uttrykket under kvadratroten ($b^2 - 4ac$). Dette kalles diskriminanten.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>ABC-formelen er gitt ved:<br>$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$<br><br>La oss ta et eksempel: $x^2 - 5x + 6 = 0$<br>Her er $a=1, b=-5, c=6$.<br><br>$x = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4 \\cdot 1 \\cdot 6}}{2 \\cdot 1}$ (setter inn verdiene for $a, b, c$)<br><br>$x = \\frac{5 \\pm \\sqrt{25 - 24}}{2}$ (regner ut under roten)<br><br>$x = \\frac{5 \\pm \\sqrt{1}}{2}$ (forenkler)<br><br>$x = \\frac{5 \\pm 1}{2}$<br><br>$x = \\frac{5 + 1}{2} = \\frac{6}{2} = 3$ eller $x = \\frac{5 - 1}{2} = \\frac{4}{2} = 2$<br><br><strong>Svar:</strong> $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
-                            "<strong>b)</strong><br>Antall løsninger bestemmes av uttrykket under roten, $b^2 - 4ac$.<br><br>Hvis $b^2 - 4ac > 0$, gir $\\pm$ to ulike verdier (to løsninger).<br><br>Hvis $b^2 - 4ac = 0$, blir det $\\pm 0$, altså faller leddet bort og vi får én løsning ($x = \\frac{-b}{2a}$).<br><br>Hvis $b^2 - 4ac < 0$, må vi ta kvadratroten av et negativt tall, noe som gir ingen reelle løsninger.<br><br><strong>Svar:</strong> Antall løsninger er 2 hvis positiv, 1 hvis 0, og 0 hvis negativ diskriminant."
+                            "<strong>b)</strong><br>Antall løsninger bestemmes av uttrykket under roten, $b^2 - 4ac$.<br><br>Hvis $b^2 - 4ac > 0$, gir $\\pm$ to ulike verdier (to løsninger).<br><br>Hvis $b^2 - 4ac = 0$, blir det $\\pm 0$, altså faller leddet bort og vi får én løsning ($x = \\frac{-b}{2a}$).<br><br>Hvis $b^2 - 4ac\\lt 0$, må vi ta kvadratroten av et negativt tall, noe som gir ingen reelle løsninger.<br><br><em>Vanlig feil:</em> å glemme at $b$ har fortegn. I $x^2-3x-4=0$ er $b=-3$, så $-b=3$ og $b^2=9$.<br><br><strong>Svar:</strong> Antall løsninger er 2 hvis positiv, 1 hvis 0, og 0 hvis negativ diskriminant."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.12",
                         "tittel": "Oppgave 3.12",
-                        "tekst": "Bruk abc-formelen til å løse likningen:<br><br><strong>a)</strong> $2x^2 - 8x + 6 = 0$<br><br><strong>b)</strong> $x^2 - 3x = 4$<br><br><strong>c)</strong> $x^2 - 10x + 25 = 0$<br><br><strong>d)</strong> $2x^2 + 5x - 3 = 0$<br><br><strong>e)</strong> Forenkle brøken: $\\frac{2y^2 + 5y - 3}{y^2 + 5y + 6}$",
+                        "tekst": "Løs likningene med abc-formelen.<br><br><strong>a)</strong> $2x^2 - 8x + 6 = 0$<br><br><strong>b)</strong> $x^2 - 3x = 4$<br><br><strong>c)</strong> $x^2 - 10x + 25 = 0$<br><br><strong>d)</strong> $2x^2 + 5x - 3 = 0$<br><br><strong>e)</strong> Forenkle brøken: $\\frac{2y^2 + 5y - 3}{y^2 + 5y + 6}$",
                         "bilde": null,
                         "hint": "For å forenkle brøken i <strong>e)</strong>, må du faktorisere både teller og nevner ved å finne nullpunktene først.",
                         "fasit": null,
@@ -3467,17 +3467,17 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi flytter alle ledd til én side for å løse $x^2 - 3x = 4$:<br><br>$x^2 - 3x - 4 = 0$ (flytter 4 til venstre side)<br><br>Her er $a=1, b=-3, c=-4$:<br>$x = \\frac{-(-3) \\pm \\sqrt{(-3)^2 - 4 \\cdot 1 \\cdot (-4)}}{2 \\cdot 1}$ (setter inn i abc-formelen)<br><br>$x = \\frac{3 \\pm \\sqrt{9 + 16}}{2}$ (forenkler)<br><br>$x = \\frac{3 \\pm \\sqrt{25}}{2}$<br><br>$x = \\frac{3 \\pm 5}{2}$<br><br>$x = \\frac{8}{2} = 4$ eller $x = \\frac{-2}{2} = -1$<br><br><strong>Svar:</strong> $x = 4$ eller $x = -1$",
                             "<strong>c)</strong><br>Vi løser $x^2 - 10x + 25 = 0$ med abc-formelen ($a=1, b=-10, c=25$):<br><br>$x = \\frac{-(-10) \\pm \\sqrt{(-10)^2 - 4 \\cdot 1 \\cdot 25}}{2 \\cdot 1}$<br><br>$x = \\frac{10 \\pm \\sqrt{100 - 100}}{2}$<br><br>$x = \\frac{10 \\pm 0}{2}$<br><br>$x = \\frac{10}{2} = 5$<br><br><strong>Svar:</strong> $x = 5$",
                             "<strong>d)</strong><br>Vi løser $2x^2 + 5x - 3 = 0$ med abc-formelen ($a=2, b=5, c=-3$):<br><br>$x = \\frac{-5 \\pm \\sqrt{5^2 - 4 \\cdot 2 \\cdot (-3)}}{2 \\cdot 2}$<br><br>$x = \\frac{-5 \\pm \\sqrt{25 + 24}}{4}$<br><br>$x = \\frac{-5 \\pm \\sqrt{49}}{4}$<br><br>$x = \\frac{-5 \\pm 7}{4}$<br><br>$x = \\frac{2}{4} = \\frac{1}{2}$ eller $x = \\frac{-12}{4} = -3$<br><br><strong>Svar:</strong> $x = \\frac{1}{2}$ eller $x = -3$",
-                            "<strong>e)</strong><br>Først faktoriserer vi telleren $2y^2 + 5y - 3$:<br>Dette er samme uttrykk som i <strong>d)</strong>, så vi har nullpunktene $y = \\frac{1}{2}$ og $y = -3$.<br>Faktorisert form er $a(y - y_1)(y - y_2) = 2(y - \\frac{1}{2})(y + 3) = (2y - 1)(y + 3)$.<br><br>Deretter faktoriserer vi nevneren $y^2 + 5y + 6$:<br>Her ser vi at $2 + 3 = 5$ og $2 \\cdot 3 = 6$, altså er $(y + 2)(y + 3)$ faktoriseringen.<br>(Alternativt bruker du abc-formelen til å finne nullpunktene $y = -2$ og $y = -3$).<br><br>Nå setter vi uttrykkene tilbake i brøken:<br>$\\frac{(2y - 1)(y + 3)}{(y + 2)(y + 3)}$ (faktorisert form for teller og nevner)<br><br>$\\frac{2y - 1}{y + 2}$ (vi forkorter felles faktor $(y + 3)$)<br><br>Nevneren i den opprinnelige brøken er $0$ for $y = -2$ og $y = -3$, så brøken er bare definert for $y \\neq -3$ og $y \\neq -2$. Det gjelder også etter at vi har forkortet.<br><br><strong>Svar:</strong> $\\frac{2y - 1}{y + 2}$, der $y \\neq -3$ og $y \\neq -2$"
+                            "<strong>e)</strong><br>Først faktoriserer vi telleren $2y^2 + 5y - 3$:<br>Dette er samme uttrykk som i <strong>d)</strong>, så vi har nullpunktene $y = \\frac{1}{2}$ og $y = -3$.<br>Faktorisert form er $a(y - y_1)(y - y_2) = 2(y - \\frac{1}{2})(y + 3) = (2y - 1)(y + 3)$.<br><br>Deretter faktoriserer vi nevneren $y^2 + 5y + 6$:<br>Her ser vi at $2 + 3 = 5$ og $2 \\cdot 3 = 6$, altså er $(y + 2)(y + 3)$ faktoriseringen.<br>(Alternativt bruker du abc-formelen til å finne nullpunktene $y = -2$ og $y = -3$).<br><br>Nå setter vi uttrykkene tilbake i brøken:<br>$\\frac{(2y - 1)(y + 3)}{(y + 2)(y + 3)}$ (faktorisert form for teller og nevner)<br><br>$\\frac{2y - 1}{y + 2}$ (vi forkorter felles faktor $(y + 3)$)<br><br>Nevneren i den opprinnelige brøken er $0$ for $y = -2$ og $y = -3$, så brøken er bare definert for $y \\neq -3$ og $y \\neq -2$. Det gjelder også etter at vi har forkortet.<br><br><em>Vanlig feil:</em> i b) å bruke abc-formelen før likningen er satt lik $0$. Skriv først $x^2-3x-4=0$.<br><br><strong>Svar:</strong> $\\frac{2y - 1}{y + 2}$, der $y \\neq -3$ og $y \\neq -2$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.13",
                         "tittel": "Oppgave 3.13",
-                        "tekst": "Et rektangel har et areal på $45$ kvadratcentimeter. Lengden er $4$ cm lengre enn bredden. Finn sidene ved å sette opp og løse en andregradslikning.",
+                        "tekst": "Et rektangel har areal $45\\ \\text{cm}^2$. Lengden er $4$ cm lenger enn bredden. Sett opp og løs en andregradslikning, og finn lengden og bredden.",
                         "bilde": null,
                         "hint": "La bredden være $x$. Arealet = $x \\cdot (x + 4)$.",
-                        "fasit": "Vi vet at arealet av et rektangel er lengde ganger bredde, og arealet er $45$.<br><br>$A = \\text{lengde} \\cdot \\text{bredde} = 45$<br><br>Vi lar bredden være $x$. Da er lengden $x + 4$ (siden lengden er $4$ cm lengre enn bredden).<br><br>$x \\cdot (x + 4) = 45$ (setter opp likningen for areal)<br><br>$x^2 + 4x = 45$ (ganger $x$ inn i parentesen)<br><br>$x^2 + 4x - 45 = 0$ (flytter 45 over til venstre side for å få en vanlig andregradslikning)<br><br>Nå bruker vi abc-formelen med $a=1, b=4, c=-45$:<br><br>$x = \\frac{-4 \\pm \\sqrt{4^2 - 4 \\cdot 1 \\cdot (-45)}}{2 \\cdot 1}$ (setter inn verdier i formelen)<br><br>$x = \\frac{-4 \\pm \\sqrt{16 + 180}}{2}$ (forenkler under roten)<br><br>$x = \\frac{-4 \\pm \\sqrt{196}}{2}$ (legger sammen)<br><br>$x = \\frac{-4 \\pm 14}{2}$ (kvadratroten av 196 er 14)<br><br>$x = \\frac{10}{2} = 5$ eller $x = \\frac{-18}{2} = -9$<br><br>Siden en sidelengde ikke kan være negativ, forkaster vi $x = -9$. Da er bredden $5$ cm.<br><br>Lengden er da $x + 4 = 5 + 4 = 9$ cm.<br><br><strong>Svar:</strong> Bredden er $5$ cm og lengden er $9$ cm.",
+                        "fasit": "Vi vet at arealet av et rektangel er lengde ganger bredde, og arealet er $45$.<br><br>$A = \\text{lengde} \\cdot \\text{bredde} = 45$<br><br>Vi lar bredden være $x$. Da er lengden $x + 4$ (siden lengden er $4$ cm lengre enn bredden).<br><br>$x \\cdot (x + 4) = 45$ (setter opp likningen for areal)<br><br>$x^2 + 4x = 45$ (ganger $x$ inn i parentesen)<br><br>$x^2 + 4x - 45 = 0$ (flytter 45 over til venstre side for å få en vanlig andregradslikning)<br><br>Nå bruker vi abc-formelen med $a=1, b=4, c=-45$:<br><br>$x = \\frac{-4 \\pm \\sqrt{4^2 - 4 \\cdot 1 \\cdot (-45)}}{2 \\cdot 1}$ (setter inn verdier i formelen)<br><br>$x = \\frac{-4 \\pm \\sqrt{16 + 180}}{2}$ (forenkler under roten)<br><br>$x = \\frac{-4 \\pm \\sqrt{196}}{2}$ (legger sammen)<br><br>$x = \\frac{-4 \\pm 14}{2}$ (kvadratroten av 196 er 14)<br><br>$x = \\frac{10}{2} = 5$ eller $x = \\frac{-18}{2} = -9$<br><br>Siden en sidelengde ikke kan være negativ, forkaster vi $x = -9$. Da er bredden $5$ cm.<br><br>Lengden er da $x + 4 = 5 + 4 = 9$ cm.<br><br><em>Vanlig feil:</em> å svare med $x$-verdien alene. Bredden er $5$ cm, men oppgaven spør også etter lengden, $9$ cm.<br><br><strong>Svar:</strong> Bredden er $5$ cm og lengden er $9$ cm.",
                         "fasitSteg": null,
                         "starter": ""
                     }
@@ -3525,7 +3525,7 @@ export const fagsok = [
                             "Kvadratet"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "Uttrykket $b^2 - 4ac$ kalles *diskriminanten* (eller bare $\\Delta$). Den forteller oss hvor mange løsninger likningen har."
+                        "forklaring": "Uttrykket $b^2 - 4ac$ kalles <em>diskriminanten</em> (eller bare $\\Delta$). Den forteller oss hvor mange løsninger likningen har."
                     },
                     {
                         "sporsmal": "Hvor mange løsninger har en andregradslikning hvis diskriminanten er negativ?",
@@ -3635,20 +3635,20 @@ export const fagsok = [
                     {
                         "id": "3.14",
                         "tittel": "Oppgave 3.14",
-                        "tekst": "<strong>a)</strong> Forklar hva som menes med rasjonale likninger og vis med et praktisk eksempel.<br><br><strong>b)</strong> Hva menes med uttrykket $L=\\emptyset$?",
+                        "tekst": "<strong>a)</strong> Forklar hva en rasjonal likning er, og gi et eksempel.<br><br><strong>b)</strong> Hva betyr det når vi skriver $L=\\emptyset$?",
                         "bilde": null,
-                        "hint": "Rasjonell henger sammen med ordet 'ratio' som betyr brøk.",
+                        "hint": "Rasjonell henger sammen med ordet «ratio» som betyr brøk.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>En rasjonal likning er en likning der den ukjente, ofte $x$, befinner seg i nevneren i minst én brøk.<br><br>Vi kan vise dette med et praktisk eksempel:<br>Tenk deg at vi skal leie en hytte til $10~000$ kr. Vi ønsker å betale maksimalt $2~000$ kr per person. Hvor mange personer, $x$, må vi da minst være for å oppnå dette?<br><br>$\\frac{10~000}{x} = 2~000$<br><br>Her ser vi at $x$ er i nevneren, noe som gjør det til en rasjonal likning.<br><br><strong>Svar:</strong> En rasjonal likning har den ukjente i nevneren, for eksempel $\\frac{10~000}{x} = 2~000$.",
-                            "<strong>b)</strong><br>Uttrykket $L = \\emptyset$ (hvor $\\emptyset$ er symbolet for den tomme mengden) betyr at det ikke finnes noen verdier som oppfyller likningen.<br><br>Dette skjer gjerne hvis vi for eksempel under utregning får et umulig resultat som $0 = 5$, eller at den eneste løsningen vi finner gir null i nevneren i den opprinnelige likningen (en falsk løsning).<br><br><strong>Svar:</strong> $L = \\emptyset$ betyr at løsningsmengden er tom, og at likningen ikke har noen løsning."
+                            "<strong>b)</strong><br>Uttrykket $L = \\emptyset$ (hvor $\\emptyset$ er symbolet for den tomme mengden) betyr at det ikke finnes noen verdier som oppfyller likningen.<br><br>Dette skjer gjerne hvis vi for eksempel under utregning får et umulig resultat som $0 = 5$, eller at den eneste løsningen vi finner gir null i nevneren i den opprinnelige likningen (en falsk løsning).<br><br><em>Vanlig feil:</em> å glemme å sjekke svaret. En løsning som gjør en nevner lik $0$, må forkastes.<br><br><strong>Svar:</strong> $L = \\emptyset$ betyr at løsningsmengden er tom, og at likningen ikke har noen løsning."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.15",
                         "tittel": "Oppgave 3.15",
-                        "tekst": "Løs likningene (husk å sjekke for falske løsninger):<br><br><strong>a)</strong> $\\frac{4}{x} = \\frac{2}{x - 3}$<br><br><strong>b)</strong> $3 + \\frac{4}{x} = -1 + \\frac{5}{x}$<br><br><strong>c)</strong> $\\frac{2}{a + 4} + \\frac{3}{a + 4} = 1$<br><br><strong>d)</strong> $\\frac{2a}{a^2 - 9} = \\frac{a}{a - 3} - \\frac{2}{a + 3}$",
+                        "tekst": "Løs likningene. Kontroller at ingen løsning gjør en nevner lik $0$.<br><br><strong>a)</strong> $\\frac{4}{x} = \\frac{2}{x - 3}$<br><br><strong>b)</strong> $3 + \\frac{4}{x} = -1 + \\frac{5}{x}$<br><br><strong>c)</strong> $\\frac{2}{a + 4} + \\frac{3}{a + 4} = 1$<br><br><strong>d)</strong> $\\frac{2a}{a^2 - 9} = \\frac{a}{a - 3} - \\frac{2}{a + 3}$",
                         "bilde": null,
                         "hint": "Gang likningen med fellesnevner. Pass på at de løsningene du får ikke gjør noen av de opprinnelige nevnerne lik null.",
                         "fasit": null,
@@ -3656,30 +3656,30 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi starter med likningen:<br>$\\frac{4}{x} = \\frac{2}{x - 3}$<br><br>Vi kan benytte oss av kryssmultiplikasjon, eller vi kan gange begge sider med fellesnevneren $x(x - 3)$. Fellesnevneren krever at $x \\neq 0$ og $x \\neq 3$.<br><br>Vi kryssmultipliserer (eller ganger ut fellesnevner):<br>$4 \\cdot (x - 3) = 2 \\cdot x$<br><br>$4x - 12 = 2x$ (gang inn i parentesen)<br><br>$4x - 2x = 12$ (flytt $x$ til venstre, og konstanter til høyre)<br><br>$2x = 12$ (trekk sammen)<br><br>$x = \\frac{12}{2} = 6$ (del på 2)<br><br>Siden $x = 6$ verken er $0$ eller $3$, er løsningen gyldig.<br><br><strong>Svar:</strong> $x = 6$",
                             "<strong>b)</strong><br>Vi starter med likningen:<br>$3 + \\frac{4}{x} = -1 + \\frac{5}{x}$<br><br>Her ser vi at $x \\neq 0$. Vi samler leddene med $x$ på én side, og konstantene på den andre siden.<br><br>$3 + 1 = \\frac{5}{x} - \\frac{4}{x}$ (flytt $-1$ til venstre og $\\frac{4}{x}$ til høyre)<br><br>$4 = \\frac{5 - 4}{x}$ (trekk sammen brøkene, da de allerede har samme nevner)<br><br>$4 = \\frac{1}{x}$<br><br>$4x = 1$ (gang begge sider med $x$)<br><br>$x = \\frac{1}{4}$ (del begge sider på 4)<br><br>Løsningen gir ikke $0$ i nevner, så den er gyldig.<br><br><strong>Svar:</strong> $x = \\frac{1}{4}$",
                             "<strong>c)</strong><br>Vi starter med likningen:<br>$\\frac{2}{a + 4} + \\frac{3}{a + 4} = 1$<br><br>Nevneren sier at $a + 4 \\neq 0$, som betyr at $a \\neq -4$. Leddene på venstre side har allerede fellesnevner, så vi kan legge dem rett sammen:<br><br>$\\frac{2 + 3}{a + 4} = 1$<br><br>$\\frac{5}{a + 4} = 1$ (trekk sammen i telleren)<br><br>$5 = 1 \\cdot (a + 4)$ (gang begge sider med nevneren $a + 4$)<br><br>$5 = a + 4$<br><br>$a = 5 - 4 = 1$ (isoler $a$)<br><br>Løsningen $a = 1$ bryter ikke kravet om at $a \\neq -4$.<br><br><strong>Svar:</strong> $a = 1$",
-                            "<strong>d)</strong><br>Vi starter med likningen:<br>$\\frac{2a}{a^2 - 9} = \\frac{a}{a - 3} - \\frac{2}{a + 3}$<br><br>Vi faktoriserer nevneren $a^2 - 9$ ved hjelp av konjugatsetningen ($a^2 - b^2 = (a - b)(a + b)$):<br>$a^2 - 9 = (a - 3)(a + 3)$<br><br>Likningen blir da:<br>$\\frac{2a}{(a - 3)(a + 3)} = \\frac{a}{a - 3} - \\frac{2}{a + 3}$<br><br>Fellesnevner er $(a - 3)(a + 3)$. For at likningen skal være definert, må $a \\neq 3$ og $a \\neq -3$.<br>Vi ganger alle ledd med fellesnevneren $(a - 3)(a + 3)$:<br><br>$2a = a \\cdot (a + 3) - 2 \\cdot (a - 3)$<br><br>$2a = a^2 + 3a - (2a - 6)$ (gang inn i parentesene)<br><br>$2a = a^2 + 3a - 2a + 6$ (løs opp minusparentesen)<br><br>$2a = a^2 + a + 6$ (trekk sammen leddene på høyre side)<br><br>$0 = a^2 + a - 2a + 6$ (flytt $2a$ over til høyre side)<br><br>$a^2 - a + 6 = 0$<br><br>Vi sjekker om det finnes løsninger for andregradslikningen $a^2 - a + 6 = 0$.<br>Vi finner diskriminanten ($b^2 - 4ac$):<br>$(-1)^2 - 4 \\cdot 1 \\cdot 6 = 1 - 24 = -23$<br><br>Siden tallet under rottegnet vil være negativt, har likningen ingen reelle løsninger.<br>Dermed finnes det ingen verdier for $a$ som oppfyller likningen.<br><br><strong>Svar:</strong> $L = \\emptyset$ (Ingen løsning)"
+                            "<strong>d)</strong><br>Vi starter med likningen:<br>$\\frac{2a}{a^2 - 9} = \\frac{a}{a - 3} - \\frac{2}{a + 3}$<br><br>Vi faktoriserer nevneren $a^2 - 9$ ved hjelp av konjugatsetningen ($a^2 - b^2 = (a - b)(a + b)$):<br>$a^2 - 9 = (a - 3)(a + 3)$<br><br>Likningen blir da:<br>$\\frac{2a}{(a - 3)(a + 3)} = \\frac{a}{a - 3} - \\frac{2}{a + 3}$<br><br>Fellesnevner er $(a - 3)(a + 3)$. For at likningen skal være definert, må $a \\neq 3$ og $a \\neq -3$.<br>Vi ganger alle ledd med fellesnevneren $(a - 3)(a + 3)$:<br><br>$2a = a \\cdot (a + 3) - 2 \\cdot (a - 3)$<br><br>$2a = a^2 + 3a - (2a - 6)$ (gang inn i parentesene)<br><br>$2a = a^2 + 3a - 2a + 6$ (løs opp minusparentesen)<br><br>$2a = a^2 + a + 6$ (trekk sammen leddene på høyre side)<br><br>$0 = a^2 + a - 2a + 6$ (flytt $2a$ over til høyre side)<br><br>$a^2 - a + 6 = 0$<br><br>Vi sjekker om det finnes løsninger for andregradslikningen $a^2 - a + 6 = 0$.<br>Vi finner diskriminanten ($b^2 - 4ac$):<br>$(-1)^2 - 4 \\cdot 1 \\cdot 6 = 1 - 24 = -23$<br><br>Siden tallet under rottegnet vil være negativt, har likningen ingen reelle løsninger.<br>Dermed finnes det ingen verdier for $a$ som oppfyller likningen.<br><br><em>Vanlig feil:</em> i c) å godta en løsning uten å sjekke den. Sett alltid løsningen inn i nevnerne før du svarer.<br><br><strong>Svar:</strong> $L = \\emptyset$ (Ingen løsning)"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.16",
                         "tittel": "Oppgave 3.16",
-                        "tekst": "Forklar hva som menes med proporsjoner i matematikk, vis med matematisk eksempel.",
+                        "tekst": "Forklar hva en proporsjon er, og gi et eksempel.",
                         "bilde": null,
                         "hint": "To brøker som er like store.",
-                        "fasit": "Proporsjoner betyr at forholdet mellom to verdier er konstant. <br><br>Vi kan sette to forhold opp mot hverandre som to brøker. Hvis de er like store, sier vi at de er proporsjonale. <br><br>Et matematisk eksempel er at $\\frac{x}{y} = k$ (hvor $k$ er en konstant).<br><br>Med tall kan vi skrive:<br>$\\frac{4}{2} = \\frac{10}{5}$<br><br>Dette stemmer fordi begge sidene gir verdien $2$.<br><br><strong>Svar:</strong> Proporsjon betyr at forholdet mellom to størrelser er konstant. For eksempel $\\frac{4}{2} = \\frac{10}{5}$.",
+                        "fasit": "Proporsjoner betyr at forholdet mellom to verdier er konstant. <br><br>Vi kan sette to forhold opp mot hverandre som to brøker. Hvis de er like store, sier vi at de er proporsjonale. <br><br>Et matematisk eksempel er at $\\frac{x}{y} = k$ (hvor $k$ er en konstant).<br><br>Med tall kan vi skrive:<br>$\\frac{4}{2} = \\frac{10}{5}$<br><br>Dette stemmer fordi begge sidene gir verdien $2$.<br><br><em>Vanlig feil:</em> å blande sammen proporsjon og brøk. En proporsjon er en likning der to forhold er like.<br><br><strong>Svar:</strong> Proporsjon betyr at forholdet mellom to størrelser er konstant. For eksempel $\\frac{4}{2} = \\frac{10}{5}$.",
                         "fasitSteg": null,
                         "starter": ""
                     },
                     {
                         "id": "3.17",
                         "tittel": "Oppgave 3.17",
-                        "tekst": "Løs proporsjonene:<br><br><strong>a)</strong> $\\frac{a}{5} = \\frac{3}{10}$<br><br><strong>b)</strong> $\\frac{10}{2b} = \\frac{4}{5}$",
+                        "tekst": "Løs likningene.<br><br><strong>a)</strong> $\\frac{a}{5} = \\frac{3}{10}$<br><br><strong>b)</strong> $\\frac{10}{2b} = \\frac{4}{5}$",
                         "bilde": null,
                         "hint": "Bruk kryssmultiplikasjon for å løse likningene.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi løser likningen for $a$:<br><br>$\\frac{a}{5} = \\frac{3}{10}$<br><br>$a \\cdot 10 = 3 \\cdot 5$ (kryssmultipliserer)<br><br>$10a = 15$ (regner ut høyre side)<br><br>$a = \\frac{15}{10}$ (deler på $10$ på begge sider)<br><br>$a = 1{,}5$<br><br><strong>Svar:</strong> $a = 1{,}5$",
-                            "<strong>b)</strong><br>Vi løser likningen for $b$:<br><br>$\\frac{10}{2b} = \\frac{4}{5}$<br><br>$10 \\cdot 5 = 4 \\cdot 2b$ (kryssmultipliserer)<br><br>$50 = 8b$ (forenkler begge sider)<br><br>$b = \\frac{50}{8}$ (deler på $8$ på begge sider)<br><br>$b = 6{,}25$<br><br><strong>Svar:</strong> $b = 6{,}25$"
+                            "<strong>b)</strong><br>Vi løser likningen for $b$:<br><br>$\\frac{10}{2b} = \\frac{4}{5}$<br><br>$10 \\cdot 5 = 4 \\cdot 2b$ (kryssmultipliserer)<br><br>$50 = 8b$ (forenkler begge sider)<br><br>$b = \\frac{50}{8}$ (deler på $8$ på begge sider)<br><br>$b = 6{,}25$<br><br><em>Vanlig feil:</em> i b) å gange kryss feil: $10\\cdot 4=2b\\cdot 5$ er feil. Riktig er $10\\cdot 5=4\\cdot 2b$.<br><br><strong>Svar:</strong> $b = 6{,}25$"
                         ],
                         "starter": ""
                     },
@@ -3695,7 +3695,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>$x^2 = 9$ har løsningene $x = 3$ og $x = -3$, fordi $(-3)^2 = 9$. Likningen $x = 3$ mister løsningen $x = -3$. Vi har bare $x = 3 \\Rightarrow x^2 = 9$, ikke omvendt.<br><br><strong>Svar:</strong> Nei. Riktig er $x^2 = 9 \\Leftrightarrow x = 3 \\ \\text{eller} \\ x = -3$.",
                             "<strong>c)</strong><br>$x^2 = x \\Leftrightarrow x^2 - x = 0 \\Leftrightarrow x(x - 1) = 0 \\Leftrightarrow x = 0 \\ \\text{eller} \\ x = 1$. Når vi deler på $x$, mister vi løsningen $x = 0$ (vi kan ikke dele på $0$).<br><br><strong>Svar:</strong> Nei, løsningen $x = 0$ går tapt.",
                             "<strong>d)</strong><br>Et produkt er $0$ hvis og bare hvis minst én av faktorene er $0$: $x - 2 = 0$ eller $x + 1 = 0$.<br><br><strong>Svar:</strong> Ja, ekvivalens.",
-                            "<strong>e)</strong><br>Venstre likning er bare definert for $x \\neq 2$. For $x \\neq 2$ gir den $x = 2$, som ikke er tillatt. Altså har den ingen løsning: $L = \\emptyset$. Likningen $x = 2$ har løsningen $x = 2$. Når vi ganget med $x - 2$, fikk vi en falsk løsning. Overgangen er bare en implikasjon ($\\Rightarrow$).<br><br><strong>Svar:</strong> Nei, $x = 2$ er en falsk løsning. Den opprinnelige likningen har $L = \\emptyset$."
+                            "<strong>e)</strong><br>Venstre likning er bare definert for $x \\neq 2$. For $x \\neq 2$ gir den $x = 2$, som ikke er tillatt. Altså har den ingen løsning: $L = \\emptyset$. Likningen $x = 2$ har løsningen $x = 2$. Når vi ganget med $x - 2$, fikk vi en falsk løsning. Overgangen er bare en implikasjon ($\\Rightarrow$).<br><br><em>Vanlig feil:</em> i c) å dele på $x$ uten å tenke på at $x$ kan være $0$. Da mister vi løsningen $x=0$.<br><br><strong>Svar:</strong> Nei, $x = 2$ er en falsk løsning. Den opprinnelige likningen har $L = \\emptyset$."
                         ],
                         "starter": ""
                     }
@@ -3724,7 +3724,7 @@ export const fagsok = [
                         "forklaring": "Det er umulig å dele på null. Derfor må vi alltid passe på at uttrykket i nevneren aldri blir lik null for den verdien av $x$ vi finner."
                     },
                     {
-                        "sporsmal": "Hva betyr uttrykket 'definisjonsmengde' i forbindelse med rasjonale likninger?",
+                        "sporsmal": "Hva er definisjonsmengden til en rasjonal likning?",
                         "alternativer": [
                             "Alle tall som likningen kan ganges med",
                             "De verdiene $x$ faktisk har (selve svaret)",
@@ -3790,7 +3790,7 @@ export const fagsok = [
                         "forklaring": "Forutsetter $x \\neq 1$. Ganger vi med $(x-1)$ på begge sider, får vi $6 = 3(x-1)$. Vi deler på $3$, som gir $2 = x - 1$. Da er $x = 3$."
                     },
                     {
-                        "sporsmal": "Hva er en 'falsk løsning' i rasjonale likninger?",
+                        "sporsmal": "Hva er en falsk løsning av en rasjonal likning?",
                         "alternativer": [
                             "Et svar du får hvis du har regnet feil",
                             "Et svar som læreren sier er feil",
@@ -3820,7 +3820,7 @@ export const fagsok = [
                             "Løsningen er en sirkel"
                         ],
                         "riktigSvar": 2,
-                        "forklaring": "Tegnet $\\emptyset$ betyr 'den tomme mengden'. $L = \\emptyset$ er det matematisk korrekte måten å skrive at likningen ikke har noen gyldige løsninger."
+                        "forklaring": "Tegnet $\\emptyset$ betyr «den tomme mengden». $L = \\emptyset$ er det matematisk korrekte måten å skrive at likningen ikke har noen gyldige løsninger."
                     },
                     {
                         "sporsmal": "Løs $\\frac{1}{x} + \\frac{1}{2x} = 3$.",
@@ -3856,7 +3856,7 @@ export const fagsok = [
                         "forklaring": "En proporsjon er et utsagn om at to forhold (brøker) er like store."
                     },
                     {
-                        "sporsmal": "Hvordan fungerer 'kryssmultiplikasjon' for proporsjonen $\\frac{a}{b} = \\frac{c}{d}$?",
+                        "sporsmal": "Hvordan ganger du kryss i proporsjonen $\\frac{a}{b} = \\frac{c}{d}$?",
                         "alternativer": [
                             "Man ganger tellerne sammen: $a \\cdot c = b \\cdot d$",
                             "Man ganger over kors slik at $a \\cdot d = b \\cdot c$",
@@ -3916,28 +3916,28 @@ export const fagsok = [
                             "<strong>a)</strong><br>En funksjon er en matematisk regel som tar en inn-verdi og gir nøyaktig én ut-verdi. Vi skriver det vanligvis som $f(x)$.",
                             "<strong>b)</strong><br>Et nullpunkt er den eller de $x$-verdiene der grafen til funksjonen krysser eller berører $x$-aksen. Med andre ord, det er når funksjonsverdien er null ($y = 0$).",
                             "<strong>c)</strong><br>Nullpunktfaktorisering er en metode for å faktorisere andregradspolynomer (og polynomer av høyere grad når nullpunktene er kjent).<br>Vi finner først nullpunktene $x_1$ og $x_2$, og deretter skriver vi uttrykket på formen $a(x-x_1)(x-x_2)$.",
-                            "<strong>d)</strong><br>Vi benytter oss ofte av denne metoden når vi skal forkorte brøkuttrykk som inneholder polynomer, eller når vi skal tegne fortegnsskjema for å løse ulikheter."
+                            "<strong>d)</strong><br>Vi benytter oss ofte av denne metoden når vi skal forkorte brøkuttrykk som inneholder polynomer, eller når vi skal tegne fortegnsskjema for å løse ulikheter.<br><br><em>Vanlig feil:</em> å glemme $a$ foran: $2x^2+5x-12$ er $2(x+4)\\left(x-\\tfrac32\\right)$, ikke $(x+4)\\left(x-\\tfrac32\\right)$.<br><br><strong>Svar:</strong> En funksjon gir nøyaktig én $y$-verdi for hver $x$. Et nullpunkt er en $x$-verdi der $f(x)=0$. Nullpunktfaktorisering skriver $ax^2+bx+c$ som $a(x-x_1)(x-x_2)$, og den brukes til å forkorte brøker og til fortegnslinjer."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.58",
                         "tittel": "Oppgave 3.58",
-                        "tekst": "Nedenfor er det skrevet 3 funksjoner. Er $-1$ et nullpunkt for funksjonene?<br><br><strong>a)</strong> $F(x) = 20x^2 + 5$<br><br><strong>b)</strong> $G(x) = x^2 + x$<br><br><strong>c)</strong> $H(x) = -5x^2 - 7x - 2$",
+                        "tekst": "Avgjør om $x=-1$ er et nullpunkt for funksjonene.<br><br><strong>a)</strong> $F(x) = 20x^2 + 5$<br><br><strong>b)</strong> $G(x) = x^2 + x$<br><br><strong>c)</strong> $H(x) = -5x^2 - 7x - 2$",
                         "bilde": null,
                         "hint": "Regn ut $F(-1)$, $G(-1)$ og $H(-1)$. Hvis svaret er $0$, er det et nullpunkt.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi skal sjekke om $x = -1$ er et nullpunkt for $F(x) = 20x^2 + 5$.<br><br>$F(-1) = 20 \\cdot (-1)^2 + 5$ (setter inn $-1$ for $x$)<br><br>$F(-1) = 20 \\cdot 1 + 5$ (siden $(-1)^2 = 1$)<br><br>$F(-1) = 20 + 5 = 25$<br><br>Siden svaret ikke er $0$, er ikke $-1$ et nullpunkt.<br><br><strong>Svar:</strong> Nei",
                             "<strong>b)</strong><br>Vi skal sjekke om $x = -1$ er et nullpunkt for $G(x) = x^2 + x$.<br><br>$G(-1) = (-1)^2 + (-1)$ (setter inn $-1$ for $x$)<br><br>$G(-1) = 1 - 1 = 0$<br><br>Siden svaret er $0$, er $-1$ et nullpunkt.<br><br><strong>Svar:</strong> Ja",
-                            "<strong>c)</strong><br>Vi skal sjekke om $x = -1$ er et nullpunkt for $H(x) = -5x^2 - 7x - 2$.<br><br>$H(-1) = -5 \\cdot (-1)^2 - 7 \\cdot (-1) - 2$ (setter inn $-1$ for $x$)<br><br>$H(-1) = -5 \\cdot 1 + 7 - 2$ (siden $(-1)^2 = 1$ og $-7 \\cdot (-1) = 7$)<br><br>$H(-1) = -5 + 7 - 2 = 0$<br><br>Siden svaret er $0$, er $-1$ et nullpunkt.<br><br><strong>Svar:</strong> Ja"
+                            "<strong>c)</strong><br>Vi skal sjekke om $x = -1$ er et nullpunkt for $H(x) = -5x^2 - 7x - 2$.<br><br>$H(-1) = -5 \\cdot (-1)^2 - 7 \\cdot (-1) - 2$ (setter inn $-1$ for $x$)<br><br>$H(-1) = -5 \\cdot 1 + 7 - 2$ (siden $(-1)^2 = 1$ og $-7 \\cdot (-1) = 7$)<br><br>$H(-1) = -5 + 7 - 2 = 0$<br><br>Siden svaret er $0$, er $-1$ et nullpunkt.<br><br><em>Vanlig feil:</em> å regne $(-1)^2=-1$. Kvadratet av $-1$ er $1$.<br><br><strong>Svar:</strong> Ja"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.59",
                         "tittel": "Oppgave 3.59",
-                        "tekst": "Faktoriser (og forkort brøkene i e–g) ved hjelp av nullpunktmetoden:<br><br><strong>a)</strong> $t^2 - 8t + 15$<br><br><strong>b)</strong> $x^2 - 7x + 10$<br><br><strong>c)</strong> $2m^2 + 5m - 12$<br><br><strong>d)</strong> $-z^2 + 4z + 12$<br><br><strong>e)</strong> $\\frac{p^2 - 2p - 8}{p^2 - 16}$<br><br><strong>f)</strong> $\\frac{3v^2 - 14v + 8}{v^2 - 6v + 8}$<br><br><strong>g)</strong> $\\frac{-2y^2 + 10y - 12}{2y^2 - 8y + 8}$",
+                        "tekst": "Faktoriser uttrykkene i a)–d) ved å finne nullpunktene. Forkort brøkene i e)–g).<br><br><strong>a)</strong> $t^2 - 8t + 15$<br><br><strong>b)</strong> $x^2 - 7x + 10$<br><br><strong>c)</strong> $2m^2 + 5m - 12$<br><br><strong>d)</strong> $-z^2 + 4z + 12$<br><br><strong>e)</strong> $\\frac{p^2 - 2p - 8}{p^2 - 16}$<br><br><strong>f)</strong> $\\frac{3v^2 - 14v + 8}{v^2 - 6v + 8}$<br><br><strong>g)</strong> $\\frac{-2y^2 + 10y - 12}{2y^2 - 8y + 8}$",
                         "bilde": null,
                         "hint": "Bruk abc-formelen for å finne nullpunktene først, og sett deretter inn i $a(x-x_1)(x-x_2)$.",
                         "fasit": null,
@@ -3948,7 +3948,7 @@ export const fagsok = [
                             "<strong>d)</strong><br>Vi skal faktorisere $-z^2 + 4z + 12$.<br><br>Finner nullpunktene ($a=-1$, $b=4$, $c=12$):<br><br>$z = \\frac{-4 \\pm \\sqrt{4^2 - 4 \\cdot (-1) \\cdot 12}}{2 \\cdot (-1)}$<br><br>$z = \\frac{-4 \\pm \\sqrt{16 + 48}}{-2}$<br><br>$z = \\frac{-4 \\pm \\sqrt{64}}{-2} = \\frac{-4 \\pm 8}{-2}$<br><br>Nullpunkter:<br>$z_1 = \\frac{4}{-2} = -2$ og $z_2 = \\frac{-12}{-2} = 6$<br><br>Settes inn i $a(z-z_1)(z-z_2)$:<br>$-1(z - (-2))(z - 6) = -(z + 2)(z - 6)$<br><br><strong>Svar:</strong> $-(z + 2)(z - 6)$",
                             "<strong>e)</strong><br>Vi skal forkorte $\\frac{p^2 - 2p - 8}{p^2 - 16}$.<br><br>Først faktoriserer vi telleren $p^2 - 2p - 8$.<br>Nullpunkter: $p = \\frac{2 \\pm \\sqrt{4 - 4(1)(-8)}}{2} = \\frac{2 \\pm \\sqrt{36}}{2} = \\frac{2 \\pm 6}{2}$.<br>Dette gir $p_1 = 4$, $p_2 = -2$.<br>Teller faktorisert: $(p - 4)(p + 2)$.<br><br>Deretter faktoriserer vi nevneren $p^2 - 16$.<br>Dette er konjugatsetningen, $a^2 - b^2 = (a-b)(a+b)$.<br>Nevner faktorisert: $(p - 4)(p + 4)$.<br><br>Setter dette inn i brøken:<br>$\\frac{(p - 4)(p + 2)}{(p - 4)(p + 4)}$<br><br>Stryker felles faktor $(p - 4)$:<br>$\\frac{p + 2}{p + 4}$<br><br>Nevneren $p^2 - 16 = (p-4)(p+4)$ er $0$ for $p = 4$ og $p = -4$, så uttrykket er bare definert for $p \\neq \\pm 4$.<br><br><strong>Svar:</strong> $\\frac{p + 2}{p + 4}$, der $p \\neq 4$ og $p \\neq -4$",
                             "<strong>f)</strong><br>Vi skal forkorte $\\frac{3v^2 - 14v + 8}{v^2 - 6v + 8}$.<br><br>Teller: $3v^2 - 14v + 8$.<br>Nullpunkter: $v = \\frac{14 \\pm \\sqrt{(-14)^2 - 4 \\cdot 3 \\cdot 8}}{2 \\cdot 3} = \\frac{14 \\pm \\sqrt{196 - 96}}{6} = \\frac{14 \\pm 10}{6}$.<br>Dette gir $v_1 = 4$, $v_2 = \\frac{4}{6} = \\frac{2}{3}$.<br>Faktorisert: $3(v - 4)(v - \\frac{2}{3}) = (v - 4)(3v - 2)$.<br><br>Nevner: $v^2 - 6v + 8$.<br>Nullpunkter: $v = \\frac{6 \\pm \\sqrt{36 - 32}}{2} = \\frac{6 \\pm 2}{2}$.<br>Dette gir $v_1 = 4$, $v_2 = 2$.<br>Faktorisert: $(v - 4)(v - 2)$.<br><br>Setter inn i brøken:<br>$\\frac{(v - 4)(3v - 2)}{(v - 4)(v - 2)}$<br><br>Stryker felles faktor $(v - 4)$:<br>$\\frac{3v - 2}{v - 2}$<br><br>Nevneren $(v-4)(v-2)$ er $0$ for $v = 4$ og $v = 2$, så uttrykket er bare definert for $v \\neq 2$ og $v \\neq 4$.<br><br><strong>Svar:</strong> $\\frac{3v - 2}{v - 2}$, der $v \\neq 2$ og $v \\neq 4$",
-                            "<strong>g)</strong><br>Vi skal forkorte $\\frac{-2y^2 + 10y - 12}{2y^2 - 8y + 8}$.<br><br>Teller: $-2y^2 + 10y - 12 = -2(y^2 - 5y + 6)$.<br>Nullpunkter for $y^2 - 5y + 6$: $y = \\frac{5 \\pm \\sqrt{25 - 24}}{2} = \\frac{5 \\pm 1}{2}$.<br>Dette gir $y_1 = 3$, $y_2 = 2$.<br>Teller faktorisert: $-2(y - 3)(y - 2)$.<br><br>Nevner: $2y^2 - 8y + 8 = 2(y^2 - 4y + 4)$.<br>Nullpunkter for $y^2 - 4y + 4$: $y = \\frac{4 \\pm \\sqrt{16 - 16}}{2} = 2$.<br>Nevner faktorisert: $2(y - 2)(y - 2)$.<br><br>Setter inn i brøken:<br>$\\frac{-2(y - 3)(y - 2)}{2(y - 2)(y - 2)}$<br><br>Forenkler brøken ved å dele på $2(y - 2)$ oppe og nede:<br>$\\frac{-1(y - 3)}{y - 2}$<br><br>Dette kan skrives som:<br>$\\frac{-y + 3}{y - 2} = \\frac{3 - y}{y - 2}$<br><br>Nevneren $2(y-2)^2$ er $0$ for $y = 2$, så uttrykket er bare definert for $y \\neq 2$.<br><br><strong>Svar:</strong> $\\frac{3 - y}{y - 2}$, der $y \\neq 2$"
+                            "<strong>g)</strong><br>Vi skal forkorte $\\frac{-2y^2 + 10y - 12}{2y^2 - 8y + 8}$.<br><br>Teller: $-2y^2 + 10y - 12 = -2(y^2 - 5y + 6)$.<br>Nullpunkter for $y^2 - 5y + 6$: $y = \\frac{5 \\pm \\sqrt{25 - 24}}{2} = \\frac{5 \\pm 1}{2}$.<br>Dette gir $y_1 = 3$, $y_2 = 2$.<br>Teller faktorisert: $-2(y - 3)(y - 2)$.<br><br>Nevner: $2y^2 - 8y + 8 = 2(y^2 - 4y + 4)$.<br>Nullpunkter for $y^2 - 4y + 4$: $y = \\frac{4 \\pm \\sqrt{16 - 16}}{2} = 2$.<br>Nevner faktorisert: $2(y - 2)(y - 2)$.<br><br>Setter inn i brøken:<br>$\\frac{-2(y - 3)(y - 2)}{2(y - 2)(y - 2)}$<br><br>Forenkler brøken ved å dele på $2(y - 2)$ oppe og nede:<br>$\\frac{-1(y - 3)}{y - 2}$<br><br>Dette kan skrives som:<br>$\\frac{-y + 3}{y - 2} = \\frac{3 - y}{y - 2}$<br><br>Nevneren $2(y-2)^2$ er $0$ for $y = 2$, så uttrykket er bare definert for $y \\neq 2$.<br><br><em>Vanlig feil:</em> i c) og g) å glemme tallet foran $x^2$. Nullpunktfaktoriseringen er $a(x-x_1)(x-x_2)$.<br><br><strong>Svar:</strong> $\\frac{3 - y}{y - 2}$, der $y \\neq 2$"
                         ],
                         "starter": ""
                     }
@@ -4040,7 +4040,7 @@ export const fagsok = [
                             "$x^2 - x - 2$"
                         ],
                         "riktigSvar": 2,
-                        "forklaring": "For $x^2 + 2x + 5$ er diskriminanten $2^2 - 4 \\cdot 1 \\cdot 5 = -16 < 0$. Da finnes det ingen reelle nullpunkter, og uttrykket kan ikke nullpunktfaktoriseres."
+                        "forklaring": "For $x^2 + 2x + 5$ er diskriminanten $2^2 - 4 \\cdot 1 \\cdot 5 = -16\\lt 0$. Da finnes det ingen reelle nullpunkter, og uttrykket kan ikke nullpunktfaktoriseres."
                     }
                 ]
             },
@@ -4057,14 +4057,14 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> <br>For å faktorisere polynomer av grad tre eller høyere, slik at vi kan løse likninger. Dette gjør vi ved å redusere polynomet til en lavere grad som vi deretter kan løse videre med andre metoder.",
-                            "<strong>b)</strong> <br>Selve divisjonen kan vi alltid utføre, men da kan det bli en rest. For å <em>faktorisere</em> polynomet må vi dele på $(x - x_1)$ der $x_1$ er et nullpunkt, for bare da går divisjonen opp (rest $0$). Vi må derfor kjenne til eller kunne gjette minst ett nullpunkt på forhånd. Metoden gir heller ikke selv nullpunktene, og restpolynomet må løses videre med andre metoder."
+                            "<strong>b)</strong> <br>Selve divisjonen kan vi alltid utføre, men da kan det bli en rest. For å <em>faktorisere</em> polynomet må vi dele på $(x - x_1)$ der $x_1$ er et nullpunkt, for bare da går divisjonen opp (rest $0$). Vi må derfor kjenne til eller kunne gjette minst ett nullpunkt på forhånd. Metoden gir heller ikke selv nullpunktene, og restpolynomet må løses videre med andre metoder.<br><br><em>Vanlig feil:</em> å tro at divisjonen alltid går opp. Deler du på $(x-a)$ der $a$ ikke er et nullpunkt, får du en rest.<br><br><strong>Svar:</strong> Polynomdivisjon brukes til å faktorisere polynomer av grad tre eller høyere. Divisjonen går bare opp når vi deler på $(x-a)$ der $a$ er et nullpunkt, så vi må kjenne ett nullpunkt først."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "3.19",
                         "tittel": "Oppgave 3.19",
-                        "tekst": "Utfør polynomdivisjon og skriv deretter polynomet som et produkt av lineære faktorer der det er mulig:<br><br><strong>a)</strong> $(x^2 - 7x + 12) : (x - 3)$<br><br><strong>b)</strong> $(x^2 + 3x - 10) : (x + 5)$<br><br><strong>c)</strong> $(2x^2 - 5x + 7) : (x - 2)$<br><br><strong>d)</strong> $(x^3 - 2x^2 - 5x + 6) : (x - 1)$<br><br><strong>e)</strong> $(x^3 + 4x^2 + x - 6) : (x + 2)$",
+                        "tekst": "Utfør polynomdivisjonen. Skriv deretter polynomet som et produkt av lineære faktorer der det er mulig.<br><br><strong>a)</strong> $(x^2 - 7x + 12) : (x - 3)$<br><br><strong>b)</strong> $(x^2 + 3x - 10) : (x + 5)$<br><br><strong>c)</strong> $(2x^2 - 5x + 7) : (x - 2)$<br><br><strong>d)</strong> $(x^3 - 2x^2 - 5x + 6) : (x - 1)$<br><br><strong>e)</strong> $(x^3 + 4x^2 + x - 6) : (x + 2)$",
                         "bilde": null,
                         "hint": "Husk algoritmen: Del, gang tilbake, trekk fra, og gjenta. Husk at hvis divisjonen har rest (som i c), er det ikke et nullpunkt.",
                         "fasit": null,
@@ -4073,7 +4073,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi utfører polynomdivisjonen $(x^2 + 3x - 10) : (x + 5)$:<br><br>$x^2 : x = x$<br><br>Multipliserer tilbake: $x \\cdot (x + 5) = x^2 + 5x$<br><br>Trekker fra: $(x^2 + 3x) - (x^2 + 5x) = -2x$<br><br>Trekker ned $-10$: $-2x - 10$<br><br>$-2x : x = -2$<br><br>Multipliserer tilbake: $-2 \\cdot (x + 5) = -2x - 10$<br><br>Trekker fra: $(-2x - 10) - (-2x - 10) = 0$ (ingen rest)<br><br><strong>Svar:</strong> Divisjonen gir $x - 2$. Polynomet faktorisert er $(x + 5)(x - 2)$.",
                             "<strong>c)</strong><br>Vi utfører polynomdivisjonen $(2x^2 - 5x + 7) : (x - 2)$:<br><br>$2x^2 : x = 2x$<br><br>Multipliserer tilbake: $2x \\cdot (x - 2) = 2x^2 - 4x$<br><br>Trekker fra: $(2x^2 - 5x) - (2x^2 - 4x) = -x$<br><br>Trekker ned $7$: $-x + 7$<br><br>$-x : x = -1$<br><br>Multipliserer tilbake: $-1 \\cdot (x - 2) = -x + 2$<br><br>Trekker fra: $(-x + 7) - (-x + 2) = 5$ (rest)<br><br>Siden divisjonen gir rest, er ikke $x = 2$ et nullpunkt.<br><br><strong>Svar:</strong> Divisjonen gir $2x - 1 + \\frac{5}{x - 2}$. Polynomet lar seg ikke faktorisere rent med $(x - 2)$.",
                             "<strong>d)</strong><br>Vi utfører polynomdivisjonen $(x^3 - 2x^2 - 5x + 6) : (x - 1)$:<br><br>$x^3 : x = x^2$<br><br>Multipliserer tilbake: $x^2 \\cdot (x - 1) = x^3 - x^2$<br><br>Trekker fra: $(x^3 - 2x^2) - (x^3 - x^2) = -x^2$<br><br>Trekker ned $-5x$: $-x^2 - 5x$<br><br>$-x^2 : x = -x$<br><br>Multipliserer tilbake: $-x \\cdot (x - 1) = -x^2 + x$<br><br>Trekker fra: $(-x^2 - 5x) - (-x^2 + x) = -6x$<br><br>Trekker ned $6$: $-6x + 6$<br><br>$-6x : x = -6$<br><br>Multipliserer tilbake: $-6 \\cdot (x - 1) = -6x + 6$<br><br>Trekker fra: $(-6x + 6) - (-6x + 6) = 0$ (ingen rest)<br><br>Nå har vi $(x - 1)(x^2 - x - 6)$. Vi faktoriserer $x^2 - x - 6$ ved å finne to tall som ganget gir $-6$ og lagt sammen gir $-1$, det er $-3$ og $2$. Dermed er $x^2 - x - 6 = (x - 3)(x + 2)$.<br><br><strong>Svar:</strong> Divisjonen gir $x^2 - x - 6$. Polynomet faktorisert er $(x - 1)(x - 3)(x + 2)$.",
-                            "<strong>e)</strong><br>Vi utfører polynomdivisjonen $(x^3 + 4x^2 + x - 6) : (x + 2)$:<br><br>$x^3 : x = x^2$<br><br>Multipliserer tilbake: $x^2 \\cdot (x + 2) = x^3 + 2x^2$<br><br>Trekker fra: $(x^3 + 4x^2) - (x^3 + 2x^2) = 2x^2$<br><br>Trekker ned $x$: $2x^2 + x$<br><br>$2x^2 : x = 2x$<br><br>Multipliserer tilbake: $2x \\cdot (x + 2) = 2x^2 + 4x$<br><br>Trekker fra: $(2x^2 + x) - (2x^2 + 4x) = -3x$<br><br>Trekker ned $-6$: $-3x - 6$<br><br>$-3x : x = -3$<br><br>Multipliserer tilbake: $-3 \\cdot (x + 2) = -3x - 6$<br><br>Trekker fra: $(-3x - 6) - (-3x - 6) = 0$ (ingen rest)<br><br>Nå har vi $(x + 2)(x^2 + 2x - 3)$. Vi faktoriserer $x^2 + 2x - 3$ ved å finne to tall som ganget gir $-3$ og lagt sammen gir $2$, det er $3$ og $-1$. Dermed er $x^2 + 2x - 3 = (x - 1)(x + 3)$.<br><br><strong>Svar:</strong> Divisjonen gir $x^2 + 2x - 3$. Polynomet faktorisert er $(x + 2)(x - 1)(x + 3)$."
+                            "<strong>e)</strong><br>Vi utfører polynomdivisjonen $(x^3 + 4x^2 + x - 6) : (x + 2)$:<br><br>$x^3 : x = x^2$<br><br>Multipliserer tilbake: $x^2 \\cdot (x + 2) = x^3 + 2x^2$<br><br>Trekker fra: $(x^3 + 4x^2) - (x^3 + 2x^2) = 2x^2$<br><br>Trekker ned $x$: $2x^2 + x$<br><br>$2x^2 : x = 2x$<br><br>Multipliserer tilbake: $2x \\cdot (x + 2) = 2x^2 + 4x$<br><br>Trekker fra: $(2x^2 + x) - (2x^2 + 4x) = -3x$<br><br>Trekker ned $-6$: $-3x - 6$<br><br>$-3x : x = -3$<br><br>Multipliserer tilbake: $-3 \\cdot (x + 2) = -3x - 6$<br><br>Trekker fra: $(-3x - 6) - (-3x - 6) = 0$ (ingen rest)<br><br>Nå har vi $(x + 2)(x^2 + 2x - 3)$. Vi faktoriserer $x^2 + 2x - 3$ ved å finne to tall som ganget gir $-3$ og lagt sammen gir $2$, det er $3$ og $-1$. Dermed er $x^2 + 2x - 3 = (x - 1)(x + 3)$.<br><br><em>Vanlig feil:</em> å glemme fortegnsskiftet når du trekker fra under divisjonen. Sett hele produktet i parentes og trekk fra hvert ledd.<br><br><strong>Svar:</strong> Divisjonen gir $x^2 + 2x - 3$. Polynomet faktorisert er $(x + 2)(x - 1)(x + 3)$."
                         ],
                         "starter": ""
                     },
@@ -4086,7 +4086,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi mangler annengradsleddet, så vi setter inn $0x^2$:<br>$(x^3 + 0x^2 - 7x - 6) : (x - 3)$<br><br>$x^3 : x = x^2$<br><br>Multipliserer tilbake: $x^2 \\cdot (x - 3) = x^3 - 3x^2$<br><br>Trekker fra: $(x^3 + 0x^2) - (x^3 - 3x^2) = 3x^2$<br><br>Trekker ned $-7x$: $3x^2 - 7x$<br><br>$3x^2 : x = 3x$<br><br>Multipliserer tilbake: $3x \\cdot (x - 3) = 3x^2 - 9x$<br><br>Trekker fra: $(3x^2 - 7x) - (3x^2 - 9x) = 2x$<br><br>Trekker ned $-6$: $2x - 6$<br><br>$2x : x = 2$<br><br>Multipliserer tilbake: $2 \\cdot (x - 3) = 2x - 6$<br><br>Trekker fra: $(2x - 6) - (2x - 6) = 0$<br><br><strong>Svar:</strong> $x^2 + 3x + 2$",
-                            "<strong>b)</strong><br>Vi setter inn $0x^2$ og $0x$ for å holde orden:<br>$(x^3 + 0x^2 + 0x - 8) : (x - 2)$<br><br>$x^3 : x = x^2$<br><br>Multipliserer tilbake: $x^2 \\cdot (x - 2) = x^3 - 2x^2$<br><br>Trekker fra: $(x^3 + 0x^2) - (x^3 - 2x^2) = 2x^2$<br><br>Trekker ned $0x$: $2x^2 + 0x$<br><br>$2x^2 : x = 2x$<br><br>Multipliserer tilbake: $2x \\cdot (x - 2) = 2x^2 - 4x$<br><br>Trekker fra: $(2x^2 + 0x) - (2x^2 - 4x) = 4x$<br><br>Trekker ned $-8$: $4x - 8$<br><br>$4x : x = 4$<br><br>Multipliserer tilbake: $4 \\cdot (x - 2) = 4x - 8$<br><br>Trekker fra: $(4x - 8) - (4x - 8) = 0$<br><br><strong>Svar:</strong> $x^2 + 2x + 4$"
+                            "<strong>b)</strong><br>Vi setter inn $0x^2$ og $0x$ for å holde orden:<br>$(x^3 + 0x^2 + 0x - 8) : (x - 2)$<br><br>$x^3 : x = x^2$<br><br>Multipliserer tilbake: $x^2 \\cdot (x - 2) = x^3 - 2x^2$<br><br>Trekker fra: $(x^3 + 0x^2) - (x^3 - 2x^2) = 2x^2$<br><br>Trekker ned $0x$: $2x^2 + 0x$<br><br>$2x^2 : x = 2x$<br><br>Multipliserer tilbake: $2x \\cdot (x - 2) = 2x^2 - 4x$<br><br>Trekker fra: $(2x^2 + 0x) - (2x^2 - 4x) = 4x$<br><br>Trekker ned $-8$: $4x - 8$<br><br>$4x : x = 4$<br><br>Multipliserer tilbake: $4 \\cdot (x - 2) = 4x - 8$<br><br>Trekker fra: $(4x - 8) - (4x - 8) = 0$<br><br><em>Vanlig feil:</em> i b) å glemme leddene som mangler. Skriv $x^3-8$ som $x^3+0x^2+0x-8$ før du deler.<br><br><strong>Svar:</strong> $x^2 + 2x + 4$"
                         ],
                         "starter": ""
                     },
@@ -4100,7 +4100,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi deler $(2x^3 - 3x^2 - 3x + 2)$ på $(x - 2)$:<br><br>$2x^3 : x = 2x^2$<br><br>Multipliserer tilbake: $2x^2 \\cdot (x - 2) = 2x^3 - 4x^2$<br><br>Trekker fra: $(2x^3 - 3x^2) - (2x^3 - 4x^2) = x^2$<br><br>Trekker ned $-3x$: $x^2 - 3x$<br><br>$x^2 : x = x$<br><br>Multipliserer tilbake: $x \\cdot (x - 2) = x^2 - 2x$<br><br>Trekker fra: $(x^2 - 3x) - (x^2 - 2x) = -x$<br><br>Trekker ned $2$: $-x + 2$<br><br>$-x : x = -1$<br><br>Multipliserer tilbake: $-1 \\cdot (x - 2) = -x + 2$<br><br>Trekker fra: $(-x + 2) - (-x + 2) = 0$<br><br><strong>Svar:</strong> $2x^2 + x - 1$",
                             "<strong>b)</strong><br>Vi deler $(3x^3 - 10x^2 + 9x - 2)$ på $(x - 1)$:<br><br>$3x^3 : x = 3x^2$<br><br>Multipliserer tilbake: $3x^2 \\cdot (x - 1) = 3x^3 - 3x^2$<br><br>Trekker fra: $(3x^3 - 10x^2) - (3x^3 - 3x^2) = -7x^2$<br><br>Trekker ned $9x$: $-7x^2 + 9x$<br><br>$-7x^2 : x = -7x$<br><br>Multipliserer tilbake: $-7x \\cdot (x - 1) = -7x^2 + 7x$<br><br>Trekker fra: $(-7x^2 + 9x) - (-7x^2 + 7x) = 2x$<br><br>Trekker ned $-2$: $2x - 2$<br><br>$2x : x = 2$<br><br>Multipliserer tilbake: $2 \\cdot (x - 1) = 2x - 2$<br><br>Trekker fra: $(2x - 2) - (2x - 2) = 0$<br><br><strong>Svar:</strong> $3x^2 - 7x + 2$",
-                            "<strong>c)</strong><br>Vi deler $(4x^3 - 8x^2 - x + 2)$ på $(2x - 1)$:<br><br>$4x^3 : 2x = 2x^2$<br><br>Multipliserer tilbake: $2x^2 \\cdot (2x - 1) = 4x^3 - 2x^2$<br><br>Trekker fra: $(4x^3 - 8x^2) - (4x^3 - 2x^2) = -6x^2$<br><br>Trekker ned $-x$: $-6x^2 - x$<br><br>$-6x^2 : 2x = -3x$<br><br>Multipliserer tilbake: $-3x \\cdot (2x - 1) = -6x^2 + 3x$<br><br>Trekker fra: $(-6x^2 - x) - (-6x^2 + 3x) = -4x$<br><br>Trekker ned $2$: $-4x + 2$<br><br>$-4x : 2x = -2$<br><br>Multipliserer tilbake: $-2 \\cdot (2x - 1) = -4x + 2$<br><br>Trekker fra: $(-4x + 2) - (-4x + 2) = 0$<br><br><strong>Svar:</strong> $2x^2 - 3x - 2$"
+                            "<strong>c)</strong><br>Vi deler $(4x^3 - 8x^2 - x + 2)$ på $(2x - 1)$:<br><br>$4x^3 : 2x = 2x^2$<br><br>Multipliserer tilbake: $2x^2 \\cdot (2x - 1) = 4x^3 - 2x^2$<br><br>Trekker fra: $(4x^3 - 8x^2) - (4x^3 - 2x^2) = -6x^2$<br><br>Trekker ned $-x$: $-6x^2 - x$<br><br>$-6x^2 : 2x = -3x$<br><br>Multipliserer tilbake: $-3x \\cdot (2x - 1) = -6x^2 + 3x$<br><br>Trekker fra: $(-6x^2 - x) - (-6x^2 + 3x) = -4x$<br><br>Trekker ned $2$: $-4x + 2$<br><br>$-4x : 2x = -2$<br><br>Multipliserer tilbake: $-2 \\cdot (2x - 1) = -4x + 2$<br><br>Trekker fra: $(-4x + 2) - (-4x + 2) = 0$<br><br><em>Vanlig feil:</em> i c) å dele på $x$ i stedet for $2x$ i første steg. Det første leddet i kvotienten er $\\dfrac{4x^3}{2x}=2x^2$.<br><br><strong>Svar:</strong> $2x^2 - 3x - 2$"
                         ],
                         "starter": ""
                     },
@@ -4110,7 +4110,7 @@ export const fagsok = [
                         "tekst": "Divisjonen $(x^3 - 4x^2 + cx - 12) : (x - 3)$ går opp uten rest. Bestem $c$.",
                         "bilde": null,
                         "hint": "Bruk restteoremet: Siden det ikke blir noen rest, må uttrykket bli lik null når du setter inn $x = 3$. La $P(x) = x^3 - 4x^2 + cx - 12$. Løs likningen $P(3) = 0$.",
-                        "fasit": "Vi lar $P(x) = x^3 - 4x^2 + cx - 12$. <br><br>Når divisjonen med $(x - 3)$ går opp uten rest, sier restteoremet at $P(3) = 0$.<br><br>Vi setter $x = 3$ inn i uttrykket for $P(x)$ og setter det lik $0$:<br><br>$3^3 - 4 \\cdot 3^2 + c \\cdot 3 - 12 = 0$ (setter inn $x=3$)<br><br>$27 - 4 \\cdot 9 + 3c - 12 = 0$ (regner ut potensene)<br><br>$27 - 36 + 3c - 12 = 0$ (ganger ut)<br><br>$-9 - 12 + 3c = 0$ (trekker sammen tallene)<br><br>$-21 + 3c = 0$<br><br>$3c = 21$ (flytter $-21$ til høyre side)<br><br>$c = \\frac{21}{3}$ (deler på 3)<br><br>$c = 7$<br><br><strong>Svar:</strong> $c = 7$",
+                        "fasit": "Vi lar $P(x) = x^3 - 4x^2 + cx - 12$. <br><br>Når divisjonen med $(x - 3)$ går opp uten rest, sier restteoremet at $P(3) = 0$.<br><br>Vi setter $x = 3$ inn i uttrykket for $P(x)$ og setter det lik $0$:<br><br>$3^3 - 4 \\cdot 3^2 + c \\cdot 3 - 12 = 0$ (setter inn $x=3$)<br><br>$27 - 4 \\cdot 9 + 3c - 12 = 0$ (regner ut potensene)<br><br>$27 - 36 + 3c - 12 = 0$ (ganger ut)<br><br>$-9 - 12 + 3c = 0$ (trekker sammen tallene)<br><br>$-21 + 3c = 0$<br><br>$3c = 21$ (flytter $-21$ til høyre side)<br><br>$c = \\frac{21}{3}$ (deler på 3)<br><br>$c = 7$<br><br><em>Vanlig feil:</em> å sette inn $x=-3$. Divisjonen med $x-3$ går opp når $P(3)=0$.<br><br><strong>Svar:</strong> $c = 7$",
                         "fasitSteg": null,
                         "starter": ""
                     }
@@ -4213,7 +4213,7 @@ export const fagsok = [
                             "Det stemmer ikke, det må alltid bli tre faktorer"
                         ],
                         "riktigSvar": 1,
-                        "forklaring": "Etter første polynomdivisjon står vi igjen med et andregradsuttrykk. Hvis dette uttrykket ikke har noen reelle røtter (diskriminant $< 0$), kan det ikke faktoriseres videre med reelle tall."
+                        "forklaring": "Etter første polynomdivisjon står vi igjen med et andregradsuttrykk. Hvis dette uttrykket ikke har noen reelle røtter (diskriminant $\\lt 0$), kan det ikke faktoriseres videre med reelle tall."
                     },
                     {
                         "sporsmal": "Et fjerdegradspolynom har røttene $x=1, x=2, x=3$ og $x=4$. Kan uttrykket for polynomet starte med $-5x^4$?",
@@ -4250,7 +4250,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>1. kvadrant $(+, +)$, 2. kvadrant $(-, +)$, 3. kvadrant $(-, -)$, 4. kvadrant $(+, -)$. Kvadrantene nummereres mot klokka, med start oppe til høyre.",
                             "<strong>c)</strong><br>Marker punktet $(-1, -1)$ ved å gå 1 enhet til venstre og 1 ned fra origo. Marker $(1, 2)$ ved å gå 1 enhet til høyre og 2 opp.",
                             "<strong>d)</strong><br>En rett linje representerer grafen til en lineær funksjon.",
-                            "<strong>Svar:</strong> En rett linje."
+                            "<em>Vanlig feil:</em> å bytte om koordinatene og tegne $(1,2)$ som $(2,1)$. Først kommer $x$, så $y$.<br><br><strong>Svar:</strong> En rett linje."
                         ],
                         "starter": ""
                     },
@@ -4265,7 +4265,7 @@ export const fagsok = [
                             "<strong>a)</strong><br>$D_f$ (definisjonsmengden) er alle gyldige $x$-verdier for en funksjon.<br>$V_f$ (verdimengden) er alle mulige $y$-verdier funksjonen kan gi.<br><br>La oss si vi har en funksjon som går fra $x = 0$ til $x = 5$, og hvor grafen stiger slik at $y$-verdiene varierer fra $0$ til $10$.<br>Da vil $D_f = [0, 5]$ og $V_f = [0, 10]$.",
                             "<strong>Svar:</strong> $D_f$ gjelder $x$-aksen, $V_f$ gjelder $y$-aksen.",
                             "<strong>b)</strong><br>Et nullpunkt er punktet eller punktene der grafen skjærer $x$-aksen.<br>Dette skjer når funksjonsverdien er null, altså når $y = 0$.",
-                            "<strong>Svar:</strong> Et nullpunkt er skjæring med $x$-aksen ($y = 0$)."
+                            "<em>Vanlig feil:</em> å blande sammen definisjonsmengde og verdimengde. $D_f$ er de $x$-verdiene vi kan sette inn, $V_f$ er de $y$-verdiene vi får ut.<br><br><strong>Svar:</strong> Et nullpunkt er skjæring med $x$-aksen ($y = 0$)."
                         ],
                         "starter": ""
                     },
@@ -4280,7 +4280,7 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi skal finne eksakte verdier ved å sette inn $t = 2$ og $t = 5$ i uttrykket for $B(t)$.<br><br>For $t = 2$:<br>$B(2) = 2 \\cdot \\pi \\cdot 2^2$ (sett inn $t=2$)<br>$B(2) = 2 \\cdot \\pi \\cdot 4$ (regn ut potensen)<br>$B(2) = 8\\pi$ (multipliser tallene)<br><br>For $t = 5$:<br>$B(5) = 2 \\cdot \\pi \\cdot 5^2$ (sett inn $t=5$)<br>$B(5) = 2 \\cdot \\pi \\cdot 25$ (regn ut potensen)<br>$B(5) = 50\\pi$ (multipliser tallene)",
                             "<strong>Svar:</strong> $B(2) = 8\\pi$ og $B(5) = 50\\pi$.",
                             "<strong>b)</strong><br>Funksjonen $B(t) = 2 \\cdot \\pi \\cdot t^2$ stiger kontinuerlig når $t > 0$.<br>Definisjonsmengden er $D_B = [2, 5]$.<br>Siden funksjonen bare vokser i dette intervallet, vil den laveste verdien være ved $t = 2$ og den høyeste verdien ved $t = 5$.<br><br>Minste verdi: $8\\pi$<br>Største verdi: $50\\pi$",
-                            "<strong>Svar:</strong> Verdimengden er $V_B = [8\\pi, 50\\pi]$."
+                            "<em>Vanlig feil:</em> å regne $2\\pi\\cdot 2^2$ som $(2\\pi\\cdot 2)^2$. Bare $t$ skal opphøyes.<br><br><strong>Svar:</strong> Verdimengden er $V_B = [8\\pi, 50\\pi]$."
                         ],
                         "starter": ""
                     },
@@ -4294,12 +4294,12 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi setter funksjonsuttrykket lik null for å finne nullpunktene:<br>$x^2 - 4x + 3 = 0$<br><br>Vi kan bruke abc-formelen, eller vi kan faktorisere ved å finne to tall som multiplisert gir $3$ og addert gir $-4$.<br>Disse tallene er $-1$ og $-3$.<br><br>$(x - 1)(x - 3) = 0$<br>$x - 1 = 0 \\Rightarrow x = 1$<br>$x - 3 = 0 \\Rightarrow x = 3$",
                             "<strong>Svar:</strong> Nullpunktene er $x = 1$ og $x = 3$.",
-                            "<strong>b)</strong><br>Siden grafen er en parabel som \"smiler\" (positivt tall foran $x^2$), har den et bunnpunkt. Dette punktet utgjør den laveste verdien i verdimengden.<br>$x$-koordinaten til bunnpunktet ligger midt mellom nullpunktene:<br>$x = \\frac{1 + 3}{2} = 2$<br><br>Vi setter $x = 2$ inn i funksjonen for å finne den laveste $y$-verdien:<br>$g(2) = 2^2 - 4 \\cdot 2 + 3$<br>$g(2) = 4 - 8 + 3 = -1$<br><br>Bunnpunktet er på $y = -1$, og deretter stiger grafen uendelig oppover.",
+                            "<strong>b)</strong><br>Siden grafen er en parabel som «smiler» (positivt tall foran $x^2$), har den et bunnpunkt. Dette punktet utgjør den laveste verdien i verdimengden.<br>$x$-koordinaten til bunnpunktet ligger midt mellom nullpunktene:<br>$x = \\frac{1 + 3}{2} = 2$<br><br>Vi setter $x = 2$ inn i funksjonen for å finne den laveste $y$-verdien:<br>$g(2) = 2^2 - 4 \\cdot 2 + 3$<br>$g(2) = 4 - 8 + 3 = -1$<br><br>Bunnpunktet er på $y = -1$, og deretter stiger grafen uendelig oppover.",
                             "<strong>Svar:</strong> Verdimengden er $V_g = [-1, \\rightarrow\\rangle$.",
                             "<strong>c)</strong><br>Vi setter inn $x = 0$ direkte i funksjonen:<br><br>$g(0) = 0^2 - 4 \\cdot 0 + 3$<br>$g(0) = 3$",
                             "<strong>Svar:</strong> $g(0) = 3$.",
                             "<strong>d)</strong><br>Vi setter hele funksjonsuttrykket lik $3$:<br>$x^2 - 4x + 3 = 3$<br><br>Vi trekker fra $3$ på begge sider for å få $0$ på høyre side:<br>$x^2 - 4x = 0$<br><br>Vi faktoriserer ved å trekke ut felles faktor $x$:<br>$x(x - 4) = 0$<br><br>Dette gir oss to løsninger der ett av leddene må være null:<br>$x = 0$ eller $x - 4 = 0$",
-                            "<strong>Svar:</strong> $x = 0$ og $x = 4$."
+                            "<em>Vanlig feil:</em> i b) å oppgi verdimengden som alle reelle tall. Parabelen har bunnpunkt i $(2,-1)$, så $V_g=[-1,\\to\\rangle$.<br><br><strong>Svar:</strong> $x = 0$ og $x = 4$."
                         ],
                         "starter": ""
                     },
@@ -4314,7 +4314,7 @@ export const fagsok = [
                             "<strong>a)</strong><br>En funksjon er definert slik at det kun eksisterer én unik $y$-verdi for en gitt $x$-verdi.<br>Når vi setter inn $x = c$, vil vi derfor alltid kun få ett unikt svar.",
                             "<strong>Svar:</strong> Nei, det kan kun finnes ett svar.",
                             "<strong>b)</strong><br>Flere $x$-verdier kan gi samme $y$-verdi i en funksjon.<br>For eksempel, for en parabel $y = x^2$, vil $y = 4$ for både $x = 2$ og $x = -2$.<br>Derfor kan likningen $h(x) = d$ ha mer enn ett svar.",
-                            "<strong>Svar:</strong> Ja. Flere $x$-verdier kan gi den samme $y$-verdien (funksjonen kan bølge opp og ned)."
+                            "<em>Vanlig feil:</em> å tro at spørsmål 2 alltid har ett svar. En funksjon gir én $y$ for hver $x$, men flere $x$ kan gi samme $y$.<br><br><strong>Svar:</strong> Ja. Flere $x$-verdier kan gi den samme $y$-verdien (funksjonen kan bølge opp og ned)."
                         ],
                         "starter": ""
                     },
@@ -4331,14 +4331,14 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi setter funksjonsuttrykket lik $3$.<br><br>$5 - \\sqrt{2x} = 3$<br>$5 - 3 = \\sqrt{2x}$ (flytter roten til høyre og tall til venstre)<br>$2 = \\sqrt{2x}$ (forenkler venstre side)<br>$2^2 = (\\sqrt{2x})^2$ (kvadrerer begge sider for å fjerne rottegnet)<br>$4 = 2x$<br>$x = \\frac{4}{2} = 2$ (deler på 2)<br><br><strong>Prøve:</strong> Vi setter $x = 2$ inn i den opprinnelige likningen:<br>$p(2) = 5 - \\sqrt{2 \\cdot 2} = 5 - 2 = 3$. Løsningen stemmer!",
                             "<strong>Svar:</strong> $x = 2$.",
                             "<strong>c)</strong><br><strong>Definisjonsmengde ($D_p$):</strong> <br>Uttrykket under rottegnet kan ikke være negativt fordi vi ikke kan ta kvadratroten av negative tall (i reelle tall).<br>$2x \\ge 0$<br>$x \\ge 0$ (deler på 2)<br><br><strong>Verdimengde ($V_p$):</strong> <br>Rottegnet $\\sqrt{2x}$ gir alltid et positivt svar (eller null).<br>Dermed trekker vi alltid noe positivt (eller null) fra tallet $5$.<br>Den aller største verdien for $p(x)$ skjer når rot-leddet er så lite som mulig (som er $0$).<br>Da får vi $p(x) = 5 - 0 = 5$. For alle andre verdier av $x > 0$ vil $p(x)$ være mindre enn $5$, og synke uendelig mot negative verdier.",
-                            "<strong>Svar:</strong> Definisjonsmengden er $D_p = [0, \\rightarrow\\rangle$ og verdimengden er $V_p = \\langle\\leftarrow, 5]$."
+                            "<em>Vanlig feil:</em> i c) å glemme at uttrykket under rottegnet ikke kan være negativt. $2x\\ge 0$ gir $x\\ge 0$.<br><br><strong>Svar:</strong> Definisjonsmengden er $D_p = [0, \\rightarrow\\rangle$ og verdimengden er $V_p = \\langle\\leftarrow, 5]$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.6",
                         "tittel": "Oppgave 4.6",
-                        "tekst": "Funksjonen $g(x) = x^2 + 2x - 3$. Bestem et uttrykk for:<br><br>a) $g(k)$<br><br>b) $g(2k)$<br><br>c) $g(k-1)$",
+                        "tekst": "Funksjonen $g$ er gitt ved $g(x) = x^2 + 2x - 3$. Finn et uttrykk for<br><br>a) $g(k)$<br><br>b) $g(2k)$<br><br>c) $g(k-1)$",
                         "bilde": null,
                         "hint": "Bytt ut alle $x$-er i uttrykket med det som står i parentesen.",
                         "fasit": null,
@@ -4348,14 +4348,14 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi bytter ut $x$ med $2k$ i hele uttrykket. Pass på å bruke parenteser!<br><br>$g(2k) = (2k)^2 + 2(2k) - 3$ (setter inn $2k$)<br>$g(2k) = 4k^2 + 4k - 3$ (regner ut potensen og gangingen)",
                             "<strong>Svar:</strong> $g(2k) = 4k^2 + 4k - 3$.",
                             "<strong>c)</strong><br>Vi bytter ut $x$ med $(k-1)$ i hele uttrykket.<br><br>$g(k-1) = (k-1)^2 + 2(k-1) - 3$ (setter inn $k-1$)<br>$g(k-1) = (k^2 - 2k + 1) + 2k - 2 - 3$ (bruker 2. kvadratsetning på første parentes, og ganger ut andre)<br>$g(k-1) = k^2 - 2k + 2k + 1 - 2 - 3$ (sorterer leddene)<br>$g(k-1) = k^2 - 4$ (trekker sammen)",
-                            "<strong>Svar:</strong> $g(k-1) = k^2 - 4$."
+                            "<em>Vanlig feil:</em> i b) å skrive $(2k)^2=2k^2$. Hele parentesen skal opphøyes: $(2k)^2=4k^2$.<br><br><strong>Svar:</strong> $g(k-1) = k^2 - 4$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.7",
                         "tittel": "Oppgave 4.7",
-                        "tekst": "Parabelen $f$ og linjen $g$ er gitt ved $$f(x)=\\dfrac{1}{2}x^{2}+3x-3,\\qquad g(x)=2x+b$$ der $b$ er et ukjent tall. Grafene skjærer hverandre i punktet $(2,5)$.<br><br>Du skal bruke <strong>regning</strong> — ikke en ferdig figur.<br><br>a) Finn $b$, og skriv funksjonsuttrykkene til $f$ og $g$.<br><br>b) Finn det andre skjæringspunktet.<br><br>c) Ligger punktet $(1,4)$ på minst én av grafene? Begrunn med utregning.",
+                        "tekst": "Parabelen $f$ og linjen $g$ er gitt ved $$f(x)=\\dfrac{1}{2}x^{2}+3x-3,\\qquad g(x)=2x+b$$ der $b$ er et ukjent tall. Grafene skjærer hverandre i punktet $(2,5)$.<br><br>Løs oppgaven ved regning.<br><br>a) Finn $b$, og skriv funksjonsuttrykkene til $f$ og $g$.<br><br>b) Finn det andre skjæringspunktet.<br><br>c) Ligger punktet $(1,4)$ på minst én av grafene? Begrunn med utregning.",
                         "bilde": null,
                         "hint": "Bruk punktet $(2, 5)$ til å finne $b$ i uttrykket for $g$.",
                         "fasit": null,
@@ -4365,7 +4365,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>For å finne skjæringspunkt, setter vi funksjonene lik hverandre fordi de har samme $x$- og $y$-verdi der de krysser:<br>$f(x) = g(x)$<br><br>$0{,}5x^2 + 3x - 3 = 2x + 1$<br>$0{,}5x^2 + 3x - 2x - 3 - 1 = 0$ (flytter alt til venstre side)<br>$0{,}5x^2 + x - 4 = 0$ (trekker sammen leddene)<br><br>For å gjøre utregningen lettere, kan vi gange hele likningen med $2$:<br>$x^2 + 2x - 8 = 0$<br><br>Vi kan bruke abc-formelen, eller faktorisere ved å finne to tall som multiplisert gir $-8$ og addert gir $2$. Tallene er $4$ og $-2$.<br>$(x + 4)(x - 2) = 0$<br><br>Dette gir løsningene $x = -4$ og $x = 2$.<br>Vi kjenner allerede punktet der $x = 2$, så vi må finne $y$-verdien når $x = -4$.<br>Vi kan sette $x = -4$ inn i en av funksjonene (velger $g(x)$ siden den er enklest):<br>$g(-4) = 2 \\cdot (-4) + 1 = -8 + 1 = -7$.",
                             "<strong>Svar:</strong> Det andre skjæringspunktet er $(-4, -7)$.",
                             "<strong>c)</strong><br>Vi tester om punktet $(1, 4)$ ligger på noen av grafene ved å sette inn $x = 1$ og sjekke om vi får ut $y = 4$.<br><br>For $f(x)$:<br>$f(1) = 0{,}5 \\cdot 1^2 + 3 \\cdot 1 - 3$<br>$f(1) = 0{,}5 + 3 - 3 = 0{,}5 \\ne 4$<br><br>For $g(x)$:<br>$g(1) = 2 \\cdot 1 + 1$<br>$g(1) = 3 \\ne 4$",
-                            "<strong>Svar:</strong> Nei, punktet $(1, 4)$ ligger ikke på noen av grafene."
+                            "<em>Vanlig feil:</em> i b) å sette $f(x)=g(x)$ og glemme å flytte alle ledd til én side før du løser andregradslikningen.<br><br><strong>Svar:</strong> Nei, punktet $(1, 4)$ ligger ikke på noen av grafene."
                         ],
                         "starter": ""
                     }
@@ -4378,14 +4378,14 @@ export const fagsok = [
                     {
                         "id": "4.8",
                         "tittel": "Oppgave 4.8",
-                        "tekst": "<strong>a)</strong> Tegn et koordinatsystem og konstruer en lineær funksjon.<br><br><strong>b)</strong> På hvilken form skrives alle lineære funksjoner? Forklar leddene.",
+                        "tekst": "<strong>a)</strong> Velg en lineær funksjon, og tegn grafen i et koordinatsystem.<br><br><strong>b)</strong> Hvordan ser uttrykket for en lineær funksjon ut? Forklar hva tallene i uttrykket betyr.",
                         "bilde": null,
                         "hint": "Lineære funksjoner er alltid rette linjer.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>En lineær funksjon danner alltid en rett linje når vi tegner den i et koordinatsystem. For å løse oppgaven tegner du et todimensjonalt koordinatsystem (med en $x$-akse og en $y$-akse) og trekker en vilkårlig rett linje med en linjal.",
                             "<strong>b)</strong><br>Alle lineære funksjoner kan skrives på en generell form.<br><br>$f(x) = ax + b$<br><br>Her representerer $a$ stigningstallet, som forteller oss hvor mye grafen stiger eller synker for hver enhet vi går til høyre på $x$-aksen.<br>Bokstaven $b$ er konstantleddet, og dette forteller oss hvor grafen skjærer $y$-aksen (altså når $x = 0$).",
-                            "<strong>Svar:</strong> Formen er $f(x) = ax + b$, der $a$ er stigningstallet og $b$ er konstantleddet."
+                            "<em>Vanlig feil:</em> å blande sammen stigningstallet $a$ og konstantleddet $b$ i $y=ax+b$. $b$ er der linja skjærer $y$-aksen.<br><br><strong>Svar:</strong> Formen er $f(x) = ax + b$, der $a$ er stigningstallet og $b$ er konstantleddet."
                         ],
                         "starter": ""
                     },
@@ -4402,7 +4402,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi setter funksjonsuttrykkene lik hverandre, to og to:<br><br>$f(x) = v(x)$: $x - 2 = 3 \\Rightarrow x = 5$, og $y = 3$. Punkt $(5, 3)$<br>$g(x) = v(x)$: $-x + 2 = 3 \\Rightarrow x = -1$, og $y = 3$. Punkt $(-1, 3)$<br>$h(x) = v(x)$: $2x - 2 = 3 \\Rightarrow x = 2{,}5$, og $y = 3$. Punkt $(2{,}5;\\ 3)$<br>$f(x) = g(x)$: $x - 2 = -x + 2 \\Rightarrow 2x = 4 \\Rightarrow x = 2$, og $y = f(2) = 0$. Punkt $(2, 0)$<br>$f(x) = h(x)$: $x - 2 = 2x - 2 \\Rightarrow x = 0$, og $y = -2$. Punkt $(0, -2)$<br>$g(x) = h(x)$: $-x + 2 = 2x - 2 \\Rightarrow 3x = 4 \\Rightarrow x = \\frac{4}{3}$, og $y = -\\frac{4}{3} + 2 = \\frac{2}{3}$. Punkt $\\left(\\frac{4}{3}, \\frac{2}{3}\\right)$<br><br>De fem første kan leses av på figuren, men $(2{,}5;\\ 3)$ krever litt skjønn siden $x = 2{,}5$ ligger mellom to hele tall. Punktet $\\left(\\frac{4}{3}, \\frac{2}{3}\\right)$ har ikke heltallige koordinater og må finnes ved regning.",
                             "<strong>Svar:</strong> $(5, 3)$, $(-1, 3)$, $(2{,}5;\\ 3)$, $(2, 0)$, $(0, -2)$ og $\\left(\\frac{4}{3}, \\frac{2}{3}\\right)$.",
                             "<strong>c)</strong><br>Å skrive opp uttrykket $f(x) = v(x)$ er det samme som å spørre: \"For hvilken $x$-verdi gir funksjonen $f$ og funksjonen $v$ det samme $y$-resultatet?\". Løsningen på denne likningen gir oss $x$-koordinaten til det punktet hvor grafene skjærer hverandre.",
-                            "<strong>Svar:</strong> Det betyr å finne den $x$-verdien der linjene $f$ og $v$ skjærer hverandre."
+                            "<em>Vanlig feil:</em> å lese av skjæringspunkter på figuren uten å kontrollere ved regning. Avlesning kan være unøyaktig.<br><br><strong>Svar:</strong> Det betyr å finne den $x$-verdien der linjene $f$ og $v$ skjærer hverandre."
                         ],
                         "starter": ""
                     },
@@ -4419,7 +4419,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>For å sjekke om et bestemt punkt ligger på grafen, setter vi punktets $x$-verdi inn i funksjonen og ser om vi får punktets $y$-verdi som svar.<br><br>Vi setter inn $x = 3$:<br>$h(3) = -2 \\cdot 3 + 7$<br>$h(3) = -6 + 7$<br>$h(3) = 1$<br><br>Vi fikk $y = 1$, noe som stemmer perfekt med punktet $(3, 1)$.",
                             "<strong>Svar:</strong> Ja, punktet $(3, 1)$ ligger på grafen.",
                             "<strong>c)</strong><br>Nullpunktet til en funksjon er den $x$-verdien der grafen skjærer $x$-aksen. På $x$-aksen er $y = 0$, så vi må løse likningen $h(x) = 0$.<br><br>$-2x + 7 = 0$<br>$7 = 2x$ (flytter $-2x$ til høyre side for å få positivt fortegn)<br>$x = \\frac{7}{2}$ (deler på $2$)<br>$x = 3{,}5$",
-                            "<strong>Svar:</strong> Nullpunktet er $x = 3{,}5$"
+                            "<em>Vanlig feil:</em> å regne stigningstallet som $\\dfrac{x_2-x_1}{y_2-y_1}$. Riktig er $\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{-1-5}{4-1}=-2$.<br><br><strong>Svar:</strong> Nullpunktet er $x = 3{,}5$"
                         ],
                         "starter": ""
                     },
@@ -4432,7 +4432,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "En rett linje har alltid likningen $y = ax + b$.<br><br>Vi får oppgitt at linjen skjærer aksene i punktene $(5, 0)$ og $(0, 3)$.<br>Siden den går gjennom $(0, 3)$, vet vi at grafen skjærer $y$-aksen i $y = 3$. Konstantleddet $b$ er nemlig $y$-verdien når $x = 0$. Derfor har vi direkte at $b = 3$.<br><br>Nå mangler vi bare stigningstallet $a$. Vi bruker de to punktene $(0, 3)$ og $(5, 0)$ for å finne $a$:<br>$a = \\frac{y_2 - y_1}{x_2 - x_1}$<br><br>Vi setter inn verdiene:<br>$a = \\frac{0 - 3}{5 - 0}$<br>$a = \\frac{-3}{5}$<br>$a = -0{,}6$<br><br>Vi har nå både $a$ og $b$, og kan sette dem inn i den generelle formelen.",
-                            "<strong>Svar:</strong> $y = -0{,}6x + 3$"
+                            "<em>Vanlig feil:</em> å få feil fortegn på stigningstallet. Linja går fra $(0,3)$ ned til $(5,0)$, så $a=-\\dfrac35$.<br><br><strong>Svar:</strong> $y = -0{,}6x + 3$"
                         ],
                         "starter": ""
                     },
@@ -4447,7 +4447,7 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi finner skjæringspunktet med $y$-aksen ved å sette $x = 0$:<br>$15 \\cdot 0 + 45y = 900$<br>$45y = 900$<br>$y = \\frac{900}{45}$<br>$y = 20$<br>Grafen skjærer altså $y$-aksen i punktet $(0, 20)$.<br><br>Vi finner skjæringspunktet med $x$-aksen ved å sette $y = 0$:<br>$15x + 45 \\cdot 0 = 900$<br>$15x = 900$<br>$x = \\frac{900}{15}$<br>$x = 60$<br>Grafen skjærer altså $x$-aksen i punktet $(60, 0)$.",
                             "<strong>Svar:</strong> Skjæringspunktene med aksene er $(0, 20)$ og $(60, 0)$.",
                             "<strong>b)</strong><br>For å skissere linjen i et koordinatsystem, trenger du bare de to punktene vi fant i oppgave a. Plasser punktet $(0, 20)$ på $y$-aksen, og plasser punktet $(60, 0)$ på $x$-aksen. Bruk deretter en linjal for å trekke en rett linje gjennom disse to punktene.",
-                            "<strong>Svar:</strong> Trekk linjen mellom punktene $(0, 20)$ og $(60, 0)$."
+                            "<em>Vanlig feil:</em> å sette $x=0$ når du skal finne skjæringen med $x$-aksen. På $x$-aksen er $y=0$.<br><br><strong>Svar:</strong> Trekk linjen mellom punktene $(0, 20)$ og $(60, 0)$."
                         ],
                         "starter": ""
                     },
@@ -4460,7 +4460,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Ettersom funksjonene går fra ende til ende av definisjons- og verdimengden, betyr det at den ene funksjonen stiger maksimalt mellom ytterpunktene, og den andre synker maksimalt.<br><br>Vi finner først den voksende funksjonen $f$:<br>Den må starte i laveste $x$ og laveste $y$, altså i punktet $(2, 4)$. Den slutter i høyeste $x$ og høyeste $y$, altså i $(6, 12)$.<br>Vi finner stigningstallet:<br>$a = \\frac{12 - 4}{6 - 2} = \\frac{8}{4} = 2$<br><br>Nå vet vi at $f(x) = 2x + b$. Vi setter inn $(2, 4)$ for å finne $b$:<br>$4 = 2 \\cdot 2 + b$<br>$4 = 4 + b$<br>$b = 0$<br><br>Slik blir den første funksjonen $f(x) = 2x$.<br><br>Vi finner den avtagende funksjonen $g$:<br>Den må starte i laveste $x$ og høyeste $y$, punktet $(2, 12)$, og slutte i høyeste $x$ og laveste $y$, altså $(6, 4)$.<br>Vi finner stigningstallet:<br>$a = \\frac{4 - 12}{6 - 2} = \\frac{-8}{4} = -2$<br><br>Nå vet vi at $g(x) = -2x + b$. Vi setter inn $(2, 12)$ for å finne $b$:<br>$12 = -2 \\cdot 2 + b$<br>$12 = -4 + b$<br>$b = 12 + 4 = 16$<br><br>Slik blir den andre funksjonen $g(x) = -2x + 16$.",
-                            "<strong>Svar:</strong> $f(x) = 2x$ og $g(x) = -2x + 16$"
+                            "<em>Vanlig feil:</em> å bare finne én funksjon. Den ene linja stiger og den andre synker, så vi får to ulike uttrykk.<br><br><strong>Svar:</strong> $f(x) = 2x$ og $g(x) = -2x + 16$"
                         ],
                         "starter": ""
                     },
@@ -4473,7 +4473,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Når to linjer er vinkelrette, er produktet av stigningstallene deres alltid $-1$. <br>Stigningstallet til linje $p$ leser vi rett fra likningen: $a_p = -3$.<br><br>Vi setter dette inn i regelen for å finne stigningstallet til $q$:<br>$a_p \\cdot a_q = -1$<br>$-3 \\cdot a_q = -1$<br>$a_q = \\frac{-1}{-3}$<br>$a_q = \\frac{1}{3}$<br><br>Nå har vi funnet ut at likningen for $q$ er på formen $y = \\frac{1}{3}x + b$.<br><br>For å finne konstantleddet $b$, bruker vi informasjonen om at linje $q$ går gjennom punktet $(3, 5)$. Vi setter $x = 3$ og $y = 5$ inn i likningen:<br>$5 = \\frac{1}{3} \\cdot 3 + b$<br>$5 = 1 + b$<br>$b = 5 - 1$<br>$b = 4$<br><br>Nå setter vi $a_q$ og $b$ sammen i det endelige funksjonsuttrykket.",
-                            "<strong>Svar:</strong> Likningen for linja $q$ er $y = \\frac{1}{3}x + 4$"
+                            "<em>Vanlig feil:</em> å bruke stigningstallet $3$ eller $-3$. Vinkelrett betyr $a_1\\cdot a_2=-1$, så $a=\\dfrac13$.<br><br><strong>Svar:</strong> Likningen for linja $q$ er $y = \\frac{1}{3}x + 4$"
                         ],
                         "starter": ""
                     },
@@ -4488,7 +4488,7 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi starter med å finne uttrykket for $f(x) = a_f x + b_f$:<br>Linjen går gjennom $(0, 2)$, noe som betyr at konstantleddet $b_f$ er $2$.<br>Vi finner stigningstallet $a_f$ ved å bruke topunktsformelen med de to oppgitte punktene:<br>$a_f = \\frac{6 - 2}{4 - 0} = \\frac{4}{4} = 1$<br>Dette gir oss funksjonen $f(x) = 1x + 2$, altså $f(x) = x + 2$.<br><br>Så finner vi uttrykket for $g(x) = a_g x + b_g$:<br>Linjen går gjennom $(0, 5)$, noe som betyr at konstantleddet $b_g$ er $5$.<br>Vi regner ut stigningstallet $a_g$ med de to oppgitte punktene:<br>$a_g = \\frac{0 - 5}{5 - 0} = \\frac{-5}{5} = -1$<br>Dette gir oss funksjonen $g(x) = -1x + 5$, altså $g(x) = -x + 5$.",
                             "<strong>Svar:</strong> $f(x) = x + 2$ og $g(x) = -x + 5$",
                             "<strong>b)</strong><br>Vi setter funksjonsuttrykkene lik hverandre for å løse likningen $f(x) = g(x)$.<br><br>$x + 2 = -x + 5$<br><br>Vi samler $x$-ene på venstre side og tallene på høyre side:<br>$x + x = 5 - 2$<br><br>Vi slår sammen:<br>$2x = 3$<br><br>Vi deler på $2$ for å få $x$ alene:<br>$x = \\frac{3}{2} = 1{,}5$",
-                            "<strong>Svar:</strong> $x = 1{,}5$"
+                            "<em>Vanlig feil:</em> i b) å regne med desimaltall og runde av. Løs med brøk for å få eksakt svar.<br><br><strong>Svar:</strong> $x = 1{,}5$"
                         ],
                         "starter": ""
                     },
@@ -4501,7 +4501,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Vi vil omforme likningen slik at den står på formen $y = ax + b$. På denne formen er tallet (eller uttrykket) foran $x$ stigningstallet, og leddet uten $x$ er konstantleddet.<br><br>Vi starter med den oppgitte likningen:<br>$px + qy = r$<br><br>Vi flytter leddet $px$ over på den andre siden av likhetstegnet. Da skifter det fortegn:<br>$qy = -px + r$<br><br>For å få $y$ helt alene, deler vi alle leddene på begge sider med $q$:<br>$y = \\frac{-px}{q} + \\frac{r}{q}$<br><br>Dette kan også skrives litt tydeligere som:<br>$y = -\\frac{p}{q}x + \\frac{r}{q}$<br><br>Nå står likningen på den kjente formen. Leddet som er ganget med $x$ er stigningstallet, og det andre er konstantleddet.",
-                            "<strong>Svar:</strong> Stigningstallet er $-\\frac{p}{q}$ og konstantleddet er $\\frac{r}{q}$."
+                            "<em>Vanlig feil:</em> å glemme fortegnet: $qy=-px+r$ gir $a=-\\dfrac{p}{q}$, ikke $\\dfrac{p}{q}$.<br><br><strong>Svar:</strong> Stigningstallet er $-\\frac{p}{q}$ og konstantleddet er $\\frac{r}{q}$."
                         ],
                         "starter": ""
                     }
@@ -4514,39 +4514,39 @@ export const fagsok = [
                     {
                         "id": "4.17",
                         "tittel": "Oppgave 4.17",
-                        "tekst": "På hvilken form skrives polynomfunksjoner? Konstruer en andregrads-, tredjegrads- og fjerdegradsfunksjon.",
+                        "tekst": "Hvordan ser det generelle uttrykket for en polynomfunksjon ut? Gi et eksempel på en andregradsfunksjon, en tredjegradsfunksjon og en fjerdegradsfunksjon.",
                         "bilde": null,
                         "hint": "Graden bestemmes av den høyeste eksponenten til $x$.",
                         "fasit": null,
                         "fasitSteg": [
                             "Polynomfunksjoner skrives generelt på formen:<br><br>$f(x) = a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0$<br><br>hvor $n$ er graden til polynomet, og $a_n, a_{n-1}, \\dots, a_0$ er koeffisienter (tall), med $a_n \\neq 0$ (ellers ville graden vært lavere).<br><br>Vi kan lage egne eksempler for ulike grader ved å velge en høyeste eksponent.<br><br>For en andregradsfunksjon må høyeste eksponent være $2$:<br>$f(x) = x^2$<br><br>For en tredjegradsfunksjon må høyeste eksponent være $3$:<br>$f(x) = x^3 - x$<br><br>For en fjerdegradsfunksjon må høyeste eksponent være $4$:<br>$f(x) = x^4 - 1$",
-                            "<strong>Svar:</strong> Generell form er $f(x) = a_n x^n + \\dots + a_0$. Eksempler kan være $f(x) = x^2$, $f(x) = x^3 - x$ og $f(x) = x^4 - 1$."
+                            "<em>Vanlig feil:</em> å tro at graden er antall ledd. Graden er den høyeste eksponenten til $x$.<br><br><strong>Svar:</strong> Generell form er $f(x) = a_n x^n + \\dots + a_0$. Eksempler kan være $f(x) = x^2$, $f(x) = x^3 - x$ og $f(x) = x^4 - 1$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.18",
                         "tittel": "Oppgave 4.18",
-                        "tekst": "Temperaturen er gitt ved $T(t) = -0{,}2t^2 + 5{,}2t - 18{,}8$ (kl. 08:00 er $t=8$).<br><br><strong>a)</strong> Tegn grafen.<br><br><strong>b)</strong> Når var temperaturen høyest?<br><br><strong>c)</strong> Hva var temperaturen kl. 08:00 og 15:00?",
+                        "tekst": "Temperaturen $T$ (i $^\\circ$C) en dag er gitt ved $T(t) = -0{,}2t^2 + 5{,}2t - 18{,}8$, der $t$ er antall timer etter midnatt. Klokka 08:00 er altså $t=8$.<br><br><strong>a)</strong> Lag en verditabell, og tegn grafen.<br><br><strong>b)</strong> Når var temperaturen høyest?<br><br><strong>c)</strong> Hva var temperaturen klokka 08:00 og klokka 15:00?",
                         "bilde": null,
                         "hint": "Høyeste temperatur er parabelens toppunkt, som kan finnes med formelen $t = \\frac{-b}{2a}$.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong><br>Grafen til $T(t)$ er en parabel. Siden koeffisienten foran $t^2$ er negativ ($-0{,}2$), vender den hulerommet nedover (en \"sur\" parabel). Man kan tegne denne for hånd ved å lage en verditabell eller bruke et digitalt verktøy (f.eks. GeoGebra).",
+                            "<strong>a)</strong><br>Grafen til $T(t)$ er en parabel. Koeffisienten foran $t^2$ er negativ ($-0{,}2$), så parabelen vender hulsiden ned (en «sur» parabel).<br><br>Verditabell:<br>$T(4)=-1{,}2$, $T(8)=10{,}0$, $T(13)=15{,}0$, $T(18)=10{,}0$ og $T(22)=-1{,}2$<br><br>Vi merker av punktene $(4, -1{,}2)$, $(8, 10)$, $(13, 15)$, $(18, 10)$ og $(22, -1{,}2)$ og tegner en glatt kurve gjennom dem.",
                             "<strong>Svar:</strong> Grafen er en parabel som vender nedover.",
                             "<strong>b)</strong><br>Vi skal finne tidspunktet $t$ når temperaturen er høyest. Dette tilsvarer toppunktet til parabelen.<br>Vi bruker formelen for symmetriaksen:<br>$t = \\frac{-b}{2a}$<br><br>Setter inn verdiene for $a = -0{,}2$ og $b = 5{,}2$:<br>$t = \\frac{-5{,}2}{2 \\cdot (-0{,}2)}$<br><br>$t = \\frac{-5{,}2}{-0{,}4}$<br><br>$t = 13$<br><br>Siden kl. 08:00 tilsvarer $t=8$, vil $t=13$ tilsvare kl. 13:00.<br><br>Vi finner også temperaturen på dette tidspunktet ved å sette inn $t = 13$ i funksjonen:<br>$T(13) = -0{,}2 \\cdot 13^2 + 5{,}2 \\cdot 13 - 18{,}8$<br><br>$T(13) = -0{,}2 \\cdot 169 + 67{,}6 - 18{,}8$<br><br>$T(13) = -33{,}8 + 67{,}6 - 18{,}8$<br><br>$T(13) = 15$",
                             "<strong>Svar:</strong> Temperaturen var høyest kl. 13:00, og da var den $15{,}0^{\\circ}\\text{C}$.",
                             "<strong>c)</strong><br>Vi skal finne temperaturen kl. 08:00, som tilsvarer $t=8$:<br>$T(8) = -0{,}2 \\cdot 8^2 + 5{,}2 \\cdot 8 - 18{,}8$<br><br>$T(8) = -0{,}2 \\cdot 64 + 41{,}6 - 18{,}8$<br><br>$T(8) = -12{,}8 + 41{,}6 - 18{,}8$<br><br>$T(8) = 10{,}0$<br><br>Vi skal finne temperaturen kl. 15:00, som tilsvarer $t=15$:<br>$T(15) = -0{,}2 \\cdot 15^2 + 5{,}2 \\cdot 15 - 18{,}8$<br><br>$T(15) = -0{,}2 \\cdot 225 + 78{,}0 - 18{,}8$<br><br>$T(15) = -45{,}0 + 78{,}0 - 18{,}8$<br><br>$T(15) = 14{,}2$",
-                            "<strong>Svar:</strong> Temperaturen var $10{,}0^{\\circ}\\text{C}$ kl. 08:00 og $14{,}2^{\\circ}\\text{C}$ kl. 15:00."
+                            "<em>Vanlig feil:</em> å regne $-0{,}2t^2$ som $(-0{,}2t)^2$. Bare $t$ skal opphøyes, og leddet er negativt.<br><br><strong>Svar:</strong> Temperaturen var $10{,}0^{\\circ}\\text{C}$ kl. 08:00 og $14{,}2^{\\circ}\\text{C}$ kl. 15:00."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.19",
                         "tittel": "Oppgave 4.19",
-                        "tekst": "Gitt funksjonen $g(x) = x^2 + 6x + 5$.<br><br><strong>a)</strong> Hva menes med andreaksen?<br><br><strong>b)</strong> Når skjærer grafen til $g$ andreaksen?<br><br><strong>c)</strong> Bestem nullpunktene.<br><br><strong>d)</strong> Hva slags ekstremalpunkt har funksjonen?<br><br><strong>e)</strong> Finn dette punktet.",
+                        "tekst": "Gitt funksjonen $g(x) = x^2 + 6x + 5$.<br><br><strong>a)</strong> Hva menes med andreaksen?<br><br><strong>b)</strong> Hvor skjærer grafen til $g$ andreaksen?<br><br><strong>c)</strong> Bestem nullpunktene.<br><br><strong>d)</strong> Hva slags ekstremalpunkt har funksjonen?<br><br><strong>e)</strong> Finn dette punktet.",
                         "bilde": null,
-                        "hint": "Andreaksen er det samme som y-aksen, hvor $x = 0$.<br><br>Nullpunkter finner du ved å sette $g(x) = 0$ (bruk ABC-formelen).<br><br>Ekstremalpunktet (topp- eller bunnpunkt) ligger på symmetriaksen $x = \\frac{-b}{2a}$.",
+                        "hint": "Andreaksen er det samme som y-aksen, hvor $x = 0$.<br><br>Nullpunkter finner du ved å sette $g(x) = 0$ (bruk abc-formelen eller faktoriser).<br><br>Ekstremalpunktet (topp- eller bunnpunkt) ligger på symmetriaksen $x = \\frac{-b}{2a}$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>I et koordinatsystem er førsteaksen x-aksen, og andreaksen er y-aksen.",
@@ -4555,17 +4555,17 @@ export const fagsok = [
                             "<strong>Svar:</strong> Grafen skjærer andreaksen i punktet $(0, 5)$.",
                             "<strong>c)</strong><br>Nullpunktene er de punktene der grafen skjærer x-aksen, det vil si der $g(x) = 0$.<br>Vi setter opp likningen:<br><br>$x^2 + 6x + 5 = 0$<br><br>Vi kan løse dette ved hjelp av abc-formelen, der $a=1$, $b=6$ og $c=5$:<br><br>$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$<br><br>$x = \\frac{-6 \\pm \\sqrt{6^2 - 4 \\cdot 1 \\cdot 5}}{2 \\cdot 1}$<br><br>$x = \\frac{-6 \\pm \\sqrt{36 - 20}}{2}$<br><br>$x = \\frac{-6 \\pm \\sqrt{16}}{2}$<br><br>$x = \\frac{-6 \\pm 4}{2}$<br><br>Dette gir to løsninger:<br>$x = \\frac{-6 + 4}{2} = \\frac{-2}{2} = -1$<br>og<br>$x = \\frac{-6 - 4}{2} = \\frac{-10}{2} = -5$",
                             "<strong>Svar:</strong> Nullpunktene er $x = -1$ og $x = -5$.",
-                            "<strong>d)</strong><br>Funksjonen er et andregradspolynom, $g(x) = ax^2 + bx + c$.<br>Siden koeffisienten foran $x^2$ er positiv ($a = 1 > 0$), vender grafen hulerommet oppover (den \"smiler\").<br>Dette betyr at grafen har et absolutt minimum, altså et bunnpunkt.",
+                            "<strong>d)</strong><br>Funksjonen er et andregradspolynom, $g(x) = ax^2 + bx + c$.<br>Siden koeffisienten foran $x^2$ er positiv ($a = 1 > 0$), vender grafen hulerommet oppover (den «smiler»).<br>Dette betyr at grafen har et absolutt minimum, altså et bunnpunkt.",
                             "<strong>Svar:</strong> Funksjonen har et bunnpunkt.",
                             "<strong>e)</strong><br>x-koordinaten til ekstremalpunktet (bunnpunktet) finner vi på symmetriaksen:<br>$x = \\frac{-b}{2a}$<br><br>Setter inn $a=1$ og $b=6$:<br>$x = \\frac{-6}{2 \\cdot 1} = -3$<br><br>For å finne y-koordinaten, setter vi $x = -3$ inn i funksjonen:<br>$g(-3) = (-3)^2 + 6 \\cdot (-3) + 5$<br><br>$g(-3) = 9 - 18 + 5$<br><br>$g(-3) = -4$<br><br>Punktet har dermed koordinatene $(-3, -4)$.",
-                            "<strong>Svar:</strong> Ekstremalpunktet er bunnpunktet $(-3, -4)$."
+                            "<em>Vanlig feil:</em> i b) å sette $g(x)=0$. Skjæringen med andreaksen finner du ved å sette $x=0$.<br><br><strong>Svar:</strong> Ekstremalpunktet er bunnpunktet $(-3, -4)$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.20",
                         "tittel": "Oppgave 4.20",
-                        "tekst": "Vi har et tredjegradspolynom med nullpunkter for $x = -2$, $x = 1$, og $x = 3$.<br><br><strong>a)</strong> Sett opp funksjonsuttrykket på faktorisert form.<br><br><strong>b)</strong> Hvis vi kaller funksjonen $h(x)$ og får oppgitt at $h(0) = 12$, finn verdien til konstanten $a$.<br><br><strong>c)</strong> Finn det fullstendige uttrykket.",
+                        "tekst": "En tredjegradsfunksjon $h$ har nullpunktene $x = -2$, $x = 1$ og $x = 3$.<br><br><strong>a)</strong> Skriv funksjonsuttrykket på faktorisert form.<br><br><strong>b)</strong> Det er oppgitt at $h(0) = 12$. Finn konstanten $a$.<br><br><strong>c)</strong> Skriv det fullstendige uttrykket for $h(x)$ uten parenteser.",
                         "bilde": null,
                         "hint": "Et polynom med nullpunktene $x_1$, $x_2$ og $x_3$ kan skrives på faktorisert form som $a(x - x_1)(x - x_2)(x - x_3)$.",
                         "fasit": null,
@@ -4575,7 +4575,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi får oppgitt punktet $(0, 12)$, som betyr at $h(0) = 12$. <br>Vi setter $x = 0$ inn i den faktoriserte formen vi fant i oppgave a, og løser for $a$:<br><br>$h(0) = a(0 + 2)(0 - 1)(0 - 3)$<br><br>$12 = a \\cdot 2 \\cdot (-1) \\cdot (-3)$ (regner ut parentesene)<br><br>$12 = a \\cdot 6$ (forenkler)<br><br>$6a = 12$<br><br>$a = \\frac{12}{6}$<br><br>$a = 2$",
                             "<strong>Svar:</strong> $a = 2$.",
                             "<strong>c)</strong><br>Vi vet nå at $a = 2$, så funksjonsuttrykket på faktorisert form er:<br>$h(x) = 2(x + 2)(x - 1)(x - 3)$<br><br>For å finne det fullstendige uttrykket, må vi gange ut parentesene. <br>Vi starter med å gange sammen de to siste parentesene:<br>$(x - 1)(x - 3) = x^2 - 3x - 1x + 3 = x^2 - 4x + 3$<br><br>Nå setter vi dette inn igjen i uttrykket:<br>$h(x) = 2(x + 2)(x^2 - 4x + 3)$<br><br>Deretter ganger vi inn $(x + 2)$:<br>$(x + 2)(x^2 - 4x + 3)$<br>$= x \\cdot x^2 + x \\cdot (-4x) + x \\cdot 3 + 2 \\cdot x^2 + 2 \\cdot (-4x) + 2 \\cdot 3$<br>$= x^3 - 4x^2 + 3x + 2x^2 - 8x + 6$<br>$= x^3 - 2x^2 - 5x + 6$<br><br>Til slutt må vi huske å gange hele uttrykket med konstanten foran ($2$):<br>$h(x) = 2(x^3 - 2x^2 - 5x + 6)$<br><br>$h(x) = 2x^3 - 4x^2 - 10x + 12$",
-                            "<strong>Svar:</strong> Det fullstendige uttrykket er $h(x) = 2x^3 - 4x^2 - 10x + 12$."
+                            "<em>Vanlig feil:</em> å glemme konstanten $a$ og bare skrive $(x+2)(x-1)(x-3)$. Da går grafen gjennom $(0,6)$, ikke $(0,12)$.<br><br><strong>Svar:</strong> Det fullstendige uttrykket er $h(x) = 2x^3 - 4x^2 - 10x + 12$."
                         ],
                         "starter": ""
                     },
@@ -4588,26 +4588,26 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Først bruker vi polynomdivisjon. Vi deler polynomet på $(x - 3)$:<br><br>$(2x^3 - 10x^2 + 14x - 6) : (x - 3) = 2x^2 - 4x + 2$<br>$-(2x^3 - 6x^2)$<br>$\\dots$<br>$-4x^2 + 14x$<br>$-(-4x^2 + 12x)$<br>$\\dots$<br>$2x - 6$<br>$-(2x - 6)$<br>$\\dots$<br>$0$<br><br>Dette gir oss at $P(x)$ kan skrives som:<br>$P(x) = (x - 3)(2x^2 - 4x + 2)$<br><br>Nå må vi faktorisere andregradspolynomet $2x^2 - 4x + 2$.<br>Vi ser at alle leddene har faktoren $2$, så vi setter den utenfor en parentes:<br>$2x^2 - 4x + 2 = 2(x^2 - 2x + 1)$<br><br>Uttrykket inne i parentesen er gjenkjennelig som et fullstendig kvadrat.<br>Vi bruker andre kvadratsetning baklengs ($a^2 - 2ab + b^2 = (a-b)^2$):<br>$x^2 - 2x + 1 = (x - 1)^2$<br><br>Setter vi alt sammen, får vi:<br>$2x^2 - 4x + 2 = 2(x - 1)^2$<br><br>Vi setter dette inn i det opprinnelige uttrykket for å få fullstendig faktorisert form:<br>$P(x) = (x - 3) \\cdot 2(x - 1)^2$<br><br>Det er vanlig å skrive tallet først:<br>$P(x) = 2(x - 3)(x - 1)^2$",
-                            "<strong>Svar:</strong> Fullstendig faktorisert form er $P(x) = 2(x - 3)(x - 1)^2$."
+                            "<em>Vanlig feil:</em> å stoppe etter divisjonen. Kvotienten $2x^2-4x+2=2(x-1)^2$ skal også faktoriseres.<br><br><strong>Svar:</strong> Fullstendig faktorisert form er $P(x) = 2(x - 3)(x - 1)^2$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.22",
                         "tittel": "Oppgave 4.22",
-                        "tekst": "En parabel har toppunkt i $(1, 4)$ og skjærer x-aksen for $x=3$.<br><br><strong>a)</strong> Hvordan er formen på grafen?<br><br><strong>b)</strong> Leif sier at funksjonen kan skrives som $f(x) = a(x-1)^2 + 4$ (hvor $a$ er et negativt tall). Har han rett eller galt? Begrunn.<br><br><strong>c)</strong> Bestem verdien til $a$.<br><br><strong>d)</strong> Skriv funksjonsuttrykket $f(x)$ på generell form.",
+                        "tekst": "En parabel har toppunkt i $(1, 4)$ og skjærer $x$-aksen i $x=3$.<br><br><strong>a)</strong> Vender grafen den hule siden opp eller ned? Begrunn svaret.<br><br><strong>b)</strong> Leif sier at funksjonen kan skrives som $f(x) = a(x-1)^2 + 4$ der $a$ er et negativt tall. Har han rett? Begrunn svaret.<br><br><strong>c)</strong> Bestem verdien til $a$.<br><br><strong>d)</strong> Skriv funksjonsuttrykket $f(x)$ på generell form.",
                         "bilde": null,
-                        "hint": "Når grafen har et toppunkt, må grenene åpne nedover (den \"surmulende\" parabelen).<br>Toppunktsformelen for en parabel er generelt $f(x) = a(x - x_t)^2 + y_t$, der $(x_t, y_t)$ er koordinatene til toppunktet.",
+                        "hint": "Når grafen har et toppunkt, må grenene åpne nedover (den «surmulende» parabelen).<br>Toppunktsformelen for en parabel er generelt $f(x) = a(x - x_t)^2 + y_t$, der $(x_t, y_t)$ er koordinatene til toppunktet.",
                         "fasit": null,
                         "fasitSteg": [
-                            "<strong>a)</strong><br>Oppgaven sier at parabelen har et *toppunkt*. Dette betyr at det er det høyeste punktet på grafen.<br>For at en parabel skal ha et høyeste punkt, må buene/grenene vende nedover. Den ser ut som en omvendt U, eller en \"sur\" munn.",
+                            "<strong>a)</strong><br>Oppgaven sier at parabelen har et <em>toppunkt</em>. Dette betyr at det er det høyeste punktet på grafen.<br>For at en parabel skal ha et høyeste punkt, må buene/grenene vende nedover. Den ser ut som en omvendt U, eller en «sur» munn.",
                             "<strong>Svar:</strong> Formen er en bue som vender nedover (den har et absolutt maksimum).",
                             "<strong>b)</strong><br>Den generelle formen for en parabel med toppunkt/bunnpunkt i $(x_t, y_t)$ kalles toppunktsformen, og er gitt ved:<br>$f(x) = a(x - x_t)^2 + y_t$<br><br>Vi får oppgitt at toppunktet er $(1, 4)$, det betyr at $x_t = 1$ og $y_t = 4$. <br>Vi setter dette inn i uttrykket:<br>$f(x) = a(x - 1)^2 + 4$<br><br>Dette er nøyaktig det Leif foreslår.<br>Leif sier også at $a$ må være negativ. Fra oppgave a vet vi at parabelen vender nedover, noe som skjer når tallet foran (altså $a$) er mindre enn $0$.",
                             "<strong>Svar:</strong> Leif har rett. Generell form for et toppunkt er $f(x) = a(x - x_t)^2 + y_t$. Siden grafen vender nedover, må $a$ være negativ.",
                             "<strong>c)</strong><br>Vi skal finne verdien til $a$. Vi kjenner ett punkt på grafen, nemlig der den skjærer x-aksen: for $x = 3$. <br>På x-aksen er y-verdien $0$, så punktet er $(3, 0)$.<br>Det betyr at $f(3) = 0$.<br><br>Vi setter dette inn i funksjonsuttrykket fra oppgave b:<br>$f(3) = a(3 - 1)^2 + 4$<br><br>$0 = a(2)^2 + 4$ (setter $f(3) = 0$ og regner ut i parentesen)<br><br>$0 = a \\cdot 4 + 4$ (regner ut potensen)<br><br>$0 = 4a + 4$<br><br>Vi løser likningen for $a$:<br>$-4a = 4$ (flytter $4a$ til venstre side)<br><br>$a = \\frac{4}{-4}$ (deler på $-4$)<br><br>$a = -1$",
                             "<strong>Svar:</strong> $a = -1$.",
                             "<strong>d)</strong><br>Vi har nå at funksjonen på toppunktsform er:<br>$f(x) = -1(x - 1)^2 + 4$<br><br>For å skrive den på generell form, $f(x) = ax^2 + bx + c$, må vi gange ut uttrykket.<br>Vi begynner med å løse opp $(x - 1)^2$ ved hjelp av andre kvadratsetning ($(a-b)^2 = a^2 - 2ab + b^2$):<br>$(x - 1)^2 = x^2 - 2x + 1$<br><br>Vi setter dette tilbake i uttrykket:<br>$f(x) = -1(x^2 - 2x + 1) + 4$<br><br>Vi ganger inn $-1$ i parentesen (altså skifter fortegn på alle leddene):<br>$f(x) = -x^2 + 2x - 1 + 4$<br><br>Til slutt legger vi sammen tallene:<br>$f(x) = -x^2 + 2x + 3$",
-                            "<strong>Svar:</strong> Funksjonsuttrykket er $f(x) = -x^2 + 2x + 3$."
+                            "<em>Vanlig feil:</em> å sette inn toppunktet $(1,4)$ for å finne $a$. Det gir $4=4$. Bruk nullpunktet $(3,0)$ i stedet.<br><br><strong>Svar:</strong> Funksjonsuttrykket er $f(x) = -x^2 + 2x + 3$."
                         ],
                         "starter": ""
                     }
@@ -4620,46 +4620,46 @@ export const fagsok = [
                     {
                         "id": "4.23",
                         "tittel": "Oppgave 4.23",
-                        "tekst": "Forklar hva en rasjonal funksjon er og illustrer med et eksempel.",
+                        "tekst": "Forklar hva en rasjonal funksjon er, og gi et eksempel.",
                         "bilde": null,
                         "hint": "En funksjon som er en brøk av polynomer.",
                         "fasit": null,
                         "fasitSteg": [
                             "En rasjonal funksjon kan skrives som en brøk der teller og nevner er polynomer. <br><br>Et eksempel på dette er:<br><br>$f(x) = \\frac{1}{x}$<br><br>(Denne funksjonen illustreres som en hyperbel)",
-                            "<strong>Svar:</strong> En rasjonal funksjon er en brøk av polynomer, for eksempel $f(x) = \\frac{1}{x}$."
+                            "<em>Vanlig feil:</em> å tro at alle funksjoner med brøk er rasjonale. $\\dfrac{x}{2}$ er en lineær funksjon, fordi nevneren er et tall.<br><br><strong>Svar:</strong> En rasjonal funksjon er en brøk av polynomer, for eksempel $f(x) = \\frac{1}{x}$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.24",
                         "tittel": "Oppgave 4.24",
-                        "tekst": "Forklar hva en asymptote er, og de to hovedtypene.",
+                        "tekst": "Forklar hva en asymptote er. Beskriv de to typene asymptoter vi møter i 1T.",
                         "bilde": null,
                         "hint": "Tenk på en linje grafen nærmer seg mer og mer når $x$ eller $y$ blir svært stor.",
                         "fasit": null,
                         "fasitSteg": [
                             "En asymptote er en rett linje som grafen til en funksjon kommer vilkårlig nær når $x$ går mot et bestemt tall, eller når $x$ blir svært stor eller svært liten (negativ).<br><br>Vi har to hovedtyper (i tillegg til skrå asymptote):<br><br><strong>1) Loddrett asymptote:</strong> <br>Oppstår når nevneren går mot $0$. Grafen stuper opp eller ned langs linjen.<br><br><strong>2) Vannrett asymptote:</strong> <br>Viser hvilken verdi grafen flater ut på for svært store eller små verdier av $x$. Merk: Grafen kan godt krysse en vannrett asymptote for «vanlige» $x$-verdier, men en loddrett asymptote krysses aldri (funksjonen er ikke definert der).",
-                            "<strong>Svar:</strong> En asymptote er en linje grafen nærmer seg mer og mer. Hovedtypene er loddrett (nevner mot $0$) og vannrett (verdien grafen flater ut på)."
+                            "<em>Vanlig feil:</em> å tro at grafen aldri kan krysse en vannrett asymptote. Den beskriver hva som skjer når $x$ blir veldig stor eller veldig liten.<br><br><strong>Svar:</strong> En asymptote er en linje grafen nærmer seg mer og mer. Hovedtypene er loddrett (nevner mot $0$) og vannrett (verdien grafen flater ut på)."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.25",
                         "tittel": "Oppgave 4.25",
-                        "tekst": "Vis hvordan man finner vannrett og loddrett asymptote og hvordan svaret skrives.",
+                        "tekst": "Vis med et eksempel hvordan du finner den loddrette og den vannrette asymptoten til en rasjonal funksjon, og hvordan du skriver svaret.",
                         "bilde": null,
                         "hint": "Sjekk telleren mot nevneren.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>Vannrett asymptote:</strong><br>Sammenlign graden i teller og nevner:<br>- <strong>Samme grad:</strong> Del leddene med høyest grad på hverandre, f.eks. $\\frac{3x}{x} = 3$.<br>- <strong>Høyest grad i nevneren:</strong> Vannrett asymptote $y = 0$.<br>- <strong>Høyest grad i telleren:</strong> Ingen vannrett asymptote.<br><br>Svaret skrives som en horisontal linje:<br>$y = a$ (hvor $a$ er et tall)<br><br><strong>Loddrett asymptote:</strong><br>Finn den eller de $x$-verdiene som gjør at nevneren blir lik $0$ (mens telleren ikke er $0$).<br>Svaret skrives som en vertikal linje:<br>$x = b$ (hvor $b$ er et tall)",
-                            "<strong>Svar:</strong> Vannrett asymptote finnes ved å sammenligne graden i teller og nevner (samme grad: del leddene med høyest grad; høyest grad i nevner: $y=0$; høyest grad i teller: ingen), og skrives $y=a$. Loddrett asymptote finnes ved at nevner er $0$, skrives $x=b$."
+                            "<em>Vanlig feil:</em> å skrive asymptoten som et tall, for eksempel «$2$». En asymptote er en linje og skal skrives som en likning, for eksempel $x=2$ eller $y=3$.<br><br><strong>Svar:</strong> Vannrett asymptote finnes ved å sammenligne graden i teller og nevner (samme grad: del leddene med høyest grad; høyest grad i nevner: $y=0$; høyest grad i teller: ingen), og skrives $y=a$. Loddrett asymptote finnes ved at nevner er $0$, skrives $x=b$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.26",
                         "tittel": "Oppgave 4.26",
-                        "tekst": "Vi har funksjonen $k(x) = \\frac{3x - 6}{x + 2}$.<br><br><strong>a)</strong> Finn nullpunkt og y-skjæring.<br><br><strong>b)</strong> Finn asymptoter.<br><br><strong>c)</strong> Bestem definisjonsmengden $D_k$ og verdimengden $V_k$.<br><br><strong>d)</strong> Tegn grafen for hånd.",
+                        "tekst": "Funksjonen $k$ er gitt ved $k(x) = \\frac{3x - 6}{x + 2}$.<br><br><strong>a)</strong> Finn nullpunktet og skjæringspunktet med $y$-aksen.<br><br><strong>b)</strong> Finn asymptoter.<br><br><strong>c)</strong> Bestem definisjonsmengden $D_k$ og verdimengden $V_k$.<br><br><strong>d)</strong> Tegn grafen for hånd.",
                         "bilde": null,
                         "hint": "Nullpunkt: teller $= 0$. <br>Asymptote loddrett: nevner $= 0$.",
                         "fasit": null,
@@ -4671,7 +4671,7 @@ export const fagsok = [
                             "<strong>c)</strong><br>Definisjonsmengden er alle mulige $x$-verdier. Siden vi ikke kan dele på $0$, må $x \\neq -2$:<br>$D_k = \\mathbb{R} \\setminus \\{-2\\}$<br><br>Verdimengden er alle mulige $y$-verdier. Grafen vil aldri treffe den vannrette asymptoten $y = 3$:<br>$V_k = \\mathbb{R} \\setminus \\{3\\}$",
                             "<strong>Svar:</strong> $D_k = \\mathbb{R} \\setminus \\{-2\\}$ og $V_k = \\mathbb{R} \\setminus \\{3\\}$.",
                             "<strong>d)</strong><br>Tegn asymptotene som stiplede linjer i et koordinatsystem:<br>- Loddrett linje i $x = -2$<br>- Vannrett linje i $y = 3$<br><br>Marker punktene fra oppgave a: $(2, 0)$ og $(0, -3)$.<br>Tegn kurvene i hjørnene slik at de går gjennom punktene og legger seg inntil asymptotene.",
-                            "<strong>Svar:</strong> Grafen skisseres med asymptotene $x = -2$ og $y = 3$."
+                            "<em>Vanlig feil:</em> å oppgi verdimengden som alle reelle tall. Den vannrette asymptoten $y=3$ er ikke med, så $V_k=\\mathbb{R}\\setminus\\{3\\}$.<br><br><strong>Svar:</strong> Grafen skisseres med asymptotene $x = -2$ og $y = 3$."
                         ],
                         "starter": ""
                     },
@@ -4684,14 +4684,14 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Fra grafen kan vi lese av to viktige egenskaper:<br><br>Loddrett asymptote i $x = 1$. Det betyr at nevneren må bli $0$ når $x = 1$.<br>$x - 1 = 0$ (dette betyr at nevneren må inneholde $x - 1$)<br><br>Nullpunkt i $x = -2$. Det betyr at telleren må bli $0$ når $x = -2$.<br>$x + 2 = 0$ (dette betyr at telleren må inneholde $x + 2$)<br><br>Vi ser på alternativene og finner det uttrykket som har teller $x+2$ og nevner $x-1$.<br>Dette stemmer med alternativ 4:<br>$f(x) = \\frac{x+2}{x-1}$",
-                            "<strong>Svar:</strong> Alternativ 4 er riktig uttrykk: $f(x) = \\frac{x+2}{x-1}$."
+                            "<em>Vanlig feil:</em> å se bare på den loddrette asymptoten. Flere av uttrykkene har $x=2$, så du må også sjekke den vannrette asymptoten og nullpunktet.<br><br><strong>Svar:</strong> Alternativ 4 er riktig uttrykk: $f(x) = \\frac{x+2}{x-1}$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.28",
                         "tittel": "Oppgave 4.28",
-                        "tekst": "Vi har funksjonen $r(x) = \\frac{2x^2 - x - 3}{x - 1}$.<br><br><strong>a)</strong> Finn nullpunkt og y-skjæring.<br><br><strong>b)</strong> Finn loddrett asymptote.<br><br><strong>c)</strong> <em>(Utfordring)</em> Bruk polynomdivisjon for å vise at funksjonen har skrå asymptote $y = 2x+1$.<br><br><strong>d)</strong> Har funksjonen en vannrett asymptote?",
+                        "tekst": "Funksjonen $r$ er gitt ved $r(x) = \\frac{2x^2 - x - 3}{x - 1}$.<br><br><strong>a)</strong> Finn nullpunktene og skjæringspunktet med $y$-aksen.<br><br><strong>b)</strong> Finn loddrett asymptote.<br><br><strong>c)</strong> <em>(Utfordring)</em> Bruk polynomdivisjon for å vise at funksjonen har skrå asymptote $y = 2x+1$.<br><br><strong>d)</strong> Har funksjonen en vannrett asymptote?",
                         "bilde": null,
                         "hint": "Når telleren har høyere grad enn nevneren, får vi ingen vannrett asymptote, men ofte en skrå asymptote.",
                         "fasit": null,
@@ -4703,7 +4703,7 @@ export const fagsok = [
                             "<strong>c)</strong><br>Vi utfører polynomdivisjonen $(2x^2 - x - 3) : (x - 1)$:<br><br>$(2x^2 - x - 3) : (x - 1) = 2x + 1$<br>$-(2x^2 - 2x)$<br>$\\rightarrow x - 3$<br>$-(x - 1)$<br>$\\rightarrow -2$ (dette er resten)<br><br>Vi kan dermed skrive om funksjonen på formen:<br>$r(x) = 2x + 1 - \\frac{2}{x - 1}$<br><br>Når $x$ blir uendelig stor (eller liten), vil brøken $-\\frac{2}{x - 1}$ gå mot $0$. Da vil grafen nærme seg linjen $y = 2x + 1$.",
                             "<strong>Svar:</strong> Polynomdivisjon gir at $r(x) = 2x + 1 - \\frac{2}{x - 1}$, og dermed er $y = 2x + 1$ en skrå asymptote.",
                             "<strong>d)</strong><br>For å ha en vannrett asymptote, må teller og nevner ha samme grad, eller nevner må ha høyere grad enn teller.<br>Her har telleren grad 2 ($x^2$) og nevneren grad 1 ($x$). Telleren vil derfor vokse mye raskere enn nevneren når $x$ går mot uendelig.",
-                            "<strong>Svar:</strong> Nei, funksjonen har ikke en vannrett asymptote fordi telleren har høyere grad enn nevneren."
+                            "<em>Vanlig feil:</em> i a) å ta med $x=1$ som nullpunkt. For $x=1$ er nevneren $0$, så funksjonen er ikke definert der.<br><br><strong>Svar:</strong> Nei, funksjonen har ikke en vannrett asymptote fordi telleren har høyere grad enn nevneren."
                         ],
                         "starter": ""
                     },
@@ -4716,14 +4716,14 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>Steg 1: Finn $c$ fra loddrett asymptote</strong><br>Loddrett asymptote er $x = 1{,}5$. Da vet vi at nevneren er $0$:<br>$c \\cdot 1{,}5 - 3 = 0$<br>$1{,}5c = 3$<br>$c = \\frac{3}{1{,}5} = 2$<br><br><strong>Steg 2: Finn $a$ fra vannrett asymptote</strong><br>Vannrett asymptote finnes ved å se på forholdet mellom $x$-leddene:<br>$y = \\frac{ax}{cx} = \\frac{a}{c}$<br>Vi vet at den vannrette asymptoten er $y = 2$ og vi fant nettopp at $c = 2$:<br>$\\frac{a}{2} = 2$<br>$a = 2 \\cdot 2 = 4$<br><br><strong>Steg 3: Finn $b$ fra punktet $(2, 5)$</strong><br>Grafen går gjennom $(2, 5)$, som betyr at $y = 5$ når $x = 2$.<br>Vi setter inn for $x = 2$, $y = 5$, $a = 4$ og $c = 2$:<br>$f(x) = \\frac{4x + b}{2x - 3}$<br>$5 = \\frac{4 \\cdot 2 + b}{2 \\cdot 2 - 3}$<br>$5 = \\frac{8 + b}{4 - 3}$<br>$5 = \\frac{8 + b}{1}$<br>$5 = 8 + b$<br>$b = 5 - 8 = -3$",
-                            "<strong>Svar:</strong> Verdiene er $a = 4$, $b = -3$ og $c = 2$."
+                            "<em>Vanlig feil:</em> å tro at den loddrette asymptoten gir $c=1{,}5$. Nevneren er $0$ når $cx=3$, så $c=\\dfrac{3}{1{,}5}=2$.<br><br><strong>Svar:</strong> Verdiene er $a = 4$, $b = -3$ og $c = 2$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.30",
                         "tittel": "Oppgave 4.30",
-                        "tekst": "Gitt den rasjonale funksjonen $P(x) = \\frac{x^4 - x^3 + 2x^2 - x + 3}{x^2 + 1}$.<br><br><strong>a)</strong> Utfør polynomdivisjon.<br><br><strong>b)</strong> Skriv funksjonen på rest-form og forklar grafens oppførsel for store verdier av $x$.",
+                        "tekst": "Den rasjonale funksjonen $P$ er gitt ved $P(x) = \\frac{x^4 - x^3 + 2x^2 - x + 3}{x^2 + 1}$.<br><br><strong>a)</strong> Utfør polynomdivisjon.<br><br><strong>b)</strong> Skriv $P(x)$ som et polynom pluss en restbrøk, og forklar hvordan grafen oppfører seg når $x$ blir stor.",
                         "bilde": null,
                         "hint": "Pass på at du gjør nøyaktige mellomregninger i divisjonen av $x^4$.",
                         "fasit": null,
@@ -4731,7 +4731,7 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi utfører polynomdivisjonen $(x^4 - x^3 + 2x^2 - x + 3) : (x^2 + 1)$:<br><br>$(x^4 - x^3 + 2x^2 - x + 3) : (x^2 + 1) = x^2 - x + 1$<br>$-(x^4 + x^2)$<br>$\\rightarrow -x^3 + x^2 - x + 3$<br>$-(-x^3 - x)$<br>$\\rightarrow x^2 + 3$<br>$-(x^2 + 1)$<br>$\\rightarrow 2$ (dette er resten)",
                             "<strong>Svar:</strong> Resultatet av polynomdivisjonen er $x^2 - x + 1$ med rest $2$.",
                             "<strong>b)</strong><br>Vi kan nå skrive funksjonen på rest-form (svar fra divisjon + brøk med rest og nevner):<br>$P(x) = (x^2 - x + 1) + \\frac{2}{x^2 + 1}$<br><br>For svært store (eller svært små negative) verdier av $x$ vil verdien av nevneren i restbrøken ($x^2 + 1$) bli enormt stor.<br>Dermed vil verdien av brøken nærme seg $0$:<br>$\\frac{2}{\\text{stort tall}} \\rightarrow 0$<br><br>Når brøken forsvinner mot $0$, vil grafen til $P(x)$ legge seg nærmere og nærmere grafen til andregradspolynomet.",
-                            "<strong>Svar:</strong> På rest-form kan funksjonen skrives som $P(x) = x^2 - x + 1 + \\frac{2}{x^2 + 1}$. For store verdier av $x$ vil brøken gå mot $0$, og funksjonen vil oppføre seg som parabelen $y = x^2 - x + 1$."
+                            "<em>Vanlig feil:</em> å glemme leddene som mangler i divisoren. Skriv $x^2+1$ som $x^2+0x+1$ når du deler.<br><br><strong>Svar:</strong> På rest-form kan funksjonen skrives som $P(x) = x^2 - x + 1 + \\frac{2}{x^2 + 1}$. For store verdier av $x$ vil brøken gå mot $0$, og funksjonen vil oppføre seg som parabelen $y = x^2 - x + 1$."
                         ],
                         "starter": ""
                     }
@@ -4744,7 +4744,7 @@ export const fagsok = [
                     {
                         "id": "4.31",
                         "tittel": "Oppgave 4.31",
-                        "tekst": "<strong>a)</strong> Form for potensfunksjoner? Forklar parameterne.<br><br><strong>b)</strong> Når er potensfunksjoner hensiktsmessig?",
+                        "tekst": "<strong>a)</strong> Skriv opp den generelle formen for en potensfunksjon, og forklar hva tallene i uttrykket betyr.<br><br><strong>b)</strong> Gi eksempler på situasjoner der en potensfunksjon er en god modell.",
                         "bilde": null,
                         "hint": "I en potensfunksjon står $x$ i grunntallet.",
                         "fasit": null,
@@ -4752,14 +4752,14 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi definerer den generelle formen for en potensfunksjon.<br><br>$f(x) = a \\cdot x^b$<br><br>Her er $a$ en skaleringsfaktor, $x$ er en variabel i grunntallet, og $b$ er en fast eksponent.",
                             "<strong>Svar:</strong> Formen er $f(x) = a \\cdot x^b$.",
                             "<strong>b)</strong><br>Potensfunksjoner er hensiktsmessige å bruke når vi har sammenhenger der en fast prosentvis endring i $x$ gir en fast prosentvis endring i $y$ (uansett startverdi). Øker $x$ med en faktor $k$, blir $y$ multiplisert med $k^b$.<br><br>Dette brukes typisk i fysikk og geometri. Et eksempel er sammenhengen mellom radius og areal eller volum.",
-                            "<strong>Svar:</strong> De passer når fast prosentvis endring i $x$ gir fast prosentvis endring i $y$, typisk i fysikk og geometri (f.eks. areal og volum)."
+                            "<em>Vanlig feil:</em> å blande sammen potensfunksjon og eksponentialfunksjon. I en potensfunksjon $a\\cdot x^b$ står $x$ i grunntallet.<br><br><strong>Svar:</strong> De passer når fast prosentvis endring i $x$ gir fast prosentvis endring i $y$, typisk i fysikk og geometri (f.eks. areal og volum)."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.32",
                         "tittel": "Oppgave 4.32",
-                        "tekst": "Volum av en krystall er gitt ved funksjonen $V(t) = 2{,}5 \\cdot t^{0{,}6}$, der $V$ er volumet i $\\text{cm}^3$ og $t$ er tiden i uker.<br><br><strong>a)</strong> Finn tiden $t$ som går før volumet er $V = 10 \\text{ cm}^3$.<br><br><strong>b)</strong> Hvor mange prosent vokser volumet i fjerde uke (fra $t=3$ til $t=4$)?",
+                        "tekst": "Volumet av en krystall er gitt ved $V(t) = 2{,}5 \\cdot t^{0{,}6}$, der $V$ er volumet i $\\text{cm}^3$ og $t$ er tiden i uker.<br><br><strong>a)</strong> Finn tiden $t$ som går før volumet er $V = 10 \\text{ cm}^3$.<br><br><strong>b)</strong> Hvor mange prosent vokser volumet i fjerde uke (fra $t=3$ til $t=4$)?",
                         "bilde": null,
                         "hint": "I del b regner du ut $V(4)$ og deler det på $V(3)$ for å finne vekstfaktoren.",
                         "fasit": null,
@@ -4767,14 +4767,14 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi setter inn verdien $V = 10$ i uttrykket og løser for $t$.<br><br>$2{,}5 \\cdot t^{0{,}6} = 10$<br><br>$t^{0{,}6} = \\frac{10}{2{,}5}$ (del på $2{,}5$)<br><br>$t^{0{,}6} = 4$ (forenkle)<br><br>$t = 4^{\\frac{1}{0{,}6}}$ (opphøy begge sider i $\\frac{1}{0{,}6}$)<br><br>$t \\approx 10{,}1$ uker",
                             "<strong>Svar:</strong> Tiden det tar før volumet er $10 \\text{ cm}^3$ er ca $10{,}1$ uker.",
                             "<strong>b)</strong><br>Vi skal finne den prosentvise veksten fra $t = 3$ til $t = 4$.<br><br>$V(4) = 2{,}5 \\cdot 4^{0{,}6} \\approx 5{,}74$ (regn ut volumet ved uke 4)<br><br>$V(3) = 2{,}5 \\cdot 3^{0{,}6} \\approx 4{,}83$ (regn ut volumet ved uke 3)<br><br>Vi finner vekstfaktoren ved å dele:<br><br>$\\frac{V(4)}{V(3)} = \\frac{5{,}74}{4{,}83} \\approx 1{,}188$<br><br>Dette gir en vekstfaktor på $1{,}188$, som tilsvarer en økning på $18{,}8\\%$.",
-                            "<strong>Svar:</strong> Volumet vokser med $18{,}8\\%$."
+                            "<em>Vanlig feil:</em> i a) å dele $4$ på $0{,}6$. Fra $t^{0{,}6}=4$ får vi $t=4^{\\frac{1}{0{,}6}}$, som regnes ut på kalkulator.<br><br><strong>Svar:</strong> Volumet vokser med $18{,}8\\%$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.33",
                         "tittel": "Oppgave 4.33",
-                        "tekst": "Steketiden er gitt ved $T(m) = 1{,}2 \\cdot m^{0{,}55}$, der $m$ er massen i gram.<br><br>$T$ er tiden i minutter. Grafen vises under.<br><br><strong>a)</strong> Bruk grafen og skisser den selv i intervallet fra $m = 1000$ til $m = 3000$.<br><br><strong>b)</strong> Hva er steketiden for $2000 \\text{ g}$?<br><br><strong>c)</strong> Hva er forskjellen i steketid mellom $2500 \\text{ g}$ og $2000 \\text{ g}$?",
+                        "tekst": "Steketiden er gitt ved $T(m) = 1{,}2 \\cdot m^{0{,}55}$, der $m$ er massen i gram.<br><br>$T$ er tiden i minutter. Grafen vises under.<br><br><strong>a)</strong> Skisser grafen for $1000\\le m\\le 3000$.<br><br><strong>b)</strong> Hva er steketiden for $2000 \\text{ g}$?<br><br><strong>c)</strong> Hva er forskjellen i steketid mellom $2500 \\text{ g}$ og $2000 \\text{ g}$?",
                         "bilde": null,
                         "hint": "Eksponenten $0{,}55$ er positiv og under $1$, så grafen stiger, men slakker av.",
                         "fasit": null,
@@ -4784,14 +4784,14 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi regner ut steketiden for $m = 2000$.<br><br>$T(2000) = 1{,}2 \\cdot 2000^{0{,}55}$ (sett inn $2000$ for $m$)<br><br>$T(2000) \\approx 78{,}5$ minutter",
                             "<strong>Svar:</strong> Steketiden er $78{,}5$ minutter.",
                             "<strong>c)</strong><br>Vi regner først ut steketiden for $m = 2500$.<br><br>$T(2500) = 1{,}2 \\cdot 2500^{0{,}55} \\approx 88{,}7$ minutter (sett inn $2500$ for $m$)<br><br>Vi finner deretter differansen fra steketiden i b):<br><br>Forskjell $= T(2500) - T(2000) = 88{,}7 - 78{,}5 = 10{,}2$ minutter",
-                            "<strong>Svar:</strong> Forskjellen i steketid er $10{,}2$ minutter."
+                            "<em>Vanlig feil:</em> å regne $1{,}2\\cdot m^{0{,}55}$ som $(1{,}2\\cdot m)^{0{,}55}$. Bare $m$ skal opphøyes.<br><br><strong>Svar:</strong> Forskjellen i steketid er $10{,}2$ minutter."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.34",
                         "tittel": "Oppgave 4.34",
-                        "tekst": "Etterspørselen som funksjon av prisen er gitt ved $E(p) = 25000 \\cdot p^{-1{,}2}$.<br><br><strong>a)</strong> Hva er etterspørselen for $p = 100$?<br><br><strong>b)</strong> Hvordan endres etterspørselen hvis prisen går opp med $10\\%$ (fra $100$ til $110$)?<br><br><strong>c)</strong> Hvordan endres etterspørselen hvis prisen går ned med $10\\%$ (fra $100$ til $90$)?",
+                        "tekst": "Etterspørselen som funksjon av prisen er gitt ved $E(p) = 25000 \\cdot p^{-1{,}2}$.<br><br><strong>a)</strong> Hva er etterspørselen for $p = 100$?<br><br><strong>b)</strong> Hvor mange prosent endres etterspørselen hvis prisen går opp med $10\\%$, fra $100$ til $110$?<br><br><strong>c)</strong> Hvor mange prosent endres etterspørselen hvis prisen går ned med $10\\%$, fra $100$ til $90$?",
                         "bilde": null,
                         "hint": "Negativ eksponent betyr at høyere pris gir lavere etterspørsel.",
                         "fasit": null,
@@ -4801,14 +4801,14 @@ export const fagsok = [
                             "<strong>b)</strong><br>Når prisen øker med $10\\%$, multipliseres prisen med vekstfaktoren $1{,}10$.<br>Siden grunntallet øker med en faktor på $1{,}10$, vil etterspørselen endres med faktoren $1{,}10^{-1{,}2}$.<br><br>$1{,}10^{-1{,}2} \\approx 0{,}892$<br><br>Dette er en ny vekstfaktor for etterspørselen.<br><br>Endring i prosent $= (0{,}892 - 1) \\cdot 100\\% = -10{,}8\\%$",
                             "<strong>Svar:</strong> Etterspørselen går ned med $10{,}8\\%$.",
                             "<strong>c)</strong><br>Når prisen reduseres med $10\\%$, multipliseres prisen med vekstfaktoren $0{,}90$.<br>Siden grunntallet reduseres med en faktor på $0{,}90$, vil etterspørselen endres med faktoren $0{,}90^{-1{,}2}$.<br><br>$0{,}90^{-1{,}2} \\approx 1{,}135$<br><br>Dette er en ny vekstfaktor for etterspørselen.<br><br>Endring i prosent $= (1{,}135 - 1) \\cdot 100\\% = 13{,}5\\%$",
-                            "<strong>Svar:</strong> Etterspørselen øker med $13{,}5\\%$."
+                            "<em>Vanlig feil:</em> å tro at endringen blir like stor opp og ned. Prosentendringen i b) og c) er ulik fordi funksjonen ikke er lineær.<br><br><strong>Svar:</strong> Etterspørselen øker med $13{,}5\\%$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.35",
                         "tittel": "Oppgave 4.35",
-                        "tekst": "Arealet av et oljeutslipp som funksjon av avstanden (radiusen) $x$ fra sentrum er gitt ved $A(x) = 3{,}14 \\cdot x^{1{,}9}$, der $x$ er målt i km og $A$ i $\\text{km}^2$.<br><br><strong>a)</strong> Finn arealet når radius er $x = 5{,}0$.<br><br><strong>b)</strong> Finn radiusen når arealet er $A = 100 \\text{ km}^2$.<br><br><strong>c)</strong> Hva er den prosentvise økningen i arealet hvis radiusen øker med $15\\%$?",
+                        "tekst": "Arealet av et oljeutslipp som funksjon av avstanden (radiusen) $x$ fra sentrum er gitt ved $A(x) = 3{,}14 \\cdot x^{1{,}9}$, der $x$ er målt i km og $A$ i $\\text{km}^2$.<br><br><strong>a)</strong> Finn arealet når radiusen er $5{,}0$ km.<br><br><strong>b)</strong> Finn radiusen når arealet er $A = 100 \\text{ km}^2$.<br><br><strong>c)</strong> Hva er den prosentvise økningen i arealet hvis radiusen øker med $15\\%$?",
                         "bilde": null,
                         "hint": "I del c) må vekstfaktoren $1{,}15$ opphøyes i eksponenten $1{,}9$.",
                         "fasit": null,
@@ -4818,7 +4818,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi setter $A(x) = 100$ inn i likningen og løser for $x$.<br><br>$3{,}14 \\cdot x^{1{,}9} = 100$<br><br>$x^{1{,}9} = \\frac{100}{3{,}14}$ (del begge sider på $3{,}14$)<br><br>$x = \\left(\\frac{100}{3{,}14}\\right)^{\\frac{1}{1{,}9}}$ (opphøy i invers brøk)<br><br>$x \\approx 6{,}18 \\text{ km}$",
                             "<strong>Svar:</strong> Radiusen er $6{,}18 \\text{ km}$.",
                             "<strong>c)</strong><br>Når radiusen $x$ øker med $15\\%$, multipliseres den med vekstfaktoren $1{,}15$.<br>Siden arealet er proporsjonalt med $x^{1{,}9}$, må vekstfaktoren for arealet være $1{,}15^{1{,}9}$.<br><br>Vekstfaktor $= 1{,}15^{1{,}9} \\approx 1{,}304$<br><br>Dette gir en økning på $30{,}4\\%$.",
-                            "<strong>Svar:</strong> Arealet øker med $30{,}4\\%$."
+                            "<em>Vanlig feil:</em> i c) å regne $15\\cdot 1{,}9$. Vekstfaktoren for arealet er $1{,}15^{1{,}9}$.<br><br><strong>Svar:</strong> Arealet øker med $30{,}4\\%$."
                         ],
                         "starter": ""
                     },
@@ -4837,7 +4837,7 @@ export const fagsok = [
                             "<strong>c)</strong><br>Vi setter kapasiteten $C(x) = 60$ og løser for antall ladesykluser $x$.<br><br>$150 \\cdot x^{-0{,}15} = 60$<br><br>$x^{-0{,}15} = \\frac{60}{150}$ (del på 150)<br><br>$x^{-0{,}15} = 0{,}4$ (forenkle)<br><br>$x = 0{,}4^{\\frac{1}{-0{,}15}}$ (opphøy begge sider)<br><br>$x \\approx 450$",
                             "<strong>Svar:</strong> Det tar ca $450$ ladesykluser.",
                             "<strong>d)</strong><br>Hvis syklusene øker med $30\\%$, er vekstfaktoren $1{,}3$. Endringen i kapasiteten vil da være $1{,}3^{-0{,}15}$.<br><br>$1{,}3^{-0{,}15} \\approx 0{,}961$<br><br>Dette gir en ny kapasitet på $96{,}1\\%$ av den forrige. Vi finner nedgangen:<br><br>$1 - 0{,}961 = 0{,}039 = 3{,}9\\%$",
-                            "<strong>Svar:</strong> Nedgangen i kapasitet er $3{,}9\\%$."
+                            "<em>Vanlig feil:</em> i d) å regne nedgangen i prosentpoeng i stedet for prosent. Vekstfaktoren er $1{,}3^{-0{,}15}\\approx 0{,}961$, altså en nedgang på ca. $3{,}9\\,\\%$.<br><br><strong>Svar:</strong> Nedgangen i kapasitet er $3{,}9\\%$."
                         ],
                         "starter": ""
                     }
@@ -4850,7 +4850,7 @@ export const fagsok = [
                     {
                         "id": "4.37",
                         "tittel": "Oppgave 4.37",
-                        "tekst": "<strong>a)</strong> Hva er den generelle formen for en eksponentialfunksjon?<br><br><strong>b)</strong> Hvordan kan man finne uttrykket for en eksponentialfunksjon basert på kun to kjente punkter?",
+                        "tekst": "<strong>a)</strong> Skriv opp den generelle formen for en eksponentialfunksjon, og forklar hva tallene betyr.<br><br><strong>b)</strong> Forklar hvordan du kan finne uttrykket for en eksponentialfunksjon når du kjenner to punkter på grafen.",
                         "bilde": null,
                         "hint": "I en eksponentialfunksjon er det $x$ som står som eksponent.",
                         "fasit": null,
@@ -4858,14 +4858,14 @@ export const fagsok = [
                             "<strong>a)</strong><br>Den generelle formen for en eksponentialfunksjon er et produkt av en startverdi og en vekstfaktor opphøyd i $x$.<br><br>$f(x) = a \\cdot b^x$ (hvor $a$ er startverdi og $b$ er vekstfaktor)",
                             "<strong>Svar:</strong> $f(x) = a \\cdot b^x$",
                             "<strong>b)</strong><br>Vi har to ukjente konstanter, $a$ og $b$. Dermed trenger vi to likninger for å løse dem.<br><br>$y_1 = a \\cdot b^{x_1}$ (Likning 1, fra første punkt)<br><br>$y_2 = a \\cdot b^{x_2}$ (Likning 2, fra andre punkt)<br><br>$\\frac{y_2}{y_1} = \\frac{a \\cdot b^{x_2}}{a \\cdot b^{x_1}}$ (Vi deler likning 2 på likning 1)<br><br>$\\frac{y_2}{y_1} = b^{x_2 - x_1}$ (Da strykes $a$, og vi bruker potensreglene til å trekke sammen eksponentene for $b$)<br><br>Nå har vi en likning med kun én ukjent ($b$), som vi kan løse. Når $b$ er funnet, setter vi verdien inn i én av de opprinnelige likningene for å finne $a$.",
-                            "<strong>Svar:</strong> Sett opp to likninger. Del den ene likningen på den andre for å eliminere $a$, løs for $b$, og sett $b$ inn for å finne $a$."
+                            "<em>Vanlig feil:</em> å bruke topunktsformelen for linjer. Den gjelder lineære funksjoner. For $a\\cdot b^x$ deler vi de to likningene på hverandre.<br><br><strong>Svar:</strong> Sett opp to likninger. Del den ene likningen på den andre for å eliminere $a$, løs for $b$, og sett $b$ inn for å finne $a$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.38",
                         "tittel": "Oppgave 4.38",
-                        "tekst": "En bakteriekultur består av $10$ millioner bakterier. Antallet øker med $3 \\%$ daglig.<br><br><strong>a)</strong> Finn et uttrykk for antall bakterier, $B(x)$, etter $x$ dager.<br><br><strong>b)</strong> Finn antall bakterier etter ett år ($365$ dager).",
+                        "tekst": "En bakteriekultur består av $10$ millioner bakterier. Antallet øker med $3 \\%$ per døgn.<br><br><strong>a)</strong> Finn et uttrykk for antall bakterier, $B(x)$, etter $x$ dager.<br><br><strong>b)</strong> Finn antall bakterier etter ett år ($365$ dager).",
                         "bilde": null,
                         "hint": "En økning på $3 \\%$ gir en vekstfaktor på $1 + \\frac{3}{100} = 1{,}03$.",
                         "fasit": null,
@@ -4873,14 +4873,14 @@ export const fagsok = [
                             "<strong>a)</strong><br>Vi bruker standardformen for en eksponentialfunksjon, $B(x) = a \\cdot b^x$.<br><br>$a = 10$ (startverdien er $10$ millioner)<br><br>$b = 1{,}03$ (vekstfaktoren tilsvarende $3 \\%$ økning)<br><br>$B(x) = 10 \\cdot 1{,}03^x$ (setter $a$ og $b$ inn i uttrykket)",
                             "<strong>Svar:</strong> $B(x) = 10 \\cdot 1{,}03^x$",
                             "<strong>b)</strong><br>Vi skal finne antall bakterier etter ett år, så vi setter $x = 365$.<br><br>$B(365) = 10 \\cdot 1{,}03^{365}$ (setter inn verdien for $x$)<br><br>$B(365) \\approx 10 \\cdot 48482{,}7$ (regner ut potensen)<br><br>$B(365) \\approx 484827$ (ganger med startverdien)<br><br>Siden startverdien $10$ var oppgitt i millioner, er svaret også i millioner:<br>$484827 \\text{ millioner} = 484827 \\cdot 10^6 \\approx 4{,}85 \\cdot 10^{11}$",
-                            "<strong>Svar:</strong> Omtrent $4{,}85 \\cdot 10^{11}$ bakterier (ca. $484827$ millioner)"
+                            "<em>Vanlig feil:</em> å bruke vekstfaktoren $0{,}03$ eller $3$. En økning på $3\\,\\%$ gir vekstfaktoren $1{,}03$.<br><br><strong>Svar:</strong> Omtrent $4{,}85 \\cdot 10^{11}$ bakterier (ca. $484827$ millioner)"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.39",
                         "tittel": "Oppgave 4.39",
-                        "tekst": "Verdien av en bil er gitt ved $V(t) = 400000 \\cdot 0{,}85^t$, hvor $t$ er antall år.<br><br><strong>a)</strong> Hva var bilens verdi som ny?<br><br><strong>b)</strong> Hva er den årlige prosentvise nedgangen i verdi?<br><br><strong>c)</strong> Skisser grafen til funksjonen.<br><br><strong>d)</strong> Hva er bilens verdi etter $4$ år?<br><br><strong>e)</strong> Hva er bilens halveringstid?",
+                        "tekst": "Verdien av en bil er gitt ved $V(t) = 400000 \\cdot 0{,}85^t$, hvor $t$ er antall år.<br><br><strong>a)</strong> Hva var bilens verdi som ny?<br><br><strong>b)</strong> Hva er den årlige prosentvise nedgangen i verdi?<br><br><strong>c)</strong> Skisser grafen til funksjonen.<br><br><strong>d)</strong> Hva er bilens verdi etter $4$ år?<br><br><strong>e)</strong> Hvor lang tid tar det før bilen er verdt halvparten av nyprisen? Finn svaret ved prøving med kalkulator.",
                         "bilde": null,
                         "hint": "En vekstfaktor under $1$ betyr prosentvis nedgang. Nedgangen finner du ved $1 - 0{,}85$.<br>For halveringstid setter du $V(t)$ lik halvparten av startverdien.",
                         "fasit": null,
@@ -4889,11 +4889,11 @@ export const fagsok = [
                             "<strong>Svar:</strong> $400000$ kr",
                             "<strong>b)</strong><br>Vekstfaktoren $b$ er $0{,}85$.<br><br>$p = (0{,}85 - 1) \\cdot 100 \\%$ (finner prosentvis endring)<br><br>$p = -0{,}15 \\cdot 100 \\% = -15 \\%$ (regner ut differansen og gjør om til prosent)<br><br>Det negative fortegnet betyr en nedgang.",
                             "<strong>Svar:</strong> $15 \\%$ nedgang",
-                            "<strong>c)</strong><br>Funksjonen $V(t)$ er en eksponentialfunksjon med startverdi $400000$ og vekstfaktor under $1$.<br><br>Grafen starter dermed i y-aksen på verdien $400000$.<br><br>Fordi $b = 0{,}85 < 1$, vil grafen falle kontinuerlig når vi går mot høyre på x-aksen, men den vil aldri krysse x-aksen (den flater gradvis ut).",
+                            "<strong>c)</strong><br>Funksjonen $V(t)$ er en eksponentialfunksjon med startverdi $400000$ og vekstfaktor under $1$.<br><br>Grafen starter dermed i y-aksen på verdien $400000$.<br><br>Fordi $b = 0{,}85\\lt 1$, vil grafen falle kontinuerlig når vi går mot høyre på x-aksen, men den vil aldri krysse x-aksen (den flater gradvis ut).",
                             "<strong>Svar:</strong> En fallende eksponentialkurve som starter i $(0, 400000)$.",
                             "<strong>d)</strong><br>Vi setter $t = 4$ for å finne verdien etter $4$ år.<br><br>$V(4) = 400000 \\cdot 0{,}85^4$ (setter inn $t = 4$)<br><br>$V(4) \\approx 400000 \\cdot 0{,}5220$ (beregner potensen)<br><br>$V(4) \\approx 208802{,}5$ (ganger ut)",
                             "<strong>Svar:</strong> $208803$ kr",
-                            "<strong>e)</strong><br>Vi vil finne tiden $t$ når verdien $V(t)$ er halvparten av startverdien ($200000$), altså løse likningen $400000 \\cdot 0{,}85^t = 200000$.<br><br><strong>Grafisk/digitalt (hovedmetode):</strong><br>Tegn $V(t) = 400000 \\cdot 0{,}85^t$ og linja $y = 200000$ i GeoGebra. Bruk «Skjæring mellom to objekt». Skjæringspunktet er omtrent $(4{,}27;\\ 200000)$. (Du kan også skrive likningen i CAS og bruke «Løs numerisk».)<br><br>$t \\approx 4{,}27$<br><br><strong>Alternativ (med logaritmer):</strong><br>$0{,}85^t = \\frac{200000}{400000} = 0{,}5$ (deler på $400000$)<br>$\\lg(0{,}85^t) = \\lg(0{,}5)$ (tar logaritmen på begge sider)<br>$t \\cdot \\lg(0{,}85) = \\lg(0{,}5)$ (bruker $\\lg(a^t) = t \\cdot \\lg a$)<br>$t = \\frac{\\lg(0{,}5)}{\\lg(0{,}85)} \\approx 4{,}27$",
+                            "<strong>e)</strong><br>Halvparten av nyprisen er $200\\,000$ kr. Vi skal finne $t$ slik at $400\\,000 \\cdot 0{,}85^t = 200\\,000$.<br><br>$0{,}85^t = 0{,}5$ (del på $400\\,000$ på begge sider)<br><br>Vi prøver oss fram på kalkulatoren:<br>$0{,}85^4 \\approx 0{,}522$ (for stor)<br>$0{,}85^5 \\approx 0{,}444$ (for liten)<br><br>Svaret ligger mellom $4$ og $5$. Vi prøver tideler:<br>$0{,}85^{4{,}2} \\approx 0{,}505$ (for stor)<br>$0{,}85^{4{,}3} \\approx 0{,}497$ (for liten)<br><br>Altså er $t$ mellom $4{,}2$ og $4{,}3$, og nærmere $4{,}3$. Med to desimaler: $0{,}85^{4{,}27} \\approx 0{,}4996$.<br><br><em>Vanlig feil:</em> å regne $400\\,000\\cdot 0{,}85=340\\,000$ og tro at halveringstiden er $\\dfrac{0{,}5}{0{,}15}\\approx 3{,}3$ år. Nedgangen er prosentvis, ikke like mange kroner hvert år.",
                             "<strong>Svar:</strong> ca. $4{,}3$ år"
                         ],
                         "starter": ""
@@ -4910,8 +4910,8 @@ export const fagsok = [
                             "<strong>Svar:</strong> $f(x) = 5 \\cdot 2^x$",
                             "<strong>b)</strong><br>For å sjekke om punktet ligger på grafen, setter vi inn $x = -1$ i funksjonen.<br><br>$f(-1) = 5 \\cdot 2^{-1}$ (setter $x = -1$ inn i $f(x)$)<br><br>$f(-1) = 5 \\cdot \\frac{1}{2}$ (bruker potensregelen for negativ eksponent: $2^{-1} = \\frac{1}{2}$)<br><br>$f(-1) = 2{,}5$ (ganger ut)<br><br>Siden y-verdien ble $2{,}5$, stemmer det at $(-1, 2{,}5)$ ligger på grafen.",
                             "<strong>Svar:</strong> Ja, punktet ligger på grafen.",
-                            "<strong>c)</strong><br>Vi skal løse $f(x) = 320$:<br><br>$5 \\cdot 2^x = 320$ (setter inn uttrykket for $f(x)$)<br><br>$2^x = \\frac{320}{5}$ (deler på $5$ på begge sider for å isolere eksponentialuttrykket)<br><br>$2^x = 64$ (forenkler høyre side)<br><br>Siden vi vet at $2^6 = 64$, kan vi se at:<br><br>$x = 6$<br><br><strong>(Alternativ med logaritmer)</strong><br>$\\lg(2^x) = \\lg(64)$<br>$x \\cdot \\lg(2) = \\lg(64)$<br>$x = \\frac{\\lg(64)}{\\lg(2)} = 6$",
-                            "<strong>Svar:</strong> $x = 6$"
+                            "<strong>c)</strong><br>Vi skal løse $f(x) = 320$:<br><br>$5 \\cdot 2^x = 320$ (sett inn uttrykket for $f(x)$)<br><br>$2^x = \\dfrac{320}{5} = 64$ (del på $5$ på begge sider)<br><br>Vi skriver $64$ som en potens av $2$: $2^5=32$ og $2^6=64$.<br><br>$x = 6$<br><br>Kontroll: $f(6)=5\\cdot 64=320$ ✓",
+                            "<em>Vanlig feil:</em> i c) å dele $320$ på $2$ i stedet for å skrive $64$ som en potens av $2$.<br><br><strong>Svar:</strong> $x = 6$"
                         ],
                         "starter": ""
                     },
@@ -4924,7 +4924,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Først må vi finne vekstfaktoren for ett år (fra 2020 til 2021).<br><br>$b = \\frac{10800}{12000}$ (vekstfaktor er lik ny verdi delt på gammel verdi)<br><br>$b = 0{,}90$ (dette tilsvarer en nedgang på $10 \\%$ i året)<br><br>Vi kjenner nå startverdien $a = 12000$ (i 2020) og vekstfaktoren $b = 0{,}90$.<br>Fra 2020 til 2025 har det gått $5$ år, så $t = 5$.<br><br>$V(t) = a \\cdot b^t$ (standard eksponentialfunksjon for verdien)<br><br>$V(5) = 12000 \\cdot 0{,}90^5$ (setter inn $a = 12000, b = 0{,}90, t = 5$)<br><br>$V(5) = 12000 \\cdot 0{,}59049$ (regner ut potensen)<br><br>$V(5) \\approx 7085{,}88$ (ganger ut)<br><br>Avrundet til nærmeste hele krone blir dette $7086$ kr.",
-                            "<strong>Svar:</strong> $7086$ kr"
+                            "<em>Vanlig feil:</em> å trekke fra $1200$ kr hvert år. Nedgangen er prosentvis: vekstfaktoren er $\\dfrac{10\\,800}{12\\,000}=0{,}9$.<br><br><strong>Svar:</strong> $7086$ kr"
                         ],
                         "starter": ""
                     },
@@ -4941,14 +4941,14 @@ export const fagsok = [
                             "<strong>b)</strong><br>Fra 2010 til 2015 er det $5$ år.<br>Hvis verdien i 2010 er startverdien $V_{2010}$, vet vi at:<br><br>$V_{2010} \\cdot 1{,}04^5 = 25000$ (verdien vokser i $5$ år frem til $25000$)<br><br>$V_{2010} = \\frac{25000}{1{,}04^5}$ (vi deler på $1{,}04^5$ på begge sider for å isolere $V_{2010}$)<br><br>$V_{2010} = 25000 \\cdot 1{,}04^{-5}$ (vi kan også se på dette som å gå $5$ år bakover i tid, $t = -5$)<br><br>$V_{2010} \\approx \\frac{25000}{1{,}21665}$<br><br>$V_{2010} \\approx 20548{,}2$",
                             "<strong>Svar:</strong> $20548$ kr",
                             "<strong>c)</strong><br>Total vekstfaktor for hele tiårsperioden fra 2010 til 2020 finnes ved å opphøye den årlige vekstfaktoren i antall år ($10$ år).<br><br>$b_{total} = 1{,}04^{10}$ (regner ut total vekstfaktor)<br><br>$b_{total} \\approx 1{,}4802$<br><br>For å finne den prosentvise økningen trekker vi fra $1$ og gjør om til prosent:<br><br>$(1{,}4802 - 1) \\cdot 100 \\% = 0{,}4802 \\cdot 100 \\% = 48{,}02 \\%$",
-                            "<strong>Svar:</strong> $48 \\%$ økning"
+                            "<em>Vanlig feil:</em> i b) å trekke fra $4\\,\\%$ fem ganger. Gå bakover ved å dele på vekstfaktoren: $\\dfrac{25\\,000}{1{,}04^5}$.<br><br><strong>Svar:</strong> $48 \\%$ økning"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.43",
                         "tittel": "Oppgave 4.43",
-                        "tekst": "La $T$ være halveringstiden i funksjonen $f(t) = a \\cdot b^t$ hvor $0 < b < 1$.<br><br><strong>a)</strong> Forklar hvorfor $f(t+T) = 0{,}5 \\cdot f(t)$.<br><br><strong>b)</strong> Bruk likningen i a) til å vise at $b^T = 0{,}5$.<br><br><strong>c)</strong> Hva forteller dette resultatet deg om halveringstiden?",
+                        "tekst": "La $T$ være halveringstiden i funksjonen $f(t) = a \\cdot b^t$ hvor $0\\lt b\\lt 1$.<br><br><strong>a)</strong> Forklar hvorfor $f(t+T) = 0{,}5 \\cdot f(t)$.<br><br><strong>b)</strong> Bruk likningen i a) til å vise at $b^T = 0{,}5$.<br><br><strong>c)</strong> Hva forteller dette resultatet deg om halveringstiden?",
                         "bilde": null,
                         "hint": "I b) må du sette inn $t+T$ og $t$ i det opprinnelige funksjonsuttrykket for $f$. Matematiske regler for potenser ($b^{x+y} = b^x \\cdot b^y$) vil også være nyttige for å se sammenhengen.",
                         "fasit": null,
@@ -4958,7 +4958,7 @@ export const fagsok = [
                             "<strong>b)</strong><br>Vi tar utgangspunkt i likningen $f(t+T) = 0{,}5 \\cdot f(t)$. Vi setter funksjonsuttrykket $f(x) = a \\cdot b^x$ inn på begge sider:<br><br>$a \\cdot b^{t+T} = 0{,}5 \\cdot a \\cdot b^t$ (setter inn uttrykkene for $f$)<br><br>$a \\cdot b^t \\cdot b^T = 0{,}5 \\cdot a \\cdot b^t$ (bruker potensregelen $b^{x+y} = b^x \\cdot b^y$ på venstre side for å skille ut leddene)<br><br>$\\frac{a \\cdot b^t \\cdot b^T}{a \\cdot b^t} = \\frac{0{,}5 \\cdot a \\cdot b^t}{a \\cdot b^t}$ (deler på $a \\cdot b^t$ på begge sider)<br><br>$b^T = 0{,}5$ ($a$ og $b^t$ forkortes bort)<br><br>Dermed har vi vist at $b^T = 0{,}5$.",
                             "<strong>Svar:</strong> $b^T = 0{,}5$",
                             "<strong>c)</strong><br>Resultatet i b) inneholder verken $a$ (startverdien) eller $t$ (hvilket tidspunkt vi begynte å måle fra). Det avhenger kun av vekstfaktoren $b$ og halveringstiden $T$.",
-                            "<strong>Svar:</strong> Dette forteller oss at halveringstiden er konstant og uavhengig av startverdien. Den avhenger kun av den faste vekstfaktoren."
+                            "<em>Vanlig feil:</em> å tro at halveringstiden avhenger av startverdien $a$. Likningen $b^T=0{,}5$ viser at den bare avhenger av $b$.<br><br><strong>Svar:</strong> Dette forteller oss at halveringstiden er konstant og uavhengig av startverdien. Den avhenger kun av den faste vekstfaktoren."
                         ],
                         "starter": ""
                     }
@@ -4971,20 +4971,20 @@ export const fagsok = [
                     {
                         "id": "4.44",
                         "tittel": "Oppgave 4.44",
-                        "tekst": "Forklar begrepene: Gjennomsnittlig vekstfart, momentan vekstfart og hvordan de regnes ut.",
+                        "tekst": "Forklar hva gjennomsnittlig vekstfart og momentan vekstfart er, og hvordan du regner dem ut.",
                         "bilde": null,
                         "hint": "Gjennomsnittlig vekstfart gjelder over et intervall (sekant). Momentan vekstfart gjelder i ett punkt (tangent).",
                         "fasit": null,
                         "fasitSteg": [
-                            "Gjennomsnittlig vekstfart beskriver endringen over et helt intervall fra $x_1$ til $x_2$. Dette tilsvarer stigningstallet til en sekant som går gjennom disse to punktene på grafen.<br><br>Det regnes ut med formelen:<br>$\\frac{f(x_2) - f(x_1)}{x_2 - x_1}$<br><br>Momentan vekstfart beskriver endringen i akkurat ett bestemt punkt. Dette tilsvarer stigningstallet til tangenten i dette punktet.<br><br>Vi kan finne den momentane vekstfarten ved å<br>- tegne tangenten og lese av stigningstallet,<br>- bruke et digitalt verktøy (f.eks. kommandoen Tangent i GeoGebra), eller<br>- regne ut gjennomsnittlig vekstfart over et svært lite intervall rundt punktet, f.eks. fra $x - 0{,}1$ til $x + 0{,}1$.<br><br>I 4H lærer du å regne den ut eksakt med den deriverte, $f'(x)$.",
-                            "<strong>Svar:</strong> Gjennomsnittlig vekstfart regnes med $\\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ (stigningstallet til sekanten). Momentan vekstfart er stigningstallet til tangenten, og finnes grafisk, digitalt eller tilnærmet med et svært lite intervall."
+                            "Gjennomsnittlig vekstfart beskriver endringen over et helt intervall fra $x_1$ til $x_2$. Dette tilsvarer stigningstallet til en sekant som går gjennom disse to punktene på grafen.<br><br>Det regnes ut med formelen:<br>$\\frac{f(x_2) - f(x_1)}{x_2 - x_1}$<br><br>Momentan vekstfart beskriver endringen i akkurat ett bestemt punkt. Dette tilsvarer stigningstallet til tangenten i dette punktet.<br><br>Vi kan finne den momentane vekstfarten ved å<br>- tegne tangenten og lese av stigningstallet, eller<br>- regne ut gjennomsnittlig vekstfart over et svært lite intervall rundt punktet, f.eks. fra $x - 0{,}1$ til $x + 0{,}1$.<br><br>I 4H lærer du å regne den ut eksakt med den deriverte, $f'(x)$.",
+                            "<em>Vanlig feil:</em> å regne gjennomsnittlig vekstfart som $f(x_2)-f(x_1)$ uten å dele på $x_2-x_1$.<br><br><strong>Svar:</strong> Gjennomsnittlig vekstfart regnes med $\\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ (stigningstallet til sekanten). Momentan vekstfart er stigningstallet til tangenten, og kan finnes ved å tegne tangenten eller tilnærmet med et svært lite intervall. Med den deriverte kan vi regne den ut eksakt."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.45",
                         "tittel": "Oppgave 4.45",
-                        "tekst": "Gitt funksjonen $f(x) = -x^2 + 4x + 2$.<br><br><strong>a)</strong> Finn gjennomsnittsfarten i intervallene $[0, 2]$ og $[2, 4]$.<br><strong>b)</strong> Finn tangenten i punktet $(2, f(2))$. Hva er den momentane vekstfarten når $x=2$?<br><strong>c)</strong> Finn den momentane vekstfarten når $x=3$.<br><strong>d)</strong> Finn den momentane vekstfarten når $x=0$.",
+                        "tekst": "Gitt funksjonen $f(x) = -x^2 + 4x + 2$.<br><br><strong>a)</strong> Finn gjennomsnittsfarten i intervallene $[0, 2]$ og $[2, 4]$.<br><strong>b)</strong> Finn likningen for tangenten i punktet $(2, f(2))$. Hva er den momentane vekstfarten når $x=2$?<br><strong>c)</strong> Finn den momentane vekstfarten når $x=3$.<br><strong>d)</strong> Finn den momentane vekstfarten når $x=0$.",
                         "bilde": null,
                         "hint": "Toppunktet til en parabel har vannrett tangent. For c) og d): Regn gjennomsnittlig vekstfart over et lite intervall rundt punktet, f.eks. $[2{,}9, 3{,}1]$.",
                         "fasit": null,
@@ -4993,17 +4993,17 @@ export const fagsok = [
                             "<strong>Svar:</strong> Gjennomsnittsfarten er $2$ i intervallet $[0, 2]$ og $-2$ i intervallet $[2, 4]$.",
                             "<strong>b)</strong><br>$f(x) = -x^2 + 4x + 2$ er en parabel som «sur» (negativt tall foran $x^2$). Fra a) ser vi at $f(0) = f(4) = 2$, så symmetrilinja er $x = \\frac{0 + 4}{2} = 2$. Punktet $(2, 6)$ er derfor toppunktet.<br><br>I et toppunkt er tangenten vannrett, altså har den stigningstall $0$. Tangenten er linja $y = 6$.<br><br>Den momentane vekstfarten er stigningstallet til tangenten, altså $0$.",
                             "<strong>Svar:</strong> Tangenten i $(2, 6)$ er $y = 6$. Den momentane vekstfarten når $x=2$ er $0$.",
-                            "<strong>c)</strong><br>Vi anslår den momentane vekstfarten med gjennomsnittlig vekstfart over et lite intervall rundt $x = 3$, f.eks. $[2{,}9, 3{,}1]$:<br>$f(2{,}9) = -(2{,}9)^2 + 4 \\cdot 2{,}9 + 2 = 5{,}19$<br>$f(3{,}1) = -(3{,}1)^2 + 4 \\cdot 3{,}1 + 2 = 4{,}79$<br><br>$\\frac{f(3{,}1) - f(2{,}9)}{3{,}1 - 2{,}9} = \\frac{4{,}79 - 5{,}19}{0{,}2} = \\frac{-0{,}4}{0{,}2} = -2$<br><br>For andregradsfunksjoner gir et symmetrisk intervall rundt punktet faktisk nøyaktig riktig svar. Du kan kontrollere med Tangent-kommandoen i GeoGebra.",
+                            "<strong>c)</strong><br>Vi anslår den momentane vekstfarten med gjennomsnittlig vekstfart over et lite intervall rundt $x = 3$, f.eks. $[2{,}9, 3{,}1]$:<br>$f(2{,}9) = -(2{,}9)^2 + 4 \\cdot 2{,}9 + 2 = 5{,}19$<br>$f(3{,}1) = -(3{,}1)^2 + 4 \\cdot 3{,}1 + 2 = 4{,}79$<br><br>$\\frac{f(3{,}1) - f(2{,}9)}{3{,}1 - 2{,}9} = \\frac{4{,}79 - 5{,}19}{0{,}2} = \\frac{-0{,}4}{0{,}2} = -2$<br><br>For andregradsfunksjoner gir et symmetrisk intervall rundt punktet faktisk nøyaktig riktig svar.",
                             "<strong>Svar:</strong> Den momentane vekstfarten når $x=3$ er $-2$.",
                             "<strong>d)</strong><br>Vi bruker intervallet $[-0{,}1, 0{,}1]$ rundt $x = 0$:<br>$f(-0{,}1) = -0{,}01 - 0{,}4 + 2 = 1{,}59$<br>$f(0{,}1) = -0{,}01 + 0{,}4 + 2 = 2{,}39$<br><br>$\\frac{f(0{,}1) - f(-0{,}1)}{0{,}1 - (-0{,}1)} = \\frac{2{,}39 - 1{,}59}{0{,}2} = \\frac{0{,}8}{0{,}2} = 4$",
-                            "<strong>Svar:</strong> Den momentane vekstfarten når $x=0$ er $4$."
+                            "<em>Vanlig feil:</em> i a) å regne $-x^2$ som $(-x)^2$. For $x=4$ er $-x^2=-16$, så $f(4)=-16+16+2=2$.<br><br><strong>Svar:</strong> Den momentane vekstfarten når $x=0$ er $4$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.46",
                         "tittel": "Oppgave 4.46",
-                        "tekst": "En graf har en tangent i punktet $(20, 300)$ som har stigningstall $15$. Vi får i tillegg oppgitt at $f(40) = 500$.<br><br><strong>a)</strong> Hva er den momentane vekstfarten når $x=20$? Finn likningen for tangenten.<br><strong>b)</strong> Bruk tangenten til å anslå $f(22)$.<br><strong>c)</strong> Finn gjennomsnittsfarten i intervallet $[20, 40]$.<br><strong>d)</strong> Gjennomsnittsfarten i c) er mindre enn den momentane vekstfarten i $x = 20$. Hva sier det om grafen mellom $x = 20$ og $x = 40$?",
+                        "tekst": "Grafen til en funksjon $f$ har en tangent med stigningstall $15$ i punktet $(20, 300)$. Dessuten er $f(40) = 500$.<br><br><strong>a)</strong> Hva er den momentane vekstfarten når $x=20$? Finn likningen for tangenten.<br><strong>b)</strong> Bruk tangenten til å anslå $f(22)$.<br><strong>c)</strong> Finn gjennomsnittsfarten i intervallet $[20, 40]$.<br><strong>d)</strong> Gjennomsnittsfarten i c) er mindre enn den momentane vekstfarten i $x = 20$. Hva sier det om grafen mellom $x = 20$ og $x = 40$?",
                         "bilde": null,
                         "hint": "Tangentens stigningstall er nøyaktig det samme som den momentane vekstfarten i tangeringspunktet.",
                         "fasit": null,
@@ -5015,21 +5015,21 @@ export const fagsok = [
                             "<strong>c)</strong><br>Punktene for $x=20$ og $x=40$ er $(20, 300)$ og $(40, 500)$.<br>Gjennomsnittsfart over et intervall er stigningstallet til sekanten gjennom punktene:<br><br>$\\frac{f(x_2) - f(x_1)}{x_2 - x_1} = \\frac{500 - 300}{40 - 20} = \\frac{200}{20} = 10$",
                             "<strong>Svar:</strong> Gjennomsnittsfarten i intervallet $[20, 40]$ er $10$.",
                             "<strong>d)</strong><br>I starten av intervallet vokser funksjonen med $15$ per enhet, men i gjennomsnitt over hele intervallet bare med $10$ per enhet. Veksten må altså ha avtatt underveis.",
-                            "<strong>Svar:</strong> Grafen stiger, men stadig slakere mellom $x = 20$ og $x = 40$ (veksten avtar)."
+                            "<em>Vanlig feil:</em> i b) å sette $22$ rett inn i stigningstallet. Bruk tangentlikningen: $y=15(22-20)+300=330$.<br><br><strong>Svar:</strong> Grafen stiger, men stadig slakere mellom $x = 20$ og $x = 40$ (veksten avtar)."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.47",
                         "tittel": "Oppgave 4.47",
-                        "tekst": "Temperaturen i en industriovn er gitt ved $T(t) = 200 - 180 \\cdot 0{,}92^t$ for $D_T = [0, 20]$, der $T$ er temperaturen i $^{\\circ}\\text{C}$ og $t$ er tiden i minutter. Grafen vises under.<br><br><strong>a)</strong> Finn gjennomsnittsfarten i intervallet $[0, 10]$.<br><strong>b)</strong> Bruk et digitalt verktøy til å finne momentan vekstfart når $t=5$, $t=10$ og $t=15$. Hva forteller svarene deg?",
+                        "tekst": "Temperaturen i en industriovn er gitt ved $T(t) = 200 - 180 \\cdot 0{,}92^t$ for $D_T = [0, 20]$, der $T$ er temperaturen i $^{\\circ}\\text{C}$ og $t$ er tiden i minutter. Grafen vises under.<br><br><strong>a)</strong> Finn gjennomsnittsfarten i intervallet $[0, 10]$.<br><strong>b)</strong> Anslå den momentane vekstfarten når $t=5$, $t=10$ og $t=15$. Regn ut gjennomsnittlig vekstfart i et lite intervall rundt hvert tidspunkt, for eksempel $[4{,}9;\\ 5{,}1]$. Hva forteller svarene deg?",
                         "bilde": null,
-                        "hint": "I b) kan du tegne grafen i GeoGebra og bruke kommandoen Tangent, f.eks. <code>Tangent(5, T)</code>, og lese av stigningstallet. Du kan også regne gjennomsnittlig vekstfart over et lite intervall, f.eks. $[4{,}9, 5{,}1]$.",
+                        "hint": "I b) regner du ut $\\dfrac{T(t+0{,}1)-T(t-0{,}1)}{0{,}2}$ på kalkulatoren for hvert av tidspunktene.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>For å finne gjennomsnittsfarten over intervallet $[0, 10]$, regner vi ut gjennomsnittlig endring pr tidsenhet.<br><br>Finner først funksjonsverdiene:<br>$T(0) = 200 - 180 \\cdot 0{,}92^0 = 200 - 180 \\cdot 1 = 20$<br>$T(10) = 200 - 180 \\cdot 0{,}92^{10} \\approx 200 - 180 \\cdot 0{,}4344 \\approx 121{,}8$<br><br>Gjennomsnittlig vekstfart:<br>$\\frac{T(10) - T(0)}{10 - 0} \\approx \\frac{121{,}8 - 20}{10} = \\frac{101{,}8}{10} \\approx 10{,}2$",
                             "<strong>Svar:</strong> Gjennomsnittlig vekstfart i intervallet $[0, 10]$ er omtrent $10{,}2$ $^{\\circ}\\text{C}$ per minutt.",
-                            "<strong>b)</strong><br>Vi tegner $T(t) = 200 - 180 \\cdot 0{,}92^t$ i GeoGebra og lager tangenter med <code>Tangent(5, T)</code>, <code>Tangent(10, T)</code> og <code>Tangent(15, T)</code>. Stigningstallene til tangentene er:<br><br>$t = 5$: ca. $9{,}9$<br>$t = 10$: ca. $6{,}5$<br>$t = 15$: ca. $4{,}3$<br><br>Kontroll for $t = 5$ med et lite intervall:<br>$\\frac{T(5{,}1) - T(4{,}9)}{5{,}1 - 4{,}9} \\approx \\frac{82{,}35 - 80{,}37}{0{,}2} \\approx 9{,}9$<br><br>Jo lenger tid som har gått, jo lavere blir oppvarmingshastigheten. Grafen flater ut og temperaturen nærmer seg $200^{\\circ}\\text{C}$.",
+                            "<strong>b)</strong><br>Vi anslår den momentane vekstfarten med gjennomsnittlig vekstfart i et lite intervall rundt hvert tidspunkt:<br><br>$t=5$: $\\dfrac{T(5{,}1)-T(4{,}9)}{0{,}2}\\approx\\dfrac{82{,}35-80{,}37}{0{,}2}\\approx 9{,}9$<br><br>$t=10$: $\\dfrac{T(10{,}1)-T(9{,}9)}{0{,}2}\\approx\\dfrac{122{,}46-121{,}16}{0{,}2}\\approx 6{,}5$<br><br>$t=15$: $\\dfrac{T(15{,}1)-T(14{,}9)}{0{,}2}\\approx\\dfrac{148{,}89-148{,}03}{0{,}2}\\approx 4{,}3$<br><br>Jo lenger tid som har gått, jo saktere stiger temperaturen. Grafen flater ut, og temperaturen nærmer seg $200^{\\circ}\\text{C}$.<br><br><em>Vanlig feil:</em> å runde av funksjonsverdiene til hele grader før du trekker fra. Forskjellen er liten, så du trenger to desimaler.",
                             "<strong>Svar:</strong> Momentan vekstfart er ca. $9{,}9$, $6{,}5$ og $4{,}3$ $^{\\circ}\\text{C}$ per minutt for $t = 5$, $10$ og $15$. Dette betyr at oppvarmingen går langsommere jo lenger ovnen står på."
                         ],
                         "starter": ""
@@ -5037,7 +5037,7 @@ export const fagsok = [
                     {
                         "id": "4.48",
                         "tittel": "Oppgave 4.48",
-                        "tekst": "Gitt funksjonen $f(x) = 0{,}25x^3 - 2x$.<br><br><strong>a)</strong> Skisser grafen i intervallet $[-4, 4]$.<br><strong>b)</strong> Tegn inn tangenter for $x=-2$ og $x=2$ og finn stigningstallene grafisk.<br><strong>c)</strong> Kontroller svaret i b) ved å regne ut gjennomsnittlig vekstfart i intervallet $[1{,}9, 2{,}1]$.<br><strong>d)</strong> Når er momentan vekstfart lik $0$? Bruk grafen eller et digitalt verktøy.<br><strong>e)</strong> Anslå momentan vekstfart i $x = 0$ ved å bruke intervallet $[-0{,}1, 0{,}1]$.",
+                        "tekst": "Gitt funksjonen $f(x) = 0{,}25x^3 - 2x$.<br><br><strong>a)</strong> Skisser grafen i intervallet $[-4, 4]$.<br><strong>b)</strong> Tegn inn tangenter for $x=-2$ og $x=2$ og finn stigningstallene grafisk.<br><strong>c)</strong> Kontroller svaret i b) ved å regne ut gjennomsnittlig vekstfart i intervallet $[1{,}9, 2{,}1]$.<br><strong>d)</strong> Når er momentan vekstfart lik $0$? Bruk grafen og en verditabell.<br><strong>e)</strong> Anslå momentan vekstfart i $x = 0$ ved å bruke intervallet $[-0{,}1, 0{,}1]$.",
                         "bilde": null,
                         "hint": "Momentan vekstfart er stigningstallet til tangenten. Der grafen har topp- eller bunnpunkt, er tangenten vannrett.",
                         "fasit": null,
@@ -5047,10 +5047,10 @@ export const fagsok = [
                             "<strong>Svar:</strong> Begge tangentene har stigningstall $1$.",
                             "<strong>c)</strong><br>$f(2{,}1) = 0{,}25 \\cdot 2{,}1^3 - 2 \\cdot 2{,}1 = 2{,}31525 - 4{,}2 = -1{,}88475$<br>$f(1{,}9) = 0{,}25 \\cdot 1{,}9^3 - 2 \\cdot 1{,}9 = 1{,}71475 - 3{,}8 = -2{,}08525$<br><br>$\\frac{f(2{,}1) - f(1{,}9)}{2{,}1 - 1{,}9} = \\frac{-1{,}88475 - (-2{,}08525)}{0{,}2} = \\frac{0{,}2005}{0{,}2} \\approx 1{,}0$<br><br>Grafen er symmetrisk om origo ($f(-x) = -f(x)$), så tangenten i $x = -2$ har samme stigningstall.",
                             "<strong>Svar:</strong> Gjennomsnittlig vekstfart i $[1{,}9, 2{,}1]$ er ca. $1{,}0$, som stemmer med stigningstallet $1$ fra b).",
-                            "<strong>d)</strong><br>Momentan vekstfart er $0$ der tangenten er vannrett, altså i topp- og bunnpunktet. Med GeoGebra (Ekstremalpunkt) finner vi toppunkt ca. $(-1{,}63, 2{,}18)$ og bunnpunkt ca. $(1{,}63, -2{,}18)$.<br><br>I 4H kan du vise ved regning at de eksakte verdiene er $x = \\pm\\sqrt{\\frac{8}{3}} = \\pm\\frac{2\\sqrt{6}}{3}$.",
+                            "<strong>d)</strong><br>Momentan vekstfart er $0$ der tangenten er vannrett, altså i topp- og bunnpunktet. Vi lager en verditabell med små steg rundt der grafen snur:<br><br>$f(-1{,}7)\\approx 2{,}172$, $f(-1{,}6)\\approx 2{,}176$, $f(-1{,}5)\\approx 2{,}156$<br><br>Størst verdi er nær $x=-1{,}6$, så toppunktet er omtrent $(-1{,}6;\\ 2{,}18)$. Grafen er symmetrisk om origo, så bunnpunktet er omtrent $(1{,}6;\\ -2{,}18)$.<br><br>I 4H kan du vise ved regning at de eksakte verdiene er $x = \\pm\\sqrt{\\frac{8}{3}} = \\pm\\frac{2\\sqrt{6}}{3}\\approx\\pm 1{,}63$.",
                             "<strong>Svar:</strong> Momentan vekstfart er $0$ for $x = \\pm\\frac{2\\sqrt{6}}{3} \\approx \\pm 1{,}63$.",
                             "<strong>e)</strong><br>$f(0{,}1) = 0{,}25 \\cdot 0{,}001 - 0{,}2 = -0{,}19975$<br>$f(-0{,}1) = -0{,}00025 + 0{,}2 = 0{,}19975$<br><br>$\\frac{f(0{,}1) - f(-0{,}1)}{0{,}2} = \\frac{-0{,}3995}{0{,}2} \\approx -2{,}0$",
-                            "<strong>Svar:</strong> Momentan vekstfart i $x = 0$ er ca. $-2$. Grafen synker der."
+                            "<em>Vanlig feil:</em> i c) å dele på $2{,}1$ i stedet for på intervallets lengde $2{,}1-1{,}9=0{,}2$.<br><br><strong>Svar:</strong> Momentan vekstfart i $x = 0$ er ca. $-2$. Grafen synker der."
                         ],
                         "starter": ""
                     },
@@ -5063,7 +5063,7 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "Gjennomsnittsfart lik $0$ i intervallet $[1, 5]$ betyr at $f(1) = f(5)$. En parabel er symmetrisk, så symmetrilinja ligger midt mellom:<br><br>$\\frac{1 + 5}{2} = 3$<br><br>Vi kan derfor skrive funksjonen på formen $f(x) = a(x - 3)^2 + d$.<br><br>Momentan vekstfart i $x = 1$ er lik gjennomsnittsfarten over $[0, 2]$ (intervallet har $x = 1$ som midtpunkt):<br>$f(0) = 9a + d$<br>$f(2) = a + d$<br>$\\frac{f(2) - f(0)}{2 - 0} = \\frac{a + d - 9a - d}{2} = \\frac{-8a}{2} = -4a$<br><br>Dette skal være $-4$:<br>$-4a = -4 \\Rightarrow a = 1$<br><br>Vi kan velge $d$ fritt, f.eks. $d = -9$:<br>$f(x) = (x - 3)^2 - 9 = x^2 - 6x$<br><br>Kontroll av gjennomsnittsfart i $[1, 5]$:<br>$f(1) = 1 - 6 = -5$<br>$f(5) = 25 - 30 = -5$<br>$\\frac{f(5) - f(1)}{5 - 1} = \\frac{-5 - (-5)}{4} = 0$ (Stemmer)<br><br>Skissen er en parabel med bunnpunkt i $(3, -9)$ som går gjennom $(0, 0)$ og $(6, 0)$.",
-                            "<strong>Svar:</strong> En mulig funksjon er $f(x) = x^2 - 6x$, med bunnpunkt i $(3, -9)$. (Alle funksjoner $f(x) = (x-3)^2 + d$ oppfyller kravene.)"
+                            "<em>Vanlig feil:</em> å tegne en parabel med bunnpunkt i $x=1$. Vekstfarten $-4$ betyr at grafen synker bratt der, og gjennomsnittsfart $0$ betyr at $f(1)=f(5)$, så symmetrilinja er $x=3$.<br><br><strong>Svar:</strong> En mulig funksjon er $f(x) = x^2 - 6x$, med bunnpunkt i $(3, -9)$. (Alle funksjoner $f(x) = (x-3)^2 + d$ oppfyller kravene.)"
                         ],
                         "starter": ""
                     }
@@ -5076,17 +5076,17 @@ export const fagsok = [
                     {
                         "id": "4.50",
                         "tittel": "Oppgave 4.50",
-                        "tekst": "<strong>a)</strong> Hva representerer den deriverte?<br><br><strong>b)</strong> Hva kan fortegnet forklare?<br><br><strong>c)</strong> Hvordan finne ekstremalpunkt?",
+                        "tekst": "<strong>a)</strong> Hva forteller den deriverte $f'(x)$ om grafen til $f$?<br><br><strong>b)</strong> Hva forteller fortegnet til $f'(x)$?<br><br><strong>c)</strong> Hvordan kan du bruke $f'(x)$ til å finne topp- og bunnpunkter?",
                         "bilde": null,
                         "hint": "Den deriverte er funksjonens endringshastighet.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Den deriverte representerer den momentane vekstfarten, som grafisk sett er stigningstallet til tangenten i et punkt på grafen. Dette forteller oss hvor raskt funksjonen endrer seg akkurat der.",
                             "<strong>Svar:</strong> Den deriverte er funksjonens momentane vekstfart (stigningstallet til tangenten).",
-                            "<strong>b)</strong><br>Fortegnet til den deriverte forteller oss hvordan funksjonen utvikler seg:<br>- Positivt fortegn ($f'(x) > 0$) betyr at funksjonsverdien øker (grafen stiger).<br>- Null ($f'(x) = 0$) betyr at funksjonen verken øker eller minker der (flat tangent).<br>- Negativt fortegn ($f'(x) < 0$) betyr at funksjonsverdien minker (grafen synker).",
+                            "<strong>b)</strong><br>Fortegnet til den deriverte forteller oss hvordan funksjonen utvikler seg:<br>- Positivt fortegn ($f'(x) > 0$) betyr at funksjonsverdien øker (grafen stiger).<br>- Null ($f'(x) = 0$) betyr at funksjonen verken øker eller minker der (flat tangent).<br>- Negativt fortegn ($f'(x)\\lt 0$) betyr at funksjonsverdien minker (grafen synker).",
                             "<strong>Svar:</strong> Fortegnet viser om funksjonen stiger (positiv), synker (negativ), eller flater ut (null).",
                             "<strong>c)</strong><br>Et ekstremalpunkt (toppunkt eller bunnpunkt) oppstår der grafen snur fra å stige til å synke, eller omvendt. I disse punktene er tangenten vannrett, noe som betyr at stigningstallet er null. Deretter sjekker man gjerne fortegnslinjen til $f'(x)$ for å avgjøre om det er topp- eller bunnpunkt.",
-                            "<strong>Svar:</strong> Sett $f'(x) = 0$ for å finne kandidater, da grafen har vannrett tangent ved lokale ekstremalpunkter."
+                            "<em>Vanlig feil:</em> å tro at $f'(x)=0$ alltid gir et topp- eller bunnpunkt. Du må sjekke at fortegnet til $f'$ skifter.<br><br><strong>Svar:</strong> Sett $f'(x) = 0$ for å finne kandidater, da grafen har vannrett tangent ved lokale ekstremalpunkter."
                         ],
                         "starter": ""
                     },
@@ -5105,7 +5105,7 @@ export const fagsok = [
                             "<strong>c)</strong><br>Vi skal derivere funksjonen $f(x) = \\sqrt{3} \\cdot x$<br><br>$f'(x) = (\\sqrt{3} \\cdot x)'$<br>$\\rightarrow f'(x) = \\sqrt{3}$ (Koeffisienten $\\sqrt{3}$ blir stående)<br><br>Vi regner ut for $x = 2$:<br>$f'(2) = \\sqrt{3}$",
                             "<strong>Svar:</strong> $f'(x) = \\sqrt{3}$ og $f'(2) = \\sqrt{3}$",
                             "<strong>d)</strong><br>Vi skal derivere funksjonen $f(x) = -7$<br><br>$f'(x) = (-7)'$<br>$\\rightarrow f'(x) = 0$ (En ren konstant har ingen endring, altså er den deriverte 0)<br><br>Vi regner ut for $x = 2$:<br>$f'(2) = 0$",
-                            "<strong>Svar:</strong> $f'(x) = 0$ og $f'(2) = 0$"
+                            "<em>Vanlig feil:</em> i d) å svare $f'(x)=-7$. Den deriverte av en konstant er $0$.<br><br><strong>Svar:</strong> $f'(x) = 0$ og $f'(2) = 0$"
                         ],
                         "starter": ""
                     },
@@ -5119,42 +5119,42 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>En fortegnslinje gir en visuell oversikt over funksjonens fortegn for ulike x-verdier. Den viser om funksjonsverdien er positiv, negativ eller null.<br>- Positiv verdi markeres vanligvis med en heltrukken strek.<br>- Negativ verdi markeres med en stiplet strek.<br>- Et kryss eller en null viser punktet hvor uttrykket er nøyaktig null (et nullpunkt).",
                             "<strong>Svar:</strong> Den viser visuelt i hvilke intervaller funksjonen (eller uttrykket) er positiv og negativ.",
-                            "<strong>b)</strong><br>Først må vi finne nullpunktet til funksjonen $f(x) = x + 3$.<br><br>$x + 3 = 0$ (Sett funksjonsuttrykket lik null)<br>$\\rightarrow x = -3$ (Flytt 3 over, bytt fortegn)<br><br>Nå må vi finne ut om funksjonen er positiv eller negativ på hver side av nullpunktet:<br>Test for en verdi mindre enn -3 (f.eks. $x = -4$): $f(-4) = -4 + 3 = -1$ (Negativ verdi)<br>Test for en verdi større enn -3 (f.eks. $x = 0$): $f(0) = 0 + 3 = 3$ (Positiv verdi)<br><br>Fortegnslinjen skal dermed ha:<br>- En nullverdi ved $x = -3$<br>- Stiplet strek for $x < -3$<br>- Heltrukken strek for $x > -3$",
-                            "<strong>Svar:</strong> Null for $x = -3$. Stiplet linje for verdier før -3, heltrukken linje for verdier etter."
+                            "<strong>b)</strong><br>Først må vi finne nullpunktet til funksjonen $f(x) = x + 3$.<br><br>$x + 3 = 0$ (Sett funksjonsuttrykket lik null)<br>$\\rightarrow x = -3$ (Flytt 3 over, bytt fortegn)<br><br>Nå må vi finne ut om funksjonen er positiv eller negativ på hver side av nullpunktet:<br>Test for en verdi mindre enn -3 (f.eks. $x = -4$): $f(-4) = -4 + 3 = -1$ (Negativ verdi)<br>Test for en verdi større enn -3 (f.eks. $x = 0$): $f(0) = 0 + 3 = 3$ (Positiv verdi)<br><br>Fortegnslinjen skal dermed ha:<br>- En nullverdi ved $x = -3$<br>- Stiplet strek for $x\\lt -3$<br>- Heltrukken strek for $x > -3$",
+                            "<em>Vanlig feil:</em> å blande sammen fortegnslinja for $f(x)$ og for $f'(x)$. Her viser den hvor $f(x)$ selv er positiv og negativ.<br><br><strong>Svar:</strong> Null for $x = -3$. Stiplet linje for verdier før -3, heltrukken linje for verdier etter."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.53",
                         "tittel": "Oppgave 4.53",
-                        "tekst": "Vi har funksjonen $g(x) = -x^2 + 4x$.<br><br><strong>a)</strong> Finn funksjonens nullpunkter.<br><br><strong>b)</strong> Tegn fortegnslinja for $g(x)$.<br><br><strong>c)</strong> Finn $g'(x)$ og lag en fortegnslinje for denne.<br><br><strong>d)</strong> Beregn $g'(3)$.<br><br><strong>e)</strong> Løs likningen $g'(x) = 0$.",
+                        "tekst": "Funksjonen $g$ er gitt ved $g(x) = -x^2 + 4x$.<br><br><strong>a)</strong> Finn funksjonens nullpunkter.<br><br><strong>b)</strong> Tegn fortegnslinja for $g(x)$.<br><br><strong>c)</strong> Finn $g'(x)$ og lag en fortegnslinje for denne.<br><br><strong>d)</strong> Beregn $g'(3)$.<br><br><strong>e)</strong> Løs likningen $g'(x) = 0$.",
                         "bilde": null,
                         "hint": "Tegn fortegnslinje for $g'(x)$ ved å finne nullpunktet til den deriverte.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi finner nullpunktene ved å sette $g(x) = 0$:<br><br>$-x^2 + 4x = 0$<br><br>Vi faktoriserer uttrykket ved å trekke $x$ utenfor en parentes:<br>$x(-x + 4) = 0$<br><br>Dette gir oss to løsninger (når et av leddene er null, er uttrykket null):<br>$x = 0$<br>ELLER<br>$-x + 4 = 0 \\rightarrow x = 4$",
                             "<strong>Svar:</strong> Nullpunktene er $x = 0$ og $x = 4$.",
-                            "<strong>b)</strong><br>For å tegne fortegnslinjen for $g(x)$ baserer vi oss på nullpunktene $x = 0$ og $x = 4$. Vi velger testverdier mellom og utenfor disse punktene:<br><br>- $x < 0$ (f.eks. $x = -1$): $g(-1) = -(-1)^2 + 4(-1) = -1 - 4 = -5$ (Negativ, stiplet linje)<br>- $0 < x < 4$ (f.eks. $x = 2$): $g(2) = -(2)^2 + 4(2) = -4 + 8 = 4$ (Positiv, heltrukken linje)<br>- $x > 4$ (f.eks. $x = 5$): $g(5) = -(5)^2 + 4(5) = -25 + 20 = -5$ (Negativ, stiplet linje)",
-                            "<strong>Svar:</strong> Fortegnslinjen for $g(x)$ har nullpunkter ved $x = 0$ og $x = 4$. Den er stiplet for $x < 0$, heltrukken for $0 < x < 4$, og stiplet for $x > 4$.",
-                            "<strong>c)</strong><br>Vi skal først finne den deriverte funksjonen $g'(x)$:<br><br>$g(x) = -x^2 + 4x$<br>$\\rightarrow g'(x) = -2x^{2-1} + 4 \\cdot 1$ (Bruk regelen for potenser: derivert av $x^n$ er $n \\cdot x^{n-1}$)<br>$\\rightarrow g'(x) = -2x + 4$<br><br>Så finner vi nullpunktet for den deriverte for å lage fortegnslinje:<br>$-2x + 4 = 0$<br>$\\rightarrow 2x = 4$<br>$\\rightarrow x = \\frac{4}{2} = 2$<br><br>Vi tester fortegnet:<br>- For $x < 2$ (f.eks. $x = 0$): $g'(0) = -2(0) + 4 = 4$ (Positiv, heltrukken linje)<br>- For $x > 2$ (f.eks. $x = 3$): $g'(3) = -2(3) + 4 = -2$ (Negativ, stiplet linje)",
+                            "<strong>b)</strong><br>For å tegne fortegnslinjen for $g(x)$ baserer vi oss på nullpunktene $x = 0$ og $x = 4$. Vi velger testverdier mellom og utenfor disse punktene:<br><br>- $x\\lt 0$ (f.eks. $x = -1$): $g(-1) = -(-1)^2 + 4(-1) = -1 - 4 = -5$ (Negativ, stiplet linje)<br>- $0\\lt x\\lt 4$ (f.eks. $x = 2$): $g(2) = -(2)^2 + 4(2) = -4 + 8 = 4$ (Positiv, heltrukken linje)<br>- $x > 4$ (f.eks. $x = 5$): $g(5) = -(5)^2 + 4(5) = -25 + 20 = -5$ (Negativ, stiplet linje)",
+                            "<strong>Svar:</strong> Fortegnslinjen for $g(x)$ har nullpunkter ved $x = 0$ og $x = 4$. Den er stiplet for $x\\lt 0$, heltrukken for $0\\lt x\\lt 4$, og stiplet for $x > 4$.",
+                            "<strong>c)</strong><br>Vi skal først finne den deriverte funksjonen $g'(x)$:<br><br>$g(x) = -x^2 + 4x$<br>$\\rightarrow g'(x) = -2x^{2-1} + 4 \\cdot 1$ (Bruk regelen for potenser: derivert av $x^n$ er $n \\cdot x^{n-1}$)<br>$\\rightarrow g'(x) = -2x + 4$<br><br>Så finner vi nullpunktet for den deriverte for å lage fortegnslinje:<br>$-2x + 4 = 0$<br>$\\rightarrow 2x = 4$<br>$\\rightarrow x = \\frac{4}{2} = 2$<br><br>Vi tester fortegnet:<br>- For $x\\lt 2$ (f.eks. $x = 0$): $g'(0) = -2(0) + 4 = 4$ (Positiv, heltrukken linje)<br>- For $x > 2$ (f.eks. $x = 3$): $g'(3) = -2(3) + 4 = -2$ (Negativ, stiplet linje)",
                             "<strong>Svar:</strong> $g'(x) = -2x + 4$. Fortegnslinjen for den deriverte har null i $x = 2$, er heltrukken før 2, og stiplet etter.",
                             "<strong>d)</strong><br>Vi setter inn verdien $x = 3$ i den deriverte funksjonen vi fant i c):<br><br>$g'(3) = -2 \\cdot 3 + 4$<br>$\\rightarrow g'(3) = -6 + 4$<br>$\\rightarrow g'(3) = -2$<br><br>Dette forteller oss at grafen til $g(x)$ synker med stigningstall -2 når $x = 3$.",
                             "<strong>Svar:</strong> $g'(3) = -2$",
                             "<strong>e)</strong><br>Vi løser likningen ved å sette uttrykket for $g'(x)$ fra c) lik 0:<br><br>$g'(x) = 0$<br>$-2x + 4 = 0$ (Sett inn uttrykket for $g'(x)$)<br>$2x = 4$ (Flytt $-2x$ over til høyre side for å få et positivt ledd)<br>$x = \\frac{4}{2}$ (Del på 2 på begge sider)<br>$x = 2$<br><br>Denne løsningen gir oss x-verdien der grafen til $g$ har et toppunkt: Fra fortegnslinja i c) er $g'(x)$ positiv før $x = 2$ og negativ etter, så grafen stiger og deretter synker. Toppunktet er $(2, g(2)) = (2, 4)$.",
-                            "<strong>Svar:</strong> $x = 2$ (toppunkt i $(2, 4)$)"
+                            "<em>Vanlig feil:</em> i c) å derivere $-x^2$ til $2x$. Fortegnet følger med: $(-x^2)'=-2x$.<br><br><strong>Svar:</strong> $x = 2$ (toppunkt i $(2, 4)$)"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.54",
                         "tittel": "Oppgave 4.54",
-                        "tekst": "Vi har gitt følgende informasjon om $f'(x)$: <br>Den er negativ ($f'(x) < 0$) for $x < -1$, null i $x = -1$, positiv fram til $x = 3$, null i $x = 3$, og negativ deretter. Skisser $f(x)$.",
+                        "tekst": "Om den deriverte $f'$ vet vi dette:<br>Den er negativ ($f'(x)\\lt 0$) for $x\\lt -1$, null i $x = -1$, positiv fram til $x = 3$, null i $x = 3$, og negativ deretter. Skisser $f(x)$.",
                         "bilde": null,
                         "hint": "Hva forteller fortegnet på den deriverte ($f'(x)$) om stigningen til selve funksjonen ($f(x)$)? Husk at nullpunkter for $f'(x)$ gir ekstremalpunkter for $f(x)$.",
                         "fasit": null,
                         "fasitSteg": [
-                            "Vi tolker informasjonen fra oppgaven steg for steg:<br><br>1. Intervallet $x < -1$:<br>Når $f'(x) < 0$, betyr dette at grafen til selve funksjonen, $f(x)$, synker.<br><br>2. I punktet $x = -1$:<br>Her er $f'(x) = 0$. Siden funksjonen synker fram til dette punktet, og deretter (som vi ser i neste punkt) begynner å stige, vil $x = -1$ tilsvare et lokalt bunnpunkt på grafen til $f(x)$.<br><br>3. Intervallet mellom $x = -1$ og $x = 3$:<br>Når $f'(x)$ er positiv ($f'(x) > 0$), betyr dette at grafen til $f(x)$ stiger kontinuerlig over dette intervallet.<br><br>4. I punktet $x = 3$:<br>Her er $f'(x) = 0$ igjen. Fordi funksjonen steg fram til dette punktet og (som vi ser i neste punkt) begynner å synke, vil $x = 3$ tilsvare et lokalt toppunkt.<br><br>5. Intervallet $x > 3$:<br>Når $f'(x)$ igjen er negativ ($f'(x) < 0$), begynner $f(x)$ å synke.<br><br>Skissen din bør derfor vise en graf som synker ned i en \"dal\" (bunnpunkt) ved $x = -1$, stiger derfra opp til en \"bakketopp\" (toppunkt) ved $x = 3$, og synker nedover igjen for resten av verdiene. Det kan se ut som en s-lignende kurve, for eksempel en tredjegradsfunksjon med negativt fortegn på $x^3$-leddet.",
-                            "<strong>Svar:</strong> Funksjonen synker fram til $x = -1$ (bunnpunkt), stiger mellom $x = -1$ og $x = 3$ (toppunkt i $x = 3$), og synker deretter for alle $x > 3$."
+                            "Vi tolker informasjonen fra oppgaven steg for steg:<br><br>1. Intervallet $x\\lt -1$:<br>Når $f'(x)\\lt 0$, betyr dette at grafen til selve funksjonen, $f(x)$, synker.<br><br>2. I punktet $x = -1$:<br>Her er $f'(x) = 0$. Siden funksjonen synker fram til dette punktet, og deretter (som vi ser i neste punkt) begynner å stige, vil $x = -1$ tilsvare et lokalt bunnpunkt på grafen til $f(x)$.<br><br>3. Intervallet mellom $x = -1$ og $x = 3$:<br>Når $f'(x)$ er positiv ($f'(x) > 0$), betyr dette at grafen til $f(x)$ stiger kontinuerlig over dette intervallet.<br><br>4. I punktet $x = 3$:<br>Her er $f'(x) = 0$ igjen. Fordi funksjonen steg fram til dette punktet og (som vi ser i neste punkt) begynner å synke, vil $x = 3$ tilsvare et lokalt toppunkt.<br><br>5. Intervallet $x > 3$:<br>Når $f'(x)$ igjen er negativ ($f'(x)\\lt 0$), begynner $f(x)$ å synke.<br><br>Skissen din bør derfor vise en graf som synker ned i en «dal» (bunnpunkt) ved $x = -1$, stiger derfra opp til en «bakketopp» (toppunkt) ved $x = 3$, og synker nedover igjen for resten av verdiene. Det kan se ut som en s-lignende kurve, for eksempel en tredjegradsfunksjon med negativt fortegn på $x^3$-leddet.",
+                            "<em>Vanlig feil:</em> å tegne $f'$ i stedet for $f$. Der $f'$ er negativ, synker $f$, og der $f'$ er positiv, stiger $f$.<br><br><strong>Svar:</strong> Funksjonen synker fram til $x = -1$ (bunnpunkt), stiger mellom $x = -1$ og $x = 3$ (toppunkt i $x = 3$), og synker deretter for alle $x > 3$."
                         ],
                         "starter": ""
                     },
@@ -5169,7 +5169,7 @@ export const fagsok = [
                             "<strong>a)</strong> $f'(x) = 5\\cdot x^{5-1} = 5x^4$<br><strong>Svar:</strong> $f'(x) = 5x^4$",
                             "<strong>b)</strong> $g'(x) = 3\\cdot 4\\cdot x^{3-1} = 12x^2$<br><strong>Svar:</strong> $g'(x) = 12x^2$",
                             "<strong>c)</strong> $h'(x) = 6\\cdot(-2)\\cdot x^{6-1} = -12x^5$<br><strong>Svar:</strong> $h'(x) = -12x^5$",
-                            "<strong>d)</strong> $p'(x) = 4\\cdot 0{,}5\\cdot x^{4-1} = 2x^3$<br><strong>Svar:</strong> $p'(x) = 2x^3$"
+                            "<strong>d)</strong> $p'(x) = 4\\cdot 0{,}5\\cdot x^{4-1} = 2x^3$<br><br><em>Vanlig feil:</em> å glemme å trekke $1$ fra eksponenten: $(4x^3)'=12x^3$ er feil. Riktig er $12x^2$.<br><br><strong>Svar:</strong> $p'(x) = 2x^3$"
                         ],
                         "starter": ""
                     },
@@ -5183,7 +5183,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong> $f'(x) = 3\\cdot 2x^2 + 2\\cdot 5x = 6x^2 + 10x$<br><strong>Svar:</strong> $f'(x) = 6x^2 + 10x$",
                             "<strong>b)</strong> $g'(x) = 4x^3 - 2\\cdot 3x + 7 - 0 = 4x^3 - 6x + 7$<br><strong>Svar:</strong> $g'(x) = 4x^3 - 6x + 7$",
-                            "<strong>c)</strong> $h'(x) = -3x^2 + 2\\cdot 0{,}5x - 0 = -3x^2 + x$<br><strong>Svar:</strong> $h'(x) = -3x^2 + x$"
+                            "<strong>c)</strong> $h'(x) = -3x^2 + 2\\cdot 0{,}5x - 0 = -3x^2 + x$<br><br><em>Vanlig feil:</em> å derivere konstanten til seg selv. $(-11)'=0$.<br><br><strong>Svar:</strong> $h'(x) = -3x^2 + x$"
                         ],
                         "starter": ""
                     },
@@ -5197,7 +5197,7 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong> $f'(x) = 3x^2 - 4$<br><strong>Svar:</strong> $f'(x) = 3x^2 - 4$",
                             "<strong>b)</strong> $f'(-1) = 3\\cdot(-1)^2 - 4 = -1$<br>$f'(0) = 3\\cdot 0^2 - 4 = -4$<br>$f'(2) = 3\\cdot 2^2 - 4 = 8$<br><strong>Svar:</strong> $f'(-1) = -1$, $f'(0) = -4$ og $f'(2) = 8$",
-                            "<strong>c)</strong> Negativ derivert betyr at grafen synker, positiv betyr at den stiger.<br><strong>Svar:</strong> Grafen synker i $x = -1$ og $x = 0$, og stiger i $x = 2$."
+                            "<strong>c)</strong> Negativ derivert betyr at grafen synker, positiv betyr at den stiger.<br><br><em>Vanlig feil:</em> i b) å sette tallene inn i $f(x)$ i stedet for i $f'(x)$.<br><br><strong>Svar:</strong> Grafen synker i $x = -1$ og $x = 0$, og stiger i $x = 2$."
                         ],
                         "starter": ""
                     },
@@ -5210,21 +5210,21 @@ export const fagsok = [
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> I første ledd skal eksponenten bli én mindre: $(3x^4)' = 12x^3$, ikke $12x^4$. Konstantleddet $6$ har derivert $0$ og skal ikke være med.<br><strong>Svar:</strong> Eksponenten er ikke redusert, og konstanten er ikke fjernet.",
-                            "<strong>b)</strong> $f'(x) = 12x^3 - 2$<br>$f'(1) = 12\\cdot 1^3 - 2 = 10$<br><strong>Svar:</strong> $f'(x) = 12x^3 - 2$ og $f'(1) = 10$"
+                            "<strong>b)</strong> $f'(x) = 12x^3 - 2$<br>$f'(1) = 12\\cdot 1^3 - 2 = 10$<br><br><em>Vanlig feil:</em> å la konstanten $6$ stå igjen. Den deriverte av en konstant er $0$.<br><br><strong>Svar:</strong> $f'(x) = 12x^3 - 2$ og $f'(1) = 10$"
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4H.D5",
                         "tittel": "Oppgave 4H.D5",
-                        "tekst": "Gitt funksjonen $g(x) = 2x^3 - 3x^2 - 12x + 1$.<br><br><strong>a)</strong> Finn $g'(x)$.<br><br><strong>b)</strong> Hva er stigningstallet til grafen der den skjærer y-aksen?<br><br><strong>c)</strong> Finn x-verdiene der grafen har vannrett tangent.",
+                        "tekst": "Gitt funksjonen $g(x) = 2x^3 - 3x^2 - 12x + 1$.<br><br><strong>a)</strong> Finn $g'(x)$.<br><br><strong>b)</strong> Hva er stigningstallet til grafen der den skjærer $y$-aksen?<br><br><strong>c)</strong> Finn x-verdiene der grafen har vannrett tangent.",
                         "bilde": null,
                         "hint": "Grafen skjærer y-aksen i $x = 0$. Vannrett tangent betyr $g'(x) = 0$.",
                         "fasit": null,
                         "fasitSteg": [
                             "<strong>a)</strong> $g'(x) = 3\\cdot 2x^2 - 2\\cdot 3x - 12 + 0 = 6x^2 - 6x - 12$<br><strong>Svar:</strong> $g'(x) = 6x^2 - 6x - 12$",
                             "<strong>b)</strong> $g'(0) = -12$<br><strong>Svar:</strong> Stigningstallet er $-12$.",
-                            "<strong>c)</strong> $6x^2 - 6x - 12 = 0$<br>$x^2 - x - 2 = 0$ (del på 6)<br>$(x - 2)(x + 1) = 0$<br>$x = 2$ eller $x = -1$<br><strong>Svar:</strong> Vannrett tangent for $x = -1$ og $x = 2$."
+                            "<strong>c)</strong> $6x^2 - 6x - 12 = 0$<br>$x^2 - x - 2 = 0$ (del på 6)<br>$(x - 2)(x + 1) = 0$<br>$x = 2$ eller $x = -1$<br><br><em>Vanlig feil:</em> i c) å dele $g'(x)=6x^2-6x-12$ på $6$ og glemme å gjøre det med alle leddene. $x^2-x-2=0$ gir $x=2$ eller $x=-1$.<br><br><strong>Svar:</strong> Vannrett tangent for $x = -1$ og $x = 2$."
                         ],
                         "starter": ""
                     },
@@ -5243,7 +5243,7 @@ export const fagsok = [
                             "<strong>c)</strong><br>Stigningstallet i $x = 0$ tilsvarer verdien av $f'(0)$:<br><br>$f'(0) = 3(0)^2 - 12(0) + 9 = 9$",
                             "<strong>Svar:</strong> Stigningstallet i punktet $(0, 2)$ er $9$.",
                             "<strong>d)</strong><br>Først løser vi $f(x) = 2$:<br><br>$x^3 - 6x^2 + 9x + 2 = 2$ (Sett inn uttrykket for f(x))<br>$x^3 - 6x^2 + 9x = 0$ (Trekk fra 2 på begge sider)<br>$x(x^2 - 6x + 9) = 0$ (Faktoriser ut $x$)<br><br>Dette gir oss den første løsningen:<br>$x = 0$<br><br>Videre ser vi på den andre faktoren. Denne kan skrives om ved hjelp av 2. kvadratsetning:<br>$x^2 - 6x + 9 = (x - 3)^2 = 0$<br>$\\rightarrow x = 3$<br><br>Så løser vi $f'(x) = 0$:<br><br>Fra b) vet vi allerede at $f'(1) = 0$ og $f'(3) = 0$. Vi kan også vise dette ved utregning:<br>$3x^2 - 12x + 9 = 0$<br>$3(x^2 - 4x + 3) = 0$ (Faktoriser ut 3)<br>Bruker vi abc-formelen for $x^2 - 4x + 3 = 0$, får vi:<br>$x = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4 \\cdot 1 \\cdot 3}}{2 \\cdot 1}$<br>$x = \\frac{4 \\pm \\sqrt{16 - 12}}{2}$<br>$x = \\frac{4 \\pm \\sqrt{4}}{2} = \\frac{4 \\pm 2}{2}$<br>Dette gir $x = 3$ og $x = 1$.",
-                            "<strong>Svar:</strong> <br>$f(x) = 2$ gir løsningene $x = 0$ og $x = 3$.<br>$f'(x) = 0$ gir løsningene $x = 1$ og $x = 3$."
+                            "<em>Vanlig feil:</em> i d) å dele $x^3-6x^2+9x=0$ på $x$ og miste løsningen $x=0$.<br><br><strong>Svar:</strong> <br>$f(x) = 2$ gir løsningene $x = 0$ og $x = 3$.<br>$f'(x) = 0$ gir løsningene $x = 1$ og $x = 3$."
                         ],
                         "starter": ""
                     },
@@ -5257,21 +5257,21 @@ export const fagsok = [
                         "fasitSteg": [
                             "<strong>a)</strong><br>Vi deriverer Olas funksjon:<br>$f(x) = x^2 - 4x + 2$<br>$f'(x) = 2x - 4$ (stemmer)<br><br>Vi setter inn $x = 0$:<br>$f(0) = 0^2 - 4 \\cdot 0 + 2 = 2$, så grafen går gjennom $(0, 2)$.",
                             "<strong>Svar:</strong> $f'(x) = 2x - 4$ og $f(0) = 2$, så funksjonen oppfyller begge kravene.",
-                            "<strong>b)</strong><br>$f'(x) = 2x - 4 = 0 \\Rightarrow x = 2$.<br>For $x < 2$ er $f'(x) < 0$ (grafen synker), og for $x > 2$ er $f'(x) > 0$ (grafen stiger). Altså er $x = 2$ et bunnpunkt.<br><br>$f(2) = 2^2 - 4 \\cdot 2 + 2 = -2$. Bunnpunktet er $(2, -2)$.<br><br>Grafen går gjennom $(0, 2)$ og, på grunn av symmetrien om $x = 2$, også gjennom $(4, 2)$.",
-                            "<strong>Svar:</strong> Bunnpunkt i $(2, -2)$. Grafen er en parabel som går gjennom $(0, 2)$, $(2, -2)$ og $(4, 2)$."
+                            "<strong>b)</strong><br>$f'(x) = 2x - 4 = 0 \\Rightarrow x = 2$.<br>For $x\\lt 2$ er $f'(x)\\lt 0$ (grafen synker), og for $x > 2$ er $f'(x) > 0$ (grafen stiger). Altså er $x = 2$ et bunnpunkt.<br><br>$f(2) = 2^2 - 4 \\cdot 2 + 2 = -2$. Bunnpunktet er $(2, -2)$.<br><br>Grafen går gjennom $(0, 2)$ og, på grunn av symmetrien om $x = 2$, også gjennom $(4, 2)$.",
+                            "<em>Vanlig feil:</em> å bare vise at den deriverte stemmer. Mange funksjoner har $f'(x)=2x-4$. Du må også sjekke at $f(0)=2$.<br><br><strong>Svar:</strong> Bunnpunkt i $(2, -2)$. Grafen er en parabel som går gjennom $(0, 2)$, $(2, -2)$ og $(4, 2)$."
                         ],
                         "starter": ""
                     },
                     {
                         "id": "4.57",
                         "tittel": "Oppgave 4.57",
-                        "tekst": "Oppgitt informasjon for en funksjon $f$:<br>- $f(x) = 0$ for x-verdiene $0$ og $4$.<br>- Funksjonen er under x-aksen mellom disse verdiene, og over x-aksen ellers.<br>- $f'(x) = 0$ for $x = 2$. Den er negativ før dette punktet, og positiv etter. <br>Skisser funksjonen $f$.",
+                        "tekst": "Om funksjonen $f$ vet vi dette:<br>- $f(x) = 0$ for $x=0$ og $x=4$.<br>- Grafen ligger under $x$-aksen mellom disse verdiene og over $x$-aksen ellers.<br>- $f'(x) = 0$ for $x = 2$. Den er negativ før dette punktet, og positiv etter. <br>Skisser funksjonen $f$.",
                         "bilde": null,
                         "hint": "Informasjonen beskriver formen på en klassisk u-formet bue (andregradsfunksjon).",
                         "fasit": null,
                         "fasitSteg": [
-                            "Vi tolker de gitte opplysningene for å forstå funksjonens oppførsel steg for steg:<br><br>1. Informasjon: \"$f(x) = 0$ i 0 og 4.\"<br>Betydning: Grafen krysser x-aksen (nullpunkter) i punktene $(0, 0)$ og $(4, 0)$.<br><br>2. Informasjon: \"Under x-aksen mellom, over ellers.\"<br>Betydning: Fra origo synker funksjonen under aksen for x-verdier mellom 0 og 4, mens den er positiv for alle x-verdier før 0 og etter 4. Dette antyder at vi har en bue som vender oppover (en \"smilende\" kurve).<br><br>3. Informasjon: \"$f'(x) = 0$ i 2.\"<br>Betydning: Her er tangenten vannrett, og siden grafen ligger under x-aksen akkurat her (ved $x = 2$ som er midt mellom 0 og 4), utgjør dette et lokalt bunnpunkt på kurven. På grunn av symmetrien havner bunnpunktet nøyaktig midt mellom nullpunktene, i $x = 2$. <br><br>4. Informasjon: \"$f'(x)$ er negativ før, positiv etter.\"<br>Betydning: Siden den deriverte er negativ for $x < 2$, synker selve funksjonen helt frem til bunnpunktet. Etter bunnpunktet er den deriverte positiv, noe som betyr at grafen stiger for $x > 2$.<br><br>Konklusjon: Alle opplysningene peker på at grafen har form som en parabel med et globalt bunnpunkt i $x = 2$, som for eksempel $f(x) = a \\cdot (x-2)^2 + c$, og mer spesifikt en med nullpunkter i 0 og 4 (for eksempel $f(x) = x(x-4) = x^2 - 4x$).<br><br>Skissen din bør da være en klassisk u-form (parabel), som går gjennom y-aksen i origo, går ned til et bunnpunkt sentrert rett over $x = 2$, og stiger oppover igjen gjennom x-aksen ved punktet 4.",
-                            "<strong>Svar:</strong> En parabel-skisse som passerer origo $(0, 0)$, har bunnpunkt ved en x-koordinat på 2 (f.eks. $(2, -4)$), og stiger opp igjen gjennom punktet $(4, 0)$."
+                            "Vi tolker de gitte opplysningene for å forstå funksjonens oppførsel steg for steg:<br><br>1. Informasjon: «$f(x) = 0$ i 0 og 4.»<br>Betydning: Grafen krysser x-aksen (nullpunkter) i punktene $(0, 0)$ og $(4, 0)$.<br><br>2. Informasjon: «Under x-aksen mellom, over ellers.»<br>Betydning: Fra origo synker funksjonen under aksen for x-verdier mellom 0 og 4, mens den er positiv for alle x-verdier før 0 og etter 4. Dette antyder at vi har en bue som vender oppover (en «smilende» kurve).<br><br>3. Informasjon: «$f'(x) = 0$ i 2.»<br>Betydning: Her er tangenten vannrett, og siden grafen ligger under x-aksen akkurat her (ved $x = 2$ som er midt mellom 0 og 4), utgjør dette et lokalt bunnpunkt på kurven. På grunn av symmetrien havner bunnpunktet nøyaktig midt mellom nullpunktene, i $x = 2$. <br><br>4. Informasjon: «$f'(x)$ er negativ før, positiv etter.»<br>Betydning: Siden den deriverte er negativ for $x\\lt 2$, synker selve funksjonen helt frem til bunnpunktet. Etter bunnpunktet er den deriverte positiv, noe som betyr at grafen stiger for $x > 2$.<br><br>Konklusjon: Alle opplysningene peker på at grafen har form som en parabel med et globalt bunnpunkt i $x = 2$, som for eksempel $f(x) = a \\cdot (x-2)^2 + c$, og mer spesifikt en med nullpunkter i 0 og 4 (for eksempel $f(x) = x(x-4) = x^2 - 4x$).<br><br>Skissen din bør da være en klassisk u-form (parabel), som går gjennom y-aksen i origo, går ned til et bunnpunkt sentrert rett over $x = 2$, og stiger oppover igjen gjennom x-aksen ved punktet 4.",
+                            "<em>Vanlig feil:</em> å tegne et toppunkt i $x=2$. $f'$ skifter fra negativ til positiv, så det er et bunnpunkt.<br><br><strong>Svar:</strong> En parabel-skisse som passerer origo $(0, 0)$, har bunnpunkt ved en x-koordinat på 2 (f.eks. $(2, -4)$), og stiger opp igjen gjennom punktet $(4, 0)$."
                         ],
                         "starter": ""
                     }
@@ -5375,7 +5375,7 @@ export const programmeringData = [
         "fasit": null,
         "fasitSteg": [
             "<strong>a)</strong><br>Vilkåret <code>18 >= 18</code> er sant, så <code>Myndig</code> skrives ut. Deretter skrives <code>Ferdig</code> uansett.<br><br><strong>Svar:</strong><br><pre class=\"prog-code\"><code>Myndig<br>Ferdig</code></pre>",
-            "<strong>b)</strong><br><pre class=\"prog-code\"><code>temperatur = -3<br>if temperatur &lt; 0:<br>    print(\"Frost\")</code></pre><br><br><strong>Svar:</strong> Programmet skriver <code>Frost</code> fordi $-3 < 0$."
+            "<strong>b)</strong><br><pre class=\"prog-code\"><code>temperatur = -3<br>if temperatur &lt; 0:<br>    print(\"Frost\")</code></pre><br><br><strong>Svar:</strong> Programmet skriver <code>Frost</code> fordi $-3\\lt 0$."
         ],
         "starter": "alder = 18\nif alder >= 18:\n    print(\"Myndig\")\nprint(\"Ferdig\")"
     },

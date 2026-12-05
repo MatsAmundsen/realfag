@@ -167,7 +167,7 @@ const dk7D: Delkapittel = {
       "$150^\\circ$: $\\sin=\\dfrac12$, $\\cos=-\\dfrac{\\sqrt3}{2}$, $\\tan=-\\dfrac{\\sqrt3}{3}$",
     ]),
     o("7.30", "Vinkelen $v$ er stump, og $\\sin v=\\dfrac35$. Finn $\\cos v$ og $\\tan v$ eksakt.", "Punktet $(\\cos v,\\sin v)$ ligger på enhetssirkelen, så $\\cos^2v+\\sin^2v=1$.", [
-      "$\\cos^2v=1-\\dfrac9{25}=\\dfrac{16}{25}$. Siden $v$ er stump, er $\\cos v<0$: $\\cos v=-\\dfrac45$",
+      "$\\cos^2v=1-\\dfrac9{25}=\\dfrac{16}{25}$. Siden $v$ er stump, er $\\cos v\\lt 0$: $\\cos v=-\\dfrac45$",
       "$\\tan v=\\dfrac{\\sin v}{\\cos v}=-\\dfrac34$<br><strong>Svar:</strong> $\\cos v=-\\dfrac45$, $\\tan v=-\\dfrac34$",
     ]),
   ],
@@ -224,11 +224,11 @@ const dk7F: Delkapittel = {
       "$b=\\dfrac{8\\sin75^\\circ}{\\sin40^\\circ}\\approx 12{,}02$, $c=\\dfrac{8\\sin65^\\circ}{\\sin40^\\circ}\\approx 11{,}28$<br><strong>Svar:</strong> $C=65^\\circ$, $b\\approx12{,}0$, $c\\approx11{,}3$",
     ]),
     o("7.39", "I trekant $ABC$ er $a=12$, $b=9$ og $\\angle A=70^\\circ$. Finn $\\angle B$, $\\angle C$ og $c$. Forklar hvorfor det bare finnes én løsning.", "$\\sin B=\\dfrac{b\\sin A}{a}$.", [
-      "$\\sin B=\\dfrac{9\\sin70^\\circ}{12}$ gir $B\\approx 44{,}8^\\circ$. Den andre muligheten $180^\\circ-44{,}8^\\circ$ er for stor, fordi $A$ allerede er $70^\\circ$ (og $b<a$ betyr $B<A$).",
+      "$\\sin B=\\dfrac{9\\sin70^\\circ}{12}$ gir $B\\approx 44{,}8^\\circ$. Den andre muligheten $180^\\circ-44{,}8^\\circ$ er for stor, fordi $A$ allerede er $70^\\circ$ (og $b\\lt a$ betyr $B\\lt A$).",
       "$C\\approx 65{,}2^\\circ$, $c=\\dfrac{12\\sin C}{\\sin70^\\circ}\\approx 11{,}6$<br><strong>Svar:</strong> $B\\approx44{,}8^\\circ$, $C\\approx65{,}2^\\circ$, $c\\approx11{,}6$",
     ]),
     o("7.40", "I trekant $ABC$ er $\\angle A=35^\\circ$, $a=6$ og $b=9$. Vis at det finnes to trekanter, og finn $\\angle B$, $\\angle C$ og $c$ i begge.", "Høyden fra $C$ er $b\\sin A$. Sammenlign med $a$ og $b$.", [
-      "$b\\sin A=9\\sin35^\\circ\\approx 5{,}16$. Siden $5{,}16<6<9$, finnes to trekanter.",
+      "$b\\sin A=9\\sin35^\\circ\\approx 5{,}16$. Siden $5{,}16\\lt 6\\lt 9$, finnes to trekanter.",
       "$\\sin B=\\dfrac{9\\sin35^\\circ}{6}$ gir $B_1\\approx 59{,}4^\\circ$ eller $B_2\\approx 120{,}6^\\circ$",
       "Trekant 1: $C\\approx 85{,}6^\\circ$, $c\\approx 10{,}43$. Trekant 2: $C\\approx 24{,}4^\\circ$, $c\\approx 4{,}31$",
     ]),
@@ -254,7 +254,7 @@ const dk7G: Delkapittel = {
   quiz: [
     q("Cosinussetningen brukes når du kjenner", ["to vinkler og en side", "to sider og vinkelen mellom dem, eller tre sider", "bare én side", "en side og den motstående vinkelen"], 1, "SVS eller SSS."),
     q("$a^2=b^2+c^2-2bc\\cos A$ med $A=90^\\circ$ gir", ["$a^2=b^2+c^2$", "$a=b+c$", "$a^2=b^2-c^2$", "ingenting"], 0, "Pytagoras."),
-    q("Hvis $\\cos C<0$, er vinkel $C$", ["spiss", "rett", "stump", "null"], 2, "Cosinus er negativ for vinkler mellom $90^\\circ$ og $180^\\circ$."),
+    q("Hvis $\\cos C\\lt 0$, er vinkel $C$", ["spiss", "rett", "stump", "null"], 2, "Cosinus er negativ for vinkler mellom $90^\\circ$ og $180^\\circ$."),
   ],
   oppgaver: [
     o("7.45", "I trekant $ABC$ er $b=5$, $c=7$ og $\\angle A=60^\\circ$. Finn $a$ eksakt.", "$a^2=b^2+c^2-2bc\\cos A$, og $\\cos60^\\circ=\\dfrac12$.", [
@@ -280,7 +280,7 @@ const dk7G: Delkapittel = {
       "$B\\approx 86{,}5^\\circ$<br><strong>Svar:</strong> $c\\approx10{,}4$, $A\\approx45{,}5^\\circ$, $B\\approx86{,}5^\\circ$",
     ]),
     o("7.51", "En trekant har sider $6$, $8$ og $11$. Er trekanten spissvinklet, rettvinklet eller stumpvinklet?", "Se på fortegnet til $\\cos$ for vinkelen motsatt den lengste siden.", [
-      "$\\cos C=\\dfrac{36+64-121}{96}=-\\dfrac{21}{96}<0$, så $C\\approx 102{,}6^\\circ$<br><strong>Svar:</strong> stumpvinklet",
+      "$\\cos C=\\dfrac{36+64-121}{96}=-\\dfrac{21}{96}\\lt 0$, så $C\\approx 102{,}6^\\circ$<br><strong>Svar:</strong> stumpvinklet",
     ]),
   ],
 };
@@ -332,7 +332,7 @@ const dk7OP: Delkapittel = {
       "$h=1{,}7+30\\tan41^\\circ\\approx 27{,}8$ m<br><strong>Svar:</strong> ca. $27{,}8$ m",
     ]),
     o("7.OP7", "<em>Del 2 · med hjelpemidler</em><br><br>I trekant $ABC$ er $\\angle A=32^\\circ$, $a=9$ og $b=14$.<br><br><strong>a)</strong> Forklar hvorfor det finnes to trekanter.<br><br><strong>b)</strong> Finn $\\angle B$ og $c$ i begge tilfeller.", "Sammenlign $b\\sin A$ med $a$.", [
-      "<strong>a)</strong> $14\\sin32^\\circ\\approx 7{,}42<9<14$",
+      "<strong>a)</strong> $14\\sin32^\\circ\\approx 7{,}42\\lt 9\\lt 14$",
       "<strong>b)</strong> $B_1\\approx 55{,}5^\\circ$, $c_1\\approx 17{,}0$. $B_2\\approx 124{,}5^\\circ$, $c_2\\approx 6{,}78$",
     ]),
     o("7.OP8", "<em>Del 2 · med hjelpemidler</em><br><br>En trekantet tomt har to sider på $80$ m og $60$ m, og vinkelen mellom dem er $110^\\circ$.<br><br><strong>a)</strong> Finn lengden av den tredje siden.<br><br><strong>b)</strong> Finn arealet av tomten.<br><br><strong>c)</strong> Finn den minste vinkelen i tomten.", "Cosinussetningen.", [

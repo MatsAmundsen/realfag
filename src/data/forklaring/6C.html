@@ -51,7 +51,7 @@
   <figure class="fm-figur" id="fig-6C-1">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" role="img" aria-labelledby="t-6C-1 d-6C-1" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-6C-1">Modelleringsløpet</title>
-<desc id="d-6C-1">Et flytskjema med seks bokser i en sløyfe. Øverst fra venstre: Problem (en virkelig situasjon), Forenkle (gjør antakelser) og Modellere (lag en funksjon). En pil går ned til Løse (regn, bruk CAS), og videre mot venstre til Tolke (hva betyr svaret) og Vurdere (er det rimelig). Fra Vurdere går en stiplet pil tilbake til Forenkle merket «nei: juster modellen». Hvis modellen passer godt nok, går en pil ned til «ja: svar på problemet».</desc>
+<desc id="d-6C-1">Et flytskjema med seks bokser i en sløyfe. Øverst fra venstre: Problem (en virkelig situasjon), Forenkle (gjør antakelser) og Modellere (lag en funksjon). En pil går ned til Løse (regn, prøv, tegn), og videre mot venstre til Tolke (hva betyr svaret) og Vurdere (er det rimelig). Fra Vurdere går en stiplet pil tilbake til Forenkle merket «nei: juster modellen». Hvis modellen passer godt nok, går en pil ned til «ja: svar på problemet».</desc>
 <rect x="8" y="22" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
 <text x="81" y="48" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Problem</text>
 <text x="81" y="72" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">virkelig situasjon</text>
@@ -63,7 +63,7 @@
 <text x="399" y="72" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">lag en funksjon</text>
 <rect x="326" y="176" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
 <text x="399" y="202" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Løse</text>
-<text x="399" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">regn, bruk CAS</text>
+<text x="399" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">regn, prøv, tegn</text>
 <rect x="167" y="176" width="146" height="62" rx="8" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2"/>
 <text x="240" y="202" font-size="19" text-anchor="middle" fill="var(--fig-ink,#222)" font-weight="bold">Tolke</text>
 <text x="240" y="226" font-size="16" text-anchor="middle" fill="var(--fig-ink,#222)">hva betyr svaret?</text>
@@ -226,7 +226,7 @@
     <figcaption>Hagen har sidene x, x og 60 − 2x. Arealet A(x) = x(60 − 2x) er størst, 450 m², når x = 15 m.</figcaption>
   </figure>
   <h5>Når lønner det seg?</h5>
-  <p>To tilbud med fastpris og pris per enhet er to lineære modeller. Tilbudet med lavest fastpris er billigst ved lite bruk. Tilbudet med lavest enhetspris er billigst ved mye bruk. Skjæringspunktet mellom linjene viser hvor de koster like mye. Vi finner det ved å sette modellene lik hverandre, eller med <code>Skjæring</code> i GeoGebra.</p>
+  <p>To tilbud med fastpris og pris per enhet er to lineære modeller. Tilbudet med lavest fastpris er billigst ved lite bruk. Tilbudet med lavest enhetspris er billigst ved mye bruk. Skjæringspunktet mellom linjene viser hvor de koster like mye. Vi finner det ved å sette modellene lik hverandre, eller ved å tegne begge linjene og lese av.</p>
   <figure class="fm-figur" id="fig-6C-4">
 <svg class="fm-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-labelledby="t-6C-4 d-6C-4" style="max-width:100%;height:auto" font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif">
 <title id="t-6C-4">To mobilabonnementer: når lønner hvert seg</title>
@@ -298,7 +298,7 @@
     <figcaption>Ved 100 minutter koster begge abonnementene 200 kr. Ringer du mindre, er A billigst, ringer du mer, er B billigst.</figcaption>
   </figure>
   <h5>Et godt svar</h5>
-  <p>Avslutt hver deloppgave med en setning som svarer på det situasjonen spør om. Ta med enhet. Rund av slik at svaret gir mening: Antall lamper skal være et helt tall, og et folketall i millioner holder med to desimaler. Skriv hvilket verktøy du brukte i Del 2, for eksempel «Løst med CAS i GeoGebra».</p>
+  <p>Avslutt hver deloppgave med en setning som svarer på det situasjonen spør om. Ta med enhet. Rund av slik at svaret gir mening: Antall lamper skal være et helt tall, og et folketall i millioner holder med to desimaler. Skriv hvilket verktøy du brukte i Del 2, for eksempel «Løst ved prøving med kalkulator» eller «Løst med CAS i GeoGebra».</p>
 </section>
 
 <section class="brok-section" id="mpr-setninger">
@@ -367,9 +367,10 @@
   </div>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 2.</strong> <span class="brok-niva brok-niva-1">Grunnleggende</span> <em>Del 2 · med hjelpemidler.</em> En person får i seg $200$ mg koffein. Anta at $13\,\%$ av koffeinen i kroppen brytes ned hver time. Hvor mye er igjen etter $4$ timer, og når er det $50$ mg igjen?</p>
-    <p><em>Tenk slik:</em> Fast prosent nedgang gir vekstfaktor $1-0{,}13=0{,}87$.</p>
+    <p><em>Tenk slik:</em> Fast prosent nedgang gir vekstfaktor $1-0{,}13=0{,}87$. Likningen løser vi ved å prøve oss fram med kalkulatoren.</p>
     <div class="brok-math">$M(t)=200\cdot 0{,}87^t, \qquad M(4)=200\cdot 0{,}87^4\approx 114{,}6$</div>
-    <div class="brok-math">$200\cdot 0{,}87^t=50 \;\Rightarrow\; 0{,}87^t=0{,}25 \;\Rightarrow\; t\approx 9{,}95$</div>
+    <div class="brok-math">$200\cdot 0{,}87^t=50 \;\Rightarrow\; 0{,}87^t=0{,}25$</div>
+    <p>Prøving: $0{,}87^9\approx 0{,}286$ og $0{,}87^{10}\approx 0{,}248$. Svaret ligger like under $10$. Tideler: $0{,}87^{9{,}9}\approx 0{,}252$, så $t\approx 9{,}95$.</p>
     <p><strong>Svar:</strong> Etter $4$ timer er ca. $115$ mg igjen. Etter ca. $10$ timer er det $50$ mg igjen.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -390,10 +391,11 @@
   </div>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 5.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> En kopp te avkjøles i et rom. Temperaturen etter $t$ minutter er $T(t)=21+74\cdot 0{,}93^t$ grader. Hva er romtemperaturen og starttemperaturen? Finn temperaturen etter $10$ minutter, og når teen er $60\,^\circ$C.</p>
-    <p><em>Tenk slik:</em> Les av $R$ og $D_0$ i modellen. Bruk CAS til likningen.</p>
+    <p><em>Tenk slik:</em> Les av $R$ og $D_0$ i modellen. Likningen løser vi ved å prøve oss fram med kalkulatoren.</p>
     <div class="brok-math">$R=21, \qquad T(0)=21+74=95$</div>
     <div class="brok-math">$T(10)=21+74\cdot 0{,}93^{10}\approx 56{,}8$</div>
-    <div class="brok-math">$21+74\cdot 0{,}93^t=60 \;\Rightarrow\; 0{,}93^t=\dfrac{39}{74} \;\Rightarrow\; t\approx 8{,}83$</div>
+    <div class="brok-math">$21+74\cdot 0{,}93^t=60 \;\Rightarrow\; 0{,}93^t=\dfrac{39}{74}\approx 0{,}527$</div>
+    <p>Prøving: $0{,}93^8\approx 0{,}560$ og $0{,}93^9\approx 0{,}520$. Tideler: $0{,}93^{8{,}8}\approx 0{,}528$ og $0{,}93^{8{,}9}\approx 0{,}524$, så $t\approx 8{,}8$.</p>
     <p><strong>Svar:</strong> Rommet holder $21\,^\circ$C, og teen starter på $95\,^\circ$C. Etter $10$ minutter er den ca. $56{,}8\,^\circ$C, og den er $60\,^\circ$C etter knapt $9$ minutter.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -433,6 +435,7 @@
     <div class="brok-math">Avvik for $T-20$: $-0{,}79,\;\; 0{,}06,\;\; 0{,}34,\;\; 0{,}24,\;\; 0{,}17,\;\; -0{,}23$</div>
     <div class="brok-math">$20+65{,}79\cdot 0{,}9406^t=25 \;\Rightarrow\; t\approx 42{,}1$</div>
     <p>Avvikene er under en grad og uten tydelig mønster, så modellen passer godt. Forskjellen til rommet minker med ca. $5{,}9\,\%$ per minutt. Svaret for $25\,^\circ$C er ekstrapolering, fordi målingene stopper etter $25$ minutter.</p>
+    <p><em>Uten GeoGebra:</em> Lag modellen gjennom det første og det siste punktet for $T-20$: $D(t)=65\cdot b^t$ med $b=\left(\dfrac{14}{65}\right)^{1/25}\approx 0{,}9404$. Da er $T(t)\approx 20+65\cdot 0{,}9404^t$. Prøving gir $T(41)\approx 25{,}2$ og $T(42)\approx 24{,}9$, altså ca. $42$ minutter, som med regresjonen.</p>
     <p><strong>Svar:</strong> $T(t)\approx 20+65{,}8\cdot 0{,}941^t$. Ifølge modellen er kakaoen $25\,^\circ$C etter ca. $42$ minutter.</p>
   </div>
   <div class="brok-box brok-box-example">
@@ -481,6 +484,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Velg metoder som går for hånd: toppunkt med $x=-\frac{b}{2a}$ eller midt mellom nullpunktene, skjæringspunkt ved å sette modellene lik hverandre, og halveringer eller doblinger når tallene tillater det, som i eksempel 7.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Skjæringspunkter mellom linjer og toppunkter finner du ved regning. Eksponentielle likninger løser du ved å prøve deg fram med kalkulatoren, som i eksempel 2 og 5. Avkjølingsmodeller kan du lage fra to målinger, som i eksempel 7.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> I GeoGebra kan du løse alle spørsmålene i dette delkapitlet med disse kommandoene:</p>
   <ul class="brok-list">
     <li><code>A(x)=1.10x+49</code>, <code>B(x)=1.45x</code> og <code>Skjæring(A, B)</code> gir punktet $(140,\;203)$.</li>
@@ -560,6 +564,13 @@ print(round(t, 2), round(T, 2))
         <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.19">Oppgave 6.19</a></td><td>Sammenligne to abonnementer</td></tr>
         <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.20">Oppgave 6.20</a></td><td>Nedbrytning av et legemiddel</td></tr>
         <tr><td><a href="/oppgaver/kap6/6C#oppgave-6.21">Oppgave 6.21</a></td><td>Regresjon, interpolering og gyldighetsområde</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.1">Ekstraøving 1 (6C.1)</a></td><td>Del 2: Lineær mot eksponentiell vekst</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.2">Ekstraøving 2 (6C.2)</a></td><td>Del 1: Steinkast: toppunkt og gyldighetsområde</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.3">Ekstraøving 3 (6C.3)</a></td><td>Del 1: Når lønner rabattkortet seg?</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.4">Ekstraøving 4 (6C.4)</a></td><td>Del 2: Inntektsmodell fra prisdata</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.5">Ekstraøving 5 (6C.5)</a></td><td>Del 1: Når lønner utleie A seg?</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.6">Ekstraøving 6 (6C.6)</a></td><td>Del 1: Avkjøling av grøt</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6C#oppgave-6C.7">Ekstraøving 7 (6C.7)</a></td><td>Del 1: Billettpris som gir størst inntekt</td></tr>
       </tbody>
     </table>
   </div>

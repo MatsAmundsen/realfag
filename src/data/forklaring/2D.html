@@ -233,11 +233,11 @@
     <p><strong>Svar:</strong> $(x+2)(2x-3)$</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Faktoriser $x^4-13x^2+36$ fullstendig, og kontroller med CAS.</p>
+    <p><strong>Eksempel 9.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> Faktoriser $x^4-13x^2+36$ fullstendig, og kontroller svaret.</p>
     <p><em>Tenk slik:</em> Uttrykket har bare $x^4$, $x^2$ og et tall. Skriv $u=x^2$, så får du et andregradsuttrykk i $u$.</p>
     <div class="brok-math">$u^2-13u+36=(u-4)(u-9) \qquad -4\cdot(-9)=36,\ \ -4+(-9)=-13$</div>
     <div class="brok-math">$x^4-13x^2+36=(x^2-4)(x^2-9)=(x+2)(x-2)(x+3)(x-3)$</div>
-    <p>I GeoGebra CAS gir <code>Faktoriser(x^4-13x^2+36)</code> de samme fire faktorene, eventuelt i en annen rekkefølge. Kontroll med $x=1$: $1-13+36=24$ og $3\cdot(-1)\cdot 4\cdot(-2)=24$.</p>
+    <p>Kontroll med $x=1$: $1-13+36=24$ og $3\cdot(-1)\cdot 4\cdot(-2)=24$.</p>
     <p><strong>Svar:</strong> $(x+2)(x-2)(x+3)(x-3)$</p>
   </div>
 </section>
@@ -284,6 +284,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Skriv hvilken metode du bruker, for eksempel «sum og produkt: $-5\cdot 4=-20$ og $-5+4=-1$». Kontroller ved å gange ut. Tallene i Del 1 er valgt slik at sum og produkt, kvadratsetningene eller fullføring av kvadratet går greit for hånd.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Faktorisering gjør du for hånd: felles faktor, kvadratsetningene, to tall med riktig sum og produkt, eller fullstendige kvadraters metode. Kontroller ved å gange ut, eller ved å sette inn et tall.</p>
   <p><strong>Del 2: GeoGebra CAS.</strong></p>
   <ul class="brok-list">
     <li><code>Faktoriser(x^2-x-20)</code> gir $(x-5)(x+4)$.</li>
@@ -367,7 +368,7 @@ print(factor(x**2 + 6*x + 4, extension=sqrt(5)))  # (x - sqrt(5) + 3)*(x + sqrt(
         <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.50">Ekstraøving 6 (2.50)</a></td><td>Velg metode selv</td></tr>
         <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.30">Ekstraøving 7 (2.30)</a></td><td>Fullføre kvadratet og konjugatsetningen</td></tr>
         <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.31">Ekstraøving 8 (2.31)</a></td><td>Skrive på formen $a(x+p)^2+q$</td></tr>
-        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.36">Ekstraøving 9 (2.36)</a></td><td>CAS: Faktoriser og IFaktoriser</td></tr>
+        <tr><td><a href="/oppgaver/kap2/2D#oppgave-2.36">Ekstraøving 9 (2.36)</a></td><td>Faktorisering for hånd og med fullstendige kvadrater</td></tr>
         <tr><td><a href="/oppgaver/kap2/2OP#oppgave-2.OP7">Øveprøve 2.OP7</a></td><td>Fullstendig kvadrat, uten hjelpemidler</td></tr>
       </tbody>
     </table>

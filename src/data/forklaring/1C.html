@@ -315,10 +315,10 @@
     <p><strong>Svar:</strong> $\dfrac{1}{8}$.</p>
   </div>
   <div class="brok-box brok-box-example">
-    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Forkort $\dfrac{1001}{1287}$ så langt det går. Bruk Euklids algoritme, og kontroller med CAS.</p>
+    <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-2">Middels</span> <em>Del 2 · med hjelpemidler.</em> Forkort $\dfrac{1001}{1287}$ så langt det går. Bruk Euklids algoritme, og kontroller med primtallsfaktorisering.</p>
     <p><em>Tenk slik:</em> Det er ikke lett å se felles faktorer i så store tall. Euklids algoritme gir SFF uten at vi faktoriserer.</p>
     <div class="brok-math">$1287=1\cdot 1001+286\qquad 1001=3\cdot 286+143\qquad 286=2\cdot 143+0$</div>
-    <p>SFF er $143$. Da er $1001:143=7$ og $1287:143=9$. CAS gir <code>SFD(1001,1287)</code> $=143$ og <code>1001/1287</code> $=\dfrac{7}{9}$. Faktoriseringene $1001=7\cdot 11\cdot 13$ og $1287=3^2\cdot 11\cdot 13$ viser det samme, for $11\cdot 13=143$.</p>
+    <p>SFF er $143$. Da er $1001:143=7$ og $1287:143=9$. Faktoriseringene $1001=7\cdot 11\cdot 13$ og $1287=3^2\cdot 11\cdot 13$ viser det samme, for $11\cdot 13=143$.</p>
     <p><strong>Svar:</strong> $\dfrac{1001}{1287}=\dfrac{7}{9}$.</p>
   </div>
   <h5 class="brok-flere">Krevende eksempler</h5>
@@ -392,6 +392,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Brøkregning er en av de vanligste Del 1-ferdighetene, som i eksempel 3, 6 og 9. Velg MFM som fellesnevner, forkort på kryss ved ganging, og gjør et overslag med desimaltall til slutt.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> SFF og MFM finner du med primtallsfaktorisering eller Euklids algoritme, som i eksempel 7. Brøkregning gjør du for hånd. Kalkulatoren kan kontrollere svaret som desimaltall, men svaret skal stå som forkortet brøk.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> GeoGebra CAS regner eksakt med brøker og gir alltid svaret forkortet så langt det går, som i eksempel 7.</p>
   <ul class="brok-list">
     <li><code>3/10+4/15</code> gir $\dfrac{17}{30}$.</li>

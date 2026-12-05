@@ -278,6 +278,12 @@
     <figcaption>Modellen h(t) = −4,9t² + 14t + 1,5 gjelder bare fra kastet til ballen treffer bakken: D_h = [0, 2,96].</figcaption>
   </figure>
   <p>Ofte bygger modellen på målinger i et bestemt område. Å bruke modellen inne i dette området kalles <strong>interpolering</strong>. Å bruke den utenfor kalles <strong>ekstrapolering</strong>. Ekstrapolering er mer usikkert, fordi vi ikke vet om sammenhengen fortsetter på samme måte. Jo lenger ut vi går, jo større blir usikkerheten.</p>
+  <h5>Løse $a\cdot b^x=c$ uten digitale verktøy</h5>
+  <p>Når vi skal finne når en eksponentiell modell når en bestemt verdi, prøver vi oss fram med kalkulatoren. Vi regner ut modellen for hele verdier av $x$ til vi finner to som ligger på hver sin side av målet. Deretter prøver vi tideler mellom dem. Skal svaret være et helt antall år, holder det første steget.</p>
+  <p>Et beløp på $5000$ kr vokser med $6\,\%$ per år. Når har det passert $8000$ kr?</p>
+  <div class="brok-math">$5000\cdot 1{,}06^x=8000\;\Rightarrow\;1{,}06^x=1{,}6$</div>
+  <div class="brok-math">$1{,}06^8\approx 1{,}594\lt 1{,}6\qquad 1{,}06^9\approx 1{,}689\gt 1{,}6$</div>
+  <p>Beløpet passerer $8000$ kr i løpet av det niende året. Tideler gir $1{,}06^{8{,}0}\approx 1{,}594$ og $1{,}06^{8{,}1}\approx 1{,}603$, så $x\approx 8{,}1$. Et Python-program med en <code>while</code>-løkke gjør den samme prøvingen, se seksjon 8.</p>
 </section>
 
 <section class="brok-section" id="mmo-setninger">
@@ -411,10 +417,10 @@
   <h5 class="brok-flere">Flere eksempler, fra grunnleggende til krevende</h5>
   <div class="brok-box brok-box-example">
     <p><strong>Eksempel 7.</strong> <span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2 · med hjelpemidler.</em> En leilighet ble kjøpt i starten av 2020 for $3{,}2$ millioner kroner. Anta at verdien stiger med $4{,}5\,\%$ per år. Når passerer verdien $5$ millioner kroner? Drøft om modellen er rimelig.</p>
-    <p><em>Tenk slik:</em> La $x$ være antall år etter starten av 2020. Sett opp likningen og løs den med CAS eller graf.</p>
+    <p><em>Tenk slik:</em> La $x$ være antall år etter starten av 2020. Sett opp likningen og prøv deg fram med kalkulatoren.</p>
     <div class="brok-math">$V(x)=3{,}2\cdot 1{,}045^x$</div>
-    <div class="brok-math">$3{,}2\cdot 1{,}045^x=5 \;\Rightarrow\; 1{,}045^x=1{,}5625 \;\Rightarrow\; x\approx 10{,}14$</div>
-    <p>Kontroll: $V(10)\approx 4{,}97$ og $V(11)\approx 5{,}19$. Svaret ligger mellom dem.</p>
+    <div class="brok-math">$3{,}2\cdot 1{,}045^x=5 \;\Rightarrow\; 1{,}045^x=1{,}5625$</div>
+    <p>Prøving med hele år: $1{,}045^{10}\approx 1{,}553$ er for lite og $1{,}045^{11}\approx 1{,}623$ er for mye. Det betyr $V(10)\approx 4{,}97$ og $V(11)\approx 5{,}19$. Med tideler er $1{,}045^{10{,}1}\approx 1{,}560$ og $1{,}045^{10{,}2}\approx 1{,}567$, så $x\approx 10{,}1$.</p>
     <p>Modellen bygger på at prisen stiger like mange prosent hvert år. Boligpriser svinger med renter og økonomi, så modellen gir bare et grovt anslag. Ti år fram er langt å ekstrapolere.</p>
     <p><strong>Svar:</strong> Etter ca. $10{,}1$ år, altså tidlig i 2030. Svaret er usikkert fordi veksten neppe er helt jevn.</p>
   </div>
@@ -472,6 +478,7 @@
     <h4>Med digitale verktøy</h4>
   </div>
   <p><strong>Del 1 (uten hjelpemidler).</strong> Du må kunne velge modelltype, sette opp modellen og regne enkle verdier for hånd, som i eksempel 4, 5 og 9. Velg tall som går opp, og bruk differanser og forhold.</p>
+  <p><strong>Del 2 uten GeoGebra.</strong> Likninger som $3{,}2\cdot 1{,}045^x=5$ løser du ved å prøve deg fram med kalkulatoren, som i eksempel 7. Regn ut verdier for hele $x$ til du har to verdier på hver sin side av svaret. Snevre deretter inn med tideler. Dette er metoden når du ikke har digitale verktøy.</p>
   <p><strong>Del 2 (med hjelpemidler).</strong> Bruk GeoGebra til likninger som ikke kan løses enkelt for hånd, og til å tegne modellen bare i gyldighetsområdet.</p>
   <ul class="brok-list">
     <li><code>V(x):=240000*0.85^x</code> i CAS og deretter <code>NLøs(V(x)=100000)</code> gir $x\approx 5{,}39$. Verdien er under $100\,000$ kr etter $6$ hele år.</li>
@@ -551,6 +558,13 @@ print(x, round(V))
         <tr><td><a href="/oppgaver/kap6/6A#oppgave-6.6">Oppgave 6.6</a></td><td>Potensmodell og forskjellen fra eksponentiell</td></tr>
         <tr><td><a href="/oppgaver/kap6/6A#oppgave-6.7">Oppgave 6.7</a></td><td>Ekstrapolering langt fram i tid</td></tr>
         <tr><td><a href="/oppgaver/kap6/6A#oppgave-6.8">Oppgave 6.8</a></td><td>Rente og doblingstid</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.1">Ekstraøving 1 (6A.1)</a></td><td>Del 1: Koble situasjoner til grafer</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.2">Ekstraøving 2 (6A.2)</a></td><td>Del 1: Velg modelltype fra tabeller</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.3">Ekstraøving 3 (6A.3)</a></td><td>Del 1: Tolke en lineær lademodell og gyldighetsområde</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.4">Ekstraøving 4 (6A.4)</a></td><td>Del 2: Vekstfaktor fra to år og ekstrapolering</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.5">Ekstraøving 5 (6A.5)</a></td><td>Del 1: Lineær og eksponentiell modell fra tekst</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.6">Ekstraøving 6 (6A.6)</a></td><td>Del 2: Legemiddel i kroppen, prøving og Python</td></tr>
+        <tr><td><a href="/oppgaver/kap6/6A#oppgave-6A.7">Ekstraøving 7 (6A.7)</a></td><td>Del 1: Eksponentiell eller lineær modell fra to målinger</td></tr>
       </tbody>
     </table>
   </div>
