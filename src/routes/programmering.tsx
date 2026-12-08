@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { programmeringData } from "@/data/content";
 import { PY_GRUPPER, PY_KOMMANDOARK } from "@/data/python-pakke";
+import { PY_FOR_DU_LEVERER } from "@/data/for-du-leverer";
 import { TaskCard } from "@/components/TaskCard";
 import { KatexHtml } from "@/components/KatexHtml";
 import { seoHead } from "@/lib/seo";
@@ -65,11 +66,13 @@ function ProgrammeringPage() {
         </p>
         <nav className="py-meny" aria-label="Oppgavetyper i Python til prøven">
           <a href="#py-kommandoark">Kommandoark</a>
+          <a href="#py-lever-python">Før du leverer</a>
           {PY_GRUPPER.map((g) => (
             <a key={g.id} href={`#${g.id}`}>{g.tittel}</a>
           ))}
         </nav>
         <KatexHtml html={PY_KOMMANDOARK} className="py-ark-wrap" />
+        <KatexHtml html={PY_FOR_DU_LEVERER} className="py-ark-wrap py-lever" />
         {PY_GRUPPER.map((g) => (
           <section key={g.id} className="py-gruppe" aria-labelledby={g.id}>
             <h3 id={g.id}>{g.tittel}</h3>

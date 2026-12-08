@@ -3,7 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { fagsok as fagsok1T } from "@/data/content";
 import { fagsok1P } from "@/data/1p";
-import { countSubchapter, isOvingDelkap } from "@/lib/progress";
+import { countSubchapter, isOvingDelkap, ovingNavn } from "@/lib/progress";
 import { useProgressStore } from "@/lib/progress-store";
 
 /**
@@ -34,7 +34,7 @@ export function MobilDelkapNav({ kapId, subId, fag = "1T" }: { kapId: string; su
 
   if (!kap || kap.delkapitler.length === 0) return null;
   const current = kap.delkapitler.find((d) => d.id === subId);
-  const currentTitle = current ? (isOvingDelkap(current) ? "Øveprøve" : current.tittel) : "Velg delkapittel";
+  const currentTitle = current ? (isOvingDelkap(current) ? ovingNavn(current) : current.tittel) : "Velg delkapittel";
   const ove = kap.delkapitler.find((d) => isOvingDelkap(d));
 
   return (
@@ -83,7 +83,7 @@ export function MobilDelkapNav({ kapId, subId, fag = "1T" }: { kapId: string; su
               aria-current={dk.id === subId ? "page" : undefined}
               className={`subchapter-btn${dk.id === subId ? " active" : ""}${oving ? " is-oveprove" : ""}`}
             >
-              <span className="subchapter-btn-title">{oving ? "Øveprøve" : dk.tittel}</span>
+              <span className="subchapter-btn-title">{oving ? ovingNavn(dk) : dk.tittel}</span>
               <span className={`subchapter-btn-meta${sub.pct === 100 ? " is-complete" : ""}`}>
                 {sub.done}/{sub.total}
               </span>

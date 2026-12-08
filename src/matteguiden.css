@@ -6170,3 +6170,26 @@ h5.brok-flere { margin-top: 1.6rem; }
 .py-metode li { margin: 0.3rem 0; }
 .py-gruppe-besk { color: var(--text-muted); margin: 0 0 1rem; }
 .py-gruppe .task-card { margin-bottom: 1.2rem; }
+
+/* ============================================================
+   «FØR DU LEVERER»-SJEKKLISTE (fase 5)
+   Markup: <aside class="slik-gjor-du for-du-leverer"> med .slik-head, én .slik-del og <ul class="lever-liste">.
+   Arver «Slik gjør du»-boksen og skiller seg ut med grønn aksentfarge. Bare temavariabler: mørk og lys modus.
+   ============================================================ */
+.lever-gruppe { margin: 1.4rem 0; scroll-margin-top: 5rem; }
+.lever-gruppe > .for-du-leverer, .py-lever .for-du-leverer { scroll-margin-top: calc(var(--mg-nav-h, 4rem) + 1rem); }
+.for-du-leverer { border-color: color-mix(in srgb, var(--accent) 45%, var(--border-hover)); }
+.for-du-leverer .slik-head { background: var(--accent-subtle); border-bottom-color: color-mix(in srgb, var(--accent) 35%, var(--border-hover)); }
+.for-du-leverer .slik-merke { background: var(--accent); color: #04261a; }
+[data-theme="light"] .for-du-leverer .slik-merke { color: #fff; }
+.lever-liste { list-style: none; padding-left: 0 !important; margin: 0.4rem 0 0.2rem !important; }
+.lever-liste li { margin-bottom: 0.35rem; }
+.lever-liste label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer; line-height: 1.55; }
+.lever-liste input[type="checkbox"] {
+    flex: 0 0 auto; width: 1.05rem; height: 1.05rem; margin: 0.22rem 0 0; accent-color: var(--accent); cursor: pointer;
+}
+.lever-liste input[type="checkbox"]:checked + span { color: var(--text-muted); }
+.for-du-leverer .slik-notat a { color: var(--text-main); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+@media print {
+    .for-du-leverer { break-inside: avoid; }
+}

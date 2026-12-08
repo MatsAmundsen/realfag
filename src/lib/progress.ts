@@ -137,6 +137,11 @@ export function isOvingDelkap(dk: { id: string; tittel?: string }) {
   return dk.id.endsWith("OP") || (dk.tittel || "").toLowerCase().includes("øveprøve");
 }
 
+/** Navnet en øveprøve vises med. De blandede Del 1-prøvene (kap. 4, fase 5) har eget navn, de andre heter «Øveprøve». */
+export function ovingNavn(dk: { id: string; tittel?: string }) {
+  return /Del 1-prøve/.test(dk.tittel || "") ? (dk.tittel as string) : "Øveprøve";
+}
+
 export type ChapterLike = {
   id: string;
   delkapitler: { id: string; tittel?: string; oppgaver: { id: string }[] }[];

@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CoverImage } from "../components/CoverImage";
 import { CHAPTER_META, fagsok, videosForSub } from "@/data/content";
-import { countChapter, isOvingDelkap } from "@/lib/progress";
+import { countChapter, isOvingDelkap, ovingNavn } from "@/lib/progress";
 import { useProgressStore } from "@/lib/progress-store";
 import { seoHead } from "@/lib/seo";
 
@@ -48,7 +48,7 @@ function OppgaverIndex() {
                     params={{ kapId: kap.id, subId: dk.id }}
                     className={`sub-tile${isOvingDelkap(dk) ? " ove" : ""}`}
                   >
-                    <strong>{isOvingDelkap(dk) ? "Øveprøve" : dk.tittel}</strong>
+                    <strong>{isOvingDelkap(dk) ? ovingNavn(dk) : dk.tittel}</strong>
                     <span>
                       {dk.oppgaver.length} oppgaver
                       {dk.quiz?.length ? " · quiz" : ""}

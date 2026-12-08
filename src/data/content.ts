@@ -14,6 +14,8 @@ import { KAP3_OVEPROVE } from "./kap3-oveprove";
 import { KAP4_OVEPROVE } from "./kap4-oveprove";
 import { KAP4_QUIZ } from "./kap4-quiz";
 import { EKSTRA_QUIZ } from "./quiz-ekstra";
+import { FEIL_QUIZ } from "./quiz-feil";
+import { DEL1_PROVE_A, DEL1_PROVE_B } from "./del1-prover";
 import { KAP5 } from "./kap5";
 import { KAP6 } from "./kap6";
 import { KAP6_EXTRA } from "./kap6-extra";
@@ -76,7 +78,7 @@ function withExtras(dk: Delkapittel): Delkapittel {
   return {
     ...dk,
     tittel: SUB_TITLES[dk.id] || dk.tittel,
-    quiz: [...(baseQuiz ?? []), ...(extraQuiz ?? []), ...(EKSTRA_QUIZ[dk.id] ?? [])],
+    quiz: [...(baseQuiz ?? []), ...(extraQuiz ?? []), ...(EKSTRA_QUIZ[dk.id] ?? []), ...(FEIL_QUIZ[dk.id] ?? [])],
     oppgaver: [
       ...dk.oppgaver.map(attachFigure).map((op) => medSettNiva(dk.id, op)),
       ...extraList.map((op, i, arr) => {
@@ -98,7 +100,8 @@ export const fagsokRaw = (rawFagsok as Kapittel[]).map((kap) => {
     return { ...kap, delkapitler: [...delkapitler, withExtras(KAP3_OVEPROVE)] };
   }
   if (kap.id === "kap4") {
-    return { ...kap, delkapitler: [...delkapitler, withExtras(KAP4_OVEPROVE)] };
+    // Etter øveprøven i kap. 4: to blandede Del 1-prøver i kap. 1–4 (fase 5).
+    return { ...kap, delkapitler: [...delkapitler, withExtras(KAP4_OVEPROVE), withExtras(DEL1_PROVE_A), withExtras(DEL1_PROVE_B)] };
   }
   return { ...kap, delkapitler };
 });

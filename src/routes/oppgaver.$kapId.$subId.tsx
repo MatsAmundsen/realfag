@@ -12,7 +12,7 @@ import { SummaryView } from "@/components/SummaryView";
 import { QuizOverlay } from "@/components/QuizOverlay";
 import { PrereqMini } from "@/components/PrereqMini";
 import { PREREQS } from "@/data/mindmap";
-import { countSubchapter, isOvingDelkap } from "@/lib/progress";
+import { countSubchapter, isOvingDelkap, ovingNavn } from "@/lib/progress";
 import { harForklaring } from "@/data/forklaring";
 import { learningResource, seoHead } from "@/lib/seo";
 import { temaForDelkapittel } from "@/data/temaer";
@@ -156,7 +156,7 @@ function SubchapterPage() {
         <div className="sub-progress-strip">
           <div>
             <h1 className="crumb sub-h1">
-              {kap.tittel} · {oving ? "Øveprøve" : dk.tittel}
+              {kap.tittel} · {oving ? ovingNavn(dk) : dk.tittel}
             </h1>
             <div className="sub-progress-copy">
               {sub.done} av {sub.total} merket ferdig
@@ -174,6 +174,7 @@ function SubchapterPage() {
             kapTittel={kap.tittel}
             oppgaver={dk.oppgaver}
             proveKey={`ove/${subId}`}
+            proveTittel={ovingNavn(dk)}
             hideTierBadge
           >
             {subNav}
