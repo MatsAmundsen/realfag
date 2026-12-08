@@ -65,6 +65,8 @@ function SubchapterPage() {
   }, [kapId, subId]);
 
   const oving = dk ? isOvingDelkap(dk) : false;
+  // Nivået til oppgaver uten eget nivå regnes fra plasseringen blant oppgavene som ikke er lagt til med eget nivå.
+  const posListe = dk ? dk.oppgaver.filter((o) => !o.utenforPosisjon) : [];
   const tema = !oving ? temaForDelkapittel(subId) : undefined;
 
   // Lenker fra temasidene kan åpne quizen direkte med #quiz.
@@ -210,14 +212,14 @@ function SubchapterPage() {
             {isSummary ? (
               <SummaryView items={dk.oppgaver} kapId={kapId} subId={subId} />
             ) : (
-              dk.oppgaver.map((o, i) => (
+              dk.oppgaver.map((o) => (
                 <div key={o.id} className="prove-oppgave">
                   <TaskCard
                     oppgave={o}
                     kapId={kapId}
                     subId={subId}
-                    index={i}
-                    total={dk.oppgaver.length}
+                    index={posListe.indexOf(o)}
+                    total={posListe.length}
                     mode="ove"
                     locked={false}
                     reveal={false}

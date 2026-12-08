@@ -7,6 +7,7 @@ import { EXTRA_1D, EXTRA_1D_QUIZ } from "./extra-1d";
 import { EKSTRA_KAP1_4 } from "./extra-kap1-4";
 import { EKSTRA_KAP5_7 } from "./extra-kap5-7";
 import { SLIK_EKSTRA } from "./extra-slik-gjor-du";
+import { GRADERT_EKSTRA, medSettNiva } from "./graderte-sett";
 import { TASK_FIGURES, TASK_FASIT_FIGURES, TASK_FIGURE_REQUIRES } from "./task-figures";
 import { FIGURE_REPLACES_IMAGE } from "./kap2-figures";
 import { KAP3_OVEPROVE } from "./kap3-oveprove";
@@ -69,7 +70,7 @@ function attachFigure(op: Oppgave): Oppgave {
 }
 
 function withExtras(dk: Delkapittel): Delkapittel {
-  const extraList = [...(EXTRA[dk.id] || []), ...(MORE23[dk.id] || []), ...(KAP2_NYE[dk.id] || []), ...(EXTRA_1D[dk.id] || []), ...(KAP6_EXTRA[dk.id] || []), ...(EKSTRA_KAP1_4[dk.id] || []), ...(EKSTRA_KAP5_7[dk.id] || []), ...(SLIK_EKSTRA[dk.id] || [])];
+  const extraList = [...(EXTRA[dk.id] || []), ...(MORE23[dk.id] || []), ...(KAP2_NYE[dk.id] || []), ...(EXTRA_1D[dk.id] || []), ...(KAP6_EXTRA[dk.id] || []), ...(EKSTRA_KAP1_4[dk.id] || []), ...(EKSTRA_KAP5_7[dk.id] || []), ...(SLIK_EKSTRA[dk.id] || []), ...(GRADERT_EKSTRA[dk.id] || [])];
   const baseQuiz = KAP4_QUIZ[dk.id] ?? dk.quiz;
   const extraQuiz = dk.id === "1D" ? EXTRA_1D_QUIZ : undefined;
   return {
@@ -77,7 +78,7 @@ function withExtras(dk: Delkapittel): Delkapittel {
     tittel: SUB_TITLES[dk.id] || dk.tittel,
     quiz: [...(baseQuiz ?? []), ...(extraQuiz ?? []), ...(EKSTRA_QUIZ[dk.id] ?? [])],
     oppgaver: [
-      ...dk.oppgaver.map(attachFigure),
+      ...dk.oppgaver.map(attachFigure).map((op) => medSettNiva(dk.id, op)),
       ...extraList.map((op, i, arr) => {
         const withFig = attachFigure(op);
         if (/^\d+\.\d+$/.test(withFig.id) && withFig.id.startsWith("1.")) return withFig;
@@ -86,7 +87,7 @@ function withExtras(dk: Delkapittel): Delkapittel {
         }
         const n = arr.slice(0, i + 1).filter((x) => !/^\d+\.\d+$/.test(x.id)).length;
         return { ...withFig, tittel: `Ekstraøving ${n}` } as Oppgave;
-      }),
+      }).map((op) => medSettNiva(dk.id, op)),
     ] as Oppgave[],
   };
 }
@@ -117,7 +118,7 @@ export const fagstoff = (rawFagstoff as Fagstoff[]).map((f) => {
   if (inline[f.id]) return { ...f, html: inline[f.id], src: undefined };
   return f;
 });
-export const programmeringData = rawProg as Oppgave[];
+export const programmeringData = (rawProg as Oppgave[]).map((op) => medSettNiva("prog", op));
 
 export const CHAPTER_META: Record<
   string,
