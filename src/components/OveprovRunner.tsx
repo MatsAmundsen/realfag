@@ -32,6 +32,7 @@ export function OveprovRunner({
   kapTittel,
   oppgaver,
   proveKey,
+  proveTittel = "Øveprøve",
   hideTierBadge,
   visTittel,
   children,
@@ -43,6 +44,8 @@ export function OveprovRunner({
   oppgaver: Oppgave[];
   /** Levering lagres som et forsøk under denne nøkkelen (1T: `ove/3OP`, 1P: `ove/p1kap3/P3OP`). */
   proveKey: string;
+  /** Overskriften i banneret (de blandede Del 1-prøvene har eget navn). */
+  proveTittel?: string;
   hideTierBadge: boolean;
   /** Gir kortets tittel til eleven (1P skjuler den interne id-en). */
   visTittel?: (o: Oppgave) => string;
@@ -186,7 +189,7 @@ export function OveprovRunner({
     <>
       <div className="ove-banner">
         <div>
-          <h2>Øveprøve</h2>
+          <h2>{proveTittel}</h2>
           <p>
             {mode === "prove"
               ? "Prøvemodus er på. Ingen hint, og løsningen vises først når du leverer — slik det er på en kapittelprøve."

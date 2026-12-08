@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ChevronDown, House } from "lucide-react";
 import { fagsok as fagsok1T, CHAPTER_META as CHAPTER_META_1T } from "@/data/content";
 import { fagsok1P, CHAPTER_META_1P } from "@/data/1p";
-import { countChapter, countSubchapter, isOvingDelkap } from "@/lib/progress";
+import { countChapter, countSubchapter, isOvingDelkap, ovingNavn } from "@/lib/progress";
 import { useProgressStore } from "@/lib/progress-store";
 import { useEffect, useState } from "react";
 
@@ -88,8 +88,8 @@ export function ChapterSidebar({ kapId, subId, fag = "1T" }: { kapId?: string; s
                       params={{ kapId: kap.id, subId: dk.id }}
                       className={`subchapter-btn${dk.id === subId && kap.id === kapId ? " active" : ""}${isOvingDelkap(dk) ? " is-oveprove" : ""}`}
                     >
-                      <span className="subchapter-btn-title" title={isOvingDelkap(dk) ? "Øveprøve" : dk.tittel}>
-                        {isOvingDelkap(dk) ? "Øveprøve" : dk.tittel}
+                      <span className="subchapter-btn-title" title={isOvingDelkap(dk) ? ovingNavn(dk) : dk.tittel}>
+                        {isOvingDelkap(dk) ? ovingNavn(dk) : dk.tittel}
                       </span>
                       <span className={`subchapter-btn-meta${sub.pct === 100 ? " is-complete" : ""}`}>
                         {sub.done}/{sub.total}
