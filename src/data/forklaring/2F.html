@@ -386,6 +386,7 @@ print(n, s)</code></pre>
         <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap2/2F#oppgave-2.61">Oppgave 2.61</a> <span>Løkke som lager sekskanttall</span></li>
         <li><span class="brok-niva brok-niva-4">Nivå 4</span><a href="/oppgaver/kap2/2F#oppgave-2F-G4">Oppgave 2F-G4</a> <span>Løkke med <code>if</code> og <code>%</code>: spor, forklar og endre</span></li>
       </ul>
+      <p class="slik-notat">Mer trening i <a href="/programmering#python-til-proven">Python til prøven</a>: <a href="/programmering#py-sporing">Sporingstabell for løkker</a> og <a href="/programmering#py-utskrift">Hva skriver programmet ut?</a>, med kommandoark og oppgaver fra nivå 1 til prøvenivå.</p>
     </div>
   </aside>
   <aside class="slik-gjor-du" id="fg-slik-rekkefolge" aria-labelledby="fg-slik-rekkefolge-tittel">
@@ -472,6 +473,7 @@ print(n, s)</code></pre>
         <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap2/2F#oppgave-2F-G6">Oppgave 2F-G6</a> <span>Løkke med <code>if</code> og teller: riktig rekkefølge og innrykk</span></li>
         <li><span class="brok-niva brok-niva-4">Nivå 4</span><a href="/oppgaver/kap2/2F#oppgave-2F-G7">Oppgave 2F-G7</a> <span>Trekanttall og femkanttall i en løkke</span></li>
       </ul>
+      <p class="slik-notat">Mer trening i <a href="/programmering#python-til-proven">Python til prøven</a>: <a href="/programmering#py-rekkefolge">Kodelinjer i riktig rekkefølge</a> og <a href="/programmering#py-feil">Finn og rett feilen</a>, med kommandoark og oppgaver fra nivå 1 til prøvenivå.</p>
     </div>
   </aside>
 </div>
