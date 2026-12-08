@@ -6,6 +6,7 @@
   <a href="#fo-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#fo-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#fo-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fo-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#fo-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fo-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fo-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -159,6 +160,163 @@
   <h5>Hvorfor velge «stygge» tall i kontrollen?</h5>
   <p>En tallkontroll kan avsløre en feil, men den kan ikke bevise at formelen er riktig. Med $a=b=1$ gir både den riktige formelen $\dfrac{ab}{a+b}$ og den gale formelen $\dfrac{a+b}{4}$ svaret $\dfrac{1}{2}$. Med $a=3$ og $b=6$ gir den første $2$ og den andre $2{,}25$. Ulike tall, gjerne ikke $0$ eller $1$, gjør det lite sannsynlig at en feil formel treffer tilfeldig.</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="fo-slik">
+  <p class="slik-gruppe-meny"><strong>Slik gjør du</strong> på denne siden: <a href="#fo-slik-sirkel">Sirkel og skalering</a> · <a href="#fo-slik-konstant">Finn en konstant</a></p>
+  <aside class="slik-gjor-du" id="fo-slik-sirkel" aria-labelledby="fo-slik-sirkel-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fo-slik-sirkel-tittel">Fra omkrets til radius, og hva som skjer med arealet når radien endres</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«En sirkel har omkretsen $5\pi$. En annen sirkel har fire ganger så stort areal. Bestem radien.»</li>
+        <li>«Radien dobles. Hvor mange ganger større blir arealet?»</li>
+        <li>«Finn radien når arealet er $49\pi$.»</li>
+      </ul>
+      <p class="slik-notat">Oppgaven gir én størrelse ved sirkelen (omkrets eller areal) og spør etter en annen. Ofte blir $\pi$ borte underveis.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Skriv formlene.</strong> Omkrets: $O=2\pi r$. Areal: $A=\pi r^2$.</li>
+        <li><strong>Finn radien fra omkretsen.</strong> Sett $2\pi r$ lik omkretsen og del begge sider på $2\pi$.</li>
+        <li><strong>Regn ut arealet.</strong> $A=\pi r^2$. La $\pi$ stå i svaret når oppgaven vil ha eksakt svar.</li>
+        <li><strong>Endre arealet.</strong> Gang (eller del) arealet med tallet i oppgaven.</li>
+        <li><strong>Finn den nye radien.</strong> Sett $\pi r^2$ lik det nye arealet, del på $\pi$ og ta kvadratroten. Radien er positiv.</li>
+        <li><strong>Kontroller med regelen.</strong> Blir radien $k$ ganger så stor, blir arealet $k^2$ ganger så stort. Ni ganger så stort areal gir tre ganger så stor radius.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> En sirkel har omkrets $6\pi$ cm. En annen sirkel har et areal som er $25$ ganger så stort. Finn radien i den andre sirkelen.</p>
+      <p><strong>Steg 1.</strong> $O=2\pi r$ og $A=\pi r^2$.</p>
+      <p><strong>Steg 2.</strong> $2\pi r=6\pi$ gir $r=\dfrac{6\pi}{2\pi}=3$. Den første sirkelen har radius $3$ cm.</p>
+      <p><strong>Steg 3.</strong> Arealet er $A=\pi\cdot 3^2=9\pi\ \text{cm}^2$.</p>
+      <p><strong>Steg 4.</strong> Det nye arealet er $25\cdot 9\pi=225\pi\ \text{cm}^2$.</p>
+      <p><strong>Steg 5.</strong> Vi løser for den nye radien $R$:</p>
+      <div class="brok-math">$\pi R^2=225\pi$</div>
+      <div class="brok-math">$R^2=225$</div>
+      <div class="brok-math">$R=15$</div>
+      <p><strong>Svar:</strong> Radien i den andre sirkelen er $15$ cm.</p>
+      <p><strong>Steg 6.</strong> <em>Kontroll:</em> Arealet ble $25=5^2$ ganger så stort, og radien ble $\dfrac{15}{3}=5$ ganger så stor.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å gange radien med $25$, som arealet. Radien blir bare $\sqrt{25}=5$ ganger så stor.</li>
+        <li>Å blande formlene og skrive $A=2\pi r^2$ eller $O=\pi r^2$.</li>
+        <li>Å glemme kvadratroten til slutt og svare $R=225$.</li>
+        <li>Å regne med $\pi\approx 3{,}14$ på Del 1 når eksakt svar er enklere. $\pi$ forkortes bort.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Brukte du $O=2\pi r$ for omkrets og $A=\pi r^2$ for areal?</li>
+        <li>Er radien positiv, og har du tatt kvadratroten?</li>
+        <li>Passer svaret med regelen om $k$ og $k^2$?</li>
+        <li>Står enheten riktig: cm for radius og $\text{cm}^2$ for areal?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Radien i en sirkel tredobles. Hvor mange ganger større blir arealet?</span></summary>
+        <div class="brok-sjekk-svar">$\pi(3r)^2=9\pi r^2$. Arealet blir $9$ ganger så stort.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til middels</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3B#oppgave-3.41">Oppgave 3.41</a> <span>Løs $C=2\pi r$ for $r$ (b), og flere enkle formler</span></li>
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3OP#oppgave-3.OP3">Øveprøve, oppgave 3</a> <span>Isoler $r$ og finn $r$ når $C=10\pi$</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3B#oppgave-3B-S1">Oppgave 3B-S1</a> <span>Omkrets, areal og skalering av sirkler</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="fo-slik-konstant" aria-labelledby="fo-slik-konstant-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fo-slik-konstant-tittel">Sett inn i en formel og finn en ukjent konstant, også under kvadratrot</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Bremselengden er $s=\dfrac{v^2}{2bg}$. En bil med farten $20$ m/s bremser på $80$ m. Bestem $b$.»</li>
+        <li>«Største fart i en sving er $v=\sqrt{\mu g r}$. Bestem friksjonstallet $\mu$.»</li>
+        <li>«Finn konstanten $k$ i formelen.»</li>
+      </ul>
+      <p class="slik-notat">Formelen har én bokstav du ikke kjenner. Alle de andre er gitt som tall. Da blir det en likning med én ukjent.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Skriv opp det som er gitt.</strong> List opp tallene med bokstav og enhet, og skriv hva du skal finne.</li>
+        <li><strong>Sett inn.</strong> Bytt ut alle kjente bokstaver med tall. La den ukjente stå.</li>
+        <li><strong>Fjern rot eller brøk.</strong> Står den ukjente under en kvadratrot, kvadrerer du begge sider. Står den i nevneren, ganger du begge sider med nevneren.</li>
+        <li><strong>Regn ut tallene.</strong> Regn ut alt du kan, så du får en enkel likning som $4g=40$.</li>
+        <li><strong>Løs.</strong> Del på tallet foran den ukjente.</li>
+        <li><strong>Kontroller.</strong> Sett svaret inn i den opprinnelige formelen, og sjekk at det stemmer.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Tiden $t$ (i sekunder) en stein bruker på å falle $h$ meter, er $t=\sqrt{\dfrac{2h}{g}}$. En stein bruker $2$ s på å falle $20$ m. Bestem $g$.</p>
+      <p><strong>Steg 1.</strong> Gitt: $t=2$ og $h=20$. Vi skal finne $g$.</p>
+      <p><strong>Steg 2.</strong> Vi setter inn:</p>
+      <div class="brok-math">$2=\sqrt{\dfrac{2\cdot 20}{g}}$</div>
+      <p><strong>Steg 3.</strong> $g$ står under rota og i nevneren. Vi kvadrerer begge sider og ganger så med $g$:</p>
+      <div class="brok-math">$4=\dfrac{40}{g}\ \Rightarrow\ 4g=40$</div>
+      <p><strong>Steg 4.</strong> Tallene er regnet ut.</p>
+      <p><strong>Steg 5.</strong> $g=\dfrac{40}{4}=10$.</p>
+      <p><strong>Svar:</strong> $g=10\ \text{m/s}^2$</p>
+      <p><strong>Steg 6.</strong> <em>Kontroll:</em> $\sqrt{\dfrac{2\cdot 20}{10}}=\sqrt{4}=2$. Det stemmer.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å glemme å kvadrere venstre side, slik at det blir $2=\dfrac{40}{g}$.</li>
+        <li>Å kvadrere bare noe av høyre side. Hele rota forsvinner når du kvadrerer begge sider.</li>
+        <li>Å dele feil vei: $4g=40$ gir $g=\dfrac{40}{4}$, ikke $\dfrac{4}{40}$.</li>
+        <li>Å glemme å kontrollere. En konstant som friksjonstall er som regel mellom $0$ og $1$.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Er bare én bokstav ukjent etter innsetting?</li>
+        <li>Har du kvadrert hele venstre side og hele høyre side?</li>
+        <li>Er svaret rimelig for situasjonen?</li>
+        <li>Stemmer det når du setter svaret inn i formelen?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: $v=\sqrt{\mu g r}$ med $v=12$ m/s, $g=10\ \text{m/s}^2$ og $r=36$ m. Finn $\mu$.</span></summary>
+        <div class="brok-sjekk-svar">$144=\mu\cdot 10\cdot 36=360\mu$, så $\mu=\dfrac{144}{360}=0{,}4$. Kontroll: $\sqrt{0{,}4\cdot 360}=\sqrt{144}=12$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3B#oppgave-3.43">Oppgave 3.43</a> <span>Sett inn og løs i formelen for Celsius og Fahrenheit</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3B#oppgave-3.26">Oppgave 3.26</a> <span>Finn akselerasjonen $a$ når de andre størrelsene er gitt</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3B#oppgave-3.42">Oppgave 3.42</a> <span>Fysikkformler med kvadrat og kvadratrot</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="fo-eksempler">
   <div class="brok-section-head">

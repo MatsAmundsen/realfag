@@ -6124,3 +6124,25 @@ h5.brok-flere { margin-top: 1.6rem; }
 @media print {
     .slik-gjor-du { break-inside: avoid; }
 }
+/* Gruppe med flere «Slik gjør du»-bokser på samme forklaringsside */
+.slik-gruppe { margin: 1.4rem 0; scroll-margin-top: 5rem; }
+.slik-gruppe > .slik-gjor-du { scroll-margin-top: 5rem; }
+.slik-gruppe-meny {
+    margin: 0 0 0.6rem;
+    padding: 0.6rem 0.9rem;
+    border-left: 3px solid var(--primary);
+    background: var(--bg-elevated);
+    border-radius: var(--radius-sm, 6px);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+.slik-gruppe-meny a { white-space: nowrap; color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+[data-theme="light"] .slik-gruppe-meny a { color: #4338ca; }
+.slik-gjor-du .brok-math + .brok-math { margin-top: -0.25rem; }
+.slik-gjor-du .brok-table td .katex,
+.slik-gjor-du .brok-table th .katex { white-space: nowrap; }
+@media (max-width: 640px) {
+    .slik-gjor-du .brok-table { font-size: 0.82rem; }
+    .slik-gjor-du .brok-table th,
+    .slik-gjor-du .brok-table td { padding: 0.4rem 0.3rem; }
+}

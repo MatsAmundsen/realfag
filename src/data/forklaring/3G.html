@@ -6,6 +6,7 @@
   <a href="#pd-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#pd-setninger" class="brok-nav-card"><span>4</span>Restsetningen og faktorsetningen</a>
   <a href="#pd-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#pd-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#pd-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#pd-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#pd-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -194,6 +195,93 @@
   <div class="brok-math">$\dfrac{(x-a)\cdot Q(x)}{x-a}=Q(x)$</div>
   <p>gjelder derfor for alle $x$ unntatt $x=a$. Det gjelder også når $Q(x)$ selv har $x-a$ som faktor, slik som i oppgave 3.65 b).</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="pd-slik">
+  <aside class="slik-gjor-du" id="pd-slik-d" aria-labelledby="pd-slik-d-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="pd-slik-d-tittel">Bestem $d$ slik at divisjonen går opp, og forkort brøken</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«For hvilke verdier av $d$ kan brøken $\dfrac{x^3+2x^2-x+d}{x-2}$ forkortes?»</li>
+        <li>«Bestem konstanten $d$ slik at divisjonen går opp.»</li>
+        <li>«Vis at $Q(x)$ er delelig med $(x-1)$ uten å utføre divisjonen.»</li>
+      </ul>
+      <p class="slik-notat">Et polynom har en ukjent konstant $d$, og du skal dele på $x-a$. Faktorsetningen gir $d$ uten at du trenger å dele først.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Finn tallet $a$.</strong> Nevneren $x-2$ gir $a=2$. Nevneren $x+3$ gir $a=-3$.</li>
+        <li><strong>Bruk faktorsetningen.</strong> $P(x)$ er delelig med $x-a$ nøyaktig når $P(a)=0$.</li>
+        <li><strong>Sett inn $x=a$.</strong> Sett $a$ inn for $x$ i telleren. La $d$ stå.</li>
+        <li><strong>Løs for $d$.</strong> Regn ut tallene og løs likningen $P(a)=0$.</li>
+        <li><strong>Del og kontroller.</strong> Utfør polynomdivisjonen med den $d$-en du fant. Resten skal bli $0$.</li>
+        <li><strong>Forkort.</strong> Skriv brøken som svaret av divisjonen, og husk at $x\neq a$.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Bestem $d$ slik at brøken $\dfrac{x^3-4x^2+x+d}{x-3}$ kan forkortes, og forkort den.</p>
+      <p><strong>Steg 1.</strong> Nevneren er $x-3$, så $a=3$.</p>
+      <p><strong>Steg 2.</strong> Brøken kan forkortes med $x-3$ når $P(3)=0$.</p>
+      <p><strong>Steg 3.</strong> Vi setter inn $x=3$:</p>
+      <div class="brok-math">$P(3)=3^3-4\cdot 3^2+3+d$</div>
+      <div class="brok-math">$=27-36+3+d=-6+d$</div>
+      <p><strong>Steg 4.</strong> $-6+d=0$ gir $d=6$.</p>
+      <p><strong>Steg 5.</strong> Polynomdivisjonen med $d=6$:</p>
+      <div class="brok-math">$(x^3-4x^2+x+6):(x-3)$</div>
+      <div class="brok-math">$=x^2-x-2$</div>
+      <p>Kontroll ved å gange tilbake:</p>
+      <div class="brok-math">$(x-3)(x^2-x-2)$</div>
+      <div class="brok-math">$=x^3-x^2-2x-3x^2+3x+6$</div>
+      <div class="brok-math">$=x^3-4x^2+x+6$</div>
+      <p><strong>Steg 6.</strong> <strong>Svar:</strong> $d=6$, og</p>
+      <div class="brok-math">$\dfrac{x^3-4x^2+x+6}{x-3}=x^2-x-2$</div>
+      <div class="brok-math">$=(x-2)(x+1),\quad x\neq 3$</div>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å sette inn $x=-3$ når nevneren er $x-3$. Nullpunktet til $x-3$ er $x=3$.</li>
+        <li>Å regne $(-2)^2=-4$ eller $3^3=9$. Regn potensene nøye.</li>
+        <li>Å glemme $d$ i polynomdivisjonen. Sett inn tallet du fant, før du deler.</li>
+        <li>Å tro at det finnes flere verdier av $d$. Likningen $P(a)=0$ gir én verdi.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du brukt riktig fortegn på $a$?</li>
+        <li>Er $P(a)=0$ med den $d$-en du fant?</li>
+        <li>Går divisjonen opp med rest $0$?</li>
+        <li>Har du skrevet $x\neq a$ ved den forkortede brøken?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Bestem $d$ slik at $(x^3+2x^2-5x+d):(x-1)$ går opp.</span></summary>
+        <div class="brok-sjekk-svar">$P(1)=1+2-5+d=d-2=0$, så $d=2$. Da er $x^3+2x^2-5x+2=(x-1)(x^2+3x-2)$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3G#oppgave-3.20">Oppgave 3.20</a> <span>Polynomdivisjon av tredjegradspolynomer</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3G#oppgave-3.64">Oppgave 3.64</a> <span>Bestem $d$ slik at divisjonen går opp</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3G#oppgave-3.66">Oppgave 3.66</a> <span>Bestem $d$, forkort brøken og forklar</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="pd-eksempler">
   <div class="brok-section-head">

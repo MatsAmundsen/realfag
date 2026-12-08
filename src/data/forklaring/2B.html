@@ -6,6 +6,7 @@
   <a href="#kv-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#kv-setninger" class="brok-nav-card"><span>4</span>Setningene</a>
   <a href="#kv-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#kv-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#kv-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#kv-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#kv-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -262,6 +263,90 @@
   <h5>Test, bevis og moteksempel</h5>
   <p>Å sette inn tall er en kontroll, ikke et bevis. Påstanden $(x+1)^2=x^2+1$ stemmer for $x=0$, men ikke for $x=3$, der sidene er $16$ og $10$. Ett tall der sidene er ulike, er et <strong>moteksempel</strong> og viser at påstanden er gal. For å vise at en påstand er sann for alle tall, trenger du en omforming som den over.</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="kv-slik">
+  <aside class="slik-gjor-du" id="kv-slik-mn" aria-labelledby="kv-slik-mn-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="kv-slik-mn-tittel">Bestem $m$ og $n$ slik at uttrykket blir en identitet</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Bestem $m$ og $n$ slik at $(x+y)^2-(x-y)^2=mxy+n$ er en identitet.»</li>
+        <li>«Finn tallene $a$ og $b$ slik at likningen gjelder for alle verdier av $x$.»</li>
+        <li>«For hvilke tall $m$ og $n$ er $\ldots=mx+n$ for alle $x$?»</li>
+      </ul>
+      <p class="slik-notat">Ordene «identitet» og «for alle $x$» betyr at venstre og høyre side skal være nøyaktig det samme uttrykket. Du skal ikke finne $x$.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Regn ut siden med parenteser.</strong> Bruk kvadratsetningene og multipliser ut. Sett en parentes rundt et kvadrat som har minus foran: $-(x-1)^2=-(x^2-2x+1)$.</li>
+        <li><strong>Trekk sammen.</strong> Ordne leddene: først $x^2$-ledd, så $x$-ledd, så tall alene (konstantledd).</li>
+        <li><strong>Se på den andre siden.</strong> Den har samme form, for eksempel $mx+n$. Mangler et ledd på en av sidene, er tallet foran det leddet $0$.</li>
+        <li><strong>Sammenlign leddene.</strong> Tallet foran $x$ må være likt på begge sider, og konstantleddet må være likt på begge sider. Det kalles å sammenligne koeffisienter.</li>
+        <li><strong>Løs de små likningene.</strong> Du får én enkel likning for hver bokstav, for eksempel $m=4$ og $n=-9$.</li>
+        <li><strong>Kontroller.</strong> Sett inn et tall for $x$, for eksempel $x=1$, på begge sider av den opprinnelige likningen. Svarene skal bli like.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Bestem $m$ og $n$ slik at $(x+4)(x-2)-(x-1)^2=mx+n$ for alle $x$.</p>
+      <p><strong>Steg 1.</strong> Vi regner ut produktet og kvadratet hver for seg:</p>
+      <div class="brok-math">$(x+4)(x-2)=x^2-2x+4x-8$</div>
+      <div class="brok-math">$=x^2+2x-8$</div>
+      <div class="brok-math">$(x-1)^2=x^2-2x+1$</div>
+      <p><strong>Steg 2.</strong> Vi trekker fra hele kvadratet i en parentes, fjerner parentesen (skifter fortegn) og trekker sammen:</p>
+      <div class="brok-math">$x^2+2x-8-(x^2-2x+1)$</div>
+      <div class="brok-math">$=x^2+2x-8-x^2+2x-1$</div>
+      <div class="brok-math">$=4x-9$</div>
+      <p><strong>Steg 3.</strong> Høyre side er $mx+n$. Ingen av sidene har $x^2$-ledd.</p>
+      <p><strong>Steg 4.</strong> Vi sammenligner: $4x-9=mx+n$. Tallene foran $x$ gir $m=4$. Konstantleddene gir $n=-9$.</p>
+      <p><strong>Steg 5.</strong> <strong>Svar:</strong> $m=4$ og $n=-9$.</p>
+      <p><strong>Steg 6.</strong> <em>Kontroll:</em> $x=1$ gir venstre side $5\cdot(-1)-0^2=-5$ og høyre side $4\cdot 1-9=-5$.</p>
+      <p>Du kan også finne tallene ved innsetting: $x=0$ gir $n$ direkte, og $x=1$ gir $m+n$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å glemme parentesen: $-(x-1)^2=-x^2-2x+1$ har feil fortegn. Riktig er $-x^2+2x-1$.</li>
+        <li>Å regne $(x-1)^2=x^2-1$. Den andre kvadratsetningen gir $x^2-2x+1$.</li>
+        <li>Å svare $m=4x$. Bokstaven $m$ er tallet foran $x$, altså $m=4$.</li>
+        <li>Å prøve å løse likningen for $x$. I en identitet skal den gjelde for alle $x$.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du satt parentes rundt kvadratet med minus foran?</li>
+        <li>Er $x^2$-leddene borte, eller like på begge sider?</li>
+        <li>Er $m$ og $n$ vanlige tall, uten $x$?</li>
+        <li>Stemmer det når du setter inn $x=1$?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Bestem $m$ og $n$ slik at $(x+2)^2-x^2=mx+n$ for alle $x$.</span></summary>
+        <div class="brok-sjekk-svar">$(x+2)^2-x^2=x^2+4x+4-x^2=4x+4$. Altså er $m=4$ og $n=4$. Kontroll med $x=1$: $9-1=8$ og $4+4=8$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til middels</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap2/2B#oppgave-2.32">Oppgave 2.32</a> <span>Uttrykk, likning eller identitet?</span></li>
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap2/2B#oppgave-2.33">Oppgave 2.33</a> <span>Test med tall, og bevis eller gi moteksempel</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap2/2B#oppgave-2B-S1">Oppgave 2B-S1</a> <span>Bestem $m$ og $n$ i tre identiteter</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="kv-eksempler">
   <div class="brok-section-head">
