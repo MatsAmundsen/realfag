@@ -267,6 +267,7 @@ else:
         <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3C#oppgave-3C-S1">Oppgave 3C-S1</a> <span>Fullfør et program med abc-formelen som ikke krasjer</span></li>
         <li><span class="brok-niva brok-niva-4">Nivå 4</span><a href="/oppgaver/kap3/3C#oppgave-3C-G2">Oppgave 3C-G2</a> <span>Program for $ax^2+c=0$: forklar, finn feilen og rett den</span></li>
       </ul>
+      <p class="slik-notat">Mer trening i <a href="/programmering#python-til-proven">Python til prøven</a>: <a href="/programmering#py-fyll-inn">Fyll inn if, elif og else</a> og <a href="/programmering#py-kvadratrot">Kvadratrot og abc-formelen</a>, med kommandoark og oppgaver fra nivå 1 til prøvenivå.</p>
     </div>
   </aside>
   <aside class="slik-gjor-du" id="al-slik-figur" aria-labelledby="al-slik-figur-tittel">

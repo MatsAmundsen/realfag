@@ -6040,6 +6040,7 @@ h5.brok-flere { margin-top: 1.6rem; }
 .slik-kjenn li { font-style: italic; }
 .slik-notat { color: #94a3b8; font-size: 0.93rem; }
 [data-theme="light"] .slik-notat { color: #475569; }
+.slik-ov .slik-notat a { color: var(--text-main); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
 /* Nummererte steg med runde tall */
 .slik-steg { list-style: none; counter-reset: slik; margin: 0; padding: 0; }
@@ -6152,3 +6153,20 @@ h5.brok-flere { margin-top: 1.6rem; }
     .slik-gjor-du .brok-table th,
     .slik-gjor-du .brok-table td { padding: 0.4rem 0.3rem; }
 }
+
+/* Python til prøven (/programmering): kommandoark, meny og oppgavegrupper */
+.py-pakke { min-width: 0; width: 100%; box-sizing: border-box; border-top: 1px solid var(--border-subtle, rgba(148, 163, 184, 0.25)); padding-top: 2rem; }
+.py-pakke h2 { margin: 0 0 0.75rem; }
+.py-pakke h3 { margin: 2rem 0 0.5rem; scroll-margin-top: calc(var(--mg-nav-h) + 1rem); }
+.py-pakke h2 { scroll-margin-top: calc(var(--mg-nav-h) + 1rem); }
+.py-meny { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0 0.5rem; }
+.py-meny a {
+    font-size: 0.85rem; padding: 0.3rem 0.7rem; border-radius: 999px; text-decoration: none;
+    border: 1px solid color-mix(in srgb, var(--lvl-4) 45%, transparent); color: var(--text-main);
+}
+.py-meny a:hover { background: color-mix(in srgb, var(--lvl-4) 15%, transparent); }
+.py-ark-wrap, .py-ark, .py-pakke .brok-table-wrap { min-width: 0; max-width: 100%; }
+.py-metode { padding-left: 1.3rem; line-height: 1.6; }
+.py-metode li { margin: 0.3rem 0; }
+.py-gruppe-besk { color: var(--text-muted); margin: 0 0 1rem; }
+.py-gruppe .task-card { margin-bottom: 1.2rem; }
