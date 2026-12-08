@@ -6193,3 +6193,25 @@ h5.brok-flere { margin-top: 1.6rem; }
 @media print {
     .for-du-leverer { break-inside: avoid; }
 }
+
+/* ============================================================
+   TOPPMENY: ingen horisontal rulling på desktop (901–1280 px)
+   Årsak: søkefeltet kunne ikke krympe under sin egen bredde (min-width: auto),
+   og hamburgermenyen tar først over ved 900 px. Mellom 901 og ca. 1218 px ble
+   toppmenyen derfor bredere enn vinduet.
+   Rettelse: søkefeltet får krympe, og luft rundt logo, søk og menylenker
+   skaleres jevnt med vindusbredden. Fra ca. 1360 px er alt som før.
+   ============================================================ */
+@media (min-width: 901px) {
+    header .search-bar { min-width: 0; }
+    header.navbar {
+        gap: clamp(0.75rem, -1.05rem + 3.2vw, 1.5rem);
+        padding-left: clamp(1rem, -1.4rem + 4.25vw, 2rem);
+        padding-right: clamp(1rem, -1.4rem + 4.25vw, 2rem);
+    }
+    header.navbar .desktop-nav { gap: clamp(0rem, -0.6rem + 1.06vw, 0.25rem); }
+    header.navbar .desktop-nav .nav-btn {
+        padding-left: clamp(0.5rem, -0.34rem + 1.5vw, 0.9rem);
+        padding-right: clamp(0.5rem, -0.34rem + 1.5vw, 0.9rem);
+    }
+}
