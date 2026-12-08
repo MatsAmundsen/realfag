@@ -102,7 +102,8 @@ export function TaskCard({
     }
   }
 
-  const level = index < total / 3 ? 1 : index < (2 * total) / 3 ? 2 : 3;
+  // Eksplisitt nivå på oppgaven (Oppgave.niva) går foran nivået som regnes fra plasseringen.
+  const level = oppgave.niva ?? (index < total / 3 ? 1 : index < (2 * total) / 3 ? 2 : 3);
 
   return (
     <article id={`oppgave-${oppgave.id}`} className={`task-card lvl-${level}${done ? " task-done" : ""}`}>

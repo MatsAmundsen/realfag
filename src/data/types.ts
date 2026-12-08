@@ -7,6 +7,8 @@ export type Oppgave = {
   fasit: string | null;
   fasitSteg: string[] | null;
   starter?: string;
+  /** Valgfritt nivåmerke: 1 = Grunnleggende, 2 = Øving, 3 = Utfordring. Uten feltet regnes merket fra plasseringen i lista. */
+  niva?: 1 | 2 | 3;
 };
 
 export type QuizQuestion = {

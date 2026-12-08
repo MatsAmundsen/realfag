@@ -1,7 +1,7 @@
 import type { Oppgave } from "./types";
 
-function o(id: string, tekst: string, hint: string, steg: string[]): Oppgave {
-  return { id, tittel: `Oppgave ${id}`, tekst, bilde: null, hint, fasit: null, fasitSteg: steg, starter: "" };
+function o(id: string, niva: 1 | 2 | 3, tekst: string, hint: string, steg: string[]): Oppgave {
+  return { id, tittel: `Oppgave ${id}`, tekst, bilde: null, hint, fasit: null, fasitSteg: steg, starter: "", niva };
 }
 
 /**
@@ -12,7 +12,7 @@ function o(id: string, tekst: string, hint: string, steg: string[]): Oppgave {
 export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
   "1B": [
     o(
-      "1B-S1",
+      "1B-S1", 2,
       "Løs oppgaven uten kalkulator. Her er seks tall:<br><br>$\\dfrac{\\pi^2}{9},\\quad \\sqrt{10},\\quad 2^{-3},\\quad -\\dfrac{\\pi}{3},\\quad (-1)^7,\\quad 3{,}1$<br><br><strong>a)</strong> Forklar hvorfor $\\dfrac{\\pi^2}{9}\\gt 1$.<br><br><strong>b)</strong> Avgjør hvilket tall som er størst av $\\pi$ og $\\sqrt{10}$.<br><br><strong>c)</strong> Sorter de seks tallene fra minst til størst.",
       "Bruk at $3\\lt\\pi\\lt 3{,}15$. Skriv $2^{-3}$ som brøk. Et negativt tall opphøyd i et oddetall er negativt.",
       [
@@ -24,7 +24,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
   ],
   "2B": [
     o(
-      "2B-S1",
+      "2B-S1", 2,
       "Bestem tallene $m$ og $n$ slik at likningen blir en identitet, altså gjelder for alle verdier av bokstavene.<br><br><strong>a)</strong> $(x+5)^2-(x+3)^2=mx+n$<br><br><strong>b)</strong> $(x+3)(x-3)-(x-2)(x+2)=mx+n$<br><br><strong>c)</strong> $(2a+b)^2-(2a-b)^2=m\\cdot ab+n$",
       "Regn ut venstre side med kvadratsetningene, og sett parentes rundt det som står etter minustegnet. Sammenlign så tallet foran $x$ (eller $ab$) og konstantleddet på begge sider.",
       [
@@ -36,7 +36,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
   ],
   "2F": [
     o(
-      "2F-S1",
+      "2F-S1", 2,
       "<strong>Python.</strong> Linjene i hvert program er stokket. Skriv programmet med linjene i riktig rekkefølge og med riktige innrykk.<br><br><strong>a)</strong> Programmet skal skrive ut $3, 6, 9, \\ldots, 30$, ett tall på hver linje.<br><br><pre class=\"prog-code\"><code>    print(t)<br>t = 0<br>while t &lt; 30:<br>    t = t + 3</code></pre><br><strong>b)</strong> Programmet skal finne hvor mange ganger vi må doble tallet $1$ for å få et tall større enn $1000$. Til slutt skal det skrive ut antall doblinger og tallet.<br><br><pre class=\"prog-code\"><code>print(antall, tall)<br>    tall = 2*tall<br>antall = 0<br>while tall &lt;= 1000:<br>tall = 1<br>    antall = antall + 1</code></pre><br><strong>c)</strong> Hva skriver programmet i b) ut?<br><br><strong>d)</strong> Hva skjer hvis linja <code>tall = 1</code> får innrykk og flyttes til å bli første linje i løkka?",
       "Startverdier står før løkka. Linjene som skal gjentas, har innrykk under <code>while</code>. Skal alle verdiene skrives ut, står <code>print</code> i løkka. Skal bare sluttsvaret skrives ut, står den etter løkka.",
       [
@@ -47,7 +47,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
       ],
     ),
     o(
-      "2F-S2",
+      "2F-S2", 3,
       "Figur $n$ består av to like trekanttall $T_n$ satt sammen til et rektangel med $n$ rader og $n+1$ prikker i hver rad, og i tillegg en søyle med $n$ prikker. Trekanttallene er $T_n=\\dfrac{n(n+1)}{2}$.<br><br><strong>a)</strong> Finn antall prikker $S_1$, $S_2$, $S_3$ og $S_4$.<br><br><strong>b)</strong> Vis at $S_n=n(n+2)$.<br><br><strong>c)</strong> Vis at $S_n+1=(n+1)^2$.<br><br><strong>d)</strong> Vis at $S_{n+3}-S_n=6n+15$.<br><br><strong>e)</strong> Hvilken figur har $168$ prikker?",
       "$S_n=2T_n+n$. Når indeksen er $n+3$, bytter du hver $n$ med $(n+3)$.",
       [
@@ -61,7 +61,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
   ],
   "3B": [
     o(
-      "3B-S1",
+      "3B-S1", 2,
       "Gi eksakte svar.<br><br><strong>a)</strong> En sirkel har omkrets $10\\pi$ cm. Finn radien og arealet.<br><br><strong>b)</strong> Radien i sirkelen fra a) halveres. Hva blir arealet nå?<br><br><strong>c)</strong> En sirkel har areal $12\\pi\\ \\text{cm}^2$. En annen sirkel har tre ganger så stort areal. Finn radien i begge sirklene. Hvor mange ganger større er den største radien?<br><br><strong>d)</strong> En sirkel har areal $16\\pi\\ \\text{cm}^2$. En annen sirkel har dobbelt så stor omkrets. Finn arealet av den andre sirkelen.",
       "Omkrets $O=2\\pi r$ og areal $A=\\pi r^2$. Blir radien $k$ ganger så stor, blir arealet $k^2$ ganger så stort.",
       [
@@ -74,7 +74,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
   ],
   "3C": [
     o(
-      "3C-S1",
+      "3C-S1", 3,
       "<strong>Python.</strong> Programmet skal løse andregradslikningen $ax^2+bx+c=0$.<br><br><pre class=\"prog-code\"><code>from math import sqrt<br>a = float(input(\"a = \"))<br>b = float(input(\"b = \"))<br>c = float(input(\"c = \"))<br>D = b**2 - 4*a*c<br>x1 = (-b + sqrt(D))/(2*a)<br>x2 = (-b - sqrt(D))/(2*a)<br>print(\"x =\", x1, \"og x =\", x2)</code></pre><br><strong>a)</strong> Hva skriver programmet ut når $a=1$, $b=-2$ og $c=-3$?<br><br><strong>b)</strong> Programmet gir feilmelding når $a=1$, $b=2$ og $c=5$. Forklar hvorfor.<br><br><strong>c)</strong> Endre programmet med <code>if</code> og <code>else</code> slik at det skriver «Ingen løsning» når likningen ikke har løsning.<br><br><strong>d)</strong> Utvid programmet med <code>elif</code> slik at det skriver ut bare én verdi når likningen har nøyaktig én løsning. Hva skriver programmet da ut når $a=1$, $b=-4$ og $c=4$?",
       "Regn ut $D=b^2-4ac$ for hånd. <code>sqrt</code> av et negativt tall gir feilmelding. $D\\gt 0$ gir to løsninger, $D=0$ én og $D\\lt 0$ ingen.",
       [
@@ -85,7 +85,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
       ],
     ),
     o(
-      "3C-S2",
+      "3C-S2", 2,
       "Et bilde med ramme er $30$ cm bredt og $20$ cm høyt. Rammen er like bred, $x$ cm, på alle fire sider.<br><br><strong>a)</strong> Vis at arealet av rammen er $A(x)=100x-4x^2$.<br><br><strong>b)</strong> Rammen har areal $184\\ \\text{cm}^2$. Finn $x$. Forklar hvorfor én av løsningene ikke kan brukes.<br><br><strong>c)</strong> Kan rammen ha arealet $700\\ \\text{cm}^2$? Begrunn svaret.",
       "Arealet av rammen er hele arealet minus bildet inni. Bildet inni er $(30-2x)$ cm bredt og $(20-2x)$ cm høyt.",
       [
@@ -97,7 +97,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
   ],
   "3D": [
     o(
-      "3D-S1",
+      "3D-S1", 3,
       "<strong>a)</strong> Vis at likningen $x^2-2x+k=0$ har løsningene $x=1\\pm\\sqrt{1-k}$.<br><br><strong>b)</strong> For hvilke verdier av $k$ har likningen i a) to løsninger, én løsning og ingen løsning?<br><br><strong>c)</strong> Vis at likningen $2x^2+4x-2k=0$ har løsningene $x=-1\\pm\\sqrt{1+k}$.<br><br><strong>d)</strong> Bestem $k$ slik at $x=1$ er en løsning av likningen i c). Finn den andre løsningen.",
       "Del på en felles faktor først hvis det går. Ta kvadrattallet $4$ ut av rota: $\\sqrt{4(\\ldots)}=2\\sqrt{\\ldots}$.",
       [
@@ -108,7 +108,7 @@ export const SLIK_EKSTRA: Record<string, Oppgave[]> = {
       ],
     ),
     o(
-      "3D-S2",
+      "3D-S2", 2,
       "En bonde har $360$ m gjerde. Hun lager en rektangulær innhegning langs en låvevegg, slik at veggen er den ene langsiden og ikke trenger gjerde. Innhegningen deles i tre like store deler med to skillegjerder som står vinkelrett på veggen. Bredden (avstanden ut fra veggen) er $x$ meter, og langsiden er $L$ meter.<br><br><strong>a)</strong> Vis at $L=360-4x$.<br><br><strong>b)</strong> Vis at arealet er $A(x)=360x-4x^2$.<br><br><strong>c)</strong> Arealet skal være $8000\\ \\text{m}^2$. Hvilke mål kan innhegningen ha?<br><br><strong>d)</strong> Hva er det største arealet bonden kan få, og hvilke mål har innhegningen da?",
       "Tell gjerdestykkene: fire stykker har lengde $x$ (to ender og to skillegjerder), og ett har lengde $L$.",
       [
