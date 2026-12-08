@@ -6,6 +6,7 @@
   <a href="#abc-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#abc-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#abc-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#abc-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#abc-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#abc-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#abc-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -214,6 +215,256 @@
   <h5>Utledningen med tall</h5>
   <p>Ta $x^2+6x-7=0$. Halvparten av $6$ er $3$, så vi legger til $9$: $x^2+6x+9=16$, altså $(x+3)^2=16$. Da er $x+3=\pm 4$, og $x=1$ eller $x=-7$. ABC-formelen gir det samme: $x=\dfrac{-6\pm\sqrt{36+28}}{2}=\dfrac{-6\pm 8}{2}$.</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="abc-slik">
+  <p class="slik-gruppe-meny"><strong>Slik gjør du</strong> på denne siden: <a href="#abc-slik-k">Antall løsninger med $k$</a> · <a href="#abc-slik-vis">Vis at løsningene er …</a> · <a href="#abc-slik-gjerde">Gjerde med skillevegger</a></p>
+  <aside class="slik-gjor-du" id="abc-slik-k" aria-labelledby="abc-slik-k-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="abc-slik-k-tittel">Finn for hvilke verdier av $k$ en likning har to, én eller ingen løsninger</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«For hvilke verdier av $k$ har likningen $\ldots=0$ én løsning, ingen løsning eller to løsninger?»</li>
+        <li>«Likningen $\ldots$ har nøyaktig én løsning. Finn $k$.»</li>
+        <li>«Bestem $k$ slik at likningen har to ulike løsninger.»</li>
+      </ul>
+      <p class="slik-notat">Likningen er en andregradslikning der ett av tallene er byttet ut med bokstaven $k$. Oppgaven spør om <em>hvor mange</em> løsninger det er. Den spør ikke etter $x$.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Standardform.</strong> Flytt alt over på venstre side, slik at likningen blir $ax^2+bx+c=0$. Les av $a$, $b$ og $c$ med fortegn. Bokstaven $k$ står som regel i $c$.</li>
+        <li><strong>Diskriminanten.</strong> Skriv $D=b^2-4\cdot a\cdot c$, og sett inn tallene i parentes.</li>
+        <li><strong>Regn ut.</strong> Trekk sammen til et uttrykk med $k$, for eksempel $D=144-12k$.</li>
+        <li><strong>Finn grensa.</strong> Sett $D=0$ og løs likningen for $k$. Dette er den ene verdien som gir nøyaktig én løsning.</li>
+        <li><strong>Prøv et tall på hver side av grensa.</strong> Regn ut $D$ for hvert tall. Er $D$ positiv, er det to løsninger. Er $D$ negativ, er det ingen.</li>
+        <li><strong>Svar med ord.</strong> Skriv: «To løsninger når $k\ldots$, én løsning når $k=\ldots$, ingen løsning når $k\ldots$». Oppgaven kan spørre om bare ett av tilfellene.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> For hvilke verdier av $k$ har likningen $3x^2+12x+k=0$ to løsninger, én løsning og ingen løsning?</p>
+      <p><strong>Steg 1.</strong> Likningen står allerede på standardform: $a=3$, $b=12$ og $c=k$.</p>
+      <p><strong>Steg 2.</strong> Vi setter inn i diskriminanten:</p>
+      <div class="brok-math">$D=12^2-4\cdot 3\cdot k$</div>
+      <p><strong>Steg 3.</strong> Vi regner ut:</p>
+      <div class="brok-math">$D=144-12k$</div>
+      <p><strong>Steg 4.</strong> Vi setter $D=0$:</p>
+      <div class="brok-math">$144-12k=0$</div>
+      <div class="brok-math">$12k=144$</div>
+      <div class="brok-math">$k=12$</div>
+      <p><strong>Steg 5.</strong> Vi prøver ett tall under og ett over $12$:</p>
+      <div class="brok-math">$k=0:\ D=144\gt 0$</div>
+      <div class="brok-math">$k=20:\ D=144-240=-96$</div>
+      <p>Små $k$ gir altså positiv $D$, og store $k$ gir negativ $D$.</p>
+      <p><strong>Steg 6.</strong> <strong>Svar:</strong> To løsninger når $k\lt 12$, én løsning når $k=12$ og ingen løsning når $k\gt 12$.</p>
+      <p><em>Kontroll:</em> For $k=12$ er $3x^2+12x+12=3(x+2)^2=0$. Da er $x=-2$ den eneste løsningen. For $k=0$ er $3x^2+12x=3x(x+4)=0$, med to løsninger, $x=0$ og $x=-4$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å sette $k=0$ i stedet for $D=0$. Det er <em>diskriminanten</em> som skal bli $0$, ikke $k$.</li>
+        <li>Å glemme tallet foran $x^2$. I $4ac$ må $a=3$ være med, ellers blir det $144-4k$.</li>
+        <li>Å trekke sammen ulike ledd: $144-12k$ er ikke $132k$.</li>
+        <li>Å tro at «ingen løsning» betyr $D=0$. Ingen løsning betyr $D\lt 0$, og $D=0$ gir akkurat én løsning.</li>
+        <li>Å løse likningen for $x$ med abc-formelen. Da er du i gang med et annet spørsmål enn det oppgaven stiller.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Står $D$ med $a$, $b$ og $c$ fra standardform, og med fortegn?</li>
+        <li>Ble $D=0$ til et tall for $k$ som du kan sette tilbake i likningen?</li>
+        <li>Blir likningen et fullstendig kvadrat når du setter inn grensa? Da har den én løsning.</li>
+        <li>Har du svart på det oppgaven spør om: to, én eller ingen løsning?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: For hvilken $k$ har $x^2-10x+k=0$ nøyaktig én løsning?</span></summary>
+        <div class="brok-sjekk-svar">$D=(-10)^2-4\cdot 1\cdot k=100-4k$. Fra $100-4k=0$ får vi $k=25$. Kontroll: $x^2-10x+25=(x-5)^2$, så $x=5$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til middels</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3OP#oppgave-3.OP6">Øveprøve, oppgave 6</a> <span>Finn $k$ og løsningen når det er én løsning, med $x^2-4x+k=0$</span></li>
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3D#oppgave-3.31">Oppgave 3.31</a> <span>Samme oppgavetype med $x^2-6x+k=0$. Se hintet og den vanlige feilen i løsningen</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3D#oppgave-3.48">Oppgave 3.48</a> <span>Alle tre tilfellene med $x^2-8x+k=0$, i fem små delspørsmål</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="abc-slik-vis" aria-labelledby="abc-slik-vis-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="abc-slik-vis-tittel">Vis at løsningene er $x=-b\pm\sqrt{\ldots}$ når likningen har en parameter</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Vis at likningen $2x^2+8x+2k=0$ har løsningene $x=-2\pm\sqrt{4-k}$.»</li>
+        <li>«Løs likningen uttrykt ved $k$.»</li>
+        <li>«Bruk abc-formelen, og skriv svaret så enkelt som mulig.»</li>
+      </ul>
+      <p class="slik-notat">Svaret står allerede i oppgaven. Du skal regne deg fram til nøyaktig det svaret, steg for steg.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Les av $a$, $b$ og $c$.</strong> Bokstaven $k$ står som regel i $c$.</li>
+        <li><strong>Del på en felles faktor.</strong> Har alle leddene en felles faktor, kan du dele hele likningen på den først. Da blir tallene mindre.</li>
+        <li><strong>Sett inn i abc-formelen.</strong> Skriv $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ med tallene i parentes. La $k$ stå.</li>
+        <li><strong>Regn ut under rottegnet.</strong> Trekk sammen til ett uttrykk, for eksempel $16-4k$.</li>
+        <li><strong>Ta ut et kvadrattall av rota.</strong> Sett felles faktor utenfor parentes, og bruk $\sqrt{4\cdot(4-k)}=2\sqrt{4-k}$.</li>
+        <li><strong>Forkort og sammenlign.</strong> Del hvert ledd i telleren på nevneren. Svaret skal bli nøyaktig det som står i oppgaven.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2.</em> Vis at likningen $3x^2-12x+3k=0$ har løsningene $x=2\pm\sqrt{4-k}$.</p>
+      <p><strong>Steg 1.</strong> $a=3$, $b=-12$ og $c=3k$.</p>
+      <p><strong>Steg 2.</strong> Alle leddene kan deles på $3$:</p>
+      <div class="brok-math">$x^2-4x+k=0$</div>
+      <p>Nå er $a=1$, $b=-4$ og $c=k$.</p>
+      <p><strong>Steg 3.</strong> Vi setter inn i abc-formelen:</p>
+      <div class="brok-math">$x=\dfrac{-(-4)\pm\sqrt{(-4)^2-4\cdot 1\cdot k}}{2\cdot 1}$</div>
+      <p><strong>Steg 4.</strong> Under rottegnet: $16-4k$.</p>
+      <p><strong>Steg 5.</strong> $16-4k=4(4-k)$, så $\sqrt{16-4k}=\sqrt{4}\cdot\sqrt{4-k}=2\sqrt{4-k}$.</p>
+      <p><strong>Steg 6.</strong> Vi deler hvert ledd i telleren på $2$:</p>
+      <div class="brok-math">$x=\dfrac{4\pm 2\sqrt{4-k}}{2}=2\pm\sqrt{4-k}$</div>
+      <p>Det var det vi skulle vise. Uten å dele på $3$ først får vi $x=\dfrac{12\pm\sqrt{144-36k}}{6}=\dfrac{12\pm 6\sqrt{4-k}}{6}$, som gir det samme.</p>
+      <p><em>Videre:</em> Tallet under rota avgjør antall løsninger. To løsninger når $k\lt 4$, én når $k=4$, ingen når $k\gt 4$. Se boksen om antall løsninger over.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å ta roten ledd for ledd: $\sqrt{16-4k}$ er ikke $4-2\sqrt{k}$.</li>
+        <li>Å dele bare det første leddet i telleren på $2$: $\dfrac{4\pm 2\sqrt{4-k}}{2}$ er ikke $2\pm 2\sqrt{4-k}$.</li>
+        <li>Å glemme fortegnet til $b$: med $b=-4$ blir $-b=4$.</li>
+        <li>Å stoppe før svaret er likt det i oppgaven. Du er ferdig først når det står nøyaktig det samme.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du delt hele likningen (alle ledd) på den felles faktoren?</li>
+        <li>Står $b$ og $c$ med riktig fortegn og i parentes?</li>
+        <li>Har du tatt kvadrattallet ut av rota riktig?</li>
+        <li>Er svaret ditt nøyaktig likt det oppgaven ga?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Vis at $x^2+6x+k=0$ har løsningene $x=-3\pm\sqrt{9-k}$.</span></summary>
+        <div class="brok-sjekk-svar">$x=\dfrac{-6\pm\sqrt{36-4k}}{2}=\dfrac{-6\pm\sqrt{4(9-k)}}{2}=\dfrac{-6\pm 2\sqrt{9-k}}{2}=-3\pm\sqrt{9-k}$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3D#oppgave-3.30">Oppgave 3.30</a> <span>Eksakte svar med abc-formelen</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3D#oppgave-3.47">Oppgave 3.47</a> <span>Eksakte svar og forenklet rot</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3D#oppgave-3D-S1">Oppgave 3D-S1</a> <span>Vis løsningene med parameter, og finn antall løsninger</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="abc-slik-gjerde" aria-labelledby="abc-slik-gjerde-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="abc-slik-gjerde-tittel">Gjerde med skillevegger: sett opp uttrykk for lengde og areal</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«En bonde har $400$ m gjerde. Området skal deles i tre like store deler. Vis at langsiden har lengden $200-2x$.»</li>
+        <li>«Finn lengden og bredden av hele området når arealet er $4200\ \text{m}^2$.»</li>
+        <li>«Hva er det største arealet bonden kan få?»</li>
+      </ul>
+      <p class="slik-notat">Hele gjerdet har en kjent lengde. Noen gjerdestykker har lengde $x$, og noen har en lengde du skal uttrykke ved $x$.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Tell gjerdestykkene.</strong> Tegn figuren. Marker hvilke stykker som har lengde $x$ og hvilke som har lengde $L$. Skilleveggene parallelle med bredden har også lengde $x$.</li>
+        <li><strong>Sett opp gjerdelikningen.</strong> Summen av alle stykkene er hele gjerdet, for eksempel $4x+2L=400$.</li>
+        <li><strong>Løs for $L$.</strong> Få $L$ alene. Da har du lengden uttrykt ved $x$.</li>
+        <li><strong>Lag uttrykket for arealet.</strong> Arealet av hele området er $x\cdot L$. Sett inn uttrykket for $L$ og multipliser ut.</li>
+        <li><strong>Løs arealet.</strong> Sett arealet lik tallet i oppgaven, og løs andregradslikningen.</li>
+        <li><strong>Finn begge målene.</strong> Regn ut $L$ for hver løsning, sjekk at begge målene er positive, og svar med enhet.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 2.</em> Med $240$ m gjerde skal et rektangel deles i fire like store rom med tre skillevegger, slik figuren viser. Finn målene når arealet er $1350\ \text{m}^2$.</p>
+<figure class="fm-figur" id="fig-3D-slik-1"><svg class="fm-svg" viewBox="0 0 480 270" role="img" aria-labelledby="t-fig-3D-slik-1 d-fig-3D-slik-1" style="max-width:100%;height:auto"><title id="t-fig-3D-slik-1">Rektangel delt i fire like deler</title><desc id="d-fig-3D-slik-1">Et rektangel med lengde L og bredde x. Tre skillevegger parallelle med bredden deler det i fire like rom. Det er fem gjerdestykker med lengde x og to med lengde L.</desc><g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" font-size="18" fill="var(--fig-ink,#222)"><rect x="60" y="50" width="360" height="150" fill="var(--fig-blue,#0072B2)" fill-opacity="0.12" stroke="#D55E00" stroke-width="3"/><line x1="150" y1="50" x2="150" y2="200" stroke="#D55E00" stroke-width="3"/><line x1="240" y1="50" x2="240" y2="200" stroke="#D55E00" stroke-width="3"/><line x1="330" y1="50" x2="330" y2="200" stroke="#D55E00" stroke-width="3"/><text x="68" y="131"><tspan font-style="italic">x</tspan></text><text x="158" y="131"><tspan font-style="italic">x</tspan></text><text x="248" y="131"><tspan font-style="italic">x</tspan></text><text x="338" y="131"><tspan font-style="italic">x</tspan></text><text x="428" y="131"><tspan font-style="italic">x</tspan></text><line x1="60" y1="228" x2="420" y2="228" stroke="var(--fig-guide,#888)" stroke-width="1.5"/><line x1="60" y1="220" x2="60" y2="236" stroke="var(--fig-guide,#888)" stroke-width="1.5"/><line x1="420" y1="220" x2="420" y2="236" stroke="var(--fig-guide,#888)" stroke-width="1.5"/><text x="240" y="256" text-anchor="middle"><tspan font-style="italic">L</tspan></text><text x="240" y="36" text-anchor="middle"><tspan font-style="italic">L</tspan></text></g></svg><figcaption>Fem gjerdestykker har lengde $x$ (to ender og tre skillevegger), og to har lengde $L$.</figcaption></figure>
+      <p><strong>Steg 1.</strong> Fem stykker har lengde $x$ (to ender og tre skillevegger), og to har lengde $L$.</p>
+      <p><strong>Steg 2.</strong> Gjerdelikningen:</p>
+      <div class="brok-math">$5x+2L=240$</div>
+      <p><strong>Steg 3.</strong> Vi løser for $L$:</p>
+      <div class="brok-math">$2L=240-5x$</div>
+      <div class="brok-math">$L=120-2{,}5x$</div>
+      <p><strong>Steg 4.</strong> Arealet av hele rektangelet:</p>
+      <div class="brok-math">$A(x)=x(120-2{,}5x)$</div>
+      <div class="brok-math">$=120x-2{,}5x^2$</div>
+      <p><strong>Steg 5.</strong> Vi setter $A(x)=1350$ og deler på $-2{,}5$:</p>
+      <div class="brok-math">$2{,}5x^2-120x+1350=0$</div>
+      <div class="brok-math">$x^2-48x+540=0$</div>
+      <div class="brok-math">$x=\dfrac{48\pm\sqrt{2304-2160}}{2}$</div>
+      <div class="brok-math">$=\dfrac{48\pm 12}{2}$</div>
+      <p>Det gir $x=30$ eller $x=18$.</p>
+      <p><strong>Steg 6.</strong> $x=30$ gir $L=120-75=45$. $x=18$ gir $L=120-45=75$. Begge målene er positive.</p>
+      <p><strong>Svar:</strong> $30$ m × $45$ m eller $18$ m × $75$ m. <em>Kontroll:</em> $30\cdot 45=1350$ og $18\cdot 75=1350$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å glemme skilleveggene og skrive $2x+2L=240$.</li>
+        <li>Å regne arealet av ett rom i stedet for hele området.</li>
+        <li>Å dele bare noen av leddene når du løser for $L$: $2L=240-5x$ gir $L=120-2{,}5x$, ikke $120-5x$.</li>
+        <li>Å svare bare med $x$. Oppgaven spør som regel etter både lengde og bredde.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du telt alle gjerdestykkene, også skilleveggene?</li>
+        <li>Er $L$ uttrykt ved $x$ før du lager arealet?</li>
+        <li>Er begge målene positive for hver løsning?</li>
+        <li>Gir målene riktig areal når du ganger dem?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Med $100$ m gjerde lages et rektangel som deles i to med én skillevegg parallell med bredden $x$. Uttrykk $L$ ved $x$.</span></summary>
+        <div class="brok-sjekk-svar">Tre stykker har lengde $x$ og to har lengde $L$: $3x+2L=100$, så $L=50-1{,}5x$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3D#oppgave-3.10">Oppgave 3.10</a> <span>Sauebeite med gitt areal</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3D#oppgave-3D-S2">Oppgave 3D-S2</a> <span>Innhegning langs en vegg, delt i tre</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap6/6C#oppgave-6.18">Oppgave 6.18</a> <span>Hage langs husveggen med størst mulig areal</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="abc-eksempler">
   <div class="brok-section-head">

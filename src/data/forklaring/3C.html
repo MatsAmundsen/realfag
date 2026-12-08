@@ -6,6 +6,7 @@
   <a href="#al-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#al-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#al-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#al-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#al-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#al-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#al-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -175,6 +176,178 @@
   <div class="brok-math">$=(x-r)(x+r)+p(x-r)=(x-r)(x+r+p)$</div>
   <p>Likningen er altså $(x-r)(x+r+p)=0$. Produktregelen gir $x=r$ eller $x=-r-p$. Hver løsning er ett av disse to tallene. Dermed kan det ikke finnes mer enn to løsninger. Er de to tallene like, har likningen bare én løsning.</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="al-slik">
+  <p class="slik-gruppe-meny"><strong>Slik gjør du</strong> på denne siden: <a href="#al-slik-ifelse">if/else og kvadratrot</a> · <a href="#al-slik-figur">Sammensatt figur med x</a></p>
+  <aside class="slik-gjor-du" id="al-slik-ifelse" aria-labelledby="al-slik-ifelse-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="al-slik-ifelse-tittel">Fullfør <code>if</code>/<code>else</code> når programmet kan ta kvadratroten av et negativt tall</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Programmet gir feilmelding for noen verdier. Hva er problemet med koden og likningen?»</li>
+        <li>«Fyll inn det som mangler på de stiplede linjene i koden.»</li>
+        <li>«Utvid koden slik at programmet gir et fornuftig svar for alle likninger av denne typen.»</li>
+      </ul>
+      <p class="slik-notat">Programmet regner ut en kvadratrot med <code>sqrt</code>. Det går galt når tallet under rota er negativt, fordi likningen da ikke har noen løsning.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Løs likningen for hånd først.</strong> Gjør det med bokstaver. For eksempel gir $(x-p)^2=q$ løsningene $x=p\pm\sqrt{q}$.</li>
+        <li><strong>Finn ut hva som kan gå galt.</strong> Kvadratroten av et negativt tall finnes ikke, og <code>sqrt</code> gir da feilmelding. Deling på $0$ gir også feil.</li>
+        <li><strong>Skriv vilkåret i Python.</strong> Skriv når regningen går bra, for eksempel <code>q &gt;= 0</code>. Husk <code>&gt;=</code>, for $q=0$ gir én løsning.</li>
+        <li><strong>Legg regningen under <code>if</code>.</strong> Skriv <code>if q &gt;= 0:</code> og sett linjene med <code>sqrt</code> under, med innrykk.</li>
+        <li><strong>Skriv <code>else</code>.</strong> <code>else:</code> står rett under <code>if</code>, med samme innrykk. Under den skriver du en tydelig melding, som <code>print("Ingen løsning")</code>.</li>
+        <li><strong>Test i hodet.</strong> Prøv ett tall som gir løsning og ett som ikke gir, og sjekk at begge grenene fungerer.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Programmet skal løse likningen $(x-p)^2=q$. Hva skjer når $p=2$ og $q=9$, og når $p=2$ og $q=-4$? Fullfør programmet slik at det alltid gir et fornuftig svar.</p>
+      <pre><code>from math import sqrt
+p = float(input("p = "))
+q = float(input("q = "))
+x1 = p + sqrt(q)
+x2 = p - sqrt(q)
+print("x =", x1, "og x =", x2)</code></pre>
+      <p><strong>Steg 1.</strong> For hånd: $x-p=\pm\sqrt{q}$, så $x=p\pm\sqrt{q}$. Med $p=2$ og $q=9$ blir $x=2\pm 3$, altså $5$ og $-1$. Programmet skriver <code>x = 5.0 og x = -1.0</code>.</p>
+      <p><strong>Steg 2.</strong> Med $q=-4$ står det $(x-2)^2=-4$. Et kvadrat kan ikke være negativt, så likningen har ingen løsning. <code>sqrt(-4)</code> gir feilmeldingen <code>math domain error</code>.</p>
+      <p><strong>Steg 3.</strong> Regningen går bra når $q\ge 0$. I Python: <code>q &gt;= 0</code>.</p>
+      <p><strong>Steg 4–5.</strong> Vi legger regningen under <code>if</code> og meldingen under <code>else</code>:</p>
+      <pre><code>from math import sqrt
+p = float(input("p = "))
+q = float(input("q = "))
+if q >= 0:
+    x1 = p + sqrt(q)
+    x2 = p - sqrt(q)
+    print("x =", x1, "og x =", x2)
+else:
+    print("Ingen løsning")</code></pre>
+      <p><strong>Steg 6.</strong> $q=9$ gir <code>x = 5.0 og x = -1.0</code>. $q=-4$ gir <code>Ingen løsning</code>.</p>
+      <p>På prøven kan programmet bruke <code>from pylab import *</code> i stedet for <code>from math import sqrt</code>. Da virker <code>sqrt</code> på samme måte.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å skrive <code>if q &gt; 0:</code>. Da får $q=0$ meldingen «Ingen løsning», men $(x-p)^2=0$ har løsningen $x=p$.</li>
+        <li>Å gi <code>else:</code> innrykk. Den skal stå rett under <code>if</code>.</li>
+        <li>Å glemme kolon etter <code>if q &gt;= 0</code> og <code>else</code>.</li>
+        <li>Å skrive <code>q = 0</code> i et vilkår. Ett likhetstegn gir en verdi, mens <code>==</code> sammenligner.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du løst likningen for hånd og sett hvor rota kommer inn?</li>
+        <li>Er grensetilfellet (her $q=0$) med i <code>if</code>-vilkåret?</li>
+        <li>Står <code>if</code> og <code>else</code> med samme innrykk, og har begge kolon?</li>
+        <li>Har du testet ett tall som gir løsning og ett som ikke gir?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Hva skriver det ferdige programmet ut når $p=-1$ og $q=0$?</span></summary>
+        <div class="brok-sjekk-svar">$q\ge 0$, så <code>if</code>-grenen kjøres. $x=-1\pm 0$, og programmet skriver <code>x = -1.0 og x = -1.0</code>. Det er én løsning, skrevet to ganger.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/programmering#oppgave-P.06">Programmering P.06</a> <span><code>if</code> og <code>else</code>: partall og oddetall</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/programmering#oppgave-P.07">Programmering P.07</a> <span>Flere grener med <code>elif</code></span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3C#oppgave-3C-S1">Oppgave 3C-S1</a> <span>Fullfør et program med abc-formelen som ikke krasjer</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="al-slik-figur" aria-labelledby="al-slik-figur-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="al-slik-figur-tittel">Sett opp arealet av en sammensatt figur med $x$, og løs likningen</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Figuren viser en sammensatt figur med arealet $36$. Alle sidekanter står loddrett eller vannrett. Finn $x$.»</li>
+        <li>«Vis at arealet av figuren kan skrives som $A(x)=\ldots$»</li>
+        <li>«Forklar hvorfor én av løsningene ikke kan brukes.»</li>
+      </ul>
+      <p class="slik-notat">Figuren er satt sammen av rektangler, og noen av sidene er skrevet med $x$. Arealet blir et andregradsuttrykk i $x$.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Skriv alle sidene med $x$.</strong> Finn sidene som mangler mål. Bruk at hele siden er summen av delene, for eksempel at det som er igjen av høyden $7$, er $7-x$.</li>
+        <li><strong>Del figuren i rektangler.</strong> Tegn delelinjer, eller tenk deg et stort rektangel minus det som mangler.</li>
+        <li><strong>Lag uttrykket for arealet.</strong> Regn arealet av hver del og legg sammen. Forenkle til $A(x)=\ldots$</li>
+        <li><strong>Sett opp og løs likningen.</strong> Sett $A(x)$ lik arealet, flytt alt til én side og løs med faktorisering eller abc-formelen.</li>
+        <li><strong>Forkast det som er umulig.</strong> En sidelengde må være positiv, og den kan ikke være større enn figuren. Sjekk hver løsning.</li>
+        <li><strong>Svar og kontroller.</strong> Svar med enhet, og sett svaret inn i arealet.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 2.</em> En L-formet figur er $10$ bred og $7$ høy, og begge armene har bredden $x$. Arealet er $52$. Finn $x$.</p>
+<figure class="fm-figur" id="fig-3C-slik-1"><svg class="fm-svg" viewBox="0 0 480 300" role="img" aria-labelledby="t-fig-3C-slik-1 d-fig-3C-slik-1" style="max-width:100%;height:auto"><title id="t-fig-3C-slik-1">L-formet figur</title><desc id="d-fig-3C-slik-1">L-formet figur som er 10 bred og 7 høy. Den liggende armen har høyde x, og den stående armen har bredde x. En stiplet linje deler figuren i et rektangel 10 ganger x nederst og et rektangel x ganger 7 minus x over.</desc><g font-family="KaTeX_Main, 'Latin Modern Math', 'STIX Two Math', 'Times New Roman', serif" font-size="18" fill="var(--fig-ink,#222)"><polygon points="90,260 390,260 390,194 156,194 156,50 90,50" fill="var(--fig-blue,#0072B2)" fill-opacity="0.15" stroke="var(--fig-blue,#0072B2)" stroke-width="2.5"/><line x1="90" y1="194" x2="156" y2="194" stroke="var(--fig-guide,#888)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="240" y="288" text-anchor="middle">10</text><text x="72" y="160" text-anchor="middle">7</text><text x="404" y="233"><tspan font-style="italic">x</tspan></text><text x="123" y="40" text-anchor="middle"><tspan font-style="italic">x</tspan></text><text x="168" y="128">7 − <tspan font-style="italic">x</tspan></text><text x="240" y="234" text-anchor="middle" fill="var(--fig-guide,#888)">10 · <tspan font-style="italic">x</tspan></text><text x="123" y="128" text-anchor="middle" fill="var(--fig-guide,#888)" font-size="16">I</text></g></svg><figcaption>Den stiplede linja deler figuren i to rektangler: $10\cdot x$ nederst og $x\cdot(7-x)$ over.</figcaption></figure>
+      <p><strong>Steg 1.</strong> Den stående armen er $x$ bred og $7-x$ høy over den liggende armen.</p>
+      <p><strong>Steg 2.</strong> Vi deler langs den stiplede linja: et rektangel $10\cdot x$ nederst og et rektangel $x\cdot(7-x)$ over.</p>
+      <p><strong>Steg 3.</strong> Arealet:</p>
+      <div class="brok-math">$A(x)=10x+x(7-x)$</div>
+      <div class="brok-math">$=10x+7x-x^2=17x-x^2$</div>
+      <p><strong>Steg 4.</strong> Vi setter arealet lik $52$:</p>
+      <div class="brok-math">$17x-x^2=52$</div>
+      <div class="brok-math">$x^2-17x+52=0$</div>
+      <div class="brok-math">$x=\dfrac{17\pm\sqrt{289-208}}{2}=\dfrac{17\pm 9}{2}$</div>
+      <p>Det gir $x=13$ eller $x=4$.</p>
+      <p><strong>Steg 5.</strong> Figuren er bare $7$ høy, så armen kan ikke være $13$ bred. Vi forkaster $x=13$.</p>
+      <p><strong>Steg 6.</strong> <strong>Svar:</strong> $x=4$. <em>Kontroll:</em> $17\cdot 4-4^2=68-16=52$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å regne $10x+7x$. Da telles hjørnet der armene møtes, to ganger.</li>
+        <li>Å skrive høyden over den liggende armen som $7$ i stedet for $7-x$.</li>
+        <li>Å beholde begge løsningene. Sjekk alltid om sidelengdene passer i figuren.</li>
+        <li>Å glemme å flytte alt til én side før du bruker abc-formelen.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har alle ukjente sider fått et uttrykk med $x$?</li>
+        <li>Er ingen del av figuren telt to ganger?</li>
+        <li>Har du forkastet løsninger som gir negative eller for store sider?</li>
+        <li>Gir svaret riktig areal når du setter det inn?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Et rektangel er $x$ cm bredt og $x+3$ cm langt, og arealet er $40\ \text{cm}^2$. Finn $x$.</span></summary>
+        <div class="brok-sjekk-svar">$x(x+3)=40$ gir $x^2+3x-40=0$, altså $(x+8)(x-5)=0$. $x=-8$ er umulig, så $x=5$ cm. Kontroll: $5\cdot 8=40$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til middels</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3C#oppgave-3.29">Oppgave 3.29</a> <span>Rektangel med gitt areal: finn lengde og bredde</span></li>
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3D#oppgave-3.13">Oppgave 3.13</a> <span>Rektangel med areal $45\ \text{cm}^2$</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3C#oppgave-3C-S2">Oppgave 3C-S2</a> <span>Bilderamme: sett opp areal med $x$ og forkast</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="al-eksempler">
   <div class="brok-section-head">

@@ -6,6 +6,7 @@
   <a href="#fg-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#fg-setninger" class="brok-nav-card"><span>4</span>Formlene</a>
   <a href="#fg-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#fg-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#fg-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#fg-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#fg-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -223,6 +224,253 @@
   <h5>Hvorfor tallene alene ikke er nok</h5>
   <p>Tallene $1, 2, 4$ kan fortsette som $8$, hvis antallet dobles, eller som $7$, hvis økningen er $1$, $2$, $3$ og så videre. Begge reglene passer de tre første tallene. Derfor må formelen begrunnes ut fra hvordan figuren er bygd opp. En test på en ny figur kan avsløre en gal formel, men den beviser ikke at formelen stemmer for alle $n$.</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="fg-slik">
+  <p class="slik-gruppe-meny"><strong>Slik gjør du</strong> på denne siden: <a href="#fg-slik-figurtall">Figurtall fra trekanttall</a> · <a href="#fg-slik-spor">Les et program</a> · <a href="#fg-slik-rekkefolge">Kodelinjer i rekkefølge</a></p>
+  <aside class="slik-gjor-du" id="fg-slik-figurtall" aria-labelledby="fg-slik-figurtall-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fg-slik-figurtall-tittel">Lag en formel ut fra trekanttallene, og vis en sammenheng</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Du får oppgitt at $T_n=\dfrac{n(n+1)}{2}$. Bruk dette til å vise at figurtall nummer $n$ er $\ldots$»</li>
+        <li>«Vis at $E_n+E_{n+3}=(n+3)^2$.»</li>
+        <li>«Tegn figur $4$, og finn en formel for figur $n$.»</li>
+      </ul>
+      <p class="slik-notat">Figurtallene er bygd av noe du kjenner, som oftest trekanttallene $T_n=1+2+\ldots+n$. Du skal enten finne formelen eller vise at to uttrykk er like.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Se på de første figurene.</strong> Tegn eller tell figur $1$, $2$ og $3$. Se hvilke deler figuren består av, for eksempel et trekanttall og en rad til.</li>
+        <li><strong>Skriv figuren med kjente formler.</strong> For eksempel $F_n=T_n+n$. Kontroller med figur $1$, $2$ og $3$ at det stemmer.</li>
+        <li><strong>Sett inn formelen for $T_n$.</strong> Står det $T_{n+3}$ eller $T_{n-1}$, bytter du <em>hver</em> $n$ i formelen med $(n+3)$ eller $(n-1)$, med parentes.</li>
+        <li><strong>Forenkle.</strong> Skriv alt på felles brøkstrek, multipliser ut og trekk sammen. Faktoriser til slutt hvis det går.</li>
+        <li><strong>Vis en sammenheng.</strong> Skal du vise at venstre side er lik høyre side, forenkler du venstre side steg for steg til du får nøyaktig høyre side. Ikke regn på begge sider samtidig.</li>
+        <li><strong>Kontroller med et tall.</strong> Sett inn $n=1$ eller $n=2$ i både oppgaven og svaret ditt.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-3">Krevende</span> <em>Del 2.</em> Figur $n$ består av trekanttallet $T_n$ med en ekstra rad på $n$ prikker under. <strong>a)</strong> Vis at figur $n$ har $F_n=\dfrac{n(n+3)}{2}$ prikker. <strong>b)</strong> Vis at $T_n+T_{n+3}=(n+2)^2+2$.</p>
+      <p><strong>Steg 1.</strong> Figur $1$, $2$ og $3$ har $1+1=2$, $3+2=5$ og $6+3=9$ prikker.</p>
+      <p><strong>Steg 2.</strong> Figuren er et trekanttall pluss en rad: $F_n=T_n+n$. Kontroll: $F_3=T_3+3=6+3=9$.</p>
+      <p><strong>Steg 3.</strong> <strong>a)</strong> Vi setter inn $T_n=\dfrac{n(n+1)}{2}$:</p>
+      <div class="brok-math">$F_n=\dfrac{n(n+1)}{2}+n$</div>
+      <div class="brok-math">$=\dfrac{n(n+1)}{2}+\dfrac{2n}{2}$</div>
+      <div class="brok-math">$=\dfrac{n^2+n+2n}{2}=\dfrac{n^2+3n}{2}$</div>
+      <div class="brok-math">$=\dfrac{n(n+3)}{2}$</div>
+      <p><strong>Steg 4.</strong> <strong>b)</strong> Vi bytter hver $n$ med $(n+3)$ i formelen: $T_{n+3}=\dfrac{(n+3)(n+4)}{2}$. Så forenkler vi venstre side:</p>
+      <div class="brok-math">$T_n+T_{n+3}$</div>
+      <div class="brok-math">$=\dfrac{n^2+n}{2}+\dfrac{n^2+7n+12}{2}$</div>
+      <div class="brok-math">$=\dfrac{2n^2+8n+12}{2}=n^2+4n+6$</div>
+      <p><strong>Steg 5.</strong> Høyre side er $(n+2)^2+2=n^2+4n+4+2=n^2+4n+6$. Begge sider er like, og det var det vi skulle vise.</p>
+      <p><strong>Steg 6.</strong> <em>Kontroll:</em> $n=1$ gir $T_1+T_4=1+10=11$ og $(1+2)^2+2=11$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å skrive $T_{n+3}=\dfrac{n(n+1)}{2}+3$. Du må bytte <em>hver</em> $n$ med $(n+3)$: $\dfrac{(n+3)(n+4)}{2}$.</li>
+        <li>Å glemme parentesen: $n+3(n+4)$ er ikke det samme som $(n+3)(n+4)$.</li>
+        <li>Å legge sammen brøker uten felles brøkstrek, for eksempel $\dfrac{n(n+1)}{2}+n=\dfrac{n(n+1)+n}{2}$.</li>
+        <li>Å «vise» ved å sette inn ett tall. Et talleksempel er en kontroll, ikke et bevis.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Stemmer formelen din for figur $1$, $2$ og $3$?</li>
+        <li>Er hver $n$ byttet ut, med parentes, når indeksen er $n+3$ eller $n-1$?</li>
+        <li>Har du forenklet én side til den ble lik den andre?</li>
+        <li>Har du kontrollert med $n=1$?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Vis at $T_{n+3}-T_n=3n+6$.</span></summary>
+        <div class="brok-sjekk-svar">$T_{n+3}-T_n=\dfrac{(n+3)(n+4)}{2}-\dfrac{n(n+1)}{2}=\dfrac{n^2+7n+12-n^2-n}{2}=\dfrac{6n+12}{2}=3n+6$. Kontroll med $n=1$: $T_4-T_1=10-1=9$ og $3+6=9$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap2/2F#oppgave-2.54">Oppgave 2.54</a> <span>Trekanttall: tell, bruk formelen og vis $T_n+T_{n-1}=n^2$</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap2/2F#oppgave-2.56">Oppgave 2.56</a> <span>Trappetrekant: fra figur til formel</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap2/2F#oppgave-2F-S2">Oppgave 2F-S2</a> <span>Ny formel fra $T_n$ og bevis med $n+3$</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="fg-slik-spor" aria-labelledby="fg-slik-spor-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fg-slik-spor-tittel">Les et Python-program med løkke ved hjelp av en sporingstabell</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Hva skriver programmet ut?»</li>
+        <li>«Hva gjør dette programmet?»</li>
+        <li>«Hvilken verdi har <code>x</code> når programmet er ferdig?»</li>
+      </ul>
+      <p class="slik-notat">Du har et kort program med <code>while</code> eller <code>for</code>, og du skal finne ut hva det gjør uten å kjøre det. En tabell holder orden på verdiene.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Finn startverdiene.</strong> Linjene før løkka gir variablene startverdier. Skriv dem øverst i tabellen.</li>
+        <li><strong>Lag tabellen.</strong> Lag én kolonne for hver variabel, én for testen i <code>while</code>-linja og én for det som skrives ut.</li>
+        <li><strong>Test betingelsen.</strong> Bruk verdiene du har nå. Er betingelsen sann, kjører du linjene med innrykk. Er den usann, hopper du til første linje uten innrykk etter løkka.</li>
+        <li><strong>Gå linje for linje.</strong> Oppdater verdiene i den rekkefølgen linjene står. Skriv inn i utskrift-kolonnen hver gang du møter <code>print</code> i løkka.</li>
+        <li><strong>Gjenta.</strong> Test betingelsen på nytt før hver runde, helt til den er usann.</li>
+        <li><strong>Avslutt.</strong> Kjør linjene etter løkka, og skriv utskriften slik programmet viser den.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Hva skriver programmet ut?</p>
+      <pre><code>n = 1
+s = 0
+while s &lt; 20:
+    s = s + 2*n
+    n = n + 1
+print(n, s)</code></pre>
+      <p><strong>Steg 1.</strong> Startverdier: $n=1$ og $s=0$.</p>
+      <p><strong>Steg 2–5.</strong> Vi tester <code>s &lt; 20</code> før hver runde og oppdaterer først <code>s</code>, så <code>n</code>. De to første kolonnene viser verdiene ved testen:</p>
+      <div class="brok-table-wrap"><table class="brok-table"><thead><tr><th>$n$</th><th>$s$</th><th>$s\lt 20$?</th><th>ny $s$</th><th>ny $n$</th></tr></thead><tbody><tr><td>$1$</td><td>$0$</td><td>ja</td><td>$0+2\cdot 1=2$</td><td>$2$</td></tr><tr><td>$2$</td><td>$2$</td><td>ja</td><td>$2+2\cdot 2=6$</td><td>$3$</td></tr><tr><td>$3$</td><td>$6$</td><td>ja</td><td>$6+2\cdot 3=12$</td><td>$4$</td></tr><tr><td>$4$</td><td>$12$</td><td>ja</td><td>$12+2\cdot 4=20$</td><td>$5$</td></tr><tr><td>$5$</td><td>$20$</td><td>nei</td><td>–</td><td>–</td></tr></tbody></table></div>
+      <p><strong>Steg 6.</strong> Når $s=20$, er <code>s &lt; 20</code> usann, og løkka stopper. Da kjøres <code>print(n, s)</code>.</p>
+      <p><strong>Svar:</strong> Programmet skriver ut <code>5 20</code>.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å stoppe når $s$ blir $20$ midt i en runde. Betingelsen testes bare i <code>while</code>-linja, før hver runde.</li>
+        <li>Å skrive ut inni løkka når <code>print</code> står uten innrykk. Da kjøres den bare én gang, til slutt.</li>
+        <li>Å oppdatere <code>n</code> før <code>s</code>. Linjene kjøres i den rekkefølgen de står.</li>
+        <li>Å tro at <code>s &lt; 20</code> er sann når $s=20$. Tegnet $\lt$ betyr «mindre enn», ikke «mindre enn eller lik».</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du testet betingelsen før hver runde?</li>
+        <li>Har du oppdatert variablene i samme rekkefølge som linjene?</li>
+        <li>Har du skilt mellom linjer med og uten innrykk?</li>
+        <li>Ser utskriften din ut som den programmet faktisk skriver?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Hva skriver programmet <code>x = 1</code>, <code>while x &lt; 50:</code>, <code>    x = 3*x</code>, <code>print(x)</code> ut?</span></summary>
+        <div class="brok-sjekk-svar">$x$ blir $3$, $9$, $27$ og $81$. Når $x=81$, er <code>x &lt; 50</code> usann. Programmet skriver ut <code>81</code>.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap2/2F#oppgave-2.59">Oppgave 2.59</a> <span>Spor en løkke som øker med $4$</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap2/2F#oppgave-2.60">Oppgave 2.60</a> <span>Sporingstabell med to variabler</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap2/2F#oppgave-2.61">Oppgave 2.61</a> <span>Løkke som lager sekskanttall</span></li>
+      </ul>
+    </div>
+  </aside>
+  <aside class="slik-gjor-du" id="fg-slik-rekkefolge" aria-labelledby="fg-slik-rekkefolge-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="fg-slik-rekkefolge-tittel">Sett stokkede kodelinjer i riktig rekkefølge</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Linjene i programmet er stokket. Skriv programmet med linjene i riktig rekkefølge og med riktige innrykk.»</li>
+        <li>«Programmet skal skrive ut $\ldots$. Hvilken rekkefølge må linjene stå i?»</li>
+        <li>«Hva skrives ut på den siste linja?»</li>
+      </ul>
+      <p class="slik-notat">Alle linjene du trenger, står der. Du skal bare finne rekkefølgen og innrykkene.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Finn målet.</strong> Les hva programmet skal gjøre, og hva som skal skrives ut til slutt.</li>
+        <li><strong>Startverdier først.</strong> Linjer som <code>n = 0</code> eller <code>s = 0</code>, der en variabel får sin første verdi, skal stå øverst, før løkka.</li>
+        <li><strong>Finn løkka.</strong> Linja med <code>while</code> eller <code>for</code> slutter med kolon. Linjene som skal gjentas, får innrykk under den.</li>
+        <li><strong>Ordne linjene i løkka.</strong> En verdi må være regnet ut før den brukes. Tenk på første runde: hva skal skje først?</li>
+        <li><strong>Plasser <code>print</code>.</strong> Skal alle verdiene skrives ut, står <code>print</code> inni løkka med innrykk. Skal bare sluttsvaret skrives ut, står den etter løkka uten innrykk.</li>
+        <li><strong>Spor to–tre runder.</strong> Bruk en sporingstabell og sjekk at programmet gjør det oppgaven sier.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Programmet skal legge sammen kvadrattallene $1+4+9+\ldots$ til summen er større enn $20$, og så skrive ut hvor mange tall som er lagt sammen, og summen. Linjene er stokket:</p>
+      <pre><code>    s = s + n*n
+print(n, s)
+while s &lt;= 20:
+n = 0
+    n = n + 1
+s = 0</code></pre>
+      <p><strong>Steg 1.</strong> Målet er én utskrift til slutt: antall tall og summen.</p>
+      <p><strong>Steg 2.</strong> Startverdiene er <code>n = 0</code> og <code>s = 0</code>. De står først.</p>
+      <p><strong>Steg 3.</strong> Løkka er <code>while s &lt;= 20:</code>. Linjene <code>n = n + 1</code> og <code>s = s + n*n</code> skal ha innrykk.</p>
+      <p><strong>Steg 4.</strong> Første kvadrattall skal være $1\cdot 1$. Da må <code>n</code> bli $1$ før summen regnes ut. <code>n = n + 1</code> står derfor først i løkka.</p>
+      <p><strong>Steg 5.</strong> Bare sluttsvaret skal skrives ut, så <code>print(n, s)</code> står etter løkka, uten innrykk.</p>
+      <pre><code>n = 0
+s = 0
+while s &lt;= 20:
+    n = n + 1
+    s = s + n*n
+print(n, s)</code></pre>
+      <p><strong>Steg 6.</strong> Sporing: $s$ blir $1$, $5$, $14$ og $30$, mens $n$ blir $1$, $2$, $3$ og $4$. Når $s=30$, er <code>s &lt;= 20</code> usann.</p>
+      <p><strong>Svar:</strong> Programmet over skriver ut <code>4 30</code>.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å bytte om linjene i løkka. Med <code>s = s + n*n</code> først legges $0\cdot 0$ til i første runde, og programmet skriver ut <code>5 30</code> i stedet for <code>4 30</code>.</li>
+        <li>Å sette en startverdi inni løkka. Da nullstilles den hver runde, og løkka kan gå for alltid.</li>
+        <li>Å gi <code>print</code> innrykk når bare sluttsvaret skal skrives ut.</li>
+        <li>Å glemme innrykk under <code>while</code>. Da gir Python feilmelding.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Står alle startverdiene før løkka?</li>
+        <li>Har alle linjene som skal gjentas, samme innrykk?</li>
+        <li>Blir første runde riktig når du sporer den?</li>
+        <li>Står <code>print</code> på riktig sted ut fra hva som skal skrives ut?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Programmet skal skrive ut $5$, $10$, $15$ og $20$. Ordne linjene <code>    print(x)</code>, <code>x = 0</code>, <code>    x = x + 5</code> og <code>while x &lt; 20:</code>.</span></summary>
+        <div class="brok-sjekk-svar"><code>x = 0</code>, <code>while x &lt; 20:</code>, <code>    x = x + 5</code>, <code>    print(x)</code>. Da skrives $5$, $10$, $15$ og $20$ ut. Står <code>print(x)</code> før <code>x = x + 5</code>, skrives $0$, $5$, $10$ og $15$ ut i stedet.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap2/2F#oppgave-2.59">Oppgave 2.59</a> <span>Les programmet, og se hva som skjer når to linjer bytter plass (c)</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap2/2F#oppgave-2F-S1">Oppgave 2F-S1</a> <span>Ordne stokkede linjer i to programmer</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap2/2F#oppgave-2.37">Oppgave 2.37</a> <span>Python og figurtall: les og tilpass en løkke</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="fg-eksempler">
   <div class="brok-section-head">

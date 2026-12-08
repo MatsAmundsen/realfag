@@ -6,6 +6,7 @@
   <a href="#rl-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#rl-setninger" class="brok-nav-card"><span>4</span>Regler og begreper</a>
   <a href="#rl-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#rl-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#rl-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#rl-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#rl-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -198,6 +199,89 @@
   <h5>Hvorfor har formlike trekanter like forhold?</h5>
   <p>Er to trekanter formlike, er den store en forstørrelse av den lille med en faktor $t$. Hver side i den store er da $t$ ganger den tilsvarende siden i den lille. Forholdet mellom to sider i den store blir $\dfrac{t\cdot a}{t\cdot b}=\dfrac{a}{b}$, som er det samme forholdet som i den lille.</p>
 </section>
+
+<!-- slik-gjor-du:start -->
+<div class="slik-gruppe" id="rl-slik">
+  <aside class="slik-gjor-du" id="rl-slik-rasjonal" aria-labelledby="rl-slik-rasjonal-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="rl-slik-rasjonal-tittel">Løs en rasjonal likning og stryk falske løsninger</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«Løs likningen $\dfrac{2x}{x+1}=\dfrac{1}{x-1}+1$.»</li>
+        <li>«Kontroller at ingen løsning gjør en nevner lik $0$.»</li>
+        <li>«Arne og Belinda har løst likningen på hver sin måte. Hvem har rett?»</li>
+      </ul>
+      <p class="slik-notat">Den ukjente står i en nevner. Et tall som gjør en nevner lik $0$, kan aldri være en løsning, selv om det dukker opp i regningen.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Faktoriser nevnerne.</strong> For eksempel $x^2-3x=x(x-3)$ og $x^2-4=(x-2)(x+2)$.</li>
+        <li><strong>Skriv opp forbudte verdier.</strong> Hvilke $x$ gjør en nevner lik $0$? Skriv dem opp før du regner videre.</li>
+        <li><strong>Finn fellesnevneren.</strong> Ta med hver faktor én gang. Den må gå opp i alle nevnerne.</li>
+        <li><strong>Gang hvert ledd med fellesnevneren.</strong> Gang <em>alle</em> ledd på begge sider, også ledd uten brøk, og forkort. Nå er det ingen brøker igjen.</li>
+        <li><strong>Løs likningen.</strong> Du får en vanlig lineær likning eller andregradslikning.</li>
+        <li><strong>Stryk falske løsninger.</strong> Sammenlign med listen fra steg 2, og skriv bare gyldige løsninger i svaret.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> Løs likningen $\dfrac{x}{x-3}+\dfrac{3}{x}=\dfrac{9}{x^2-3x}$.</p>
+      <p><strong>Steg 1.</strong> $x^2-3x=x(x-3)$.</p>
+      <p><strong>Steg 2.</strong> Nevnerne er $0$ når $x=0$ eller $x=3$. Disse verdiene er forbudt.</p>
+      <p><strong>Steg 3.</strong> Fellesnevneren er $x(x-3)$.</p>
+      <p><strong>Steg 4.</strong> Vi ganger hvert ledd med $x(x-3)$ og forkorter:</p>
+      <div class="brok-math">$x\cdot x+3(x-3)=9$</div>
+      <p><strong>Steg 5.</strong> Vi løser:</p>
+      <div class="brok-math">$x^2+3x-9-9=0$</div>
+      <div class="brok-math">$x^2+3x-18=0$</div>
+      <div class="brok-math">$(x+6)(x-3)=0$</div>
+      <p>Det gir $x=-6$ eller $x=3$.</p>
+      <p><strong>Steg 6.</strong> $x=3$ er forbudt (steg 2), så det er en falsk løsning.</p>
+      <p><strong>Svar:</strong> $x=-6$. <em>Kontroll:</em> $\dfrac{-6}{-9}+\dfrac{3}{-6}=\dfrac{2}{3}-\dfrac{1}{2}=\dfrac{1}{6}$ og $\dfrac{9}{36+18}=\dfrac{9}{54}=\dfrac{1}{6}$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å glemme å gange ledd uten brøk med fellesnevneren.</li>
+        <li>Å ta med en løsning som gjør en nevner lik $0$.</li>
+        <li>Å dele begge sider på et uttrykk med $x$, for eksempel $(x-3)$. Da kan du miste en løsning.</li>
+        <li>Å glemme parentes: $3(x-3)$ blir $3x-9$, ikke $3x-3$.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Har du skrevet opp de forbudte verdiene før du regnet?</li>
+        <li>Er alle ledd ganget med fellesnevneren?</li>
+        <li>Er falske løsninger strøket?</li>
+        <li>Stemmer svaret når du setter det inn i den opprinnelige likningen?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: Løs $\dfrac{4}{x-2}=\dfrac{x+2}{x-2}$.</span></summary>
+        <div class="brok-sjekk-svar">$x\neq 2$. Vi ganger med $x-2$: $4=x+2$, så $x=2$. Men $x=2$ er forbudt. Likningen har ingen løsning.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til krevende</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3E#oppgave-3.32">Oppgave 3.32</a> <span>To korte rasjonale likninger</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3E#oppgave-3.50">Oppgave 3.50</a> <span>Løs og kontroller nevnerne</span></li>
+        <li><span class="brok-niva brok-niva-3">Nivå 3</span><a href="/oppgaver/kap3/3E#oppgave-3.51">Oppgave 3.51</a> <span>Avgjør om hver løsning er gyldig</span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+<!-- slik-gjor-du:slutt -->
 
 <section class="brok-section" id="rl-eksempler">
   <div class="brok-section-head">
