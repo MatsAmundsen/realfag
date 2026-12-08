@@ -52,10 +52,11 @@
     --fag-1p:         #a3e635;
     --fag-1p-soft:    rgba(163, 230, 53, 0.14);
 
-    /* Nivåmerker (Grunnleggende / Øving / Utfordring) */
+    /* Nivåmerker (Grunnleggende / Øving / Utfordring / Prøvenivå) */
     --lvl-1:          #34d399;
     --lvl-2:          #f59e0b;
     --lvl-3:          #f87171;
+    --lvl-4:          #c084fc;
 
     /* Høyde på sticky navbar — oppdateres fra AppShell */
     --mg-nav-h:       66px;
@@ -71,6 +72,7 @@
     --lvl-1:          #065f46;
     --lvl-2:          #92400e;
     --lvl-3:          #991b1b;
+    --lvl-4:          #6b21a8;
     --bg-deep:        #f0f4ff;
     --bg-surface:     #ffffff;
     --bg-elevated:    #f8faff;
@@ -1461,6 +1463,7 @@ pre code { background: none; padding: 0; color: inherit; }
 .task-card.lvl-1 { border-left: 4px solid #34d399; }
 .task-card.lvl-2 { border-left: 4px solid #f59e0b; }
 .task-card.lvl-3 { border-left: 4px solid #f87171; }
+.task-card.lvl-4 { border-left: 4px solid #c084fc; }
 
 .task-card-header {
     display: flex;
@@ -1491,6 +1494,7 @@ pre code { background: none; padding: 0; color: inherit; }
 .task-badge.lvl-1 { background: color-mix(in srgb, var(--lvl-1) 15%, transparent); color: var(--lvl-1); }
 .task-badge.lvl-2 { background: color-mix(in srgb, var(--lvl-2) 15%, transparent); color: var(--lvl-2); }
 .task-badge.lvl-3 { background: color-mix(in srgb, var(--lvl-3) 15%, transparent); color: var(--lvl-3); }
+.task-badge.lvl-4 { background: color-mix(in srgb, var(--lvl-4) 15%, transparent); color: var(--lvl-4); }
 /* 1P: nivåfargen beholdes, merket får en tynn lime ramme som viser faget */
 [data-fag="1P"] .task-badge[class*="lvl-"] { box-shadow: inset 0 0 0 1.5px var(--fag-1p); }
 
@@ -5511,9 +5515,11 @@ h5.brok-flere { margin-top: 1.6rem; }
 .brok-niva-1 { color: #6ee7b7; }
 .brok-niva-2 { color: #fcd34d; }
 .brok-niva-3 { color: #fca5a5; }
+.brok-niva-4 { color: #d8b4fe; }
 [data-theme="light"] .brok-niva-1 { color: #047857; }
 [data-theme="light"] .brok-niva-2 { color: #92400e; }
 [data-theme="light"] .brok-niva-3 { color: #b91c1c; }
+[data-theme="light"] .brok-niva-4 { color: #6b21a8; }
 .brok-sjekk {
     margin: 0.6rem 0;
     border: 1px solid var(--border);

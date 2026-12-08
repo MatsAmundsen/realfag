@@ -7,8 +7,13 @@ export type Oppgave = {
   fasit: string | null;
   fasitSteg: string[] | null;
   starter?: string;
-  /** Valgfritt nivåmerke: 1 = Grunnleggende, 2 = Øving, 3 = Utfordring. Uten feltet regnes merket fra plasseringen i lista. */
-  niva?: 1 | 2 | 3;
+  /** Valgfritt nivåmerke: 1 = Grunnleggende, 2 = Øving, 3 = Utfordring, 4 = Prøvenivå. Uten feltet regnes merket fra plasseringen i lista. */
+  niva?: 1 | 2 | 3 | 4;
+  /**
+   * Oppgaven telles ikke med når nivået til oppgavene uten `niva` regnes fra plasseringen.
+   * Brukes for oppgaver som er lagt til på slutten med eget nivå, slik at merkene på de andre oppgavene ikke flytter seg.
+   */
+  utenforPosisjon?: boolean;
 };
 
 export type QuizQuestion = {

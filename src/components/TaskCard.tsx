@@ -33,7 +33,7 @@ export function TaskCard({
   mode?: StudyMode;
   locked?: boolean;
   reveal?: boolean;
-  /** Skjuler merkelappen Grunnleggende/Øving/Utfordring (regnet fra index/total). Brukes bare av 1P, der tittelen viser faktisk «Nivå N». */
+  /** Skjuler merkelappen Grunnleggende/Øving/Utfordring/Prøvenivå (regnet fra index/total). Brukes bare av 1P, der tittelen viser faktisk «Nivå N». */
   hideTierBadge?: boolean;
   /** Skjuler hint helt (knapp og innhold), også etter levering. Brukes i prøvemodus. Løsning og video styres av mode/reveal som før. */
   hideHint?: boolean;
@@ -114,7 +114,7 @@ export function TaskCard({
           {oppgave.tittel.startsWith("Ekstraøving") && <span className="task-badge ekstra">Ekstra</span>}
           {!hideTierBadge && (
             <span className={`task-badge lvl-${level}`}>
-              {level === 1 ? "Grunnleggende" : level === 2 ? "Øving" : "Utfordring"}
+              {level === 1 ? "Grunnleggende" : level === 2 ? "Øving" : level === 3 ? "Utfordring" : "Prøvenivå"}
             </span>
           )}
         </div>
