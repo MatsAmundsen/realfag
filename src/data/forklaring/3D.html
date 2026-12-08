@@ -6,6 +6,7 @@
   <a href="#abc-forklaring" class="brok-nav-card"><span>3</span>Forklaringen</a>
   <a href="#abc-setninger" class="brok-nav-card"><span>4</span>Regler og setninger</a>
   <a href="#abc-hvorfor" class="brok-nav-card"><span>5</span>Hvorfor stemmer det?</a>
+  <a href="#abc-slik" class="brok-nav-card"><span>▶</span>Slik gjør du</a>
   <a href="#abc-eksempler" class="brok-nav-card"><span>6</span>Eksempler</a>
   <a href="#abc-feil" class="brok-nav-card"><span>7</span>Typiske feil</a>
   <a href="#abc-verktoy" class="brok-nav-card"><span>8</span>Digitale verktøy</a>
@@ -214,6 +215,87 @@
   <h5>Utledningen med tall</h5>
   <p>Ta $x^2+6x-7=0$. Halvparten av $6$ er $3$, så vi legger til $9$: $x^2+6x+9=16$, altså $(x+3)^2=16$. Da er $x+3=\pm 4$, og $x=1$ eller $x=-7$. ABC-formelen gir det samme: $x=\dfrac{-6\pm\sqrt{36+28}}{2}=\dfrac{-6\pm 8}{2}$.</p>
 </section>
+
+  <aside class="slik-gjor-du" id="abc-slik" aria-labelledby="abc-slik-tittel">
+    <header class="slik-head">
+      <span class="slik-merke">Slik gjør du</span>
+      <h5 id="abc-slik-tittel">Finn for hvilke verdier av $k$ en likning har to, én eller ingen løsninger</h5>
+    </header>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Kjenner du igjen oppgaven?</h6>
+      <ul class="slik-kjenn">
+        <li>«For hvilke verdier av $k$ har likningen $\ldots=0$ én løsning, ingen løsning eller to løsninger?»</li>
+        <li>«Likningen $\ldots$ har nøyaktig én løsning. Finn $k$.»</li>
+        <li>«Bestem $k$ slik at likningen har to ulike løsninger.»</li>
+      </ul>
+      <p class="slik-notat">Likningen er en andregradslikning der ett av tallene er byttet ut med bokstaven $k$. Oppgaven spør om <em>hvor mange</em> løsninger det er. Den spør ikke etter $x$.</p>
+    </div>
+
+    <div class="slik-del">
+      <h6 class="slik-tittel">Slik gjør du, steg for steg</h6>
+      <ol class="slik-steg">
+        <li><strong>Standardform.</strong> Flytt alt over på venstre side, slik at likningen blir $ax^2+bx+c=0$. Les av $a$, $b$ og $c$ med fortegn. Bokstaven $k$ står som regel i $c$.</li>
+        <li><strong>Diskriminanten.</strong> Skriv $D=b^2-4\cdot a\cdot c$, og sett inn tallene i parentes.</li>
+        <li><strong>Regn ut.</strong> Trekk sammen til et uttrykk med $k$, for eksempel $D=144-12k$.</li>
+        <li><strong>Finn grensa.</strong> Sett $D=0$ og løs likningen for $k$. Dette er den ene verdien som gir nøyaktig én løsning.</li>
+        <li><strong>Prøv et tall på hver side av grensa.</strong> Regn ut $D$ for hvert tall. Er $D$ positiv, er det to løsninger. Er $D$ negativ, er det ingen.</li>
+        <li><strong>Svar med ord.</strong> Skriv: «To løsninger når $k\ldots$, én løsning når $k=\ldots$, ingen løsning når $k\ldots$». Oppgaven kan spørre om bare ett av tilfellene.</li>
+      </ol>
+    </div>
+
+    <div class="slik-del slik-eks">
+      <h6 class="slik-tittel">Eksempel som følger stegene</h6>
+      <p><span class="brok-niva brok-niva-2">Middels</span> <em>Del 1 · uten hjelpemidler.</em> For hvilke verdier av $k$ har likningen $3x^2+12x+k=0$ to løsninger, én løsning og ingen løsning?</p>
+      <p><strong>Steg 1.</strong> Likningen står allerede på standardform: $a=3$, $b=12$ og $c=k$.</p>
+      <p><strong>Steg 2.</strong> Vi setter inn i diskriminanten:</p>
+      <div class="brok-math">$D=12^2-4\cdot 3\cdot k$</div>
+      <p><strong>Steg 3.</strong> Vi regner ut:</p>
+      <div class="brok-math">$D=144-12k$</div>
+      <p><strong>Steg 4.</strong> Vi setter $D=0$:</p>
+      <div class="brok-math">$144-12k=0\ \Rightarrow\ 12k=144\ \Rightarrow\ k=12$</div>
+      <p><strong>Steg 5.</strong> Vi prøver ett tall under og ett over $12$:</p>
+      <div class="brok-math">$k=0:\ D=144\gt 0$</div>
+      <div class="brok-math">$k=20:\ D=144-240=-96$</div>
+      <p>Da er $D\gt 0$ for $k=0$, og $D\lt 0$ for $k=20$. Små $k$ gir altså positiv $D$, og store $k$ gir negativ $D$.</p>
+      <p><strong>Steg 6.</strong> <strong>Svar:</strong> To løsninger når $k\lt 12$, én løsning når $k=12$ og ingen løsning når $k\gt 12$.</p>
+      <p><em>Kontroll:</em> For $k=12$ er $3x^2+12x+12=3(x+2)^2=0$. Da er $x=-2$ den eneste løsningen. For $k=0$ er $3x^2+12x=3x(x+4)=0$, med to løsninger, $x=0$ og $x=-4$.</p>
+    </div>
+
+    <div class="slik-del slik-feil">
+      <h6 class="slik-tittel">Vanlige feil</h6>
+      <ul>
+        <li>Å sette $k=0$ i stedet for $D=0$. Det er <em>diskriminanten</em> som skal bli $0$, ikke $k$.</li>
+        <li>Å glemme tallet foran $x^2$. I $4ac$ må $a=3$ være med, ellers blir det $144-4k$.</li>
+        <li>Å trekke sammen ulike ledd: $144-12k$ er ikke $132k$.</li>
+        <li>Å tro at «ingen løsning» betyr $D=0$. Ingen løsning betyr $D\lt 0$, og $D=0$ gir akkurat én løsning.</li>
+        <li>Å løse likningen for $x$ med abc-formelen. Da er du i gang med et annet spørsmål enn det oppgaven stiller.</li>
+      </ul>
+    </div>
+
+    <div class="slik-del slik-kontroll">
+      <h6 class="slik-tittel">Rask kontroll</h6>
+      <ul class="slik-sjekkliste">
+        <li>Står $D$ med $a$, $b$ og $c$ fra standardform, og med fortegn?</li>
+        <li>Ble $D=0$ til et tall for $k$ som du kan sette tilbake i likningen?</li>
+        <li>Blir likningen et fullstendig kvadrat når du setter inn grensa? Da har den én løsning.</li>
+        <li>Har du svart på det oppgaven spør om: to, én eller ingen løsning?</li>
+      </ul>
+      <details class="brok-sjekk">
+        <summary><span class="brok-sjekk-nr">?</span><span class="brok-sjekk-q">Prøv selv: For hvilken $k$ har $x^2-10x+k=0$ nøyaktig én løsning?</span></summary>
+        <div class="brok-sjekk-svar">$D=(-10)^2-4\cdot 1\cdot k=100-4k$. Fra $100-4k=0$ får vi $k=25$. Kontroll: $x^2-10x+25=(x-5)^2$, så $x=5$.</div>
+      </details>
+    </div>
+
+    <div class="slik-del slik-ov">
+      <h6 class="slik-tittel">Øv på dette, fra lett til middels</h6>
+      <ul class="slik-oppgaver">
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3OP#oppgave-3.OP6">Øveprøve, oppgave 6</a> <span>Finn $k$ og løsningen når det er én løsning, med $x^2-4x+k=0$</span></li>
+        <li><span class="brok-niva brok-niva-1">Nivå 1</span><a href="/oppgaver/kap3/3D#oppgave-3.31">Oppgave 3.31</a> <span>Samme oppgavetype med $x^2-6x+k=0$. Se hintet og den vanlige feilen i løsningen</span></li>
+        <li><span class="brok-niva brok-niva-2">Nivå 2</span><a href="/oppgaver/kap3/3D#oppgave-3.48">Oppgave 3.48</a> <span>Alle tre tilfellene med $x^2-8x+k=0$, i fem små delspørsmål</span></li>
+      </ul>
+    </div>
+  </aside>
 
 <section class="brok-section" id="abc-eksempler">
   <div class="brok-section-head">

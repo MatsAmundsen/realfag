@@ -5980,3 +5980,147 @@ h5.brok-flere { margin-top: 1.6rem; }
     .tema-gruppe { padding: 0.9rem 0.9rem 1rem; }
     .home-temaer { padding: 1rem 1rem 1.5rem; }
 }
+
+/* ============================================================
+   «SLIK GJØR DU»-BOKS (gjenbrukbar mal, v2)
+   Markup: <aside class="slik-gjor-du"> med .slik-head og .slik-del-blokker.
+   Bruker bare temavariabler, så den fungerer i mørk og lys modus.
+   ============================================================ */
+.slik-gjor-du {
+    margin: 1.4rem 0;
+    padding: 0;
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-md);
+    background: var(--bg-elevated);
+    overflow: hidden;
+}
+.slik-head {
+    padding: 0.9rem 1.1rem 0.8rem;
+    background: var(--primary-subtle);
+    border-bottom: 1px solid var(--border-hover);
+}
+.slik-merke {
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    padding: 0.1rem 0.65rem;
+    border-radius: 999px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+.slik-gjor-du .slik-head h5 {
+    margin: 0;
+    font-size: 1.08rem;
+    line-height: 1.35;
+    color: var(--text-main);
+}
+.slik-del { padding: 0.9rem 1.1rem; border-top: 1px solid var(--border); }
+.slik-head + .slik-del { border-top: 0; }
+.slik-gjor-du .slik-tittel {
+    margin: 0 0 0.55rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--primary-light);
+}
+[data-theme="light"] .slik-gjor-du .slik-tittel { color: #4338ca; }
+.slik-gjor-du ul { margin: 0; padding-left: 1.25rem; }
+.slik-gjor-du li { margin-bottom: 0.4rem; line-height: 1.55; }
+.slik-gjor-du p { margin: 0.45rem 0; line-height: 1.6; }
+.slik-kjenn li { font-style: italic; }
+.slik-notat { color: #94a3b8; font-size: 0.93rem; }
+[data-theme="light"] .slik-notat { color: #475569; }
+
+/* Nummererte steg med runde tall */
+.slik-steg { list-style: none; counter-reset: slik; margin: 0; padding: 0; }
+.slik-steg > li {
+    counter-increment: slik;
+    position: relative;
+    margin: 0 0 0.65rem;
+    padding-left: 2.5rem;
+    min-height: 1.9rem;
+}
+.slik-steg > li::before {
+    content: counter(slik);
+    position: absolute;
+    left: 0;
+    top: 0.05rem;
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+[data-theme="light"] .slik-steg > li::before { background: #4338ca; }
+
+.slik-eks {
+    background: var(--primary-subtle);
+    border-left: 4px solid var(--primary);
+}
+.slik-feil {
+    background: var(--hint-bg);
+    border-left: 4px solid var(--hint-color);
+}
+.slik-kontroll {
+    background: var(--accent-subtle);
+    border-left: 4px solid var(--accent);
+}
+.slik-feil ul { list-style: none; padding-left: 0 !important; }
+.slik-feil li { position: relative; padding-left: 1.7rem; }
+.slik-feil li::before {
+    content: "✗";
+    position: absolute;
+    left: 0;
+    color: var(--hint-color);
+    font-weight: 700;
+}
+.slik-kjenn { list-style: none; padding-left: 0 !important; }
+.slik-kjenn li { padding-left: 1.2rem; border-left: 3px solid var(--primary-light); margin-bottom: 0.5rem; }
+.slik-sjekkliste { list-style: none; padding-left: 0 !important; }
+.slik-sjekkliste li { position: relative; padding-left: 1.7rem; }
+.slik-sjekkliste li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 700;
+}
+.slik-kontroll .brok-sjekk { background: var(--bg-elevated); }
+
+.slik-oppgaver { list-style: none; padding-left: 0 !important; }
+.slik-oppgaver li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.3rem 0.6rem;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--primary-subtle);
+}
+.slik-oppgaver li > a { font-weight: 700; }
+.slik-oppgaver li > span:last-child {
+    flex: 1 1 14rem;
+    min-width: 0;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+}
+[data-theme="light"] .slik-oppgaver li > span:last-child { color: #475569; }
+
+@media (max-width: 640px) {
+    .slik-gjor-du { margin-left: -0.25rem; margin-right: -0.25rem; }
+    .slik-head, .slik-del { padding-left: 0.85rem; padding-right: 0.85rem; }
+    .slik-steg > li { padding-left: 2.3rem; }
+}
+@media print {
+    .slik-gjor-du { break-inside: avoid; }
+}
